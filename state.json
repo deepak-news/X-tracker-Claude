@@ -1,24 +1,6 @@
 {
   "alerted": [
     {
-      "at": "2026-11-20T10:31:32.087361+00:00",
-      "handle": "News: India fintech",
-      "headline": "MobiKwik reports Rs 3,018 crore Diwali payment volume",
-      "tier": 0,
-      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQUlN5ekhRazdBckNxd2VlaDJJclJIdjQ5RDdfbW9oNk42aHhSUFVXNUtZN0hwbmhqVUhWLVhscU5GYWRYTUduQ1Z1emtudnRiWHZGdEVKdlZOMU5jd3p1Q2ZQbjlrVDNFRzI5VHo2WDhzaTEzaG9KMjRHRTQwcWxHc3FiMklJOFRQMnBWY01XNUtLbTZyNUtuaG1mN2U1ajFCVHNLX2FCWS1hNENpczA4QlVWbkt1Y0kzTUVSM2pSQzB6T0VzdDJfUnEyYkF5TVd3bXF1cWZnVF83REln0gHcAUFVX3lxTFBSU3l6SFFrN0FyQ3F3ZWVoMklyUkh2NDlEN19tb2g2TjZoeFJQVVc1S1k3SHBuaGpVSFYtWGxxTkZhZFhNR25DVnV6a252dGJYdkZ0RUp2Vk4xTmN3enVDZlBuOWtUM0VHMjlUejZYOHNpMTNob0oyNEdFNDBxbEdzcWIySUk4VFAycFZjTVc1S0ttNnI1S25obWY3ZTVqMUJUc0tfYUJZLWE0Q2lzMDhCVVZuS3VjSTNNRVIzalJDMHpPRXN0Ml9ScTJiQXlNV3dtcXVxZmdUXzdESWc?oc=5",
-      "words": [
-        "018",
-        "city",
-        "demand",
-        "diwali",
-        "mobikwik",
-        "payment",
-        "smaller",
-        "surge",
-        "volumes"
-      ]
-    },
-    {
       "at": "2026-11-20T11:31:29.924569+00:00",
       "handle": "News: Global AI",
       "headline": "SpaceX sells $32 billion of AI chip debt at yields topping 8%",
@@ -7342,6 +7324,23 @@
         "homegrown",
         "labs",
         "launch"
+      ]
+    },
+    {
+      "at": "2026-11-29T23:31:19.966080+00:00",
+      "handle": "News: Global chips",
+      "headline": "Jensen Huang testifies before a hostile US Congress",
+      "tier": 0,
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxORE0xVkZmSmJvY0ZKdktGeFJsQnhZTnhnVzJPX1RiaTBmMVp4QUJXOFVJYTZyRHd6Q0dTd1A5VktxazNJVmpsSFVLV1ZsYjAzbmlYQlhfOVFPY2ZLTWtVOGtfVUlweW9OWU51NFBHc0dDU2VwNTlTRHB2dXdoVThQbDhQYjJLdmxrT3g4MFo4Z3U2YmRiMlZqak9sRjl3N2dsa3V0YzVISGNWSE5pUDBMaTNDQllIclE3d0t0ZUdPMUoyM3ozMlhIMVVQTFNackduMFVz?oc=5",
+      "words": [
+        "comeback",
+        "congress",
+        "him",
+        "hostile",
+        "huang",
+        "nvidia",
+        "takes",
+        "tour"
       ]
     }
   ],
@@ -17563,7 +17562,7 @@
       },
       "warned": "2026-11-29T10:17:35.684532+00:00"
     },
-    "last_run": "2026-11-29T23:17:26.514629+00:00",
+    "last_run": "2026-11-29T23:32:24.353120+00:00",
     "pib_mark": 2343600,
     "seen": [
       "pib:2334463",
@@ -20663,7 +20662,6 @@
     "nano-banana-pro-preview": "2026-11-26T01:02:25.451829+00:00"
   },
   "handled": [
-    "1795349260844",
     "1795305300623",
     "1795321446676",
     "1795349854844",
@@ -25214,7 +25212,6 @@
     "1795937441355",
     "1795937479111",
     "1795941047808",
-    "1795942815904",
     "1795942974165",
     "1795947540865",
     "1795948804718",
@@ -25223,9 +25220,6 @@
     "1795959667270",
     "1795959954319",
     "1795962262237",
-    "1795962714971",
-    "1795963620630",
-    "1795966368756",
     "1795967927337",
     "1795968996533",
     "1795973090736",
@@ -25234,6 +25228,28 @@
     "1795981080991",
     "1795988021421",
     "1795990140143",
+    "1795914695547",
+    "1795915815169",
+    "1795923928674",
+    "1795928491016",
+    "1795930629866",
+    "1795932953395",
+    "1795935600900",
+    "1795935892691",
+    "1795945719746",
+    "1795947540173",
+    "1795956600812",
+    "1795960146707",
+    "1795960884073",
+    "1795961286942",
+    "1795962799670",
+    "1795965300090",
+    "1795971700460",
+    "1795978800611",
+    "1795984524829",
+    "1795990140617",
+    "1795990740536",
+    "1795992674421",
     "1747828800890",
     "1748347200342",
     "1748433600001",
@@ -26483,30 +26499,21 @@
     "1795779955117",
     "1795782780873",
     "1795795140381",
-    "1795914695547",
-    "1795915815169",
     "1795923575648",
-    "1795923928674",
     "1795926966149",
     "1795928401937",
-    "1795928491016",
     "1795928558653",
     "1795929024101",
     "1795930238855",
-    "1795930629866",
     "1795931220662",
     "1795931289273",
     "1795932551978",
-    "1795932953395",
-    "1795935600900",
-    "1795935892691",
     "1795936140771",
     "1795937364536",
     "1795939080862",
     "1795939380438",
+    "1795942815904",
     "1795944743039",
-    "1795945719746",
-    "1795947540173",
     "1795948200019",
     "1795949585502",
     "1795950000270",
@@ -26514,23 +26521,20 @@
     "1795950000897",
     "1795950838258",
     "1795953672253",
-    "1795956600812",
     "1795957109202",
     "1795957200000",
     "1795957320233",
-    "1795960146707",
-    "1795960884073",
-    "1795961286942",
     "1795961710323",
-    "1795962799670",
+    "1795962029707",
+    "1795962714971",
     "1795963620627",
+    "1795963620630",
     "1795963680192",
     "1795964940996",
-    "1795965300090",
+    "1795966368756",
     "1795967335673",
     "1795967520955",
     "1795969012656",
-    "1795971700460",
     "1795971792536",
     "1795971960916",
     "1795972529854",
@@ -26539,12 +26543,10 @@
     "1795976103689",
     "1795977077337",
     "1795977360479",
-    "1795978800611",
     "1795979200090",
     "1795979245743",
     "1795980540802",
     "1795983780955",
-    "1795984524829",
     "1795986001061",
     "1795987200471",
     "1795988035759",
@@ -26553,12 +26555,9 @@
     "1795988782978",
     "1795989077770",
     "1795989605049",
-    "1795990140617",
     "1795990320301",
     "1795990595320",
-    "1795990740536",
     "1795991458234",
-    "1795992674421",
     "1795993106843",
     "1795993260329",
     "1795993396937",
@@ -26664,8 +26663,8 @@
     "2342914",
     "2343029"
   ],
-  "last_digest_hour": "2026-11-30T04",
-  "last_success": "2026-11-29T23:16:07.910161+00:00",
+  "last_digest_hour": "2026-11-30T05",
+  "last_success": "2026-11-29T23:31:19.967259+00:00",
   "national": {
     "alerted": [
       {
@@ -37411,7 +37410,7 @@
       },
       "warned": "2026-11-29T02:47:02.584245+00:00"
     },
-    "last_run": "2026-11-29T23:17:13.091582+00:00",
+    "last_run": "2026-11-29T23:32:13.184921+00:00",
     "pib_mark": 2343600,
     "seen": [
       "pib:2334802",
@@ -40488,26 +40487,7 @@
       "site: WTO"
     ]
   },
-  "news_queue": [
-    {
-      "headline": "Jensen Huang testifies before a hostile US Congress",
-      "post": {
-        "created_at": "2026-11-29T18:00:00+00:00",
-        "handle": "News: Global chips",
-        "id": "1795975200016",
-        "is_reply": false,
-        "is_repost": false,
-        "likes": 0,
-        "origin": "Bloomberg",
-        "reposts": 0,
-        "text": "Huang\u2019s Nvidia Comeback Tour Takes Him to a Hostile Congress",
-        "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxORE0xVkZmSmJvY0ZKdktGeFJsQnhZTnhnVzJPX1RiaTBmMVp4QUJXOFVJYTZyRHd6Q0dTd1A5VktxazNJVmpsSFVLV1ZsYjAzbmlYQlhfOVFPY2ZLTWtVOGtfVUlweW9OWU51NFBHc0dDU2VwNTlTRHB2dXdoVThQbDhQYjJLdmxrT3g4MFo4Z3U2YmRiMlZqak9sRjl3N2dsa3V0YzVISGNWSE5pUDBMaTNDQllIclE3d0t0ZUdPMUoyM3ozMlhIMVVQTFNackduMFVz?oc=5"
-      },
-      "queued_at": "2026-11-29T23:01:47.636874+00:00",
-      "score": 7.0,
-      "why": "Major global chip leader facing US congressional questioning."
-    }
-  ],
+  "news_queue": [],
   "page_links": {
     "Airtel": {
       "https://www.airtel.in/press-release/01-2016/airtel-expands-its-4g-footprint-across-15-towns-in-punjab-for-mobile-customers": "2026-09-17T07:46:50.716356+00:00",
@@ -41758,7 +41738,10 @@
   "source_health": {
     "down": {
       "Cognizant": "2026-11-28T00:45:59.684507+00:00",
-      "News: India edtech gaming": "2026-11-29T23:16:02.514399+00:00"
+      "News: Global IT services": "2026-11-29T23:31:16.569206+00:00",
+      "News: India AI deeptech": "2026-11-29T23:31:16.569206+00:00",
+      "News: India fintech": "2026-11-29T23:31:16.569206+00:00",
+      "News: Indian IT majors": "2026-11-29T23:31:16.569206+00:00"
     },
     "warned": "2026-11-29T00:46:34.528092+00:00"
   },
@@ -41778,7 +41761,7 @@
       "e-Gazette - MHA extraordinary",
       "e-Gazette - MeitY"
     ],
-    "last_server_run": "2026-11-29T23:16:08.421498+00:00",
+    "last_server_run": "2026-11-29T23:31:20.411208+00:00",
     "pages": {
       "https://www.enforcementdirectorate.gov.in/performance/performance-summary/": {
         "checked": "2026-11-29T22:47:14.959458+00:00",
@@ -56744,7 +56727,7 @@
     ],
     "gazette_scanned": [],
     "health": {},
-    "last_run": "2026-11-29T23:17:16.287943+00:00",
+    "last_run": "2026-11-29T23:32:16.684463+00:00",
     "seen": [
       "x:2125794176855896300",
       "x:2125794728537206823",
