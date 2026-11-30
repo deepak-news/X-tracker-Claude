@@ -7337,75 +7337,6 @@
   "bureau": {
     "alerted": [
       {
-        "at": "2026-11-10T10:03:31.365820+00:00",
-        "handle": "PIB Ministry of Finance",
-        "headline": "Revenue Intelligence officers seize foreign currency worth three point five crore rupees at Kolkata airport",
-        "tier": 1,
-        "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2334617",
-        "words": [
-          "airport",
-          "arrested",
-          "attempt",
-          "currency",
-          "dri",
-          "equivalent",
-          "finance",
-          "foils",
-          "foreign",
-          "kolkata",
-          "ministry",
-          "out",
-          "seized",
-          "seven"
-        ]
-      },
-      {
-        "at": "2026-11-10T10:03:31.365820+00:00",
-        "handle": "PIB Ministry of Finance",
-        "headline": "Directorate of Revenue Intelligence recovers elephant tusks in Assam during armed pursuit",
-        "tier": 1,
-        "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2334616",
-        "words": [
-          "armed",
-          "assam",
-          "bid",
-          "dangerous",
-          "dri",
-          "elephant",
-          "finance",
-          "foils",
-          "ministry",
-          "pursuit",
-          "recovers",
-          "suspects",
-          "trafficking",
-          "tusks"
-        ]
-      },
-      {
-        "at": "2026-11-10T10:48:08.128842+00:00",
-        "handle": "PIB Ministry of Statistics & Programme Implementation",
-        "headline": "Government releases Periodic Labour Force Survey quarterly bulletin for July to September 2026",
-        "tier": 1,
-        "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2334642",
-        "words": [
-          "2026",
-          "bulletin",
-          "force",
-          "implementation",
-          "july",
-          "labour",
-          "ministry",
-          "note",
-          "periodic",
-          "plfs",
-          "press",
-          "programme",
-          "quarterly",
-          "september"
-        ]
-      },
-      {
         "at": "2026-11-10T10:48:08.128842+00:00",
         "handle": "Gazette Ministry of Home Affairs",
         "headline": "Home Ministry denotifies Visakhapatnam Airport and Gauriphanta landport as authorized immigration posts",
@@ -16179,6 +16110,75 @@
           "stockholding",
           "sugar"
         ]
+      },
+      {
+        "at": "2026-11-30T10:49:12.478584+00:00",
+        "handle": "PIB Ministry of Statistics & Programme Implementation",
+        "headline": "Government releases gross domestic product data for the second quarter of 2026-27.",
+        "tier": 1,
+        "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2343758",
+        "words": [
+          "2026",
+          "domestic",
+          "estimates",
+          "gross",
+          "implementation",
+          "july",
+          "ministry",
+          "product",
+          "programme",
+          "quarter",
+          "quarterly",
+          "second",
+          "september",
+          "statistics"
+        ]
+      },
+      {
+        "at": "2026-11-30T10:49:12.478584+00:00",
+        "handle": "PIB Ministry of Statistics & Programme Implementation",
+        "headline": "Statistics ministry releases trial overall index of services production for September 2026.",
+        "tier": 1,
+        "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2343764",
+        "words": [
+          "2024",
+          "2026",
+          "along",
+          "base",
+          "implementation",
+          "index",
+          "indices",
+          "isp",
+          "ministry",
+          "overall",
+          "production",
+          "programme",
+          "release",
+          "sectoral"
+        ]
+      },
+      {
+        "at": "2026-11-30T10:49:12.478584+00:00",
+        "handle": "PIB Ministry of Statistics & Programme Implementation",
+        "headline": "Government releases quick estimates of index of industrial production for October 2026.",
+        "tier": 1,
+        "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2343772",
+        "words": [
+          "100",
+          "2022",
+          "2026",
+          "base",
+          "based",
+          "estimates",
+          "implementation",
+          "index",
+          "industrial",
+          "ministry",
+          "month",
+          "october",
+          "production",
+          "programme"
+        ]
       }
     ],
     "gazette_mark": 278290,
@@ -17574,7 +17574,8 @@
       "CG-DL-E-30112026-278274",
       "CG-DL-E-30112026-278275",
       "CG-DL-E-30112026-278276",
-      "CG-DL-E-30112026-278277"
+      "CG-DL-E-30112026-278277",
+      "CG-DL-E-30112026-278273"
     ],
     "health": {
       "down": {
@@ -17582,13 +17583,9 @@
       },
       "warned": "2026-11-30T10:19:48.243543+00:00"
     },
-    "last_run": "2026-11-30T10:34:17.374184+00:00",
-    "pib_mark": 2343753,
+    "last_run": "2026-11-30T10:49:12.480566+00:00",
+    "pib_mark": 2343772,
     "seen": [
-      "pib:2334518",
-      "pib:2334546",
-      "pib:2334558",
-      "pib:2334566",
       "pib:2334571",
       "pib:2334595",
       "pib:2334594",
@@ -20584,7 +20581,11 @@
       "gazette:CG-DL-E-30112026-278276",
       "site:Delhi Police press releases|dp-press:11/30/2026 12:00:00 AM|A DESPERATE SHARP SHOOTER OF TILLU TAJPURIA GANG APPREHENDED. DECLARED PROCLAIMED OFFENDER IN A CASE OF EXCHANGE OF FIRE WITH SPECIAL CELL.",
       "gazette:CG-DL-E-30112026-278274",
-      "gazette:CG-DL-E-30112026-278277"
+      "gazette:CG-DL-E-30112026-278277",
+      "pib:2343764",
+      "pib:2343772",
+      "pib:2343758",
+      "gazette:CG-DL-E-30112026-278273"
     ],
     "source_failures": {
       "State: Uttar Pradesh": {
@@ -20644,7 +20645,7 @@
       "site: WTO"
     ]
   },
-  "consecutive_failures": 0,
+  "consecutive_failures": 1,
   "dead_models": {
     "antigravity-preview-05-2026": "2026-11-26T07:18:25.391002+00:00",
     "antigravity-preview-09-2026": "2026-11-26T07:23:02.223668+00:00",
@@ -26687,75 +26688,6 @@
   "last_success": "2026-11-30T10:31:38.613469+00:00",
   "national": {
     "alerted": [
-      {
-        "at": "2026-10-28T13:33:21.546665+00:00",
-        "handle": "PIB Ministry of Chemicals and Fertilizers - Department of Pharmaceuticals",
-        "headline": "Government fixes revised MRP for over 500 anti-cancer medicines",
-        "tier": 1,
-        "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2329698",
-        "words": [
-          "543",
-          "anti",
-          "basis",
-          "brands",
-          "cancer",
-          "chemicals",
-          "continual",
-          "department",
-          "effective",
-          "fertilizers",
-          "list",
-          "medicines",
-          "ministry",
-          "mrp"
-        ]
-      },
-      {
-        "at": "2026-10-28T16:03:53.541162+00:00",
-        "handle": "PIB Ministry of Micro,Small & Medium Enterprises",
-        "headline": "Government releases 1,000 crore rupees to support new micro enterprises",
-        "tier": 1,
-        "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2329819",
-        "words": [
-          "000",
-          "333",
-          "across",
-          "enterprises",
-          "jitan",
-          "manjhi",
-          "margin",
-          "medium",
-          "micro",
-          "minister",
-          "ministry",
-          "money",
-          "msme",
-          "pmegp"
-        ]
-      },
-      {
-        "at": "2026-10-28T16:17:33.622047+00:00",
-        "handle": "Gazette Ministry of Finance",
-        "headline": "Government adds dangerous synthetic drugs to NDPS Act manufactured drugs list",
-        "tier": 1,
-        "url": "https://egazette.gov.in/WriteReadData/2026/277480.pdf",
-        "words": [
-          "1985",
-          "act",
-          "department",
-          "drugs",
-          "extraordinary",
-          "finance",
-          "gazette",
-          "ministry",
-          "narcotic",
-          "ndps",
-          "part",
-          "psychotropic",
-          "revenue",
-          "scheduling"
-        ]
-      },
       {
         "at": "2026-10-28T16:33:41.405982+00:00",
         "handle": "Quake USGS",
@@ -35420,11 +35352,79 @@
           "under",
           "welfare"
         ]
+      },
+      {
+        "at": "2026-11-30T10:48:43.578879+00:00",
+        "handle": "PIB Ministry of Statistics & Programme Implementation",
+        "headline": "Government releases official Gross Domestic Product growth estimates for the second quarter.",
+        "tier": 1,
+        "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2343758",
+        "words": [
+          "2026",
+          "domestic",
+          "estimates",
+          "gross",
+          "implementation",
+          "july",
+          "ministry",
+          "product",
+          "programme",
+          "quarter",
+          "quarterly",
+          "second",
+          "september",
+          "statistics"
+        ]
+      },
+      {
+        "at": "2026-11-30T10:48:43.578879+00:00",
+        "handle": "PIB Ministry of Statistics & Programme Implementation",
+        "headline": "Government releases new index of services production and sub-sectoral data for September.",
+        "tier": 1,
+        "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2343764",
+        "words": [
+          "2024",
+          "2026",
+          "along",
+          "base",
+          "implementation",
+          "index",
+          "indices",
+          "isp",
+          "ministry",
+          "overall",
+          "production",
+          "programme",
+          "release",
+          "sectoral"
+        ]
+      },
+      {
+        "at": "2026-11-30T10:48:43.578879+00:00",
+        "handle": "PIB Ministry of Statistics & Programme Implementation",
+        "headline": "Government releases industrial production and use-based index estimates for October.",
+        "tier": 1,
+        "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2343772",
+        "words": [
+          "100",
+          "2022",
+          "2026",
+          "base",
+          "based",
+          "estimates",
+          "implementation",
+          "index",
+          "industrial",
+          "ministry",
+          "month",
+          "october",
+          "production",
+          "programme"
+        ]
       }
     ],
     "gazette_mark": 278290,
     "gazette_scanned": [
-      "CG-DL-E-15092026-276228",
       "CG-DL-E-15092026-276229",
       "CG-DL-E-15092026-276230",
       "CG-DL-E-16092026-276231",
@@ -37423,7 +37423,8 @@
       "CG-DL-E-30112026-278274",
       "CG-DL-E-30112026-278275",
       "CG-DL-E-30112026-278276",
-      "CG-DL-E-30112026-278277"
+      "CG-DL-E-30112026-278277",
+      "CG-DL-E-30112026-278273"
     ],
     "health": {
       "down": {
@@ -37434,13 +37435,9 @@
       },
       "warned": "2026-11-30T02:47:05.621913+00:00"
     },
-    "last_run": "2026-11-30T10:33:09.605446+00:00",
-    "pib_mark": 2343753,
+    "last_run": "2026-11-30T10:48:43.581125+00:00",
+    "pib_mark": 2343772,
     "seen": [
-      "pib:2335121",
-      "pib:2335115",
-      "pib:2335144",
-      "pib:2335145",
       "pib:2335141",
       "pib:2335147",
       "pib:2335168",
@@ -39904,6 +39901,7 @@
       "gazette:CG-DL-E-28112026-278245",
       "gazette:CG-MH-E-28112026-278247",
       "gazette:CG-MH-E-28112026-278246",
+      "gazette:CG-DL-E-28112026-278248",
       "page:https://irdai.gov.in/documents/37343/366347/%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A5%87%E0%A4%B8+%E0%A4%B5%E0%A4%BF%E0%A4%9C%E0%A5%8D%E0%A4%9E%E0%A4%AA%E0%A5%8D%E0%A4%A4%E0%A4%BF+-+%E0%A4%B8%E0%A4%BE%E0%A4%B0%E0%A5%8D%E0%A4%B5%E0%A4%9C%E0%A4%A8%E0%A4%BF%E0%A4%95+%E0%A4%AC%E0%A5%80%E0%A4%AE%E0%A4%BE+%E0%A4%B0%E0%A4%9C%E0%A4%BF%E0%A4%B8%E0%A5%8D%E0%A4%9F%E0%A5%8D%E0%A4%B0%E0%A5%80+Press+Release+-+Public+Insurance+Registry.pdf/d9a08715-52d4-d42c-b994-5286b16ff3c6",
       "page:https://irdai.gov.in/documents/37343/366347/%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A5%87%E0%A4%B8+%E0%A4%B5%E0%A4%BF%E0%A4%9C%E0%A5%8D%E0%A4%9E%E0%A4%AA%E0%A5%8D%E0%A4%A4%E0%A4%BF+-+%E0%A4%86%E0%A4%88%E0%A4%B8%E0%A5%80%E0%A4%86%E0%A4%88%E0%A4%B8%E0%A5%80%E0%A4%86%E0%A4%88+%E0%A4%B2%E0%A5%8B%E0%A4%AE%E0%A5%8D%E0%A4%AC%E0%A4%BE%E0%A4%B0%E0%A5%8D%E0%A4%A1+%E0%A4%9C%E0%A4%A8%E0%A4%B0%E0%A4%B2+%E0%A4%87%E0%A4%82%E0%A4%B6%E0%A5%8D%E0%A4%AF%E0%A5%8B%E0%A4%B0%E0%A5%87%E0%A4%82%E0%A4%B8+%E0%A4%95%E0%A4%82%E0%A4%AA%E0%A4%A8%E0%A5%80+%E0%A4%B2%E0%A4%BF%E0%A4%AE%E0%A4%BF%E0%A4%9F%E0%A5%87%E0%A4%A1+%E0%A4%95%E0%A5%87+%E0%A4%AE%E0%A4%BE%E0%A4%AE%E0%A4%B2%E0%A5%87+%E0%A4%AE%E0%A5%87%E0%A4%82+%E0%A4%86%E0%A4%A6%E0%A5%87%E0%A4%B6+_+Press+Release+-+Order+in+the+matter+of+ICICI+Lombard+General+Insurance+Co+Ltd.pdf/633f36dd-6a87-23cd-5aef-d7215ea5a52b",
       "page:https://irdai.gov.in/documents/37343/366347/%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%AC%E0%A4%82%E0%A4%A7%E0%A4%A8+%E0%A4%B5%E0%A5%8D%E0%A4%AF%E0%A4%AF%E0%A5%8B%E0%A4%82+%E0%A4%95%E0%A5%80+%E0%A4%B8%E0%A5%80%E0%A4%AE%E0%A4%BE%E0%A4%93%E0%A4%82+%E0%A4%95%E0%A4%BE+%E0%A4%85%E0%A4%A8%E0%A4%A8%E0%A5%81%E0%A4%AA%E0%A4%BE%E0%A4%B2%E0%A4%A8+%E0%A4%B8%E0%A4%82%E0%A4%AC%E0%A4%82%E0%A4%A7%E0%A5%80+%E0%A4%8F%E0%A4%A1%E0%A4%B2%E0%A4%B5%E0%A4%BE%E0%A4%87%E0%A4%B8+%E0%A4%B2%E0%A4%BE%E0%A4%87%E0%A4%AB+%E0%A4%87%E0%A4%82%E0%A4%B6%E0%A5%8D%E0%A4%AF%E0%A5%8B%E0%A4%B0%E0%A5%87%E0%A4%82%E0%A4%B8+%E0%A4%95%E0%A4%82.+%E0%A4%B2%E0%A4%BF.+%E0%A4%94%E0%A4%B0+%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%BE%E0%A4%AE%E0%A5%87%E0%A4%B0%E0%A4%BF%E0%A4%95%E0%A4%BE+%E0%A4%B2%E0%A4%BE%E0%A4%87%E0%A4%AB+%E0%A4%87%E0%A4%82%E0%A4%B6%E0%A5%8D%E0%A4%AF%E0%A5%8B%E0%A4%B0%E0%A5%87%E0%A4%82%E0%A4%B8+%E0%A4%B2%E0%A4%BF.+%E0%A4%95%E0%A5%87+%E0%A4%AE%E0%A4%BE%E0%A4%AE%E0%A4%B2%E0%A5%8B%E0%A4%82+%E0%A4%AE%E0%A5%87%E0%A4%82+%E0%A4%86%E0%A4%A6%E0%A5%87%E0%A4%B6_Orders+in+the+matters+of+Edelweiss+Life+Insurance+Co.+Ltd+and+Pramerica+Life+Insurance+Ltd.+for+non-compliance+with+EoM+li.pdf/0663a590-e411-110e-1f8e-6dd2dd47a1eb",
@@ -39924,7 +39922,6 @@
       "page:https://irdai.gov.in/documents/37343/366347/%E0%A4%AE%E0%A5%87%E0%A4%B8%E0%A4%B0%E0%A5%8D%E0%A4%B8+%E0%A4%B8%E0%A5%8D%E0%A4%9F%E0%A4%BE%E0%A4%B0+%E0%A4%B9%E0%A5%87%E0%A4%B2%E0%A5%8D%E0%A4%A5+%E0%A4%8F%E0%A4%A3%E0%A5%8D%E0%A4%A1+%E0%A4%85%E0%A4%B2%E0%A4%BE%E0%A4%AF%E0%A4%A1+%E0%A4%87%E0%A4%82%E0%A4%B6%E0%A5%8D%E0%A4%AF%E0%A5%8B%E0%A4%B0%E0%A5%87%E0%A4%82%E0%A4%B8+%E0%A4%95%E0%A4%82%E0%A4%AA%E0%A4%A8%E0%A5%80+%E0%A4%B2%E0%A4%BF%E0%A4%AE%E0%A4%BF%E0%A4%9F%E0%A5%87%E0%A4%A1+%E0%A4%95%E0%A5%87+%E0%A4%AE%E0%A4%BE%E0%A4%AE%E0%A4%B2%E0%A5%87+%E0%A4%AE%E0%A5%87%E0%A4%82+%E0%A4%86%E0%A4%A6%E0%A5%87%E0%A4%B6+_+Order+in+the+matter+of+Star+Health+and+Allied+Insurance+Company+Limited.pdf/b73bc683-27ac-61b7-90d8-968388817767",
       "page:https://irdai.gov.in/documents/37343/366347/%E0%A4%86%E0%A4%88%E0%A4%86%E0%A4%B0%E0%A4%A1%E0%A5%80%E0%A4%8F%E0%A4%86%E0%A4%88+%E0%A4%85%E0%A4%AA%E0%A4%A8%E0%A5%87+%E0%A4%B5%E0%A4%BF%E0%A4%A4%E0%A4%B0%E0%A4%A3+%E0%A4%B8%E0%A5%81%E0%A4%A7%E0%A4%BE%E0%A4%B0%E0%A5%8B%E0%A4%82+%E0%A4%95%E0%A5%87+%E0%A4%85%E0%A4%AD%E0%A4%BF%E0%A4%95%E0%A4%B2%E0%A5%8D%E0%A4%AA%E0%A4%A8+%E0%A4%94%E0%A4%B0+%E0%A4%95%E0%A4%BE%E0%A4%B0%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%A8%E0%A5%8D%E0%A4%B5%E0%A4%AF%E0%A4%A8+%E0%A4%95%E0%A5%8B+%E0%A4%AE%E0%A4%9C%E0%A4%AC%E0%A5%82%E0%A4%A4+%E0%A4%95%E0%A4%B0%E0%A4%A8%E0%A5%87++%E0%A4%95%E0%A5%87+%E0%A4%B2%E0%A4%BF%E0%A4%8F+%E0%A4%B5%E0%A4%BF%E0%A4%B6%E0%A5%87%E0%A4%B7%E0%A4%9C%E0%A5%8D%E0%A4%9E+%E0%A4%B8%E0%A4%AE%E0%A4%BF%E0%A4%A4%E0%A4%BF+%E0%A4%95%E0%A4%BE+%E0%A4%97%E0%A4%A0%E0%A4%A8+%E0%A4%95%E0%A4%B0%E0%A4%A4%E0%A4%BE+%E0%A4%B9%E0%A5%88+_+IRDAI+constitutes+Expert+Committee+to+strengthen+the+design+and+implementation+of+its+distribution+reforms.pdf/c70f41b4-1cfc-4f69-c4c1-e206e39b0167",
       "page:https://irdai.gov.in/documents/37343/366347/%E0%A4%86%E0%A4%88%E0%A4%86%E0%A4%B0%E0%A4%A1%E0%A5%80%E0%A4%8F%E0%A4%86%E0%A4%88+%E0%A4%97%E0%A4%A0%E0%A4%BF%E0%A4%A4+%E0%A4%B8%E0%A5%8D%E0%A4%B5%E0%A4%BE%E0%A4%B8%E0%A5%8D%E0%A4%A5%E0%A5%8D%E0%A4%AF+%E0%A4%AC%E0%A5%80%E0%A4%AE%E0%A4%BE+%E0%A4%B8%E0%A4%82%E0%A4%AC%E0%A4%82%E0%A4%A7%E0%A5%80+%E0%A4%89%E0%A4%AA-%E0%A4%B8%E0%A4%AE%E0%A4%BF%E0%A4%A4%E0%A4%BF+%E0%A4%A8%E0%A5%87+%E0%A4%B8%E0%A5%8D%E0%A4%B5%E0%A4%BE%E0%A4%B8%E0%A5%8D%E0%A4%A5%E0%A5%8D%E0%A4%AF+%E0%A4%AC%E0%A5%80%E0%A4%AE%E0%A4%BE+%E0%A4%A6%E0%A4%BE%E0%A4%B5%E0%A5%8B%E0%A4%82+%E0%A4%AE%E0%A5%87%E0%A4%82+%E0%A4%AA%E0%A4%BE%E0%A4%B0%E0%A4%A6%E0%A4%B0%E0%A5%8D%E0%A4%B6%E0%A4%BF%E0%A4%A4%E0%A4%BE+%E0%A4%AC%E0%A4%A2%E0%A4%BC%E0%A4%BE%E0%A4%A8%E0%A5%87+%E0%A4%B5+%E0%A4%89%E0%A4%A4%E0%A5%8D%E0%A4%A4%E0%A4%B0%E0%A4%A6%E0%A4%BE%E0%A4%AF%E0%A4%BF%E0%A4%A4%E0%A5%8D%E0%A4%B5+%E0%A4%95%E0%A5%8B+%E0%A4%AE%E0%A4%9C%E0%A4%AC%E0%A5%82%E0%A4%A4+%E0%A4%95%E0%A4%B0%E0%A4%A8%E0%A5%87+%E0%A4%B9%E0%A5%87%E0%A4%A4%E0%A5%81+%E0%A4%A6%E0%A5%8B+%E0%A4%85%E0%A4%A7%E0%A5%8D%E0%A4%AF%E0%A4%AF%E0%A4%A8+%E0%A4%A6%E0%A4%B2+%E0%A4%AC%E0%A4%A8%E0%A4%BE%E0%A4%8F%E0%A4%82_IRDAI+forms+two+study+groups+to+enhance+transparency+and+strengthen+accountability+in+health+insurance+cla.pdf/21cbd70f-fc2f-acc3-4636-4b3411389f04",
-      "gazette:CG-DL-E-28112026-278248",
       "gazette:CG-DL-E-28112026-278250",
       "gazette:CG-DL-E-28112026-278249",
       "gazette:CG-MH-E-28112026-278252",
@@ -40436,7 +40433,11 @@
       "site:Delhi Police press releases|dp-press:11/30/2026 12:00:00 AM|A DESPERATE SHARP SHOOTER OF TILLU TAJPURIA GANG APPREHENDED. DECLARED PROCLAIMED OFFENDER IN A CASE OF EXCHANGE OF FIRE WITH SPECIAL CELL.",
       "gazette:CG-DL-E-30112026-278277",
       "gazette:CG-DL-E-30112026-278275",
-      "gazette:CG-DL-E-30112026-278274"
+      "gazette:CG-DL-E-30112026-278274",
+      "gazette:CG-DL-E-30112026-278273",
+      "pib:2343772",
+      "pib:2343764",
+      "pib:2343758"
     ],
     "source_failures": {
       "CBI": {
@@ -41782,7 +41783,7 @@
       "e-Gazette - MHA extraordinary",
       "e-Gazette - MeitY"
     ],
-    "last_server_run": "2026-11-30T10:31:39.110808+00:00",
+    "last_server_run": "2026-11-30T10:46:43.596563+00:00",
     "pages": {
       "https://www.enforcementdirectorate.gov.in/performance/performance-summary/": {
         "checked": "2026-11-30T09:32:22.164578+00:00",
@@ -41930,7 +41931,6 @@
       }
     },
     "scanned": [
-      "CG-AP-E-08102026-276937",
       "CG-AP-E-08102026-276953",
       "CG-AP-E-09102026-276992",
       "CG-AP-E-13112026-277875",
@@ -43395,6 +43395,7 @@
       "CG-DL-E-30102026-277549",
       "CG-DL-E-30102026-277550",
       "CG-DL-E-30112026-278271",
+      "CG-DL-E-30112026-278273",
       "CG-DL-E-30112026-278274",
       "CG-DL-E-30112026-278275",
       "CG-DL-E-30112026-278276",
@@ -56894,23 +56895,8 @@
     ],
     "gazette_scanned": [],
     "health": {},
-    "last_run": "2026-11-30T10:33:32.851065+00:00",
+    "last_run": "2026-11-30T10:48:52.540730+00:00",
     "seen": [
-      "x:2125951230023499805",
-      "x:2125951358465609811",
-      "x:2125951362303131796",
-      "x:2125951516712534490",
-      "x:2125951600040763838",
-      "x:2125951977838506438",
-      "x:2125952081463009328",
-      "x:2125952147460341934",
-      "x:2125952288451916032",
-      "x:2125952499874226542",
-      "x:2125952692367524307",
-      "x:2125952780758323322",
-      "x:2125952943375736861",
-      "x:2125953108065001778",
-      "x:2125953118215291034",
       "x:2125953155225801206",
       "x:2125953162154807479",
       "x:2125953185412243743",
@@ -59895,7 +59881,22 @@
       "x:2127348213233635822",
       "x:2127348520273494509",
       "x:2127348597197091255",
-      "x:2127348628679541215"
+      "x:2127348628679541215",
+      "x:2127349419334926781",
+      "x:2127349546426740940",
+      "x:2127351368461803975",
+      "x:2127351923263373534",
+      "x:2127351996273644004",
+      "x:2127352006297993655",
+      "x:2127352097914191991",
+      "x:2127352188326600792",
+      "x:2127352910262751351",
+      "x:2127353029141688505",
+      "x:2127353203171926368",
+      "x:2127353567388586277",
+      "x:2127353630592553030",
+      "x:2127353834720972946",
+      "x:2127354038236934404"
     ],
     "source_failures": {},
     "sources": []
