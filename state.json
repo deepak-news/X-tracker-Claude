@@ -1,22 +1,6 @@
 {
   "alerted": [
     {
-      "at": "2026-11-20T11:31:29.924569+00:00",
-      "handle": "News: Global AI",
-      "headline": "SpaceX sells $32 billion of AI chip debt at yields topping 8%",
-      "tier": 0,
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxONVcyODRRd3dtZnhoUVlCTGhjdjZjamw4Wll5Z1BhZ01iUFZFX2N0dUNXYlQ5Sk5uU2lVQnJJNERaTnc5TER1aGRvV3ZKWk41a1Ywbm5fTVU5LVVpcjNpaHZFQWw1ZG9aUE95TkRSSkV0Qnd0YVhXUmtpSFhJWEFrUmwwRWxMb2NDdE8zdXR4YjZhM3E4eTc3TVpoUWNkelNUM0lEUEVCcDg3UU00UTNoZVNB?oc=5",
-      "words": [
-        "billion",
-        "chip",
-        "debt",
-        "sells",
-        "spacex",
-        "topping",
-        "yields"
-      ]
-    },
-    {
       "at": "2026-11-20T12:01:51.278802+00:00",
       "handle": "PIB MeitY",
       "headline": "MeitY revises Make in India order for six IT hardware products",
@@ -7341,6 +7325,23 @@
         "nvidia",
         "takes",
         "tour"
+      ]
+    },
+    {
+      "at": "2026-11-30T01:31:37.615310+00:00",
+      "handle": "News: Indian IT majors",
+      "headline": "IT giants' H-1B approvals hit 17-year low while Infosys bucks trend",
+      "tier": 0,
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNczZOczFNblFicGlBNWt2QzlXMEs4anZmTHlPTGtVWjhmaVNNWl96Vk1JdGRGTXVxTnBXR0Z6OHdpTHRqd1BKcW95RWx1cWlZXzhqRXdnWExDeEs5VlRmWUNFejVUQUdhM1FTTHpFZlAwQ1JXUnZ1OWZ5UFZ5NExab2dIRzlKS09DU0Nna0tIYTdreWRuZWhIaWZHYUZlUFJvN1HSAacBQVVfeXFMTlJDTlBDRmFmXzVacm44MEJaellDdE1yRHBxcjVKaGppVUtXRHdVOHpCa0EzalozaUlXbk1DQ0FYdkMtWGpsYWUzX25XUWpTLW1OdlM4TldDeldmOG9FaHlKX205dVdPMGg0UnJqaFZZWjBWSFpZSVNRakplbkcxY1ZTSGs1VkFKQk1RR2htWHVuM2hxSFNwc0R2SV8zUnlpZXdsNzVLamM?oc=5",
+      "words": [
+        "approvals",
+        "bucks",
+        "giants",
+        "hit",
+        "infosys",
+        "low",
+        "trend",
+        "year"
       ]
     }
   ],
@@ -17562,7 +17563,7 @@
       },
       "warned": "2026-11-29T10:17:35.684532+00:00"
     },
-    "last_run": "2026-11-30T01:18:35.629404+00:00",
+    "last_run": "2026-11-30T01:32:35.619413+00:00",
     "pib_mark": 2343600,
     "seen": [
       "pib:2334463",
@@ -20662,9 +20663,6 @@
     "nano-banana-pro-preview": "2026-11-26T01:02:25.451829+00:00"
   },
   "handled": [
-    "1795272074801",
-    "1795350628965",
-    "1795315517102",
     "1795317084776",
     "1795329193009",
     "1795336969010",
@@ -25185,14 +25183,12 @@
     "1795984524829",
     "1795963620630",
     "1795972529854",
-    "1795979200090",
     "1795935892691",
     "1795956600812",
     "1795962714971",
     "1795966368756",
     "1795990140617",
     "1795991458234",
-    "1795947540865",
     "1795955625088",
     "1795992674421",
     "1795923398616",
@@ -25220,6 +25216,30 @@
     "1795980858090",
     "1795997609632",
     "1795998793421",
+    "1795915815169",
+    "1795936864981",
+    "1795937364536",
+    "1795937479111",
+    "1795947540173",
+    "1795948200019",
+    "1795948804718",
+    "1795949585502",
+    "1795959667270",
+    "1795959954319",
+    "1795961286942",
+    "1795967927337",
+    "1795971792536",
+    "1795978625807",
+    "1795979058090",
+    "1795979245743",
+    "1795980540802",
+    "1795990320301",
+    "1795998610255",
+    "1796000265435",
+    "1796000340533",
+    "1796000400257",
+    "1796000400704",
+    "1796000441991",
     "1747828800890",
     "1748347200342",
     "1748433600001",
@@ -26469,7 +26489,6 @@
     "1795779955117",
     "1795782780873",
     "1795795140381",
-    "1795915815169",
     "1795923575648",
     "1795923928674",
     "1795926966149",
@@ -26485,16 +26504,10 @@
     "1795932953395",
     "1795935600900",
     "1795936140771",
-    "1795936864981",
-    "1795937364536",
-    "1795937479111",
     "1795939080862",
     "1795939380438",
     "1795944743039",
-    "1795947540173",
-    "1795948200019",
-    "1795948804718",
-    "1795949585502",
+    "1795947540865",
     "1795950000270",
     "1795950000493",
     "1795950000897",
@@ -26502,10 +26515,7 @@
     "1795957109202",
     "1795957200000",
     "1795957320233",
-    "1795959667270",
-    "1795959954319",
     "1795960884073",
-    "1795961286942",
     "1795961710323",
     "1795962029707",
     "1795962799670",
@@ -26514,19 +26524,14 @@
     "1795965300090",
     "1795967335673",
     "1795967520955",
-    "1795967927337",
     "1795971700460",
-    "1795971792536",
     "1795971960916",
     "1795973420714",
     "1795974480426",
     "1795976103689",
     "1795977077337",
     "1795977360479",
-    "1795978625807",
-    "1795979058090",
-    "1795979245743",
-    "1795980540802",
+    "1795979200090",
     "1795982621145",
     "1795983780955",
     "1795986001061",
@@ -26538,7 +26543,6 @@
     "1795989077770",
     "1795989605049",
     "1795990140119",
-    "1795990320301",
     "1795990595320",
     "1795990740536",
     "1795993106843",
@@ -26551,17 +26555,14 @@
     "1795997400794",
     "1795998600174",
     "1795998600455",
-    "1795998610255",
     "1795998644030",
     "1795998720305",
-    "1796000265435",
+    "1795999517336",
     "1796000280624",
-    "1796000340533",
-    "1796000400257",
-    "1796000400704",
-    "1796000441991",
+    "1796000400717",
     "1796000538632",
     "1796001091421",
+    "1796001325177",
     "2331589",
     "2331704",
     "2331803",
@@ -26663,8 +26664,8 @@
     "2342914",
     "2343029"
   ],
-  "last_digest_hour": "2026-11-30T06",
-  "last_success": "2026-11-30T01:17:32.562187+00:00",
+  "last_digest_hour": "2026-11-30T07",
+  "last_success": "2026-11-30T01:31:37.666661+00:00",
   "national": {
     "alerted": [
       {
@@ -37410,7 +37411,7 @@
       },
       "warned": "2026-11-29T02:47:02.584245+00:00"
     },
-    "last_run": "2026-11-30T01:18:20.145846+00:00",
+    "last_run": "2026-11-30T01:32:22.009100+00:00",
     "pib_mark": 2343600,
     "seen": [
       "pib:2334802",
@@ -40487,26 +40488,7 @@
       "site: WTO"
     ]
   },
-  "news_queue": [
-    {
-      "headline": "IT giants' H-1B approvals hit 17-year low while Infosys bucks trend",
-      "post": {
-        "created_at": "2026-11-30T00:30:44+00:00",
-        "handle": "News: Indian IT majors",
-        "id": "1795998644030",
-        "is_reply": false,
-        "is_repost": false,
-        "likes": 0,
-        "origin": "Mint",
-        "reposts": 0,
-        "text": "IT giants' H-1B approvals hit 17-year low, Infosys bucks trend",
-        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNczZOczFNblFicGlBNWt2QzlXMEs4anZmTHlPTGtVWjhmaVNNWl96Vk1JdGRGTXVxTnBXR0Z6OHdpTHRqd1BKcW95RWx1cWlZXzhqRXdnWExDeEs5VlRmWUNFejVUQUdhM1FTTHpFZlAwQ1JXUnZ1OWZ5UFZ5NExab2dIRzlKS09DU0Nna0tIYTdreWRuZWhIaWZHYUZlUFJvN1HSAacBQVVfeXFMTlJDTlBDRmFmXzVacm44MEJaellDdE1yRHBxcjVKaGppVUtXRHdVOHpCa0EzalozaUlXbk1DQ0FYdkMtWGpsYWUzX25XUWpTLW1OdlM4TldDeldmOG9FaHlKX205dVdPMGg0UnJqaFZZWjBWSFpZSVNRakplbkcxY1ZTSGs1VkFKQk1RR2htWHVuM2hxSFNwc0R2SV8zUnlpZXdsNzVLamM?oc=5"
-      },
-      "queued_at": "2026-11-30T00:46:02.369565+00:00",
-      "score": 7.0,
-      "why": "It provides hard government approval data points with specific figures for Indian IT firms."
-    }
-  ],
+  "news_queue": [],
   "page_links": {
     "Airtel": {
       "https://www.airtel.in/press-release/01-2016/airtel-expands-its-4g-footprint-across-15-towns-in-punjab-for-mobile-customers": "2026-09-17T07:46:50.716356+00:00",
@@ -41717,7 +41699,7 @@
     "news: big tech platforms": 1796000280624,
     "news: consumer internet india": 1795998600174,
     "news: global ai": 1795993424128,
-    "news: global chips": 1796000538632,
+    "news: global chips": 1796001325177,
     "news: global it services": 1795998644030,
     "news: india ai deeptech": 1795998600455,
     "news: india edtech gaming": 1795982621145,
@@ -41757,7 +41739,8 @@
   "source_health": {
     "down": {
       "Cognizant": "2026-11-28T00:45:59.684507+00:00",
-      "News: India tech policy": "2026-11-30T01:17:27.190169+00:00"
+      "News: India tech policy": "2026-11-30T01:17:27.190169+00:00",
+      "News: India telecom": "2026-11-30T01:31:31.476330+00:00"
     },
     "warned": "2026-11-30T01:01:28.534079+00:00"
   },
@@ -41777,7 +41760,7 @@
       "e-Gazette - MHA extraordinary",
       "e-Gazette - MeitY"
     ],
-    "last_server_run": "2026-11-30T01:17:32.964631+00:00",
+    "last_server_run": "2026-11-30T01:31:38.056127+00:00",
     "pages": {
       "https://www.enforcementdirectorate.gov.in/performance/performance-summary/": {
         "checked": "2026-11-30T01:02:33.175909+00:00",
@@ -56738,9 +56721,8 @@
     ],
     "gazette_scanned": [],
     "health": {},
-    "last_run": "2026-11-30T01:18:27.738582+00:00",
+    "last_run": "2026-11-30T01:32:28.484725+00:00",
     "seen": [
-      "x:2125805120269217912",
       "x:2125806309752897635",
       "x:2125806439273058782",
       "x:2125807537362706722",
@@ -59739,7 +59721,8 @@
       "x:2127207686131618106",
       "x:2127207844135239687",
       "x:2127208183047577672",
-      "x:2127208593212822014"
+      "x:2127208593212822014",
+      "x:2127209352444661917"
     ],
     "source_failures": {},
     "sources": []
