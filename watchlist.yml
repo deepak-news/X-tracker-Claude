@@ -1259,6 +1259,12 @@ site:
     - {source: DoT, sub: Publications, reader: dot_publications}
     - {source: DoT, sub: Gazette notifications, reader: dot_gazettes}
     - {source: DoT, sub: Guidelines, reader: dot_guidelines}
+    # --- Starlink (added 2026-12-04, the user's choice: a reporter found a story in its Help Centre
+    # FAQ). Help Centre: a row when an article is added, changed (what it now says and no longer
+    # says) or taken down -- its memory is "starlink_faq" in state.json. Updates: each new post on
+    # starlink.com/updates. Every row counts (no AI). Delete a line to stop reading it.
+    - {source: Starlink, sub: Help Centre, reader: starlink_faq}
+    - {source: Starlink, sub: Updates, reader: starlink_updates}
     # --- Read by the Mac only ("home_only": these refuse GitHub and Cloudflare alike;
     # chosen by the user 2026-10-11). Checks pause while the Mac is off or asleep.
     - {source: ECI, sub: Press releases, reader: eci, home_only: true}

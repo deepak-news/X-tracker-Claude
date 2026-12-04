@@ -1429,10 +1429,127 @@ def ndmc_notices() -> list:
     return rows
 
 
+# ---------------------------------------------------------------- Starlink (added 2026-12-04)
+#
+# The user, Dec 4: a reporter found a story in Starlink's Help Centre FAQ, so its changes are
+# watched, with its Updates page. Both pages are built in the browser; what they show comes from
+#   starlink_faq      the Help Centre's own data (content-tree): every article with its text, for
+#                     the US, the UK and India together (India's list is a part of the others).
+#                     Each article's sentences are kept in state.json ("starlink_faq"), so a row
+#                     says what an answer now says and no longer says. A new or removed article
+#                     is a row too. A change is handed over again for a day, in case a hand-off fails.
+#   starlink_updates  the Updates page's own code: each update's headline, date and text.
+
+STARLINK_TREE = "https://starlink.com/api/support/v1/content-tree"
+STARLINK_SITE = "https://starlink.com"
+STATE_PATH = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "state.json")
+STARLINK_RETRY_H = 24
+DRY_RUN = False             # set by run(): a dry run reads but never writes state.json
+
+
+def _starlink_articles() -> dict:
+    found = {}
+
+    def walk(nodes, path):
+        for node in nodes or []:
+            name = _clean(node.get("name"))
+            if node.get("type") == 1 and node.get("referenceId"):
+                found.setdefault(str(node["referenceId"]), {"q": name, "in": " > ".join(path), "body": node.get("body") or ""})
+            walk(node.get("children"), path + [name])
+
+    for country in ("US", "GB", "IN"):
+        data = _get(STARLINK_TREE, params={"useCache": "true", "includeArticleBody": "true", "countryCode": country}).json()
+        walk(data.get("content"), [])
+    if len(found) < 100:
+        raise RuntimeError(f"only {len(found)} Help Centre articles (the feed may have changed)")
+    return found
+
+
+def _sentences(body: str) -> list:
+    text = re.sub(r"!\[[^\]]*\]\([^)]*\)", " ", body or "")          # pictures
+    text = re.sub(r"\[([^\]]*)\]\([^)]*\)", r"\1", text)             # a link: its words
+    out = []
+    for line in re.split(r"\n+", text):
+        line = _clean(re.sub(r"[*_`|]+", " ", re.sub(r"^[#>*\-+\s]+", "", line)))
+        for part in re.split(r"(?<=[.!?])\s+(?=[A-Z0-9\"“'(])", line):
+            part = part.strip()
+            if len(part) > 2 and part not in out:
+                out.append(part)
+    return out
+
+
+def starlink_faq() -> list:
+    now = dt.datetime.now(IST)
+    articles = _starlink_articles()
+    with open(STATE_PATH) as handle:
+        state = json.load(handle)
+    memory = state.get("starlink_faq") or {}
+    before = memory.get("articles")
+    pending = [p for p in memory.get("pending") or [] if p.get("until", "") > now.isoformat()]
+    link = lambda ref: f"{STARLINK_SITE}/support/article/{ref}"
+    quote = lambda lines: " ".join(f"“{x}”" for x in lines)
+    fresh = []
+    if before is not None:
+        for ref, art in articles.items():
+            said, old = _sentences(art["body"]), before.get(ref)
+            where = f"In {art['in']}. " if art["in"] else ""
+            if old is None:
+                fresh.append((ref, f"New Starlink Help Centre article: {art['q']}", where + " ".join(said), link(ref)))
+                continue
+            added = [x for x in said if x not in old["s"]]
+            gone = [x for x in old["s"] if x not in said]
+            if added or gone:
+                detail = " | ".join(x for x in (added and "Now says: " + quote(added), gone and "No longer says: " + quote(gone)) if x)
+                fresh.append((ref, f"Starlink changed a Help Centre answer: {art['q']}", where + detail, link(ref)))
+            elif old.get("q") != art["q"]:
+                fresh.append((ref, f"Starlink renamed a Help Centre article: {art['q']}", f"Was: “{old.get('q')}”", link(ref)))
+        for ref, old in before.items():
+            if ref not in articles:
+                fresh.append((ref, f"Starlink took down a Help Centre article: {old.get('q')}", "It said: " + quote(old["s"]), f"{STARLINK_SITE}/support"))
+    until = (now + dt.timedelta(hours=STARLINK_RETRY_H)).isoformat()
+    for ref, title, detail, url in fresh:
+        key = "starlink-faq:" + hashlib.sha1(f"{ref}|{title}|{detail}".encode()).hexdigest()[:16]
+        pending.append({"key": key, "title": title, "detail": detail[:1500], "url": url, "date": now.date().isoformat(), "until": until})
+    if not DRY_RUN:
+        state["starlink_faq"] = {"articles": {ref: {"q": a["q"], "s": _sentences(a["body"])} for ref, a in articles.items()},
+                                 "pending": pending, "at": now.isoformat()}
+        with open(STATE_PATH, "w") as handle:
+            handle.write(json.dumps(state, indent=2, sort_keys=True) + "\n")
+    # The first row says what is watched: the website takes a source's first list quietly, and a
+    # run with no change still lists something.
+    rows = [{"key": "starlink-faq:watching", "title": f"Starlink Help Centre: {len(articles)} articles watched for changes",
+             "detail": "", "url": f"{STARLINK_SITE}/support", "date": None}]
+    rows += [{**{k: p[k] for k in ("key", "title", "detail", "url")}, "date": dt.date.fromisoformat(p["date"])} for p in pending]
+    return rows
+
+
+def starlink_updates() -> list:
+    page = _get(f"{STARLINK_SITE}/updates").text
+    found = re.search(r"/assets-new/manifest-[\w-]+\.js", page)
+    if not found:
+        raise RuntimeError("the Updates page names no route list (the site may have changed)")
+    routes = _get(STARLINK_SITE + found.group(0)).text
+    found = re.search(r'"\.\./src/app/\(marketing\)/updates/page":\{[^}]*?"module":"([^"]+)"', routes)
+    if not found:
+        raise RuntimeError("the Updates page's code is not in the route list (the site may have changed)")
+    code = _get(STARLINK_SITE + found.group(1)).text
+    rows = []
+    for m in re.finditer(r"marketing\.updates\.(update\d+)\.headline`,`((?:[^`\\]|\\.)*)`", code):
+        end = code.find(".headline`", m.end())
+        block = code[m.end():end if end > 0 else m.end() + 8000]
+        when = re.search(r"`([A-Z][a-z]+ \d{1,2}, \d{4})`", block[:500])
+        text = " ".join(_clean(x) for x in re.findall(r"`([^`$]{60,})`", block))
+        rows.append({"key": f"starlink-update:{m.group(1)}", "title": _clean(m.group(2).replace("\\'", "'")), "detail": text[:1200],
+                     "url": f"{STARLINK_SITE}/updates", "date": _day(when.group(1), "%B %d, %Y") if when else None})
+    if not rows:
+        raise RuntimeError("no updates found in the Updates page's code (the site may have changed)")
+    return rows
+
+
 HOME_READERS = {"eci": eci, "ncb": ncb, "lokpal": lokpal, "nse_filings": nse_filings, "mp_news": mp_news, "upsc": upsc_updates, "dgca_traffic": dgca_traffic, "dp_standing": dp_standing, "dp_circulars": dp_circulars,
                 "dp_notifications": dp_notifications, "dp_gazette": dp_gazette, "dp_press": dp_press, "dp_whatsnew": dp_whatsnew,
                 "cbic_gst": _cbic_reader(1000001), "cbic_customs": _cbic_reader(1000002), "cbic_excise": _cbic_reader(1000003),
-                "dipam_circulars": dipam_circulars, "income_tax_news": income_tax_news, "gst_advisories": gst_advisories,
+                "dipam_circulars": dipam_circulars, "starlink_faq": starlink_faq, "starlink_updates": starlink_updates, "income_tax_news": income_tax_news, "gst_advisories": gst_advisories,
                 "caqm": caqm, "delhi_traffic": delhi_traffic, "edudel_circulars": edudel_circulars, "ndmc_notices": ndmc_notices,
                 **{name: _dot_reader(cat) for name, cat in DOT_TABS.items()}}
 
@@ -1477,6 +1594,8 @@ READERS = {
 
 
 def run(dry_run: bool = False) -> int:
+    global DRY_RUN
+    DRY_RUN = dry_run
     home = os.environ.get("WATCH_HOME") == "1"          # the Mac's copy (run-watch.sh)
     names = [] if home else website._cfg().get("pages") or []
     more = [m for m in website._cfg().get("more") or []
