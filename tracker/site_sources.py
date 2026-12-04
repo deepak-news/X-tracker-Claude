@@ -1457,7 +1457,8 @@ def _starlink_articles() -> dict:
                 found.setdefault(str(node["referenceId"]), {"q": name, "in": " > ".join(path), "body": node.get("body") or ""})
             walk(node.get("children"), path + [name])
 
-    for country in ("US", "GB", "IN"):
+    # India first: where an article's Indian text differs, that is the one watched (Dec 4)
+    for country in ("IN", "US", "GB"):
         data = _get(STARLINK_TREE, params={"useCache": "true", "includeArticleBody": "true", "countryCode": country}).json()
         walk(data.get("content"), [])
     if len(found) < 100:
@@ -1488,7 +1489,8 @@ def starlink_faq() -> list:
     pending = [p for p in memory.get("pending") or [] if p.get("until", "") > now.isoformat()]
     link = lambda ref: f"{STARLINK_SITE}/support/article/{ref}"
     quote = lambda lines: " ".join(f"“{x}”" for x in lines)
-    fresh = []
+    fresh, kept = [], {}
+    missing = {k: v for k, v in (memory.get("missing") or {}).items() if before and k in before}
     if before is not None:
         for ref, art in articles.items():
             said, old = _sentences(art["body"]), before.get(ref)
@@ -1503,15 +1505,22 @@ def starlink_faq() -> list:
                 fresh.append((ref, f"Starlink changed a Help Centre answer: {art['q']}", where + detail, link(ref)))
             elif old.get("q") != art["q"]:
                 fresh.append((ref, f"Starlink renamed a Help Centre article: {art['q']}", f"Was: “{old.get('q')}”", link(ref)))
+        # an article missing from one reading only is not reported: it must be gone two runs running
         for ref, old in before.items():
             if ref not in articles:
-                fresh.append((ref, f"Starlink took down a Help Centre article: {old.get('q')}", "It said: " + quote(old["s"]), f"{STARLINK_SITE}/support"))
+                if missing.get(ref, 0) + 1 >= 2:
+                    fresh.append((ref, f"Starlink took down a Help Centre article: {old.get('q')}", "It said: " + quote(old["s"]), f"{STARLINK_SITE}/support"))
+                    missing.pop(ref, None)
+                else:
+                    missing[ref] = missing.get(ref, 0) + 1
+                    kept[ref] = old
     until = (now + dt.timedelta(hours=STARLINK_RETRY_H)).isoformat()
     for ref, title, detail, url in fresh:
         key = "starlink-faq:" + hashlib.sha1(f"{ref}|{title}|{detail}".encode()).hexdigest()[:16]
         pending.append({"key": key, "title": title, "detail": detail[:1500], "url": url, "date": now.date().isoformat(), "until": until})
     if not DRY_RUN:
-        state["starlink_faq"] = {"articles": {ref: {"q": a["q"], "s": _sentences(a["body"])} for ref, a in articles.items()},
+        remembered = {ref: {"q": a["q"], "s": _sentences(a["body"])} for ref, a in articles.items()}
+        state["starlink_faq"] = {"articles": {**kept, **remembered}, "missing": {k: v for k, v in missing.items() if k in kept},
                                  "pending": pending, "at": now.isoformat()}
         with open(STATE_PATH, "w") as handle:
             handle.write(json.dumps(state, indent=2, sort_keys=True) + "\n")
