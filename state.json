@@ -1,46 +1,6 @@
 {
   "alerted": [
     {
-      "at": "2026-11-30T15:01:41.513791+00:00",
-      "handle": "Google",
-      "headline": "Google launches new opt-out setting for generative AI model training",
-      "tier": 1,
-      "url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
-      "words": [
-        "control",
-        "data",
-        "google",
-        "history",
-        "keeping",
-        "lets",
-        "manage",
-        "maps",
-        "model",
-        "opt",
-        "out",
-        "rolling",
-        "search",
-        "services"
-      ]
-    },
-    {
-      "at": "2026-11-30T15:31:33.872565+00:00",
-      "handle": "News: Global AI",
-      "headline": "Anthropic CEO reveals training delay and calls for guardrails",
-      "tier": 0,
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBVS3V0enUyMDd2cU1lcmhraWNTbzBaUG9qWmxqbjVmRkdTMHBDeEhhZDN5M0l5aUVmWTJRV3NzZ0ZNaEFnM2diWlpobThSTWZEaTJrNkhGdWVLRDVLazhaRUJfUnhZR1lsWnB6VWxnVmp3VE0?oc=5",
-      "words": [
-        "anthropic",
-        "calls",
-        "ceo",
-        "delay",
-        "essay",
-        "guardrails",
-        "reveals",
-        "training"
-      ]
-    },
-    {
       "at": "2026-11-30T15:31:33.872565+00:00",
       "handle": "News: India semiconductors",
       "headline": "Riverlane valued at $1.2 billion after funding round",
@@ -7542,6 +7502,43 @@
         "expansion",
         "ground",
         "investment",
+        "trump",
+        "tsmc"
+      ]
+    },
+    {
+      "at": "2026-12-05T13:31:32.350407+00:00",
+      "handle": "News: Consumer internet India",
+      "headline": "Flipkart employees can sell 5-8% of vested ESOPs at \u20b9713.40",
+      "tier": 0,
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPY0U3Q0YxNGZnWGdpWGwzLUpzMkgtVHRvTFBkTlhSajNVTkx4MVF0TmtEcFo2bHp2eldUcjEtMVh5cFJXS3Vxd3VKTjRqUkFiaS1VUmYybFhybnprVVJoTlhKamo3YU93a3h3VlJhRTJ2V1dFTG9FS1hyNHo1T2lWdHQzNW9UbXZJTm1yZHNaWmtWYlFPSkE?oc=5",
+      "words": [
+        "713",
+        "apiece",
+        "can",
+        "employees",
+        "esops",
+        "flipkart",
+        "sell",
+        "vested"
+      ]
+    },
+    {
+      "at": "2026-12-05T13:31:32.350407+00:00",
+      "handle": "News: India semiconductors",
+      "headline": "Trump attends TSMC chip plant inauguration in Phoenix",
+      "tier": 0,
+      "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxOaTFyNXhLRHJJaURhOTBlVkhPWFlFaWpDR0xibGVUMzBOd05qZEtxc0c5MjBXN1ZER05jUjJlbE1iT3AxUkFpUXlod216VDZZODhSTE1JUmpMdm9JaHQ3TklGNDB1VGNSM19GNHk4VWoyT2s1V3B0V2R0ZEd3VW4xdDNSMEZuRF9feG1FQmlhekV5dE00eU5BN2tVaXV6OHhLRmpZQ0ttcnliN3NvaWs0VGxfWE5LNzljT1RndGw1Q1d3VndGRkk5bDRiUXBXNnBzUlZWWjgwTkxneV9rM1RNU3hoWUhyMG5qU0MzeG0xSlpHZGZyT1cybVhxQUNaV3VK0gGGAkFVX3lxTE8tZ05HSFdsZlFESE9qeFl6SlZ0UzU5TlZrcjdJRzVtSTYzdl9OUXpvcGs0NUw0eWpWSHRFV2hXX0dOeWx1bnBXZE0tU2ZtVEE4U0Itc1gySkh5cl9LcFExY0tSTFY2YlVaOHhuZHdiNTZzWnVVcmNoTTN4TzZsLTdjWjAwWV9zeXRuSVNXOFhGM2lEN2c4V2ZmSGhPaXZJeEttN1RHbGFNN1h6b3lhYVdVVlhXeGNLUUdYNHJJcEtwcVk1ZGZzLUhZUFQzRDJRQzlCaHRWZlFNZ0UxX3B5Z0xEYjFsTVB4RjlHZXFqTmxVb185RUpsTTRLQmJZdHg2OTJvTk1VUWc?oc=5",
+      "words": [
+        "arizona",
+        "chip",
+        "delivers",
+        "inauguration",
+        "live",
+        "phoenix",
+        "plant",
+        "potus",
+        "remarks",
         "trump",
         "tsmc"
       ]
@@ -18029,10 +18026,9 @@
       },
       "warned": "2026-12-05T11:18:34.119027+00:00"
     },
-    "last_run": "2026-12-05T13:18:10.718926+00:00",
-    "pib_mark": 2346033,
+    "last_run": "2026-12-05T13:34:08.769346+00:00",
+    "pib_mark": 2346048,
     "seen": [
-      "pib:2337657",
       "pib:2337667",
       "pib:2337653",
       "site:Delhi Police press releases|dp-press:11/17/2026 12:00:00 AM|THE PATROL TEAM OF PS RAJ PARK NABBED ONE AUTO LIFTER",
@@ -21031,7 +21027,8 @@
       "pib:2346029",
       "pib:2346033",
       "page:https://www.pmindia.gov.in/en/news_updates/pm-greets-the-people-of-israel-and-the-jewish-community-across-the-world-on-hanukkah",
-      "mea:42029"
+      "mea:42029",
+      "pib:2346048"
     ],
     "source_failures": {
       "State: Uttar Pradesh": {
@@ -21129,8 +21126,6 @@
     "nano-banana-pro-preview": "2026-11-26T01:02:25.451829+00:00"
   },
   "handled": [
-    "1789631206499",
-    "1789631206510",
     "1789631206511",
     "1789631206514",
     "1789631206529",
@@ -25708,7 +25703,6 @@
     "1796405880634",
     "1796418295751",
     "1796419487863",
-    "1796439902660",
     "1796442420184",
     "1796464920168",
     "1796389317348",
@@ -25723,21 +25717,27 @@
     "1796440960339",
     "1796445800660",
     "1796447077140",
-    "1796447164697",
     "1796452448435",
     "1796452585503",
     "1796453928305",
     "1796456501578",
-    "1796459403328",
     "1796460955320",
-    "1796462333399",
     "1796463618247",
     "1796464335115",
-    "1796464575476",
     "1796465949664",
     "1796468511473",
-    "1796469524983",
     "1796471154698",
+    "1796390567953",
+    "1796390938810",
+    "1796411280737",
+    "1796413275402",
+    "1796415090843",
+    "1796451167237",
+    "1796453100593",
+    "1796456071110",
+    "1796458957008",
+    "1796471690856",
+    "1796476177579",
     "1751544000582",
     "1752163200631",
     "1752580800211",
@@ -26932,8 +26932,6 @@
     "1796388222874",
     "1796388878880",
     "1796389415699",
-    "1796390567953",
-    "1796390938810",
     "1796391618488",
     "1796392500498",
     "1796393615036",
@@ -26970,18 +26968,15 @@
     "1796406497962",
     "1796407126638",
     "1796407231165",
-    "1796411280737",
     "1796411323876",
     "1796412550081",
     "1796413260544",
     "1796413275193",
-    "1796413275402",
     "1796413761010",
     "1796414592931",
     "1796414640338",
     "1796414667640",
     "1796414795918",
-    "1796415090843",
     "1796416260800",
     "1796418112534",
     "1796418882035",
@@ -27024,6 +27019,7 @@
     "1796437901747",
     "1796438055082",
     "1796438427414",
+    "1796439902660",
     "1796440263767",
     "1796440320610",
     "1796440367086",
@@ -27043,6 +27039,7 @@
     "1796445788283",
     "1796446680675",
     "1796446824078",
+    "1796447164697",
     "1796448214284",
     "1796448610143",
     "1796448625269",
@@ -27051,12 +27048,10 @@
     "1796449693316",
     "1796450076259",
     "1796450076977",
-    "1796451167237",
     "1796451349275",
     "1796452449150",
     "1796452799645",
     "1796452947104",
-    "1796453100593",
     "1796453138386",
     "1796453820344",
     "1796453928253",
@@ -27065,7 +27060,6 @@
     "1796455016070",
     "1796455876363",
     "1796456012197",
-    "1796456071110",
     "1796456150694",
     "1796456573940",
     "1796457126214",
@@ -27077,14 +27071,16 @@
     "1796458216979",
     "1796458760450",
     "1796458800996",
-    "1796458957008",
+    "1796459403328",
     "1796459446600",
     "1796459630017",
     "1796460000900",
     "1796460064168",
     "1796460720945",
     "1796461200129",
+    "1796462333399",
     "1796464059452",
+    "1796464575476",
     "1796464590599",
     "1796465222327",
     "1796465782650",
@@ -27096,21 +27092,22 @@
     "1796467876250",
     "1796468772191",
     "1796469424723",
+    "1796469524983",
     "1796469988595",
     "1796470140217",
     "1796470935679",
     "1796471123032",
-    "1796471690856",
     "1796471856619",
     "1796472001278",
     "1796472011962",
     "1796472017363",
     "1796472021150",
+    "1796472447972",
     "1796472900084",
     "1796472900304",
     "1796474700185",
     "1796475600967",
-    "1796476177579",
+    "1796475900726",
     "2344201",
     "2344284",
     "2344307",
@@ -27130,8 +27127,8 @@
     "2345892",
     "2346002"
   ],
-  "last_digest_hour": "2026-12-05T18",
-  "last_success": "2026-12-05T13:16:06.920035+00:00",
+  "last_digest_hour": "2026-12-05T19",
+  "last_success": "2026-12-05T13:31:32.475295+00:00",
   "national": {
     "alerted": [
       {
@@ -37877,10 +37874,9 @@
       },
       "warned": "2026-12-05T03:17:34.516096+00:00"
     },
-    "last_run": "2026-12-05T13:17:39.638600+00:00",
-    "pib_mark": 2346033,
+    "last_run": "2026-12-05T13:33:37.916495+00:00",
+    "pib_mark": 2346048,
     "seen": [
-      "pib:2337813",
       "pib:2337817",
       "pib:2337816",
       "pib:2337815",
@@ -40879,7 +40875,8 @@
       "pib:2346029",
       "pib:2346033",
       "page:https://www.pmindia.gov.in/en/news_updates/pm-greets-the-people-of-israel-and-the-jewish-community-across-the-world-on-hanukkah",
-      "mea:42029"
+      "mea:42029",
+      "pib:2346048"
     ],
     "source_failures": {
       "CBI": {
@@ -40954,44 +40951,7 @@
       "site: WTO"
     ]
   },
-  "news_queue": [
-    {
-      "headline": "Flipkart employees can sell 5-8% of vested ESOPs at \u20b9713.40",
-      "post": {
-        "created_at": "2026-12-05T11:26:28+00:00",
-        "handle": "News: Consumer internet India",
-        "id": "1796469988595",
-        "is_reply": false,
-        "is_repost": false,
-        "likes": 0,
-        "origin": "Inc42",
-        "reposts": 0,
-        "text": "[Update] Flipkart Employees Can Sell 5-8% Of Vested ESOPs At \u20b9713.40 Apiece",
-        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPY0U3Q0YxNGZnWGdpWGwzLUpzMkgtVHRvTFBkTlhSajNVTkx4MVF0TmtEcFo2bHp2eldUcjEtMVh5cFJXS3Vxd3VKTjRqUkFiaS1VUmYybFhybnprVVJoTlhKamo3YU93a3h3VlJhRTJ2V1dFTG9FS1hyNHo1T2lWdHQzNW9UbXZJTm1yZHNaWmtWYlFPSkE?oc=5"
-      },
-      "queued_at": "2026-12-05T12:46:06.989939+00:00",
-      "score": 8.0,
-      "why": "This is a specific development regarding the previously reported Flipkart ESOP buyback."
-    },
-    {
-      "headline": "Trump attends TSMC chip plant inauguration in Phoenix",
-      "post": {
-        "created_at": "2026-12-05T09:56:15+00:00",
-        "handle": "News: India semiconductors",
-        "id": "1796464575476",
-        "is_reply": false,
-        "is_repost": false,
-        "likes": 0,
-        "origin": "The Economic Times",
-        "reposts": 0,
-        "text": "Trump LIVE | POTUS delivers remarks at TSMC chip plant inauguration in Phoenix, Arizona",
-        "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxOaTFyNXhLRHJJaURhOTBlVkhPWFlFaWpDR0xibGVUMzBOd05qZEtxc0c5MjBXN1ZER05jUjJlbE1iT3AxUkFpUXlod216VDZZODhSTE1JUmpMdm9JaHQ3TklGNDB1VGNSM19GNHk4VWoyT2s1V3B0V2R0ZEd3VW4xdDNSMEZuRF9feG1FQmlhekV5dE00eU5BN2tVaXV6OHhLRmpZQ0ttcnliN3NvaWs0VGxfWE5LNzljT1RndGw1Q1d3VndGRkk5bDRiUXBXNnBzUlZWWjgwTkxneV9rM1RNU3hoWUhyMG5qU0MzeG0xSlpHZGZyT1cybVhxQUNaV3VK0gGGAkFVX3lxTE8tZ05HSFdsZlFESE9qeFl6SlZ0UzU5TlZrcjdJRzVtSTYzdl9OUXpvcGs0NUw0eWpWSHRFV2hXX0dOeWx1bnBXZE0tU2ZtVEE4U0Itc1gySkh5cl9LcFExY0tSTFY2YlVaOHhuZHdiNTZzWnVVcmNoTTN4TzZsLTdjWjAwWV9zeXRuSVNXOFhGM2lEN2c4V2ZmSGhPaXZJeEttN1RHbGFNN1h6b3lhYVdVVlhXeGNLUUdYNHJJcEtwcVk1ZGZzLUhZUFQzRDJRQzlCaHRWZlFNZ0UxX3B5Z0xEYjFsTVB4RjlHZXFqTmxVb185RUpsTTRLQmJZdHg2OTJvTk1VUWc?oc=5"
-      },
-      "queued_at": "2026-12-05T13:01:47.983312+00:00",
-      "score": 8.0,
-      "why": "Significant global semiconductor development involving a major chip manufacturer with implications for US-India tech supply chains."
-    }
-  ],
+  "news_queue": [],
   "page_links": {
     "Airtel": {
       "https://www.airtel.in/press-release/01-2016/airtel-expands-its-4g-footprint-across-15-towns-in-punjab-for-mobile-customers": "2026-09-17T07:46:50.716356+00:00",
@@ -42180,7 +42140,7 @@
       "meeting:RS|2391",
       "meeting:RS|2394"
     ],
-    "sent_on": "2026-12-04"
+    "sent_on": "2026-12-05"
   },
   "seen": {
     "airtel": 1791353787219,
@@ -42245,11 +42205,11 @@
     "microsoft service status": 1796091362225,
     "mistral ai": 1796299209792,
     "naukri": 1796102640576,
-    "news: big tech platforms": 1796472900084,
-    "news: consumer internet india": 1796469988595,
+    "news: big tech platforms": 1796475900726,
+    "news: consumer internet india": 1796472447972,
     "news: global ai": 1796472017363,
     "news: global chips": 1796476177579,
-    "news: global it services": 1796448214351,
+    "news: global it services": 1796467207540,
     "news: india ai deeptech": 1796444853729,
     "news: india edtech gaming": 1796472011962,
     "news: india fintech": 1796472011962,
@@ -42259,7 +42219,7 @@
     "news: indian it majors": 1796471856619,
     "news: indian it midcaps": 1796469439181,
     "news: pib releases": 1790159940641,
-    "news: tech leaders": 1796475600967,
+    "news: tech leaders": 1796475900726,
     "nvidia": 1796341986021,
     "nvidia blog": 1796341986021,
     "openai": 1796400000480,
@@ -56430,7 +56390,7 @@
         ]
       }
     },
-    "at": "2026-12-05T18:48:58.968450+05:30",
+    "at": "2026-12-05T19:05:16.999480+05:30",
     "missing": {},
     "pending": [
       {
@@ -56459,7 +56419,7 @@
       "e-Gazette - MHA extraordinary",
       "e-Gazette - MeitY"
     ],
-    "last_server_run": "2026-12-05T13:16:07.442573+00:00",
+    "last_server_run": "2026-12-05T13:31:33.000003+00:00",
     "pages": {
       "https://www.enforcementdirectorate.gov.in/performance/performance-summary/": {
         "checked": "2026-12-05T13:04:41.785378+00:00",
@@ -70830,23 +70790,8 @@
     ],
     "gazette_scanned": [],
     "health": {},
-    "last_run": "2026-12-05T13:17:48.589408+00:00",
+    "last_run": "2026-12-05T13:33:47.565363+00:00",
     "seen": [
-      "x:2128082254698348828",
-      "x:2128082376345698367",
-      "x:2128082491483594917",
-      "x:2128082626934350311",
-      "x:2128082687357546704",
-      "x:2128082761881903203",
-      "x:2128082963040776609",
-      "x:2128083105584132104",
-      "x:2128083223066661078",
-      "x:2128083362669867281",
-      "x:2128083390410961068",
-      "x:2128083514629489029",
-      "x:2128084034786074693",
-      "x:2128084316832067991",
-      "x:2128084393101316299",
       "x:2128084849840042341",
       "x:2128085033865158755",
       "x:2128085580936622427",
@@ -73831,7 +73776,22 @@
       "x:2129200594716168616",
       "x:2129200619177365515",
       "x:2129201114117472419",
-      "x:2129202349579420110"
+      "x:2129202349579420110",
+      "x:2129202881421086878",
+      "x:2129203066943807830",
+      "x:2129203215673823303",
+      "x:2129204233543299579",
+      "x:2129204593045430686",
+      "x:2129205077193961876",
+      "x:2129205217447305363",
+      "x:2129205500076261404",
+      "x:2129205569953362045",
+      "x:2129205643462508913",
+      "x:2129205923948511646",
+      "x:2129206364786544783",
+      "x:2129206656114532643",
+      "x:2129207181165891629",
+      "x:2129207293149639120"
     ],
     "source_failures": {},
     "sources": []
