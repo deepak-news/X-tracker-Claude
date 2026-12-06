@@ -541,7 +541,9 @@ def _page_rows(entry) -> list:
                      **({"doc": url} if entry.get("doc") else {})})
         if len(rows) >= PAGE_LINKS:
             break
-    if not rows:
+    # "empty_ok: true": a list the site may leave empty (MCD's News tab, empty since Dec 2 2026), so long as the
+    # page itself was read and its "within" part is there
+    if not rows and not (entry.get("empty_ok") and (not entry.get("within") or soup.select_one(entry["within"]))):
         raise RuntimeError("no rows on the page (it may have changed)")
     return rows
 
@@ -1429,6 +1431,70 @@ def ndmc_notices() -> list:
     return rows
 
 
+# ---------------------------------------------------------------- Kerala and CPCB (rebuilt sites, Dec 6 2026)
+
+# Kerala's PRD moved its press releases to pressrelease.kerala.gov.in (its old RSS feed is gone). Each release's
+# link is encrypted afresh on every visit, so a release is known by its press note number ("PNX 5114/2026") or,
+# without one, by its date and words.
+KERALA_PR = "https://pressrelease.kerala.gov.in/statewide"
+ML_MONTHS = {"ജനുവരി": 1, "ഫെബ്രുവരി": 2, "മാർച്ച്": 3, "ഏപ്രിൽ": 4, "മേയ്": 5, "മെയ്": 5, "ജൂൺ": 6, "ജൂലൈ": 7,
+             "ഓഗസ്റ്റ്": 8, "ആഗസ്റ്റ്": 8, "സെപ്റ്റംബർ": 9, "ഒക്ടോബർ": 10, "നവംബർ": 11, "ഡിസംബർ": 12}
+
+
+def kerala_prd() -> list:
+    rows, seen = [], set()
+    for page in (1, 2):
+        soup = BeautifulSoup(_get(KERALA_PR, params={"page": page} if page > 1 else None).text, "html.parser")
+        for card in soup.select("div.card-body"):
+            link = card.find("a", href=re.compile(r"/samsthnathalalist/"))
+            head = card.find("h2")
+            if not link or not head:
+                continue
+            title = _clean(head.get_text(" "))
+            text = _clean(card.find("p").get_text(" ")) if card.find("p") else ""
+            bits = [_clean(x.get_text(" ")) for x in card.select("div.col-auto span, div.col-auto small")]
+            when = None
+            if len(bits) >= 3 and bits[0].isdigit() and bits[1] in ML_MONTHS and bits[2].isdigit():
+                try:
+                    when = dt.date(int(bits[2]), ML_MONTHS[bits[1]], int(bits[0]))
+                except ValueError:
+                    when = None
+            number = re.search(r"\d{3,6}\s*/\s*20\d\d", text)
+            key = "kerala:" + (re.sub(r"\s", "", number.group(0)) if number else
+                               hashlib.sha1(f"{when}|{title}|{text[:120]}".encode()).hexdigest()[:16])
+            if not title or key in seen:
+                continue
+            seen.add(key)
+            badge = card.select_one("span.badge")
+            rows.append({"key": key, "title": title, "detail": " | ".join(x for x in (_clean(badge.get_text(" ")) if badge else "", text) if x)[:1200],
+                         "url": urljoin(KERALA_PR, link["href"]), "date": when})
+    if not rows:
+        raise RuntimeError("no releases on pressrelease.kerala.gov.in (the site may have changed)")
+    return rows
+
+
+# CPCB's site was rebuilt around Dec 2 2026 (no more openpdffile links): its "Latest@CPCB" list comes from the site's
+# own data, each item's file named by a stable code.
+CPCB_LATEST = "https://cpcb.gov.in/backend/api/latest-cpcb/fetch"
+CPCB_FILE = "https://cpcb.gov.in/backend/api/public-files?code="
+
+
+def cpcb_latest() -> list:
+    rows = []
+    for item in (_get(CPCB_LATEST, params={"limit": 30}).json().get("data") or []):
+        code = item.get("file_path_en") or item.get("file_path_hi")
+        title = _clean(item.get("title") or item.get("title_hi"))
+        if not title:
+            continue
+        division = _clean((item.get("division") or {}).get("title"))
+        rows.append({"key": "cpcb:" + (code or hashlib.sha1(title.encode()).hexdigest()[:16]), "title": title,
+                     "detail": division, "url": (CPCB_FILE + code) if code else "https://cpcb.gov.in/",
+                     "date": _day(str(item.get("publish_date") or "")[:10], "%Y-%m-%d")})
+    if not rows:
+        raise RuntimeError("nothing in CPCB's Latest list (the site may have changed)")
+    return rows
+
+
 # ---------------------------------------------------------------- Starlink (added 2026-12-04)
 #
 # The user, Dec 4: a reporter found a story in Starlink's Help Centre FAQ, so its changes are
@@ -1558,7 +1624,7 @@ def starlink_updates() -> list:
 HOME_READERS = {"eci": eci, "ncb": ncb, "lokpal": lokpal, "nse_filings": nse_filings, "mp_news": mp_news, "upsc": upsc_updates, "dgca_traffic": dgca_traffic, "dp_standing": dp_standing, "dp_circulars": dp_circulars,
                 "dp_notifications": dp_notifications, "dp_gazette": dp_gazette, "dp_press": dp_press, "dp_whatsnew": dp_whatsnew,
                 "cbic_gst": _cbic_reader(1000001), "cbic_customs": _cbic_reader(1000002), "cbic_excise": _cbic_reader(1000003),
-                "dipam_circulars": dipam_circulars, "starlink_faq": starlink_faq, "starlink_updates": starlink_updates, "income_tax_news": income_tax_news, "gst_advisories": gst_advisories,
+                "dipam_circulars": dipam_circulars, "starlink_faq": starlink_faq, "kerala_prd": kerala_prd, "cpcb_latest": cpcb_latest, "starlink_updates": starlink_updates, "income_tax_news": income_tax_news, "gst_advisories": gst_advisories,
                 "caqm": caqm, "delhi_traffic": delhi_traffic, "edudel_circulars": edudel_circulars, "ndmc_notices": ndmc_notices,
                 **{name: _dot_reader(cat) for name, cat in DOT_TABS.items()}}
 

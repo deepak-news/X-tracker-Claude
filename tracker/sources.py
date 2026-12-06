@@ -84,6 +84,8 @@ NOISE = (
 )
 
 
+RELAY = "https://mea-relay.ptiinfographics.workers.dev/page"   # sites that refuse GitHub ("relay: true" on a page)
+
 def _is_noise(text: str) -> bool:
     low = text.lower()
     return any(term in low for term in NOISE)
@@ -496,15 +498,21 @@ def date_in_text(text: str):
 
 def _page(entry: dict, memory: dict) -> list[Post]:
     """New article links on a company page that has no feed."""
-    response = requests.get(entry["url"], timeout=TIMEOUT, headers=PAGE_HEADERS)
+    # "relay: true" (Dec 6 2026, Cognizant answers GitHub with 403): read through the mea-relay Worker on Cloudflare;
+    # links are then worked out from the page's own address, not the relay's
+    if entry.get("relay"):
+        response = requests.get(RELAY, params={"u": entry["url"]}, timeout=70, headers=PAGE_HEADERS)
+    else:
+        response = requests.get(entry["url"], timeout=TIMEOUT, headers=PAGE_HEADERS)
     response.raise_for_status()
+    page_url = entry["url"] if entry.get("relay") else response.url
     soup = BeautifulSoup(response.text, "html.parser")
 
     # Which links are articles. Without a pattern, anything below the page's
     # own address counts: /news/some-story under /news.
     pattern = entry.get("match")
     if not pattern:
-        base = urlparse(response.url).path.rstrip("/")
+        base = urlparse(page_url).path.rstrip("/")
         base = re.sub(r"\.\w+$", "", base)
         pattern = re.escape(base) + r"/[^?#]+"
     wanted = re.compile(pattern)
@@ -520,8 +528,8 @@ def _page(entry: dict, memory: dict) -> list[Post]:
 
     found = {}
     for anchor in soup.find_all("a", href=True):
-        url = urljoin(response.url, anchor["href"]).split("#")[0].split("?")[0].rstrip("/")
-        if not _same_site(url, response.url) or url == response.url.rstrip("/"):
+        url = urljoin(page_url, anchor["href"]).split("#")[0].split("?")[0].rstrip("/")
+        if not _same_site(url, page_url) or url == page_url.rstrip("/"):
             continue
         if not wanted.search(urlparse(url).path):
             continue

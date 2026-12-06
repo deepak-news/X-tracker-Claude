@@ -397,7 +397,7 @@ sources:
     - {name: Sarvam AI,        url: "https://www.sarvam.ai/blogs"}
     - {name: PhonePe,          url: "https://www.phonepe.com/press/"}
     - {name: Flipkart,         url: "https://stories.flipkart.com/", match: "^/announcement/[^/]+$"}
-    - {name: Cognizant,        url: "https://news.cognizant.com/", match: "^/20\\d\\d-\\d\\d-\\d\\d-"}
+    - {name: Cognizant,        url: "https://news.cognizant.com/", match: "^/20\\d\\d-\\d\\d-\\d\\d-", relay: true}
     - {name: Airtel,           url: "https://www.airtel.in/press-release"}
     - {name: Redseer,          url: "https://redseer.com/articles/", match: "^/(articles|reports)/[^/]+$"}
     - {name: Zinnov,           url: "https://zinnov.com/insights/", match: "^/centers-of-excellence/[^/]+$"}
@@ -1166,7 +1166,7 @@ site:
     # them; these do not). In the state's own language where that is all it publishes; the AI
     # judges each new release and writes its headline in English.
     - {source: States, sub: Maharashtra, feed: "https://mahasamvad.in/feed/", ai: true, home_only: true, settle_before: "2026-11-23"}   # refuses GitHub and the relay (403): read by the Mac since Nov 22
-    - {source: States, sub: Kerala, feed: "https://prd.kerala.gov.in/rss.xml", exclude: "^Council of Ministers$|ടെന്‍ഡര്‍|ടെൻഡർ|ലേലം|താത്കാലിക നിയമനം|ക്വട്ടേഷന്‍|ക്വട്ടേഷൻ|താൽക്കാലിക നിയമനം", ai: true}   # "exclude" applies to feeds since Nov 22; the site types Malayalam with one-character chillus
+    - {source: States, sub: Kerala, reader: kerala_prd, settle_before: "2026-12-07", exclude: "^Council of Ministers$|ടെന്‍ഡര്‍|ടെൻഡർ|ലേലം|താത്കാലിക നിയമനം|ക്വട്ടേഷന്‍|ക്വട്ടേഷൻ|താൽക്കാലിക നിയമനം", ai: true}   # "exclude" applies to feeds since Nov 22; the site types Malayalam with one-character chillus
     - {source: States, sub: Madhya Pradesh, reader: mp_news, ai: true, home_only: true, settle_before: "2026-11-23"}   # mpinfo.org's news service, Hindi; answers only the Mac (Nov 22)
     # Karnataka's and Gujarat's CM sites refuse GitHub and Cloudflare alike: read by the Mac, as
     # every-row sources the general desk's AI scores afterwards (general_fill), not under "States"
@@ -1210,7 +1210,7 @@ site:
     - {source: CISCE, url: "https://cisce.org/", match: "/wp-content/uploads/20", exclude: "RFP|expression of interest|tender", home_only: true}
     # --- Space, disasters and pollution
     - {source: ISRO, url: "https://www.isro.gov.in/", match: "isro\\.gov\\.in/[A-Za-z0-9_]+\\.html$|/media_isro/pdf/", exclude: "YUVIKA|hackathon|selection list|robotics challenge", ai: true, new_ids: true}   # AI-scored from 2026-10-11
-    - {source: CPCB, url: "https://cpcb.gov.in/", match: "openpdffile\\.php\\?id=", exclude: "recruitment|downtime|tender", ai: true, settle_before: "2026-11-26"}   # moved from cpcb.nic.in (its certificate expired Nov 17); new addresses, so the current list settles quietly
+    - {source: CPCB, reader: cpcb_latest, exclude: "recruitment|downtime|tender", ai: true, settle_before: "2026-12-07"}   # moved from cpcb.nic.in (its certificate expired Nov 17); new addresses, so the current list settles quietly
     - {source: GDACS disaster alerts, feed: "https://www.gdacs.org/xml/rss.xml", only: "^(Red|Orange) ", agent: "PTI-Source-Alerts/1.0 (news agency feed reader)"}   # our browser name gets its bot check (Nov 3)
     # --- World
     - {source: White House, feed: "https://www.whitehouse.gov/news/feed/", ai: true}
@@ -1238,14 +1238,14 @@ site:
     - {source: CAQM, reader: caqm, ai: true}   # GRAP stages and directions, read from the site's data
     - {source: CEO Delhi, url: "https://ceodelhi.gov.in/NewsPressRelesen.aspx", match: "PDFFolders/20\\d\\d/", ai: true, home_only: true}   # SIR and voter rolls; refuses GitHub and Cloudflare (Nov 18)
     - {source: Delhi LG, url: "https://lg.delhi.gov.in/", match: "/press-releases/.+\\.pdf", title: parent, strip: "\\s*Date:.*$", ai: true}
-    - {source: MCD, sub: News, url: "https://mcdonline.nic.in/portal", within: "#NEWS", match: "downloadFile", strip: "\\s*\\(pdf\\)\\s*$", min: 15, ai: true}
+    - {source: MCD, sub: News, url: "https://mcdonline.nic.in/portal", within: "#NEWS", match: "downloadFile", strip: "\\s*\\(pdf\\)\\s*$", min: 15, ai: true, empty_ok: true}
     - {source: MCD, sub: Circulars, url: "https://mcdonline.nic.in/portal", within: "#Circular", match: "downloadFile", strip: "\\s*\\(pdf\\)\\s*$", ai: true}
     - {source: NDMC, sub: Public notices, reader: ndmc_notices, ai: true}
     - {source: Delhi Jal Board, url: "https://delhijalboard.delhi.gov.in/press-releases", match: "/press_releases/.+\\.pdf", title: parent, strip: "\\s*Date:.*$", ai: true}
     - {source: Delhi Traffic Police, reader: delhi_traffic, ai: true}   # advisories and alerts
     - {source: Delhi Transport Department, url: "https://transport.delhi.gov.in/", match: "transport\\.delhi\\.gov\\.in/(transport|it)/[a-z0-9-]{25,}", title: parent, strip: "\\s*Date\\s*:.*$", exclude: "tender|quotation|e-auction|transfer order", ai: true}
     - {source: Delhi Education Directorate, reader: edudel_circulars, ai: true}   # school circulars
-    - {source: Delhi University, url: "https://www.du.ac.in/index.php?page=news", match: "cntnt01articleid=\\d+", ai: true}
+    - {source: Delhi University, url: "https://www.du.ac.in/index.php?page=news", match: "cntnt01articleid=\\d+", ai: true, home_only: true}
     - {source: JNU, url: "https://www.jnu.ac.in/notices", match: "/sites/default/files/", title: row, cells: "{1}", min: 8, ai: true}
     - {source: Jamia Millia Islamia, url: "https://www.jmi.ac.in/BULLETIN-BOARD/Press-Release/Latest", match: "Press-Release/Latest/\\d+", ai: true}
     # --- DoT (Department of Telecommunications), every tab of dot.gov.in/documents (added
