@@ -7554,24 +7554,6 @@
   "bureau": {
     "alerted": [
       {
-        "at": "2026-11-17T09:17:58.671849+00:00",
-        "handle": "PMO",
-        "headline": "Prime Minister Narendra Modi participates in the 23rd India-ASEAN Summit in Manila",
-        "tier": 1,
-        "url": "https://www.pmindia.gov.in/en/news_updates/pm-participates-in-the-23rd-india-asean-summit-in-manila",
-        "words": [
-          "23rd",
-          "article",
-          "asean",
-          "manila",
-          "participates",
-          "pmo",
-          "prime",
-          "published",
-          "summit"
-        ]
-      },
-      {
         "at": "2026-11-17T10:03:30.006327+00:00",
         "handle": "PIB Ministry of Commerce & Industry",
         "headline": "India's electronic goods exports rise 44 percent to 31.97 billion dollars",
@@ -16433,6 +16415,29 @@
           "media",
           "ministry"
         ]
+      },
+      {
+        "at": "2026-12-06T05:32:37.488289+00:00",
+        "handle": "PIB Ministry of Health and Family Welfare",
+        "headline": "Ayushman Bharat PM-JAY health insurance scheme achieves historic milestone of 50 crore cards.",
+        "tier": 1,
+        "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2346163",
+        "words": [
+          "achieves",
+          "ayushman",
+          "cards",
+          "commitment",
+          "coverage",
+          "family",
+          "health",
+          "historic",
+          "jay",
+          "milestone",
+          "ministry",
+          "reinforcing",
+          "universal",
+          "welfare"
+        ]
       }
     ],
     "gazette_mark": 278491,
@@ -18030,11 +18035,9 @@
     "health": {
       "down": {}
     },
-    "last_run": "2026-12-06T05:17:40.212231+00:00",
-    "pib_mark": 2346154,
+    "last_run": "2026-12-06T05:32:37.489595+00:00",
+    "pib_mark": 2346167,
     "seen": [
-      "site:WTO|https://www.wto.org/english/news_e/news26_e/tmwto_17nov26_552_e.htm",
-      "watch:meeting:LS|22667",
       "site:ICC|https://www.icc-cricket.com/media-releases/icc-women-s-emerging-nations-trophy-2026-stars-rewarded-with-gains-in-icc-women-s-t20i-player-rankings",
       "site:ICC|https://www.icc-cricket.com/media-releases/brar-reprimanded-for-breaching-icc-code-of-conduct",
       "site:Delhi Police press releases|dp-press:11/17/2026 12:00:00 AM|SNATCHING CASE WORKED OUT BY THE TEAM OF PS SULTANPURI",
@@ -21032,7 +21035,9 @@
       "site:Delhi Police press releases|dp-press:12/5/2026 12:00:00 AM|NOTORIOUS SNATCHER ARRESTED BY THE STAFF OF PS RAJOURI GARDEN SNATCHED MOBILE PHONE AND MOTORCYCLE RECOVERED",
       "pib:2346154",
       "pib:2346153",
-      "pib:2346152"
+      "pib:2346152",
+      "pib:2346163",
+      "pib:2346167"
     ],
     "source_failures": {},
     "sources": [
@@ -21125,10 +21130,6 @@
     "nano-banana-pro-preview": "2026-11-26T01:02:25.451829+00:00"
   },
   "handled": [
-    "1796062340033",
-    "1796063346703",
-    "1796065270385",
-    "1796065936328",
     "1796071180810",
     "1795997228824",
     "1796069603665",
@@ -25786,7 +25787,6 @@
     "1796462752544",
     "1796472107979",
     "1796481060796",
-    "1796522437852",
     "1780551533857",
     "1780902260617",
     "1781616600260",
@@ -25805,6 +25805,10 @@
     "1796522880095",
     "1796527737888",
     "1796528508681",
+    "1796448214284",
+    "1796453138386",
+    "1796469376282",
+    "1796482867432",
     "1751544000582",
     "1752163200631",
     "1752580800211",
@@ -27003,11 +27007,9 @@
     "1796400000795",
     "1796400802373",
     "1796407231165",
-    "1796448214284",
     "1796449234458",
     "1796452448435",
     "1796452449150",
-    "1796453138386",
     "1796453820344",
     "1796453928253",
     "1796455876363",
@@ -27033,7 +27035,6 @@
     "1796468514489",
     "1796468722269",
     "1796468772191",
-    "1796469376282",
     "1796469988595",
     "1796470140217",
     "1796471123913",
@@ -27052,7 +27053,6 @@
     "1796481471126",
     "1796481813210",
     "1796482837080",
-    "1796482867432",
     "1796483187705",
     "1796483709156",
     "1796483824223",
@@ -27094,6 +27094,7 @@
     "1796520487807",
     "1796521708647",
     "1796522209676",
+    "1796522437852",
     "1796524195442",
     "1796524440797",
     "1796525100920",
@@ -27107,6 +27108,10 @@
     "1796531596542",
     "1796532546137",
     "1796533017653",
+    "1796533858747",
+    "1796534328229",
+    "1796534643855",
+    "1796534760208",
     "2344201",
     "2344284",
     "2344307",
@@ -27126,33 +27131,10 @@
     "2345892",
     "2346002"
   ],
-  "last_digest_hour": "2026-12-06T10",
-  "last_success": "2026-12-06T05:16:02.154206+00:00",
+  "last_digest_hour": "2026-12-06T11",
+  "last_success": "2026-12-06T05:31:15.298407+00:00",
   "national": {
     "alerted": [
-      {
-        "at": "2026-11-06T12:47:15.123835+00:00",
-        "handle": "PIB Ministry of Electronics & IT",
-        "headline": "Government launches Semicon 2.0 portal and approves twelve component manufacturing applicants",
-        "tier": 1,
-        "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2333716",
-        "words": [
-          "announces",
-          "applicants",
-          "application",
-          "approved",
-          "ashwini",
-          "components",
-          "electronics",
-          "launches",
-          "manufacturing",
-          "minister",
-          "ministry",
-          "portal",
-          "scheme",
-          "semicon"
-        ]
-      },
       {
         "at": "2026-11-06T13:02:35.243513+00:00",
         "handle": "CBSE",
@@ -35856,6 +35838,29 @@
           "usgs",
           "wsw"
         ]
+      },
+      {
+        "at": "2026-12-06T05:32:14.821875+00:00",
+        "handle": "PIB Ministry of Health and Family Welfare",
+        "headline": "Ayushman Bharat scheme crosses milestone of fifty crore health cards issued nationwide",
+        "tier": 1,
+        "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2346163",
+        "words": [
+          "achieves",
+          "ayushman",
+          "cards",
+          "commitment",
+          "coverage",
+          "family",
+          "health",
+          "historic",
+          "jay",
+          "milestone",
+          "ministry",
+          "reinforcing",
+          "universal",
+          "welfare"
+        ]
       }
     ],
     "gazette_mark": 278491,
@@ -37869,10 +37874,9 @@
       },
       "warned": "2026-12-06T03:32:27.687948+00:00"
     },
-    "last_run": "2026-12-06T05:17:19.487133+00:00",
-    "pib_mark": 2346154,
+    "last_run": "2026-12-06T05:32:14.823146+00:00",
+    "pib_mark": 2346163,
     "seen": [
-      "pib:2337904",
       "pib:2337897",
       "pib:2337901",
       "pib:2337921",
@@ -40871,7 +40875,8 @@
       "pib:2346154",
       "pib:2346152",
       "pib:2346153",
-      "quake:usgs:us6000ug0b"
+      "quake:usgs:us6000ug0b",
+      "pib:2346163"
     ],
     "source_failures": {
       "CBI": {
@@ -42199,8 +42204,8 @@
     "naukri": 1796102640576,
     "news: big tech platforms": 1796528508681,
     "news: consumer internet india": 1796527233318,
-    "news: global ai": 1796533017653,
-    "news: global chips": 1796531596542,
+    "news: global ai": 1796534643855,
+    "news: global chips": 1796534328229,
     "news: global it services": 1796467207540,
     "news: india ai deeptech": 1796450292014,
     "news: india edtech gaming": 1796481060796,
@@ -42211,7 +42216,7 @@
     "news: indian it majors": 1796519871732,
     "news: indian it midcaps": 1796469439181,
     "news: pib releases": 1790159940641,
-    "news: tech leaders": 1796532546137,
+    "news: tech leaders": 1796534760208,
     "nvidia": 1796341986021,
     "nvidia blog": 1796341986021,
     "openai": 1796461200888,
@@ -56382,7 +56387,7 @@
         ]
       }
     },
-    "at": "2026-12-06T10:48:41.882051+05:30",
+    "at": "2026-12-06T11:03:37.313696+05:30",
     "missing": {},
     "pending": []
   },
@@ -56402,7 +56407,7 @@
       "e-Gazette - MHA extraordinary",
       "e-Gazette - MeitY"
     ],
-    "last_server_run": "2026-12-06T05:16:02.634863+00:00",
+    "last_server_run": "2026-12-06T05:31:15.672278+00:00",
     "pages": {
       "https://www.enforcementdirectorate.gov.in/performance/performance-summary/": {
         "checked": "2026-12-06T04:47:58.747464+00:00",
@@ -59522,37 +59527,6 @@
   },
   "x_test": {
     "alerted": [
-      {
-        "at": "2026-11-28T09:32:49.577859+00:00",
-        "headline": "Cabinet clears Delimitation Bill to increase Lok Sabha seats to 816",
-        "url": "https://x.com/RajeevRC_X/status/2126607793226678775",
-        "words": [
-          "bill",
-          "cabinet",
-          "choice",
-          "cleared",
-          "comes",
-          "constitu",
-          "every",
-          "faces",
-          "favour",
-          "keralam",
-          "led",
-          "narendramodi",
-          "natural",
-          "parliament",
-          "reservation",
-          "right",
-          "simple",
-          "stand",
-          "their",
-          "union",
-          "way",
-          "when",
-          "woman",
-          "women"
-        ]
-      },
       {
         "at": "2026-11-28T09:32:49.577859+00:00",
         "headline": "IMD to announce winter temperature and rainfall forecast for December to February",
@@ -70853,19 +70827,30 @@
           "thinking",
           "zero"
         ]
+      },
+      {
+        "at": "2026-12-06T05:32:24.753476+00:00",
+        "headline": "Karnataka government announces three new textile parks creating over five lakh jobs.",
+        "url": "https://x.com/INCIndia/status/2129444473205596288",
+        "words": [
+          "370",
+          "congress",
+          "govt",
+          "https",
+          "investment",
+          "jobs",
+          "karnataka",
+          "lakh",
+          "ljvhp5ly96",
+          "parks",
+          "textile"
+        ]
       }
     ],
     "gazette_scanned": [],
     "health": {},
-    "last_run": "2026-12-06T05:17:30.465954+00:00",
+    "last_run": "2026-12-06T05:32:24.753769+00:00",
     "seen": [
-      "x:2128125754953343284",
-      "x:2128125768253530164",
-      "x:2128125771604689261",
-      "x:2128125792588877986",
-      "x:2128125807143113057",
-      "x:2128125908087423387",
-      "x:2128125918765850960",
       "x:2128126212124082412",
       "x:2128126282131263783",
       "x:2128126896265396480",
@@ -73858,7 +73843,14 @@
       "x:2129442899448434839",
       "x:2129442943891292505",
       "x:2129443631186493728",
-      "x:2129443942613844312"
+      "x:2129443942613844312",
+      "x:2129444369300410408",
+      "x:2129444473205596288",
+      "x:2129444718660772153",
+      "x:2129444992339079252",
+      "x:2129446327067328588",
+      "x:2129446675521646949",
+      "x:2129447599086440731"
     ],
     "source_failures": {},
     "sources": []
