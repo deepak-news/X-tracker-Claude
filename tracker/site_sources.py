@@ -1444,7 +1444,15 @@ ML_MONTHS = {"ജനുവരി": 1, "ഫെബ്രുവരി": 2, "മാ�
 def kerala_prd() -> list:
     rows, seen = [], set()
     for page in (1, 2):
-        soup = BeautifulSoup(_get(KERALA_PR, params={"page": page} if page > 1 else None).text, "html.parser")
+        url = KERALA_PR + (f"?page={page}" if page > 1 else "")
+        try:
+            html = _get(url, timeout=20).text
+        except requests.RequestException:
+            # the site often doesn't answer GitHub's machines in time (Dec 6): the relay reads it instead
+            response = requests.get(RELAY, params={"u": url}, headers=HEADERS, timeout=70)
+            response.raise_for_status()
+            html = response.text
+        soup = BeautifulSoup(html, "html.parser")
         for card in soup.select("div.card-body"):
             link = card.find("a", href=re.compile(r"/samsthnathalalist/"))
             head = card.find("h2")
