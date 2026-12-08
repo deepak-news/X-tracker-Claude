@@ -17995,8 +17995,8 @@
         "State: Uttar Pradesh": "2026-12-08T07:16:50.207635+00:00"
       }
     },
-    "last_run": "2026-12-08T09:19:42.352046+00:00",
-    "pib_mark": 2346954,
+    "last_run": "2026-12-08T09:35:14.523931+00:00",
+    "pib_mark": 2346971,
     "seen": [
       "site:Delhi Police press releases|dp-press:11/18/2026 12:00:00 AM|IFSO UNIT, DELHI POLICE BUSTS RS 2.02 CRORE DIGITAL ARREST FRAUD THREE SYNDICATE OPERATIVES ARRESTED",
       "site:ai:UN News|https://news.un.org/feed/view/en/story/2026/11/1168830",
@@ -20539,6 +20539,7 @@
       "page:https://www.pmindia.gov.in/en/news_updates/pm-shares-his-divine-experience-of-having-an-aerial-darshan-of-the-sacred-deepathoon-atop-thirupparankundram-hill-in-madurai",
       "page:https://internal.imd.gov.in/press_release/20261029_pr_5447.pdf",
       "page:https://internal.imd.gov.in/press_release/20261030_pr_5448.pdf",
+      "feed:https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64138",
       "gazette:CG-WB-E-04122026-278432",
       "gazette:CG-DL-E-04122026-278426",
       "gazette:CG-DL-E-04122026-278425",
@@ -20620,7 +20621,6 @@
       "feed:https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13777&Mode=0",
       "feed:https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13779&Mode=0",
       "feed:https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13778&Mode=0",
-      "feed:https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64138",
       "feed:https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64139",
       "feed:https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64142",
       "feed:https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64140",
@@ -21057,7 +21057,7 @@
       "site: WTO"
     ]
   },
-  "consecutive_failures": 3,
+  "consecutive_failures": 4,
   "dead_models": {
     "antigravity-preview-05-2026": "2026-11-26T07:18:25.391002+00:00",
     "antigravity-preview-09-2026": "2026-11-26T07:23:02.223668+00:00",
@@ -37854,8 +37854,8 @@
       },
       "warned": "2026-12-08T03:35:43.187294+00:00"
     },
-    "last_run": "2026-12-08T09:16:25.253866+00:00",
-    "pib_mark": 2346954,
+    "last_run": "2026-12-08T09:31:58.624619+00:00",
+    "pib_mark": 2346971,
     "seen": [
       "pib:2338531",
       "pib:2338533",
@@ -42234,7 +42234,22 @@
     "zoho": 1796673683943
   },
   "source_health": {
-    "down": {}
+    "down": {
+      "News: Big tech platforms": "2026-12-08T09:28:54.911729+00:00",
+      "News: Consumer internet India": "2026-12-08T09:28:54.911729+00:00",
+      "News: Global AI": "2026-12-08T09:28:54.911729+00:00",
+      "News: Global IT services": "2026-12-08T09:28:54.911729+00:00",
+      "News: Global chips": "2026-12-08T09:28:54.911729+00:00",
+      "News: India AI deeptech": "2026-12-08T09:28:54.911729+00:00",
+      "News: India edtech gaming": "2026-12-08T09:28:54.911729+00:00",
+      "News: India fintech": "2026-12-08T09:28:54.911729+00:00",
+      "News: India semiconductors": "2026-12-08T09:28:54.911729+00:00",
+      "News: India tech policy": "2026-12-08T09:28:54.911729+00:00",
+      "News: India telecom": "2026-12-08T09:28:54.911729+00:00",
+      "News: Indian IT majors": "2026-12-08T09:28:54.911729+00:00",
+      "News: Indian IT midcaps": "2026-12-08T09:28:54.911729+00:00",
+      "News: Tech leaders": "2026-12-08T09:28:54.911729+00:00"
+    }
   },
   "starlink_faq": {
     "articles": {
@@ -56416,7 +56431,7 @@
         ]
       }
     },
-    "at": "2026-12-08T14:50:30.561711+05:30",
+    "at": "2026-12-08T15:06:06.662828+05:30",
     "missing": {},
     "pending": [
       {
@@ -56461,7 +56476,7 @@
       "e-Gazette - MHA extraordinary",
       "e-Gazette - MeitY"
     ],
-    "last_server_run": "2026-12-08T09:13:49.756560+00:00",
+    "last_server_run": "2026-12-08T09:29:16.962707+00:00",
     "pages": {
       "https://www.enforcementdirectorate.gov.in/performance/performance-summary/": {
         "checked": "2026-12-08T08:37:22.896469+00:00",
@@ -71017,20 +71032,8 @@
     ],
     "gazette_scanned": [],
     "health": {},
-    "last_run": "2026-12-08T09:17:49.226796+00:00",
+    "last_run": "2026-12-08T09:33:30.613874+00:00",
     "seen": [
-      "x:2128762196977193217",
-      "x:2128762214530355277",
-      "x:2128762246650380694",
-      "x:2128762415638794643",
-      "x:2128762452791963948",
-      "x:2128762795093360994",
-      "x:2128763007195124055",
-      "x:2128763246593409526",
-      "x:2128763702166097961",
-      "x:2128763715638178012",
-      "x:2128764068358136219",
-      "x:2128764161589129722",
       "x:2128764187254149310",
       "x:2128764986755588199",
       "x:2128765344143815134",
@@ -74018,7 +74021,19 @@
       "x:2130226220050857992",
       "x:2130227868827554183",
       "x:2130227984489656363",
-      "x:2130228968775410133"
+      "x:2130228968775410133",
+      "x:2130229457256579581",
+      "x:2130230746996687220",
+      "x:2130231324690813225",
+      "x:2130231347973411221",
+      "x:2130231351161094468",
+      "x:2130231603834310698",
+      "x:2130231645164986524",
+      "x:2130231825520066655",
+      "x:2130231837738115262",
+      "x:2130231994831507711",
+      "x:2130232126159380519",
+      "x:2130232877174665676"
     ],
     "source_failures": {},
     "sources": []
