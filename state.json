@@ -17979,7 +17979,7 @@
         "RBI notifications": "2026-12-07T17:36:17.155001+00:00"
       }
     },
-    "last_run": "2026-12-08T05:27:47.435321+00:00",
+    "last_run": "2026-12-08T05:49:12.056366+00:00",
     "pib_mark": 2346802,
     "seen": [
       "watch:bulletin:LS|2026-11-18|Bulletin-II",
@@ -20574,6 +20574,7 @@
       "gazette:CG-DL-E-07122026-278500",
       "gazette:CG-WB-E-07122026-278497",
       "gazette:CG-RJ-E-07122026-278496",
+      "page:https://www.pmindia.gov.in/en/news_updates/pms-address-at-the-shabad-kirtan-on-the-parkash-purab-of-sri-guru-nanak-dev-ji",
       "feed:https://www.sebi.gov.in/enforcement/orders/dec-2026/order-in-respect-of-ms-manju-shivkrishna-damani-in-the-matter-of-brightcom-group-limited_106050.html",
       "feed:https://www.sebi.gov.in/https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/exemption_order_kil.pdf",
       "feed:https://www.sebi.gov.in/https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/exemption_order_kfil.pdf",
@@ -20902,7 +20903,6 @@
       "feed:http://www.niti.gov.in/node/2467",
       "feed:http://www.niti.gov.in/node/2466",
       "page:https://internal.imd.gov.in/press_release/20261123_pr_5518.pdf",
-      "page:https://www.pmindia.gov.in/en/news_updates/pms-address-at-the-shabad-kirtan-on-the-parkash-purab-of-sri-guru-nanak-dev-ji",
       "mea:41998",
       "page:https://internal.imd.gov.in/press_release/20261124_pr_5520.pdf",
       "page:https://internal.imd.gov.in/press_release/20261125_pr_5522.pdf",
@@ -20985,7 +20985,8 @@
     ],
     "source_failures": {
       "Gazette of India (Extraordinary)": {
-        "count": 2
+        "count": 3,
+        "until": "2026-12-08T11:46:53.027471+00:00"
       },
       "RBI": {
         "count": 4,
@@ -21048,7 +21049,7 @@
       "site: WTO"
     ]
   },
-  "consecutive_failures": 4,
+  "consecutive_failures": 5,
   "dead_models": {
     "antigravity-preview-05-2026": "2026-11-26T07:18:25.391002+00:00",
     "antigravity-preview-09-2026": "2026-11-26T07:23:02.223668+00:00",
@@ -27087,7 +27088,7 @@
     "2346647",
     "2346746"
   ],
-  "last_digest_hour": "2026-12-08T10",
+  "last_digest_hour": "2026-12-08T11",
   "last_success": "2026-12-08T04:21:32.017722+00:00",
   "national": {
     "alerted": [
@@ -37840,6 +37841,7 @@
       "down": {
         "CBI": "2026-10-01T19:20:11.147171+00:00",
         "Gazette of India (Extraordinary)": "2026-12-08T05:06:39.969853+00:00",
+        "IRDAI": "2026-12-08T05:44:04.724462+00:00",
         "RBI": "2026-12-07T17:35:36.502424+00:00",
         "RBI notifications": "2026-12-07T17:49:17.223201+00:00",
         "State: Maharashtra": "2026-10-01T19:20:11.147171+00:00",
@@ -37847,7 +37849,7 @@
       },
       "warned": "2026-12-08T03:35:43.187294+00:00"
     },
-    "last_run": "2026-12-08T05:24:45.180897+00:00",
+    "last_run": "2026-12-08T05:44:42.461171+00:00",
     "pib_mark": 2346802,
     "seen": [
       "pib:2338531",
@@ -40402,6 +40404,7 @@
       "page:https://irdai.gov.in/documents/37343/366347/%E0%A4%B6%E0%A4%BF%E0%A4%95%E0%A4%BE%E0%A4%AF%E0%A4%A4+%E0%A4%A8%E0%A4%BF%E0%A4%B5%E0%A4%BE%E0%A4%B0%E0%A4%A3+%E0%A4%AE%E0%A4%BE%E0%A4%B9+%E0%A4%95%E0%A5%87+%E0%A4%A6%E0%A5%8C%E0%A4%B0%E0%A4%BE%E0%A4%A8+%E0%A4%AC%E0%A5%80%E0%A4%AE%E0%A4%BE+%E0%A4%89%E0%A4%A6%E0%A5%8D%E0%A4%AF%E0%A5%8B%E0%A4%97+%E0%A4%A6%E0%A5%8D%E0%A4%B5%E0%A4%BE%E0%A4%B0%E0%A4%BE+1+%E0%A4%B2%E0%A4%BE%E0%A4%96+%E0%A4%B8%E0%A5%87+%E0%A4%85%E0%A4%A7%E0%A4%BF%E0%A4%95+%E0%A4%B6%E0%A4%BF%E0%A4%95%E0%A4%BE%E0%A4%AF%E0%A4%A4%E0%A5%8B%E0%A4%82+%E0%A4%95%E0%A4%BE+%E0%A4%B8%E0%A4%AE%E0%A4%BE%E0%A4%A7%E0%A4%BE%E0%A4%A8+%E0%A4%95%E0%A4%BF%E0%A4%AF%E0%A4%BE+%E0%A4%97%E0%A4%AF%E0%A4%BE+_+Over+1+Lakh+Grievances+Resolved+by+the+Insurance+Industry+during+Grievance+Resolution+Month.pdf/fedeef7d-d4df-e48e-f274-4e400f99270a",
       "page:https://irdai.gov.in/documents/37343/366347/%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A5%87%E0%A4%B8+%E0%A4%B5%E0%A4%BF%E0%A4%9C%E0%A5%8D%E0%A4%9E%E0%A4%AA%E0%A5%8D%E0%A4%A4%E0%A4%BF+-+%E0%A4%9C%E0%A5%87%E0%A4%A8%E0%A5%87%E0%A4%B0%E0%A4%BE%E0%A4%B2%E0%A5%80+%E0%A4%B8%E0%A5%87%E0%A4%82%E0%A4%9F%E0%A5%8D%E0%A4%B0%E0%A4%B2+%E0%A4%87%E0%A4%82%E0%A4%B6%E0%A5%8D%E0%A4%AF%E0%A5%8B%E0%A4%B0%E0%A5%87%E0%A4%82%E0%A4%B8+%E0%A4%95%E0%A4%82%E0%A4%AA%E0%A4%A8%E0%A5%80+%E0%A4%B2%E0%A4%BF%E0%A4%AE%E0%A4%BF%E0%A4%9F%E0%A5%87%E0%A4%A1+%E0%A4%95%E0%A5%87+%E0%A4%AE%E0%A4%BE%E0%A4%AE%E0%A4%B2%E0%A5%87+%E0%A4%AE%E0%A5%87%E0%A4%82+%E0%A4%86%E0%A4%A6%E0%A5%87%E0%A4%B6+Press+Release+-+Order+in+matter+of+Generali+Central+Insurance+Company+limited.pdf/3cf2eda1-d447-b086-84f4-27ec20265ca9",
       "page:https://irdai.gov.in/documents/37343/366347/Press+release+Orders+in+the+matter+of+Cholamandalam+MS+General+Insurance+Company+Limited+and+Landmark+Insurance+Brokers+Private+Limited.pdf/196cc695-fde8-65f3-cd2f-c8a889b8d984",
+      "page:https://www.pmindia.gov.in/en/news_updates/pms-address-at-the-shabad-kirtan-on-the-parkash-purab-of-sri-guru-nanak-dev-ji",
       "page:https://information.up.gov.in/admin/UploadDocument/OtherPress/compressed_9504dbd2-a2de-4c67-89ed-1fe186195186.pdf",
       "page:https://information.up.gov.in/admin/UploadDocument/OtherPress/compressed_26092025105040PN-CM-Cabinet Decisions-26 September, 2025.pdf",
       "page:https://information.up.gov.in/admin/UploadDocument/OtherPress/compressed_03072025062603PN-CM-Cabinet Decisions-03 July, 2025.pdf",
@@ -40736,7 +40739,6 @@
       "feed:http://www.niti.gov.in/node/2466",
       "feed:http://www.niti.gov.in/node/2467",
       "page:https://internal.imd.gov.in/press_release/20261123_pr_5518.pdf",
-      "page:https://www.pmindia.gov.in/en/news_updates/pms-address-at-the-shabad-kirtan-on-the-parkash-purab-of-sri-guru-nanak-dev-ji",
       "page:https://internal.imd.gov.in/press_release/20261124_pr_5520.pdf",
       "page:https://internal.imd.gov.in/press_release/20261125_pr_5522.pdf",
       "cci-merger:C-2026/09/1471|Approved",
@@ -40857,7 +40859,11 @@
         "until": "2026-09-21T17:32:43.475440+00:00"
       },
       "Gazette of India (Extraordinary)": {
-        "count": 2
+        "count": 3,
+        "until": "2026-12-08T11:42:23.450392+00:00"
+      },
+      "IRDAI": {
+        "count": 1
       },
       "RBI": {
         "count": 4,
@@ -42234,7 +42240,9 @@
     "zoho": 1796400802373
   },
   "source_health": {
-    "down": {}
+    "down": {
+      "News: India tech policy": "2026-12-08T05:36:29.503820+00:00"
+    }
   },
   "starlink_faq": {
     "articles": {
@@ -56416,7 +56424,7 @@
         ]
       }
     },
-    "at": "2026-12-08T10:58:40.926611+05:30",
+    "at": "2026-12-08T11:20:10.679158+05:30",
     "missing": {},
     "pending": [
       {
@@ -56467,7 +56475,7 @@
       "e-Gazette - MHA extraordinary",
       "e-Gazette - MeitY"
     ],
-    "last_server_run": "2026-12-08T05:20:02.796184+00:00",
+    "last_server_run": "2026-12-08T05:39:51.173076+00:00",
     "pages": {
       "https://www.enforcementdirectorate.gov.in/performance/performance-summary/": {
         "checked": "2026-12-08T04:22:48.744343+00:00",
@@ -71000,15 +71008,8 @@
     ],
     "gazette_scanned": [],
     "health": {},
-    "last_run": "2026-12-08T05:26:01.934844+00:00",
+    "last_run": "2026-12-08T05:46:52.646870+00:00",
     "seen": [
-      "x:2128739559987126729",
-      "x:2128739634108940544",
-      "x:2128739789881098282",
-      "x:2128740066990428395",
-      "x:2128740285786226781",
-      "x:2128740580167733710",
-      "x:2128741472837271812",
       "x:2128741088496377866",
       "x:2128742020516855964",
       "x:2128742067451097430",
@@ -74001,7 +74002,14 @@
       "x:2130167863881433492",
       "x:2130168801618784430",
       "x:2130169896378261853",
-      "x:2130171217831485857"
+      "x:2130171217831485857",
+      "x:2130171699220152503",
+      "x:2130172708537459041",
+      "x:2130173205088485761",
+      "x:2130174311948562712",
+      "x:2130175298906005829",
+      "x:2130175605325091084",
+      "x:2130175648622854495"
     ],
     "source_failures": {},
     "sources": []
