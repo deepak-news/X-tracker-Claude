@@ -1,136 +1,7 @@
 {
   "ai_last_fail": "2026-12-08T17:24:38.329197+00:00",
-  "ai_last_ok": "2026-12-08T18:23:09.087090+00:00",
+  "ai_last_ok": "2026-12-08T18:34:59.032664+00:00",
   "alerted": [
-    {
-      "at": "2026-12-02T01:31:28.969419+00:00",
-      "handle": "News: Global AI",
-      "headline": "OpenAI in talks to deploy Jalape\u00f1o AI chips in SB Energy data center",
-      "tier": 0,
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxONjBVSUhad1h2U2dMZ1VpbmVWbjJnNWdDVmZBRFN1UTJYOTJfVTZGV0xZTUlQbzhmdFhJLS1YRE1hVVNFVVZxVFBUZklNV3NaQ0IzbDRjQlN6OGVHSUJuYjN5OWxaSEExNVFIcF9TblFNSGRHRm1SM3NCOE5EbG44ZHNfSHdfWjRiSXVscndyc1JvVzRTd2RPd18yQ1c?oc=5",
-      "words": [
-        "center",
-        "chips",
-        "data",
-        "energy",
-        "jalape",
-        "openai",
-        "put",
-        "talks"
-      ]
-    },
-    {
-      "at": "2026-12-02T02:31:19.775940+00:00",
-      "handle": "News: India telecom",
-      "headline": "Telcos gross revenue rises 12.7% to \u20b91.12 lakh crore in Sept quarter",
-      "tier": 0,
-      "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNUFExc1gwNWFvOVFhb1Z1UV9xcGhHRXBtdFdwZGo2Q3NVT29XUjhzakwwejVkVk5qWVRKTk1fdUJlMnlJUkJmYjR1XzNuaWt4elhicjV5UXpYMjBZRy11eEwyMENkWk5rcGctcEVVeVoxTlJ1bVA5aU1rbEZrSzNCdGZhcWtBTXlacm85T3oweFhGdW41VUt5aVdieHVjbi1WbnhYX09iSzY3X04yNUcycmtna0tSQ0xGd2JFY1BjM2pld3M5Q1cweDltNlVtazZ2eG9iNlZjeVBSLWxQWU5UdlV4Mkh5ZmhZWVlVSFVud0FNZHdkVDZB0gH8AUFVX3lxTE93RF9raHBOUC1POWFpSkJVSEoyM2x6VEdZX3R4TERoeTNrT2FCeGtzTHFhSk14VXVxejU1VURPUFVNa01kM0RoYUVWQnUyaGxMWnhIamdFdnJEV2s3Z1RabzZXaVllcjBIbldOVUtOWGpjNkR3QXVNS09Hbzh4ZW16SzR4UnpnazB6YXVLNWtrN2FtRmZfMEFHSkI2MUdJV1I2VG1zajZjbFY5SWcwLVktX2tFNW1tcDE0dHVpR25oa0xYeEYtQ3VkZU11UXNwbFdSTW5SemppTl9hZVpzd2RaTW01NVdiU3JveTZ0dlFyVndwQ1poVVROM0lySg?oc=5",
-      "words": [
-        "climbs",
-        "collection",
-        "fee",
-        "gross",
-        "lakh",
-        "licence",
-        "quarter",
-        "revenue",
-        "rises",
-        "sept",
-        "telcos"
-      ]
-    },
-    {
-      "at": "2026-12-02T03:31:43.050690+00:00",
-      "handle": "News: Big tech platforms",
-      "headline": "Adani announces plans to build AI data center with Microsoft at Dholera",
-      "tier": 0,
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQTThva0g0aTdRX01aZHFMNk1WcXJuQVJGOU41Sm9yUWZ2TjZxRC1iLWM5NFUyWmRYSWNIVG92Y09FNkFKVVoxUi11YzRfRTlXYk5jMGZDdmdzd1pmRVNCM3ZidllxdmVhdXFfZ09ldF9wUXRWcC11TjhBLUJBbFdiSHZxMkx6VmREclNmNVdPMEh3cjhtemMyZGNoNDhObEk?oc=5",
-      "words": [
-        "adani",
-        "build",
-        "center",
-        "data",
-        "dholera",
-        "microsoft"
-      ]
-    },
-    {
-      "at": "2026-12-02T04:31:58.986703+00:00",
-      "handle": "News: India AI deeptech",
-      "headline": "Zoho Schools suspends stipends and job guarantees amid SaaS slowdown",
-      "tier": 0,
-      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPU1FNQjBZM1BJTzB6RDlmLWxGQy1rUzFBZE1kQnJBd2d2em5CUXc0VGhVQUVraThsTnQ4M2RtR1pDZlktX21oTE44WjluelRublc1Yk5YLWl2dV81dlp4Tzl0Mk9oajdINlh0N0F3bE1ya3F3ekFuS09Mbkd1cEY2VnJGV0FyNV91OWJOTzlla3M1R18wNzVCZjJfMlJtS2Jycmh1cUJSRmxXSDBsVjBFM2pCeVRseDNRYjdOWWxsbHBKc2NmQnRCa3BYakhwUXVub0VvVTFFMVhDazJrd3fSAeMBQVVfeXFMT3htQ1ZMWC1DQnRCaENVR21nS1ZLZS1nTzI2blg4TmNyYVdrOWhHSzI0V01lM3lvRmthZmt4YzM1SVV6bmItdXpLN0NabERoREpfUUNuR2NERWFxTE5TUjhILS1zN1JIcVBqakh1YU5hOGRjeWFsemtOMEVGSzNPUmlab3UyeU9WUUxPT0c2Zk9salNMcEVsNHJFakdiWjJWVTZ0b0dVNF9xSDl3NkdCV0VPX2l5eVFzY29pdXpjZ1pMRjgwRW1XazRsQ0lOczBFTzFYazBOYm9wejdicWcwSjQxcXc?oc=5",
-      "words": [
-        "applicants",
-        "guarantees",
-        "job",
-        "market",
-        "saas",
-        "schools",
-        "stipends",
-        "suspends",
-        "tough",
-        "zoho"
-      ]
-    },
-    {
-      "at": "2026-12-02T04:31:58.986703+00:00",
-      "handle": "News: Tech leaders",
-      "headline": "GOP chair criticizes Nvidia CEO Jensen Huang after congressional grilling",
-      "tier": 0,
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQd00yTHZObW9vSGVCSFlkcnM1Ym9IRzgwdWN0NExycGNhNDdDZVBvZFdtQkktOVRlU3MzUmxpbm5sdUpobUJJSzYtX3RrZkpHVkdmb21GSVpDRWlDbkdrU0tZUWMxRnRCOG9yOTlQNkpid0NULWNMRjV4NjhyRnFwQ2hYSnE4dw?oc=5",
-      "words": [
-        "blindness",
-        "ceo",
-        "chair",
-        "gop",
-        "grilling",
-        "hour",
-        "house",
-        "huang",
-        "jensen",
-        "nvidia",
-        "rips",
-        "willful"
-      ]
-    },
-    {
-      "at": "2026-12-02T04:31:58.986703+00:00",
-      "handle": "News: Indian IT majors",
-      "headline": "Wipro leases 10.5 lakh sq ft in Bengaluru to InterviewBit",
-      "tier": 0,
-      "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOWE00LTRMMlEyZUt4SklhOUh2U0VBWHZYUEZZOHhkRjVaUDZNN2FLX0JTNnRCRHF1OGpPd29aX0FiWDEyeXBPRFpvVGlzZG9pTFVNY2VJdHBqWlNYTHhKcjM5LUZraUxHcjFDYnhSWmlsT2QtclZXMVZPbUtndmZXSGtDTHZiN3g3YlZYbDBuR3ZxNElsYjlwdkRMSjg0VWFqZHFPY2NfQk9DMS1xc2FfWWI0cmVQUkVZQ2RHUTFOazJ0akY2Rjh3aTRadXVzWDZJNWJwNXNqdjFFalFoUUc2QWQ2cmhNQWhBOHFhQ25PT2VNbVBCNFVVMHlR0gH6AUFVX3lxTE5YTTQtNEwyUTJlS3hKSWE5SHZTRUFYdlhQRlk4eGRGNVpQNk03YUtfQlM2dEJEcXU4ak93b1pfQWJYMTJ5cE9EWm9UaXNkb2lMVU1jZUl0cGpaU1hMeEpyMzktRmtpTEdyMUNieFJaaWxPZC1yVlcxVk9tS2d2ZldIa0NMdmI3eDdiVlhsMG5HdnE0SWxiOXB2RExKODRVYWpkcU9jY19CT0MxLXFzYV9ZYjRyZVBSRVlDZEdRMU5rMnRqRjZGOHdpNFp1dXNYNkk1YnA1c2p2MUVqUWhRRzZBZDZyaE1BaEE4cWFDbk9PZU1tUEI0VVUweVE?oc=5",
-      "words": [
-        "bengaluru",
-        "commercial",
-        "interviewbit",
-        "lakh",
-        "leases",
-        "services",
-        "software",
-        "space",
-        "wipro"
-      ]
-    },
-    {
-      "at": "2026-12-02T05:31:26.036258+00:00",
-      "handle": "News: Global AI",
-      "headline": "Google AI model helps crack seventy-year-old math problem",
-      "tier": 0,
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOVXIwT1Q5cEtnY3ZYRFhaRFdQbzhHNHRnNFhrRE01dU9CTzZwUExYVE9EY0JVOXYwRjQ0cVF1RzRZRWx4OS14eUtwMkk3Zi1pZW16UUI3ek5Scnl0VGNLMkZfcm1oc3hKMVhTaHdjcl9tQ05JcTVVMnNMeG5TX2dhNl9fbzZPRkU1c1lVZE0wckZyaWZiM3ItbXd6NG9VaXBrX2NyaUhDZmRFTVHSAbMBQVVfeXFMTmJSQ0xjMDNLbUlXWnVrLVFRQnc1TV90aXZxQ0pBb2JrUkdLNkZVRTZzZzVYYm1XZnIwUEtyeVNYOGFKZ3ZVbGthZk94YTBQYUdoV3lrLTdqSnhVak9iSGJNWC04SEFWUDd0Ry1xTFpQZlhPZG0yUGRMWEtETTZaWVhqalpyOGUzTENsS0RjYlp5NHp3aFV4c0F5X0RWWW1aVzYtZHVnUWlCXzhGRGVoNWFKQmM?oc=5",
-      "words": [
-        "crack",
-        "eight",
-        "enough",
-        "google",
-        "helps",
-        "maths",
-        "model",
-        "old",
-        "problem",
-        "year"
-      ]
-    },
     {
       "at": "2026-12-02T06:31:42.020274+00:00",
       "handle": "News: India fintech",
@@ -7465,6 +7336,134 @@
         "men",
         "nvidia",
         "sell",
+        "three"
+      ]
+    },
+    {
+      "at": "2026-12-08T18:31:51.894394+00:00",
+      "handle": "Cognizant",
+      "headline": "Cognizant research estimates AI adds $1 trillion to US work capacity",
+      "tier": 1,
+      "url": "https://news.cognizant.com/2026-12-08-AI-for-Physical-Environments-Puts-an-Additional-1-Trillion-of-U-S-Work-Within-Reach-of-AI,-New-Cognizant-Research-Finds",
+      "words": [
+        "additional",
+        "cognizant",
+        "environments",
+        "finds",
+        "physical",
+        "published",
+        "puts",
+        "reach",
+        "research",
+        "trillion",
+        "within",
+        "work"
+      ]
+    },
+    {
+      "at": "2026-12-08T18:31:52.878548+00:00",
+      "handle": "News: Indian IT midcaps",
+      "headline": "US NSA collaborating with AI companies to defend against foreign spies",
+      "tier": 0,
+      "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPME9NZlF2Um91WVZYRzBUR2haNnVCXzRCSl9pc0hHOEhocTh1RzkzT1hETWZodEJWNVZSMTBSQWJoQmZLV1lpNWFLUHRsTUg4cmp2aExfSGRXUXgweGNDSno4Uk1BVTZ3S2FLc2poV2Y3ZnA3VWprUnR3U2puRFlub2NrdjlrYlpuWXJDWUxjeXY3RkFDOHRuUlRDUExRR2lpYnppd2JDaTdLY2phcEZuSllnS3h1THU0d05FSGM0VDBIamQ5SWZNYnFEejFtSWtFdktvWl9PWUpVRkg3a0djRDVnWGFCYXpCN1FrVW8tVTl4aUNtanJUcmRsem9ZRGZIbU5PWjRvRdIBhwJBVV95cUxPME9NZlF2Um91WVZYRzBUR2haNnVCXzRCSl9pc0hHOEhocTh1RzkzT1hETWZodEJWNVZSMTBSQWJoQmZLV1lpNWFLUHRsTUg4cmp2aExfSGRXUXgweGNDSno4Uk1BVTZ3S2FLc2poV2Y3ZnA3VWprUnR3U2puRFlub2NrdjlrYlpuWXJDWUxjeXY3RkFDOHRuUlRDUExRR2lpYnppd2JDaTdLY2phcEZuSllnS3h1THU0d05FSGM0VDBIamQ5SWZNYnFEejFtSWtFdktvWl9PWUpVRkg3a0djRDVnWGFCYXpCN1FrVW8tVTl4aUNtanJUcmRsem9ZRGZIbU5PWjRvRQ?oc=5",
+      "words": [
+        "against",
+        "agency",
+        "collaborating",
+        "companies",
+        "defend",
+        "foreign",
+        "national",
+        "security",
+        "spies"
+      ]
+    },
+    {
+      "at": "2026-12-08T18:31:52.878548+00:00",
+      "handle": "News: Global chips",
+      "headline": "DOJ alleges Megaspeed ties to Nvidia chip smuggling scheme",
+      "tier": 0,
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBOTjBTeGxROV95NVRjdGZiUjBpalJ6dXRHWTVsTWhhek4zMDduN1dsOWhONWFsMWRiRGJISkJ6aEF5VTNFQUplVmUwRG1fYUVoUXRRQWRnUVg3UFJTUF9uVGhQX1lSQWxaenkyX3IyMjZsY3k0ajR5eEdYUlpjcGM?oc=5",
+      "words": [
+        "alleges",
+        "chip",
+        "doj",
+        "megaspeed",
+        "nvidia",
+        "scheme",
+        "smuggling",
+        "ties"
+      ]
+    },
+    {
+      "at": "2026-12-08T18:31:52.878548+00:00",
+      "handle": "News: Global chips",
+      "headline": "US indictment alleges Chinese executive diverted Nvidia AI chips",
+      "tier": 0,
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOS1RaX2ktckZMZkZpYUdKYXlocl8yRWhNOFNyRFVJMjVhZGdzSEVLNGxaVVJJQUNIR2xIOGlPbk9yOHFqYUNIVnBodlZRaXdpQmp0VFJVYmZHZ2dFVFlVcHpzVVRYLW5Ra3ppSmY2Qk05YnBNbGdQenN4TmMyZXhNLXlVNVp0R0ZOVkdHWU14VndWOWE3QVp6bHVCcGp0a25UYkRJRE4wekwwMXZtZEVZ0gG0AUFVX3lxTE81WXpXMnkwMHB4Um54c2hNbEtsdTR5WUZoelFrQWZYMUZTRVl1RWFEX2p1NUFUeEgyaEFBTXl5SjNRUjVqNlRHR3BURjMwUjMxSzcxb0RudUFKNkVRcldlQWdnaFl6QmNLdlFuZUp5VU81dEExN3pwNUlHd0VoSGhLaExrZ0h5ZThCRWN3SWgzUUxNbTlYOXZ0Z2VmY091UlJna09BbzE4VldpdlNmdU5oNlBBbw?oc=5",
+      "words": [
+        "allege",
+        "china",
+        "chinese",
+        "chips",
+        "conspired",
+        "divert",
+        "executive",
+        "indictment",
+        "megaspeed",
+        "nvidia",
+        "working"
+      ]
+    },
+    {
+      "at": "2026-12-08T18:31:52.878548+00:00",
+      "handle": "News: Global AI",
+      "headline": "Canva unveils new AI agent to compete with OpenAI",
+      "tier": 0,
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOSmlIU2E2STJjM2RvSjQ2UDI4a3QzajU3N1RyY0pQLUhLc3NKMmRXWUFJUnJjS1hLem52T2plRkUyQml4TDloVEdPLXpSaFV6Zi1MQ0hVazE4S0tlMnVqcmRXUzNUdS1ZRHptRWp1d3lpNk5JV28tUkY4ZXhPMWNhREkwcGoxcG4wUHNjRUd5aHB1aU1Ec0NBS2pZTjRITl9kQlpTZmk0VUhEb0hMbkZ2Z1hLWUt5UQ?oc=5",
+      "words": [
+        "agent",
+        "bid",
+        "business",
+        "canva",
+        "defend",
+        "openai",
+        "unveils"
+      ]
+    },
+    {
+      "at": "2026-12-08T18:31:52.878548+00:00",
+      "handle": "News: Big tech platforms",
+      "headline": "Uber backs Brazil's Mottu in $125 million funding deal",
+      "tier": 0,
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNTmZmbUVqS1pLQTZVaGltbE9DcVVUaG8tODdreDdKZVhTY3VQUG1neGFvM3RUYzVpRHJoc05ZTFJxUmZhQ3kxRGdieVNkMTZ1ODk3VzFPSVlnTjRObkN3LXhucDd2Y3FsbzRMN3ZDWEtuR3d6dVZGazRpcW95ZmRybE5QMzBseUQ3ZDVDRGJuYko?oc=5",
+      "words": [
+        "125m",
+        "backs",
+        "brazil",
+        "deal",
+        "mottu",
+        "newest",
+        "uber",
+        "unicorn"
+      ]
+    },
+    {
+      "at": "2026-12-08T18:31:52.878548+00:00",
+      "handle": "News: Global chips",
+      "headline": "US charges three men for diverting Nvidia chips to China",
+      "tier": 0,
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQemU3WVpjV2QwazdkNmVnZzl6ZVQ5RURQcDZIbTV3aGRLOE1aa3hVcUwxUDlmLVhrWHJfMElHVzdYVXJfdlZ4bzVxOHUtZU84VnY1cmtDQkdGcmhNdWpJXzFQNmNpT2VmaGdHN3lKN1BSc0p5WTAzWlRZMmc3SkpaUmtJdlBUdUxnM2tPUkRLVFBjalJPSDBFT0xnTmxvMnV2NWt5alNPQ3pmaEhDcW1oTVBoWnQtZktNQV9hUVBNOXBZUFVJcndNcmV3R1_SAdIBQVVfeXFMUDNtY0FZZ1RZZU1CWFFQY3RqeUx2OWt5dEkzN2RoM0x1SXpSVnBVOGl2MGpnSGJCRk1QNmNVZ3g1UXc3dXBobEQ0c3BXSnVXX1FsLTZCcnJ2TUZ5M0FoYjlNUnhWa3hBdjRGUmVISlI2dHQxZlliR0xiYW1fMkRFTDFtVEdQQ1hrYkY0ZE5iVWM5dVl0NVhZdTdzNkJIWFhFb3EySU5EWVZKVlRrRDh3dUZmemgtVFlQZFFUMS04UEIzbjQxQ2lsb195T2V1ekhsSXd3?oc=5",
+      "words": [
+        "charged",
+        "china",
+        "conspiring",
+        "department",
+        "divert",
+        "justice",
+        "nvidia",
+        "people",
+        "technology",
         "three"
       ]
     }
@@ -17992,7 +17991,7 @@
         "State: Uttar Pradesh": "2026-12-08T07:16:50.207635+00:00"
       }
     },
-    "last_run": "2026-12-08T18:17:44.372119+00:00",
+    "last_run": "2026-12-08T18:33:11.317690+00:00",
     "pib_mark": 2347292,
     "seen": [
       "feed:https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64000",
@@ -20388,6 +20387,7 @@
       "gazette:CG-DL-E-04122026-278431",
       "gazette:CG-DL-E-04122026-278433",
       "gazette:CG-DL-E-04122026-278434",
+      "watch:meeting:LS|22730",
       "page:https://www.pmindia.gov.in/en/news_updates/%e0%b2%a7%e0%b3%88%e0%b2%b0%e0%b3%8d%e0%b2%af-%e0%b2%b6%e0%b3%8c%e0%b2%b0%e0%b3%8d%e0%b2%af-%e0%b2%ae%e0%b2%a4%e0%b3%8d%e0%b2%a4%e0%b3%81-%e0%b2%a6%e0%b3%83%e0%b2%a2%e0%b2%b8%e0%b2%82%e0%b2%95",
       "page:https://irdai.gov.in/documents/37343/366347/%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A5%87%E0%A4%B8+%E0%A4%B5%E0%A4%BF%E0%A4%9C%E0%A5%8D%E0%A4%9E%E0%A4%AA%E0%A5%8D%E0%A4%A4%E0%A4%BF+-+%E0%A4%B5%E0%A4%BF%E0%A4%A4%E0%A4%B0%E0%A4%A3+%E0%A4%B8%E0%A5%81%E0%A4%A7%E0%A4%BE%E0%A4%B0%E0%A5%8B%E0%A4%82+%E0%A4%AA%E0%A4%B0+%E0%A4%AA%E0%A4%B0%E0%A4%BE%E0%A4%AE%E0%A4%B0%E0%A5%8D%E0%A4%B6+%E0%A4%AA%E0%A4%A4%E0%A5%8D%E0%A4%B0+_+Press+Release+-+Consultation+paper+on+Distribution+Reforms+23.09.2026.pdf/95851fbc-e04f-3460-f244-3380505066e0",
       "page:https://irdai.gov.in/documents/37343/366347/%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A5%87%E0%A4%B8+%E0%A4%B5%E0%A4%BF%E0%A4%9C%E0%A5%8D%E0%A4%9E%E0%A4%AA%E0%A5%8D%E0%A4%A4%E0%A4%BF+-+%E0%A4%95%E0%A5%87%E0%A4%A8%E0%A4%B0%E0%A4%BE+%E0%A4%8F%E0%A4%9A%E0%A4%8F%E0%A4%B8%E0%A4%AC%E0%A5%80%E0%A4%B8%E0%A5%80+%E0%A4%B2%E0%A4%BE%E0%A4%87%E0%A4%AB+%E0%A4%87%E0%A4%82%E0%A4%B6%E0%A5%8D%E0%A4%AF%E0%A5%8B%E0%A4%B0%E0%A5%87%E0%A4%82%E0%A4%B8+%E0%A4%95%E0%A5%87+%E0%A4%AE%E0%A4%BE%E0%A4%AE%E0%A4%B2%E0%A5%87+%E0%A4%AE%E0%A5%87%E0%A4%82+%E0%A4%86%E0%A4%A6%E0%A5%87%E0%A4%B6+10.09.2026+_+Press+Release+-+Order+in+the+matter+of+Canara+HSBC+Life+Insurance+10.09.2026.pdf/b4a26c30-5ea7-061e-e8e5-9840db08c65d",
@@ -20814,7 +20814,6 @@
       "mea:42033",
       "page:https://www.pmindia.gov.in/en/news_updates/pm-inaugurates-the-india-biennale26",
       "page:https://www.pmindia.gov.in/en/news_updates/pms-address-at-the-inauguration-of-the-india-biennale26-in-new-delhi",
-      "watch:meeting:LS|22730",
       "feed:https://www.telangana.gov.in/news/press-releases/2026/12/%e0%b0%88-%e0%b0%a8%e0%b1%86%e0%b0%b2-7-8-9-%e0%b0%a4%e0%b1%87%e0%b0%a6%e0%b1%80%e0%b0%b2%e0%b1%8d%e0%b0%b2%e0%b1%8b-%e0%b0%ad%e0%b0%be%e0%b0%b0%e0%b0%a4%e0%b1%8d-%e0%b0%ab%e0%b1%8d%e0%b0%af/",
       "feed:https://www.telangana.gov.in/news/press-releases/2026/12/honble-cm-sri-a-revanth-reddy-participates-in-the-education-conclave-and-education-research-skilling-expo-2026-at-bharat-future-city/",
       "page:https://internal.imd.gov.in/press_release/20261208_pr_5558.pdf",
@@ -21093,16 +21092,6 @@
     "nano-banana-pro-preview": "2026-12-08T05:20:02.404319+00:00"
   },
   "handled": [
-    "1796250900963",
-    "1796251466522",
-    "1794312000113",
-    "1794355200365",
-    "1796174700794",
-    "1796211904370",
-    "1796220671791",
-    "1796221658955",
-    "1796222303735",
-    "1796239468101",
     "1796240591960",
     "1796246928025",
     "1796197595330",
@@ -25334,7 +25323,6 @@
     "1796718910455",
     "1796727623224",
     "1796729343205",
-    "1796732648833",
     "1794315720506",
     "1796646730087",
     "1796648268247",
@@ -25626,7 +25614,6 @@
     "1796741580677",
     "1796741894410",
     "1796743809615",
-    "1796744820465",
     "1796744887639",
     "1796744940256",
     "1796745900987",
@@ -25639,7 +25626,43 @@
     "1796719980196",
     "1796747064680",
     "1796747523110",
-    "1796752061218",
+    "1794251750798",
+    "1796668201102",
+    "1796678190848",
+    "1796695500313",
+    "1796696984509",
+    "1796699387008",
+    "1796704451996",
+    "1796725464680",
+    "1796726114565",
+    "1796727720040",
+    "1796728519618",
+    "1796730668050",
+    "1796733060313",
+    "1796734557833",
+    "1796736445047",
+    "1796739354181",
+    "1796739664044",
+    "1796743208384",
+    "1796743406062",
+    "1796744745017",
+    "1796745359272",
+    "1796746594496",
+    "1796746665139",
+    "1796747525727",
+    "1796748435179",
+    "1796749200001",
+    "1796749200786",
+    "1796749680148",
+    "1796749702875",
+    "1796750412711",
+    "1796750534520",
+    "1796750607229",
+    "1796750756012",
+    "1796752061495",
+    "1796752320067",
+    "1796752800712",
+    "1796753103175",
     "1750840795868",
     "1751544000582",
     "1752163200631",
@@ -26473,7 +26496,6 @@
     "1794239949272",
     "1794246926161",
     "1794251750119",
-    "1794251750798",
     "1794253907243",
     "1794268800304",
     "1794268800884",
@@ -26796,12 +26818,10 @@
     "1796666400632",
     "1796666400815",
     "1796666400891",
-    "1796668201102",
     "1796669205179",
     "1796672139167",
     "1796673420326",
     "1796673683943",
-    "1796678190848",
     "1796679480937",
     "1796681357000",
     "1796684746483",
@@ -26820,16 +26840,13 @@
     "1796694720748",
     "1796694858076",
     "1796694900789",
-    "1796695500313",
     "1796696100883",
     "1796696151767",
     "1796696220439",
     "1796696869793",
-    "1796696984509",
     "1796697017269",
     "1796697083639",
     "1796697106522",
-    "1796699387008",
     "1796699679423",
     "1796700362966",
     "1796700812700",
@@ -26838,7 +26855,6 @@
     "1796701440739",
     "1796702047187",
     "1796703480320",
-    "1796704451996",
     "1796704609031",
     "1796704817878",
     "1796705226649",
@@ -26906,12 +26922,10 @@
     "1796725028019",
     "1796725037008",
     "1796725395713",
-    "1796725464680",
     "1796725800002",
     "1796725920794",
     "1796725980651",
     "1796725980825",
-    "1796726114565",
     "1796726192539",
     "1796726549030",
     "1796726576165",
@@ -26920,13 +26934,11 @@
     "1796727316790",
     "1796727601679",
     "1796727633621",
-    "1796727720040",
     "1796727762511",
     "1796727779748",
     "1796728037089",
     "1796728254295",
     "1796728303901",
-    "1796728519618",
     "1796728860944",
     "1796729060693",
     "1796729503850",
@@ -26937,15 +26949,14 @@
     "1796730420187",
     "1796730549369",
     "1796730607369",
-    "1796730668050",
     "1796730706186",
     "1796731085614",
     "1796731201454",
     "1796731202663",
     "1796731220267",
     "1796732484550",
+    "1796732648833",
     "1796733000331",
-    "1796733060313",
     "1796733119553",
     "1796733273898",
     "1796733310369",
@@ -26954,7 +26965,6 @@
     "1796734210338",
     "1796734338080",
     "1796734454035",
-    "1796734557833",
     "1796734620499",
     "1796734800116",
     "1796734800138",
@@ -26968,7 +26978,6 @@
     "1796735975202",
     "1796736031404",
     "1796736053835",
-    "1796736445047",
     "1796737140434",
     "1796738280096",
     "1796738421831",
@@ -26977,10 +26986,8 @@
     "1796738957386",
     "1796739123835",
     "1796739148740",
-    "1796739354181",
     "1796739574505",
     "1796739638538",
-    "1796739664044",
     "1796739720992",
     "1796740230030",
     "1796741002891",
@@ -26992,40 +26999,35 @@
     "1796742587568",
     "1796742600473",
     "1796743001255",
-    "1796743208384",
     "1796743274210",
     "1796743369923",
-    "1796743406062",
     "1796743456449",
     "1796743480449",
     "1796743804413",
     "1796744403482",
-    "1796744745017",
     "1796744811473",
+    "1796744820465",
     "1796744860613",
     "1796745178645",
     "1796745240232",
     "1796745268165",
-    "1796745359272",
     "1796745600316",
     "1796745600986",
     "1796746323602",
     "1796746380351",
-    "1796746594496",
-    "1796746665139",
     "1796746922205",
     "1796747154328",
     "1796747312793",
     "1796747400270",
-    "1796747525727",
+    "1796747421093",
+    "1796747429207",
     "1796747585484",
     "1796748047871",
-    "1796748435179",
     "1796748480949",
+    "1796748499017",
     "1796748522730",
     "1796748697932",
     "1796748775083",
-    "1796749200001",
     "1796749200050",
     "1796749200146",
     "1796749200317",
@@ -27033,37 +27035,34 @@
     "1796749200479",
     "1796749200539",
     "1796749200724",
-    "1796749200786",
     "1796749200788",
     "1796749208767",
     "1796749238693",
     "1796749354327",
     "1796749500792",
-    "1796749680148",
-    "1796749702875",
     "1796749754447",
     "1796749792592",
     "1796749888032",
     "1796750400711",
-    "1796750412711",
     "1796750444289",
     "1796750520665",
-    "1796750534520",
-    "1796750607229",
-    "1796750756012",
     "1796750940929",
+    "1796751120682",
     "1796751330085",
     "1796751602521",
     "1796751720845",
     "1796751725085",
     "1796751810066",
-    "1796752061495",
-    "1796752320067",
+    "1796752061218",
+    "1796752468012",
     "1796752800586",
-    "1796752800712",
+    "1796752800693",
     "1796752800836",
+    "1796752860267",
+    "1796752869179",
     "1796752925110",
-    "1796753103175",
+    "1796754120067",
+    "1796754688252",
     "2344201",
     "2344284",
     "2344307",
@@ -27094,8 +27093,8 @@
     "2347204",
     "2347225"
   ],
-  "last_digest_hour": "2026-12-08T23",
-  "last_success": "2026-12-08T18:16:18.961003+00:00",
+  "last_digest_hour": "2026-12-09T00",
+  "last_success": "2026-12-08T18:31:52.976973+00:00",
   "national": {
     "alerted": [
       {
@@ -37841,13 +37840,14 @@
     "health": {
       "down": {
         "CBI": "2026-10-01T19:20:11.147171+00:00",
+        "NPCI": "2026-12-08T18:32:57.161663+00:00",
         "State: Maharashtra": "2026-10-01T19:20:11.147171+00:00",
         "State: Tamil Nadu": "2026-10-01T19:20:11.147171+00:00",
         "State: Uttar Pradesh": "2026-12-08T07:12:24.908028+00:00"
       },
       "warned": "2026-12-08T03:35:43.187294+00:00"
     },
-    "last_run": "2026-12-08T18:17:20.925817+00:00",
+    "last_run": "2026-12-08T18:32:58.728093+00:00",
     "pib_mark": 2347292,
     "seen": [
       "pib:2339071",
@@ -40183,6 +40183,7 @@
       "gazette:CG-DL-E-04122026-278431",
       "gazette:CG-DL-E-04122026-278433",
       "gazette:CG-DL-E-04122026-278434",
+      "watch:meeting:LS|22730",
       "page:https://www.pmindia.gov.in/en/news_updates/%e0%b2%a7%e0%b3%88%e0%b2%b0%e0%b3%8d%e0%b2%af-%e0%b2%b6%e0%b3%8c%e0%b2%b0%e0%b3%8d%e0%b2%af-%e0%b2%ae%e0%b2%a4%e0%b3%8d%e0%b2%a4%e0%b3%81-%e0%b2%a6%e0%b3%83%e0%b2%a2%e0%b2%b8%e0%b2%82%e0%b2%95",
       "page:https://irdai.gov.in/documents/37343/366347/%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A5%87%E0%A4%B8+%E0%A4%B5%E0%A4%BF%E0%A4%9C%E0%A5%8D%E0%A4%9E%E0%A4%AA%E0%A5%8D%E0%A4%A4%E0%A4%BF+-+%E0%A4%B8%E0%A4%BE%E0%A4%B0%E0%A5%8D%E0%A4%B5%E0%A4%9C%E0%A4%A8%E0%A4%BF%E0%A4%95+%E0%A4%AC%E0%A5%80%E0%A4%AE%E0%A4%BE+%E0%A4%B0%E0%A4%9C%E0%A4%BF%E0%A4%B8%E0%A5%8D%E0%A4%9F%E0%A5%8D%E0%A4%B0%E0%A5%80+Press+Release+-+Public+Insurance+Registry.pdf/d9a08715-52d4-d42c-b994-5286b16ff3c6",
       "page:https://irdai.gov.in/documents/37343/366347/%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A5%87%E0%A4%B8+%E0%A4%B5%E0%A4%BF%E0%A4%9C%E0%A5%8D%E0%A4%9E%E0%A4%AA%E0%A5%8D%E0%A4%A4%E0%A4%BF+-+%E0%A4%86%E0%A4%88%E0%A4%B8%E0%A5%80%E0%A4%86%E0%A4%88%E0%A4%B8%E0%A5%80%E0%A4%86%E0%A4%88+%E0%A4%B2%E0%A5%8B%E0%A4%AE%E0%A5%8D%E0%A4%AC%E0%A4%BE%E0%A4%B0%E0%A5%8D%E0%A4%A1+%E0%A4%9C%E0%A4%A8%E0%A4%B0%E0%A4%B2+%E0%A4%87%E0%A4%82%E0%A4%B6%E0%A5%8D%E0%A4%AF%E0%A5%8B%E0%A4%B0%E0%A5%87%E0%A4%82%E0%A4%B8+%E0%A4%95%E0%A4%82%E0%A4%AA%E0%A4%A8%E0%A5%80+%E0%A4%B2%E0%A4%BF%E0%A4%AE%E0%A4%BF%E0%A4%9F%E0%A5%87%E0%A4%A1+%E0%A4%95%E0%A5%87+%E0%A4%AE%E0%A4%BE%E0%A4%AE%E0%A4%B2%E0%A5%87+%E0%A4%AE%E0%A5%87%E0%A4%82+%E0%A4%86%E0%A4%A6%E0%A5%87%E0%A4%B6+_+Press+Release+-+Order+in+the+matter+of+ICICI+Lombard+General+Insurance+Co+Ltd.pdf/633f36dd-6a87-23cd-5aef-d7215ea5a52b",
@@ -40725,7 +40726,6 @@
       "watch:meeting:LS|22731",
       "pib:2346876",
       "gazette:CG-DL-E-08122026-278501",
-      "watch:meeting:LS|22730",
       "gazette:CG-DL-E-08122026-278494",
       "pib:2346874",
       "site:NHRC|https://nhrc.nic.in/media/press-release/message-of-the-nhrc,-india-chairperson,-justice-v.-ramasubramanian-for-human-rights-defenders",
@@ -40856,6 +40856,9 @@
         "count": 19,
         "until": "2026-09-21T17:32:43.475440+00:00"
       },
+      "NPCI": {
+        "count": 1
+      },
       "State: Maharashtra": {
         "count": 19,
         "until": "2026-09-21T17:32:43.475440+00:00"
@@ -40924,98 +40927,7 @@
       "site: WTO"
     ]
   },
-  "news_queue": [
-    {
-      "headline": "US NSA collaborating with AI companies to defend against foreign spies",
-      "post": {
-        "created_at": "2026-12-08T15:49:00+00:00",
-        "handle": "News: Indian IT midcaps",
-        "id": "1796744940256",
-        "is_reply": false,
-        "is_repost": false,
-        "likes": 0,
-        "origin": "The Economic Times",
-        "reposts": 0,
-        "text": "US National Security Agency says it is collaborating with AI companies to defend against foreign spies",
-        "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPME9NZlF2Um91WVZYRzBUR2haNnVCXzRCSl9pc0hHOEhocTh1RzkzT1hETWZodEJWNVZSMTBSQWJoQmZLV1lpNWFLUHRsTUg4cmp2aExfSGRXUXgweGNDSno4Uk1BVTZ3S2FLc2poV2Y3ZnA3VWprUnR3U2puRFlub2NrdjlrYlpuWXJDWUxjeXY3RkFDOHRuUlRDUExRR2lpYnppd2JDaTdLY2phcEZuSllnS3h1THU0d05FSGM0VDBIamQ5SWZNYnFEejFtSWtFdktvWl9PWUpVRkg3a0djRDVnWGFCYXpCN1FrVW8tVTl4aUNtanJUcmRsem9ZRGZIbU5PWjRvRdIBhwJBVV95cUxPME9NZlF2Um91WVZYRzBUR2haNnVCXzRCSl9pc0hHOEhocTh1RzkzT1hETWZodEJWNVZSMTBSQWJoQmZLV1lpNWFLUHRsTUg4cmp2aExfSGRXUXgweGNDSno4Uk1BVTZ3S2FLc2poV2Y3ZnA3VWprUnR3U2puRFlub2NrdjlrYlpuWXJDWUxjeXY3RkFDOHRuUlRDUExRR2lpYnppd2JDaTdLY2phcEZuSllnS3h1THU0d05FSGM0VDBIamQ5SWZNYnFEejFtSWtFdktvWl9PWUpVRkg3a0djRDVnWGFCYXpCN1FrVW8tVTl4aUNtanJUcmRsem9ZRGZIbU5PWjRvRQ?oc=5"
-      },
-      "queued_at": "2026-12-08T17:46:14.191059+00:00",
-      "score": 7.0,
-      "why": "This is a major disclosure from a top US agency regarding AI security and threat intelligence."
-    },
-    {
-      "headline": "DOJ alleges Megaspeed ties to Nvidia chip smuggling scheme",
-      "post": {
-        "created_at": "2026-12-08T17:09:22+00:00",
-        "handle": "News: Global chips",
-        "id": "1796749762447",
-        "is_reply": false,
-        "is_repost": false,
-        "likes": 0,
-        "origin": "Axios",
-        "reposts": 0,
-        "text": "DOJ alleges new Megaspeed ties to Nvidia chip smuggling scheme",
-        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBOTjBTeGxROV95NVRjdGZiUjBpalJ6dXRHWTVsTWhhek4zMDduN1dsOWhONWFsMWRiRGJISkJ6aEF5VTNFQUplVmUwRG1fYUVoUXRRQWRnUVg3UFJTUF9uVGhQX1lSQWxaenkyX3IyMjZsY3k0ajR5eEdYUlpjcGM?oc=5"
-      },
-      "queued_at": "2026-12-08T17:46:14.191059+00:00",
-      "score": 7.0,
-      "why": "This is a regulatory and law enforcement development involving major chip giant Nvidia."
-    },
-    {
-      "headline": "US indictment alleges Chinese executive diverted Nvidia AI chips",
-      "post": {
-        "created_at": "2026-12-08T16:17:45+00:00",
-        "handle": "News: Global chips",
-        "id": "1796746665139",
-        "is_reply": false,
-        "is_repost": false,
-        "likes": 0,
-        "origin": "Firstpost",
-        "reposts": 0,
-        "text": "Chinese executive working with Megaspeed conspired to divert Nvidia AI chips to China, US indictment allege...",
-        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOS1RaX2ktckZMZkZpYUdKYXlocl8yRWhNOFNyRFVJMjVhZGdzSEVLNGxaVVJJQUNIR2xIOGlPbk9yOHFqYUNIVnBodlZRaXdpQmp0VFJVYmZHZ2dFVFlVcHpzVVRYLW5Ra3ppSmY2Qk05YnBNbGdQenN4TmMyZXhNLXlVNVp0R0ZOVkdHWU14VndWOWE3QVp6bHVCcGp0a25UYkRJRE4wekwwMXZtZEVZ0gG0AUFVX3lxTE81WXpXMnkwMHB4Um54c2hNbEtsdTR5WUZoelFrQWZYMUZTRVl1RWFEX2p1NUFUeEgyaEFBTXl5SjNRUjVqNlRHR3BURjMwUjMxSzcxb0RudUFKNkVRcldlQWdnaFl6QmNLdlFuZUp5VU81dEExN3pwNUlHd0VoSGhLaExrZ0h5ZThCRWN3SWgzUUxNbTlYOXZ0Z2VmY091UlJna09BbzE4VldpdlNmdU5oNlBBbw?oc=5"
-      },
-      "queued_at": "2026-12-08T18:16:18.832759+00:00",
-      "score": 7.0,
-      "why": "Major US semiconductor legal action involving Nvidia chips."
-    },
-    {
-      "headline": "Canva unveils new AI agent to compete with OpenAI",
-      "post": {
-        "created_at": "2026-12-08T18:00:00+00:00",
-        "handle": "News: Global AI",
-        "id": "1796752800712",
-        "is_reply": false,
-        "is_repost": false,
-        "likes": 0,
-        "origin": "Bloomberg",
-        "reposts": 0,
-        "text": "Canva Unveils New AI Agent in Bid to Defend Business From OpenAI",
-        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOSmlIU2E2STJjM2RvSjQ2UDI4a3QzajU3N1RyY0pQLUhLc3NKMmRXWUFJUnJjS1hLem52T2plRkUyQml4TDloVEdPLXpSaFV6Zi1MQ0hVazE4S0tlMnVqcmRXUzNUdS1ZRHptRWp1d3lpNk5JV28tUkY4ZXhPMWNhREkwcGoxcG4wUHNjRUd5aHB1aU1Ec0NBS2pZTjRITl9kQlpTZmk0VUhEb0hMbkZ2Z1hLWUt5UQ?oc=5"
-      },
-      "queued_at": "2026-12-08T18:16:18.832759+00:00",
-      "score": 7.0,
-      "why": "Major AI product launch from a prominent tech company."
-    },
-    {
-      "headline": "Uber backs Brazil's Mottu in $125 million funding deal",
-      "post": {
-        "created_at": "2026-12-08T18:00:00+00:00",
-        "handle": "News: Big tech platforms",
-        "id": "1796752800586",
-        "is_reply": false,
-        "is_repost": false,
-        "likes": 0,
-        "origin": "TechCrunch",
-        "reposts": 0,
-        "text": "Uber backs Brazil\u2019s newest unicorn Mottu in $125M deal",
-        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNTmZmbUVqS1pLQTZVaGltbE9DcVVUaG8tODdreDdKZVhTY3VQUG1neGFvM3RUYzVpRHJoc05ZTFJxUmZhQ3kxRGdieVNkMTZ1ODk3VzFPSVlnTjRObkN3LXhucDd2Y3FsbzRMN3ZDWEtuR3d6dVZGazRpcW95ZmRybE5QMzBseUQ3ZDVDRGJuYko?oc=5"
-      },
-      "queued_at": "2026-12-08T18:16:18.832759+00:00",
-      "score": 7.0,
-      "why": "Significant international tech investment and funding round."
-    }
-  ],
+  "news_queue": [],
   "page_links": {
     "Airtel": {
       "https://www.airtel.in/press-release/01-2016/airtel-expands-its-4g-footprint-across-15-towns-in-punjab-for-mobile-customers": "2026-09-17T07:46:50.716356+00:00",
@@ -41778,7 +41690,8 @@
       "https://news.cognizant.com/2026-11-19-Cognizant-unveils-Immersive-Learning-Center-in-Chennai-to-build-AI-skills-at-scale": "2026-12-06T06:15:49.940948+00:00",
       "https://news.cognizant.com/2026-11-23-cognizant-debuts-agentic-readiness-assessment-for-adobe-cx-enterprise-coworker": "2026-12-06T06:15:49.940948+00:00",
       "https://news.cognizant.com/2026-12-01-Cognizant-Government-Solutions-to-Lead-Consortium-Designated-for-U-S-Department-of-Commerce-American-SI-Exports-Program": "2026-12-06T06:15:49.940948+00:00",
-      "https://news.cognizant.com/2026-12-02-Cognizant-Acquires-illumifin,-Extending-its-AI-Builder-Strategy-into-Agentic-Operations-for-Long-Term-Care-and-Insurance-Administration": "2026-12-06T06:15:49.940948+00:00"
+      "https://news.cognizant.com/2026-12-02-Cognizant-Acquires-illumifin,-Extending-its-AI-Builder-Strategy-into-Agentic-Operations-for-Long-Term-Care-and-Insurance-Administration": "2026-12-06T06:15:49.940948+00:00",
+      "https://news.cognizant.com/2026-12-08-AI-for-Physical-Environments-Puts-an-Additional-1-Trillion-of-U-S-Work-Within-Reach-of-AI,-New-Cognizant-Research-Finds": "2026-12-08T18:31:28.956616+00:00"
     },
     "Flipkart": {
       "https://stories.flipkart.com/announcement/flipkart-adds-14-million-cubic-feet-of-capacity-expands-big-billion-days-reach-over-750-new-pin-codes": "2026-09-29T06:31:42.614295+00:00",
@@ -42264,7 +42177,7 @@
     "bse wipro": 1789752283470,
     "bse zaggle": 1789743436158,
     "capgemini": 1796388878880,
-    "cognizant": 1796537749612,
+    "cognizant": 1796754688252,
     "flipkart": 1796274087849,
     "google": 1796749200788,
     "google cloud": 1796734800116,
@@ -42284,7 +42197,7 @@
     "news: big tech platforms": 1796752925110,
     "news: consumer internet india": 1796753103175,
     "news: global ai": 1796752800712,
-    "news: global chips": 1796752320067,
+    "news: global chips": 1796754120067,
     "news: global it services": 1796742937022,
     "news: india ai deeptech": 1796743369923,
     "news: india edtech gaming": 1796747400270,
@@ -42323,7 +42236,8 @@
   },
   "source_health": {
     "down": {
-      "REG NPCI": "2026-12-08T18:16:04.715402+00:00"
+      "News: Global AI": "2026-12-08T18:31:37.204340+00:00",
+      "News: Indian IT midcaps": "2026-12-08T18:31:37.204340+00:00"
     }
   },
   "starlink_faq": {
@@ -56506,7 +56420,7 @@
         ]
       }
     },
-    "at": "2026-12-08T23:48:35.807168+05:30",
+    "at": "2026-12-09T00:03:58.788836+05:30",
     "missing": {},
     "pending": [
       {
@@ -56551,7 +56465,7 @@
       "e-Gazette - MHA extraordinary",
       "e-Gazette - MeitY"
     ],
-    "last_server_run": "2026-12-08T18:16:19.440915+00:00",
+    "last_server_run": "2026-12-08T18:31:53.336731+00:00",
     "pages": {
       "https://www.enforcementdirectorate.gov.in/performance/performance-summary/": {
         "checked": "2026-12-08T17:03:58.359410+00:00",
@@ -71239,9 +71153,8 @@
     ],
     "gazette_scanned": [],
     "health": {},
-    "last_run": "2026-12-08T18:17:35.254158+00:00",
+    "last_run": "2026-12-08T18:33:03.167851+00:00",
     "seen": [
-      "x:2129086170575630652",
       "x:2129087015597830445",
       "x:2129087292220600332",
       "x:2129087438568206614",
@@ -74240,7 +74153,8 @@
       "x:2130361562959671687",
       "x:2130361843617251761",
       "x:2130362199910846526",
-      "x:2130362251861451041"
+      "x:2130362251861451041",
+      "x:2130365718415933866"
     ],
     "source_failures": {},
     "sources": []
