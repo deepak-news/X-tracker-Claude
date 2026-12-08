@@ -1201,7 +1201,7 @@ site:
     - {source: CDSCO, url: "https://cdsco.gov.in/opencms/opencms/en/Home/", match: "Pdf-documents/.+\\.pdf", ai: true, relay: true}   # refuses GitHub (Nov 4)
     - {source: ICMR, url: "https://www.icmr.gov.in/", match: "/post/|/uploads/(WhatsNew|Call)/", exclude: "recruitment|advertisement|admission|walk-in", ai: true}
     - {source: NMC, url: "https://www.nmc.org.in/", match: "whats-new/download/\\d+", strip: "^\\d{2}/\\d{2}/\\d{4}\\s*-\\s*|\\s+New!?$", ai: true}
-    - {source: NCDC, url: "https://ncdc.mohfw.gov.in/", match: "/uploads/announcements/", exclude: "post of|posts of|recruit|vacanc|walk-in|engagement", ai: true}
+    - {source: NCDC, url: "https://ncdc.mohfw.gov.in/", match: "/uploads/announcements/", exclude: "post of|posts of|recruit|vacanc|walk-in|engagement", ai: true, home_only: true, agent: "PTI-Source-Alerts/1.0"}   # refuses GitHub since Dec 8; answers the Mac, under our own name
     # WHO's news feed stopped in February 2026; its outbreak news is "who_outbreaks" above
     # --- Education
     - {source: UGC, url: "https://www.ugc.gov.in/", match: "/pdfnews/", ai: true}
@@ -1282,7 +1282,8 @@ site:
     - {source: UN News, feed: "https://news.un.org/feed/subscribe/en/news/all/rss.xml", home_only: true, ai: true, new_ids: true}
     # --- Sports
     - {source: BCCI, url: "https://www.bcci.tv/", match: "/news/article/", only: "^Press Releases", strip: "^Press Releases\\s*|\\s+(?:\\d+\\s*(?:[mhd]|mins?|hours?|days?) ago|just now|(?:Mon|Tue|Wed|Thu|Fri|Sat|Sun)\\s+\\d{1,2}\\s+[A-Z][a-z]{2}\\s+\\d{4},\\s+\\d{1,2}:\\d{2}\\s*[ap]m)$", ai: true, group: watch, rubric: sports}
-    - {source: ICC, url: "https://www.icc-cricket.com/media-releases", match: "/media-releases/[a-z0-9-]+$", strip: "^(Media Release|Online Media Zone)\\s*|\\s+\\d+[mhd]$|\\s+\\d{1,2}\\s+[A-Z][a-z]{2,8},?\\s+\\d{4}$", ai: true, rubric: sports}
+    # ICC's own site refuses our reader since Dec 8: its releases are read from Google News's list of them
+    - {source: ICC, reader: icc_releases, settle_before: "2026-12-08", ai: true, rubric: sports}
     - {source: AIFF, url: "https://www.the-aiff.com/", match: "/article/", ai: true, rubric: sports}
     - {source: Hockey India, url: "https://www.hockeyindia.org/", match: "hockeyindia\\.org/news/(?!category/)", ai: true, rubric: sports}
     # Added 2026-10-11, the user's choice

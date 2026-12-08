@@ -166,6 +166,10 @@ def merge(ours: dict, theirs: dict) -> dict:
     for name, when in (ours.get("dead_models") or {}).items():
         dead[name] = max(when, dead.get(name, ""))
     merged["dead_models"] = dead
+    for field in ("ai_last_ok", "ai_last_fail"):
+        latest = max(ours.get(field) or "", theirs.get(field) or "")
+        if latest:
+            merged[field] = latest
 
     # Links seen on company pages. The EARLIER first sighting is the true
     # one -- it is what the post's id is built from.

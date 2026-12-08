@@ -52,6 +52,34 @@ MAX_POST_CHARS = 2200
 # to pin one specific model and skip the lookup entirely.
 _EXCLUDE = ("embedding", "aqa", "image", "tts", "audio", "vision", "live")
 
+# 2026-12-08: the free allowance ran out at 10 am. Google counts a request it refuses as
+# "overloaded" (503) too, and those were six in ten of the day's: every batch asked a busy model
+# twice, then the same model again under its "-latest" or "-preview" name, which shares the one
+# allowance. So now a busy model is asked once and left alone for BUSY_REST seconds, and only
+# models that can do this work are tried, each under one name. False = as before.
+SAVE_ALLOWANCE = True
+BUSY_REST = 300
+LAST_PAUSE = 20         # before a last try, when every model is busy
+_TEXT_MODELS = re.compile(r"gemini-[\d.]+-flash(-lite)?(-preview)?$|gemma-\d+-\d+b[\w-]*-it$")
+_BUSY: dict = {}        # model -> time.monotonic() until which it is left alone
+STOP_AT = None          # time.monotonic() after which no new request starts (site_sources.py)
+LAST: dict = {}         # "ok" and "fail": when the AI last gave a usable answer, and last gave none
+
+
+def _shortlist(found: list) -> list:
+    """The models worth asking, best first: Flash-Lite, then Flash, then Gemma."""
+    names = [m for m in found if _TEXT_MODELS.match(m)]
+    names = [m for m in names if not (m.endswith("-preview") and m[:-len("-preview")] in names)]
+    return [m for m in names if not m.startswith("gemma")] + [m for m in names if m.startswith("gemma")]
+
+
+def _note(kind: str) -> None:
+    LAST[kind] = dt.datetime.now(dt.timezone.utc).isoformat()
+
+
+def _time_left() -> float:
+    return float("inf") if STOP_AT is None else STOP_AT - time.monotonic()
+
 
 def _rank(name: str):
     """Higher is better. Returns None for models we never want."""
@@ -109,7 +137,14 @@ def _candidates(api_key: str, dead_today: set) -> list[str]:
     if pinned:
         return [pinned]
     try:
-        found = [m for m in _discover(api_key) if m not in dead_today]
+        found = _discover(api_key)
+        if SAVE_ALLOWANCE:
+            found = _shortlist(found) or found[:8]
+        found = [m for m in found if m not in dead_today]
+        if found and SAVE_ALLOWANCE:
+            print(f"  models to try: {', '.join(found)}"
+                  + (f" (out for today: {', '.join(sorted(dead_today))})" if dead_today else ""))
+            return found
         if found:
             print(f"  models to try today: {', '.join(found[:8])}"
                   + (f" ({len(dead_today)} already exhausted today, skipped)" if dead_today else ""))
@@ -543,6 +578,10 @@ def prefilter(posts, cfg) -> list:
     return dedupe(kept)
 
 
+def _entries(value) -> bool:
+    return isinstance(value, list) and all(isinstance(e, dict) for e in value)
+
+
 def _extract_json(raw: str):
     """Get the scores out of whatever the model actually sent.
 
@@ -560,7 +599,7 @@ def _extract_json(raw: str):
 
     try:
         parsed = json.loads(text)
-        if isinstance(parsed, list):
+        if _entries(parsed):
             return parsed
     except ValueError:
         pass
@@ -571,7 +610,7 @@ def _extract_json(raw: str):
         # which a plain find/rfind pair cannot do safely.
         try:
             value, _ = json.JSONDecoder().raw_decode(text[start:])
-            if isinstance(value, list):
+            if _entries(value):
                 return value
         except ValueError:
             pass
@@ -602,8 +641,43 @@ def _ask(model: str, prompt: str, api_key: str):
             "generationConfig": {"temperature": 0.2, "responseMimeType": "application/json",
                                  "maxOutputTokens": 8192},
         },
-        timeout=TIMEOUT,
+        timeout=max(10, min(TIMEOUT, _time_left())),
     )
+
+
+def _answer_text(response) -> str:
+    """The model's answer. Gemma sends its working first, as parts marked "thought": read as the
+    answer, that made every Gemma reply unusable (until 2026-12-08)."""
+    parts = response.json()["candidates"][0]["content"]["parts"]
+    return "".join(p.get("text", "") for p in parts if not p.get("thought"))
+
+
+def _first_answer(models: list, prompt: str, api_key: str, newly_dead: set):
+    """The first model's answer, or None. Busy models are left alone; if every model is busy,
+    one last try, after a pause, at the three best."""
+    def ask(names):
+        for model in names:
+            if model in newly_dead:
+                continue             # already ran out of quota earlier in THIS run
+            if _time_left() < 15:
+                print("  ! no time left in this step for the AI")
+                return None
+            response = _try_model(model, prompt, api_key, newly_dead)
+            if response is not None:
+                print(f"  scored with {model}")
+                return response
+        return None
+
+    if not SAVE_ALLOWANCE:
+        return ask(models)
+    response = ask([m for m in models if _BUSY.get(m, 0) <= time.monotonic()])
+    if response is None and _time_left() > LAST_PAUSE + 15:
+        again = [m for m in models if m not in newly_dead and m in _BUSY][:3]
+        if again:
+            print(f"  ! every model is busy; trying again in {LAST_PAUSE}s")
+            time.sleep(LAST_PAUSE)
+            response = ask(again)
+    return response
 
 
 def _try_model(model: str, prompt: str, api_key: str, newly_dead: set):
@@ -618,10 +692,13 @@ def _try_model(model: str, prompt: str, api_key: str, newly_dead: set):
             response = _ask(model, prompt, api_key)
         except requests.exceptions.Timeout:
             print(f"  ! {model} timed out after {TIMEOUT}s")
+            _BUSY[model] = time.monotonic() + BUSY_REST
             return None
 
         if response.status_code == 404:
             print(f"  ! {model} does not exist")
+            if SAVE_ALLOWANCE:
+                newly_dead.add(model)        # listed but not open to this key: not asked again today
             return None
         if response.status_code in (400, 401, 403):
             # Almost always the key itself: missing, mistyped, or revoked.
@@ -645,8 +722,13 @@ def _try_model(model: str, prompt: str, api_key: str, newly_dead: set):
             if "PerMinute" in body and "PerDay" not in body:
                 print(f"  ! {model} is still rate-limited; trying the next model for now")
                 return None
-            print(f"  ! {model} is out of free quota for today")
+            limit = re.search(r'"quotaValue"\s*:\s*"(\d+)"', body)
+            print(f"  ! {model} is out of free quota for today" + (f" (limit {limit.group(1)})" if limit else ""))
             newly_dead.add(model)
+            return None
+        if response.status_code in TRANSIENT and SAVE_ALLOWANCE:
+            print(f"  ! {model} is busy ({response.status_code}); left alone for {BUSY_REST // 60} minutes")
+            _BUSY[model] = time.monotonic() + BUSY_REST
             return None
         if response.status_code in TRANSIENT:
             if attempt == RETRIES:
@@ -693,23 +775,21 @@ def _score_batch(batch, rubric: str, models: list[str], api_key: str, newly_dead
     if general:
         prompt = with_general(prompt)
 
-    response = None
-    for model in models:
-        if model in newly_dead:
-            continue  # already ran out of quota earlier in THIS run
-        response = _try_model(model, prompt, api_key, newly_dead)
-        if response is not None:
-            print(f"  scored with {model}")
-            break
-
+    response = _first_answer(models, prompt, api_key, newly_dead)
     if response is None:
+        _note("fail")
         raise RuntimeError(f"no model would answer (tried {', '.join(models)})")
     response.raise_for_status()
 
-    text = response.json()["candidates"][0]["content"]["parts"][0]["text"]
+    try:
+        entries = _extract_json(_answer_text(response))
+    except Exception:
+        _note("fail")
+        raise
+    _note("ok")
 
     judged, accounted = [], set()
-    for item in _extract_json(text):
+    for item in entries:
         idx = int(item.get("i", -1))
         if not (0 <= idx < len(batch)):
             continue
@@ -809,20 +889,21 @@ def ask_json(prompt: str, dead_today: set | None = None) -> tuple[list, set]:
     if "models" not in _ASK_CACHE:
         _ASK_CACHE["models"] = _candidates(api_key, set())
     models = [m for m in _ASK_CACHE["models"] if m not in (dead_today or set())]
-    response = None
-    for model in models:
-        if model in newly_dead:
-            continue
-        response = _try_model(model, prompt, api_key, newly_dead)
-        if response is not None:
-            print(f"  scored with {model}")
-            break
+    response = _first_answer(models, prompt, api_key, newly_dead)
     if response is None:
+        _note("fail")
         raise AllModelsExhausted(f"no model would answer (tried {', '.join(models)})",
                                  newly_dead)
     response.raise_for_status()
     try:
-        text = response.json()["candidates"][0]["content"]["parts"][0]["text"]
+        text = _answer_text(response)
     except (KeyError, IndexError, ValueError) as exc:
+        _note("fail")
         raise RuntimeError(f"the model's reply had no text in it ({exc})") from exc
-    return _extract_json(text), newly_dead
+    try:
+        entries = _extract_json(text)
+    except ValueError:
+        _note("fail")
+        raise
+    _note("ok")
+    return entries, newly_dead

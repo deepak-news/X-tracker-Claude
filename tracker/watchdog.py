@@ -93,6 +93,47 @@ def _email(gap) -> None:
     )
 
 
+# The AI not answering for this long is a stall: nothing it has not scored can alert anyone.
+AI_LATE_MINUTES = 60
+
+
+def ai_stalled(state: dict, now: dt.datetime):
+    """Minutes since the AI last gave a usable answer, if it has also failed since; else None."""
+    ok, fail = state.get("ai_last_ok") or "", state.get("ai_last_fail") or ""
+    if not ok or fail <= ok:
+        return None
+    gap = (now - dt.datetime.fromisoformat(ok)).total_seconds() / 60
+    return gap if gap > AI_LATE_MINUTES else None
+
+
+def check_ai(now: dt.datetime) -> None:
+    from .main import load_state                                      # noqa: PLC0415
+    gap = ai_stalled(load_state(), now)
+    if gap is None:
+        print("The AI is answering.")
+        return
+    print(f"AI STALLED: no usable answer for {gap:.0f} minutes.")
+    first = gap < AI_LATE_MINUTES + WINDOW_MINUTES
+    reminder = gap >= REMIND_EVERY_MINUTES and (gap % REMIND_EVERY_MINUTES) < WINDOW_MINUTES
+    if not (first or reminder):
+        return
+    email_out.send(
+        "Tracker: the AI has stopped scoring",
+        f"""<div style="max-width:600px;margin:0 auto;padding:24px;
+             font:400 15px/1.6 -apple-system,Segoe UI,sans-serif;color:#222;">
+          <p><strong>No AI model has answered the tracker for {gap / 60:.1f} hours.</strong>
+          Items that need a score are waiting, so most alerts are late.</p>
+          <p>Either Google's free allowance has run out (it resets at 1:30 pm India time,
+          12:30 pm in the US summer) or Google's models are overloaded. The tracker keeps
+          trying every 15 minutes.</p>
+          <p style="color:#888;font-size:13px;">You will be reminded every six hours until
+          it is answering again.</p>
+        </div>""",
+        recipient_env=email_out.ADMIN_ENV,
+        sender_name=email_out.mail_name("maintenance"),
+    )
+
+
 def main() -> int:
     token = os.environ.get("GITHUB_TOKEN", "").strip()
     repo = os.environ.get("GITHUB_REPOSITORY", "").strip()
@@ -101,6 +142,10 @@ def main() -> int:
         return 0
 
     now = dt.datetime.now(dt.timezone.utc)
+    try:
+        check_ai(now)
+    except Exception as exc:  # noqa: BLE001
+        print(f"Could not check the AI: {exc}")
     runs = _get(f"/repos/{repo}/actions/workflows/{WORKFLOW}/runs?per_page=30", token)["workflow_runs"]
     verdict = assess(runs, now)
 

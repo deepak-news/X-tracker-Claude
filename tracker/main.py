@@ -99,6 +99,9 @@ def record_dead_models(state: dict, newly_dead: set) -> None:
     graveyard = state.setdefault("dead_models", {})
     for name in newly_dead:
         graveyard[name] = now
+    # when the AI last answered, and last did not: the hourly watchdog emails about a stall
+    for kind, when in judge.LAST.items():
+        state[f"ai_last_{kind}"] = max(when, state.get(f"ai_last_{kind}", ""))
     # Drop anything old enough that dead_models() would ignore it anyway,
     # so this does not grow forever.
     cutoff = _dead_cutoff()

@@ -78,6 +78,7 @@ import json
 import os
 import re
 import sys
+import time
 from urllib.parse import quote, unquote, urljoin
 
 import feedparser
@@ -446,6 +447,8 @@ def ibbi() -> list:
 RELAY = "https://mea-relay.ptiinfographics.workers.dev/page"
 MORE_ROWS = 60          # the newest this many entries of each feed
 PAGE_LINKS = 150        # the first this many matching links on each page (menus come first)
+AI_UNTIL = 375          # seconds into this step after which the AI is asked nothing more. GitHub ends the
+                        # step at 8 minutes, and what was judged but not yet handed over was lost
 AI_PER_RUN = 90         # rows the AI may judge in one run (six requests); the rest wait a run
 
 
@@ -692,7 +695,7 @@ def _screen(items: list, dry_run: bool) -> list:
     batch, later = _fair(waiting)[:AI_PER_RUN], len(waiting) - AI_PER_RUN
     print(f"  the AI is judging {len(batch)} new row(s)" + (f"; {later} wait for the next run" if later > 0 else ""))
     _read_docs(batch)
-    from .main import dead_models, load_state                        # noqa: PLC0415
+    from .main import dead_models, load_state, record_dead_models, save_state  # noqa: PLC0415
     from .sources import Post                                         # noqa: PLC0415
     posts = [Post(id=it["id"], handle=it["source"], text=f"{it['source']}: {it['title']}. {it['body']}".strip(),
                   url=it["url"], created_at="", likes=0, reposts=0, is_reply=False, is_repost=False) for it in batch]
@@ -701,7 +704,8 @@ def _screen(items: list, dry_run: bool) -> list:
     lots: dict = {}
     for it, post in zip(batch, posts):
         lots.setdefault((it.get("rubric") or "newsworthy", bool(it.get("apart"))), []).append(post)
-    judged, held, dead = [], set(), dead_models(load_state())
+    state = load_state()
+    judged, held, dead = [], set(), dead_models(state)
     for (name, _), lot in lots.items():
         try:
             done, unscreened, newly = judge.score(lot, cfg.get(name) or cfg.get("newsworthy") or "", dead_today=dead,
@@ -709,10 +713,15 @@ def _screen(items: list, dry_run: bool) -> list:
         except Exception as exc:                                      # noqa: BLE001
             print(f"  ! the AI could not judge {len(lot)} of them ({str(exc)[:160]}); they wait for the next run")
             held |= {p.id for p in lot}
+            newly = getattr(exc, "newly_dead", set())
+            record_dead_models(state, newly)
+            dead = dead | newly
             continue
         judged += done
         held |= {p.id for p in unscreened}
+        record_dead_models(state, newly)
         dead = dead | newly
+    save_state(state)
     scored = {p.id: (score, headline, why, getattr(p, "general", None), getattr(p, "event", "")) for p, score, headline, why in judged}
     out = list(first)
     for it in batch:
@@ -1503,6 +1512,26 @@ CRICINFO_FEED = "https://www.espncricinfo.com/rss/content/story/feeds/0.xml"
 CRICBUZZ_NEWS = "https://www.cricbuzz.com/cricket-news"
 
 
+ICC_NEWS = ("https://news.google.com/rss/search?q=site%3Aicc-cricket.com%2Fmedia-releases+when%3A30d"
+            "&hl=en-IN&gl=IN&ceid=IN%3Aen")
+
+
+def icc_releases() -> list:
+    """ICC's media releases, from Google News's list of them: ICC's own site refuses our reader
+    since 2026-12-08, and is left alone. The key is the title, since Google's links are long codes."""
+    rows = []
+    for item in feedparser.parse(_get(ICC_NEWS).content).entries:
+        title = re.sub(r"\s+-\s+ICC$", "", _clean(item.get("title")))
+        key = re.sub(r"[^a-z0-9]+", "-", title.lower()).strip("-")
+        if len(key) < 15 or not item.get("link"):
+            continue
+        rows.append({"key": f"release|{key}"[:250], "title": title, "detail": "", "url": item["link"],
+                     "date": _when(item.get("published_parsed"))})
+    if not rows:
+        raise RuntimeError("Google News lists no ICC releases")
+    return rows
+
+
 def cricinfo() -> list:
     rows, parsed = [], feedparser.parse(_get(CRICINFO_FEED).content)
     for item in parsed.entries[:MORE_ROWS]:
@@ -1687,7 +1716,8 @@ HOME_READERS = {"eci": eci, "ncb": ncb, "lokpal": lokpal, "nse_filings": nse_fil
                 "dp_notifications": dp_notifications, "dp_gazette": dp_gazette, "dp_press": dp_press, "dp_whatsnew": dp_whatsnew,
                 "cbic_gst": _cbic_reader(1000001), "cbic_customs": _cbic_reader(1000002), "cbic_excise": _cbic_reader(1000003),
                 "dipam_circulars": dipam_circulars, "starlink_faq": starlink_faq, "kerala_prd": kerala_prd, "cpcb_latest": cpcb_latest, "starlink_updates": starlink_updates, "income_tax_news": income_tax_news, "gst_advisories": gst_advisories,
-                "cricinfo": cricinfo, "cricbuzz": cricbuzz,
+                "icc_releases": icc_releases,
+    "cricinfo": cricinfo, "cricbuzz": cricbuzz,
                 "caqm": caqm, "delhi_traffic": delhi_traffic, "edudel_circulars": edudel_circulars, "ndmc_notices": ndmc_notices,
                 **{name: _dot_reader(cat) for name, cat in DOT_TABS.items()}}
 
@@ -1734,6 +1764,7 @@ READERS = {
 def run(dry_run: bool = False) -> int:
     global DRY_RUN
     DRY_RUN = dry_run
+    judge.STOP_AT = time.monotonic() + AI_UNTIL
     home = os.environ.get("WATCH_HOME") == "1"          # the Mac's copy (run-watch.sh)
     names = [] if home else website._cfg().get("pages") or []
     more = [m for m in website._cfg().get("more") or []
