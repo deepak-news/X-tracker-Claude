@@ -63,11 +63,26 @@ def save_state(state: dict) -> None:
 # both: worst case is one wasted probe a little early, never a half-day of
 # needlessly skipping a model that is actually available again.
 DEAD_MODEL_COOLDOWN_HOURS = 20
+# 2026-12-08: Google says the daily allowance resets at midnight Pacific time (1:30 pm in India,
+# 12:30 pm in the US summer). A model that ran out before the last reset is tried again after it;
+# the 20 hours alone kept a model that ran out at 10 am unused until 6 the next morning.
+# False = the 20 hours alone.
+RESET_AT_PACIFIC_MIDNIGHT = True
+
+
+def _dead_cutoff(now=None):
+    now = now or dt.datetime.now(dt.timezone.utc)
+    cutoff = now - dt.timedelta(hours=DEAD_MODEL_COOLDOWN_HOURS)
+    if RESET_AT_PACIFIC_MIDNIGHT:
+        from zoneinfo import ZoneInfo                                  # noqa: PLC0415
+        reset = now.astimezone(ZoneInfo("America/Los_Angeles")).replace(hour=0, minute=0, second=0, microsecond=0)
+        cutoff = max(cutoff, reset.astimezone(dt.timezone.utc))
+    return cutoff
 
 
 def dead_models(state: dict) -> set:
     """Model names still likely out of quota, based on when they last failed."""
-    cutoff = dt.datetime.now(dt.timezone.utc) - dt.timedelta(hours=DEAD_MODEL_COOLDOWN_HOURS)
+    cutoff = _dead_cutoff()
     live = {}
     for name, marked_at in state.get("dead_models", {}).items():
         try:
@@ -86,7 +101,7 @@ def record_dead_models(state: dict, newly_dead: set) -> None:
         graveyard[name] = now
     # Drop anything old enough that dead_models() would ignore it anyway,
     # so this does not grow forever.
-    cutoff = dt.datetime.now(dt.timezone.utc) - dt.timedelta(hours=DEAD_MODEL_COOLDOWN_HOURS)
+    cutoff = _dead_cutoff()
     for name in list(graveyard):
         try:
             if dt.datetime.fromisoformat(graveyard[name]) < cutoff:

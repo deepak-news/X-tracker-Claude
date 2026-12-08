@@ -44,6 +44,13 @@ More pages and feeds, added 2026-10-11, need no code of their own: each is one l
                      and handed over in the official stream with its score, so people's
                      score bar applies (website.known() says which rows are new, so each row
                      is judged once; a page's first list goes in unjudged and quietly)
+    group: watch     with "ai: true", the source stays under "watch" on the website (BCCI, IOA, BAI:
+                     scored since 2026-12-08 without changing what people follow)
+    rubric: sports   with "ai: true", judged against "site: sports" instead of "site: newsworthy"
+                     (added 2026-12-08). The bureau desk's own score for such a source stays out of
+                     the website (website.send), so the sports desk's is the one that counts there
+    apart: true      judged in a request of its own: a news site's story must never make the AI drop a
+                     board's own release as "the same story" (ESPNcricinfo and Cricbuzz, 2026-12-08)
     settle_before: "2026-11-23"
                      rows dated before this day (undated ones only until then) go in quietly, unjudged:
                      for a reader moved to the Mac or re-pointed at a rebuilt page, under a
@@ -663,7 +670,7 @@ def _screen(items: list, dry_run: bool) -> list:
     be judged next run; one it skipped (a duplicate) goes in unscored, so it is not asked again."""
     if not items:
         return []
-    keys = sorted({f"official|{it['source']}" for it in items})
+    keys = sorted({f"{it['grp']}|{it['source']}" for it in items})
     if dry_run:
         print(f"  (dry run) {len(items)} row(s) from {len(keys)} AI-screened source(s); nothing judged")
         return []
@@ -672,8 +679,8 @@ def _screen(items: list, dry_run: bool) -> list:
         return []
     new = [it for it in items if it["id"] not in have["known"]]
     # a source's first list, and rows a reader marks "settle" (a rebuilt site's first readings), go in quietly, unjudged
-    first = [it for it in new if f"official|{it['source']}" not in have["started"] or it.get("settle")]
-    waiting = [it for it in new if f"official|{it['source']}" in have["started"] and not it.get("settle")]
+    first = [it for it in new if f"{it['grp']}|{it['source']}" not in have["started"] or it.get("settle")]
+    waiting = [it for it in new if f"{it['grp']}|{it['source']}" in have["started"] and not it.get("settle")]
     for it in first:
         it["quiet"] = True
     hourly = website._cfg().get("ai_hourly", True)
@@ -689,14 +696,23 @@ def _screen(items: list, dry_run: bool) -> list:
     from .sources import Post                                         # noqa: PLC0415
     posts = [Post(id=it["id"], handle=it["source"], text=f"{it['source']}: {it['title']}. {it['body']}".strip(),
                   url=it["url"], created_at="", likes=0, reposts=0, is_reply=False, is_repost=False) for it in batch]
-    rubric = website._cfg().get("newsworthy") or ""
-    try:
-        judged, unscreened, _ = judge.score(posts, rubric, dead_today=dead_models(load_state()),
-                                            general=website.general_on())
-    except Exception as exc:                                          # noqa: BLE001
-        print(f"  ! the AI could not judge them ({str(exc)[:160]}); they wait for the next run")
-        return first
-    held = {p.id for p in unscreened}
+    # one request (or more) for each rubric, and for the rows kept apart
+    cfg = website._cfg()
+    lots: dict = {}
+    for it, post in zip(batch, posts):
+        lots.setdefault((it.get("rubric") or "newsworthy", bool(it.get("apart"))), []).append(post)
+    judged, held, dead = [], set(), dead_models(load_state())
+    for (name, _), lot in lots.items():
+        try:
+            done, unscreened, newly = judge.score(lot, cfg.get(name) or cfg.get("newsworthy") or "", dead_today=dead,
+                                                  general=website.general_on())
+        except Exception as exc:                                      # noqa: BLE001
+            print(f"  ! the AI could not judge {len(lot)} of them ({str(exc)[:160]}); they wait for the next run")
+            held |= {p.id for p in lot}
+            continue
+        judged += done
+        held |= {p.id for p in unscreened}
+        dead = dead | newly
     scored = {p.id: (score, headline, why, getattr(p, "general", None), getattr(p, "event", "")) for p, score, headline, why in judged}
     out = list(first)
     for it in batch:
@@ -1481,6 +1497,44 @@ def kerala_prd() -> list:
     return rows
 
 
+# Two cricket news sites, for one reporter only (the website's ONLY_FOR; added 2026-12-08). Each story
+# is known by its number: both sites change a story's headline, and with it the address.
+CRICINFO_FEED = "https://www.espncricinfo.com/rss/content/story/feeds/0.xml"
+CRICBUZZ_NEWS = "https://www.cricbuzz.com/cricket-news"
+
+
+def cricinfo() -> list:
+    rows, parsed = [], feedparser.parse(_get(CRICINFO_FEED).content)
+    for item in parsed.entries[:MORE_ROWS]:
+        number, title = re.search(r"/story/(?:[\w-]*-)?(\d{5,})", item.get("link") or ""), _clean(item.get("title"))
+        if number and title:
+            rows.append({"key": f"cricinfo:{number.group(1)}", "title": title, "detail": _clean(item.get("summary"))[:600],
+                         "url": item["link"].split("?")[0], "date": _when(item.get("published_parsed"))})
+    if not rows:
+        raise RuntimeError("no stories in ESPNcricinfo's feed (it may have moved)")
+    return rows
+
+
+def cricbuzz() -> list:
+    """The list as the page shows it: the headline's link, the line of what it is ("News • Farewell")
+    above it and the intro below. The page gives no date, only "6h ago"."""
+    rows, seen, links = [], set(), []
+    for page in (CRICBUZZ_NEWS, CRICBUZZ_NEWS + "/latest-news"):      # ten stories each; the second has no match reports
+        links += BeautifulSoup(_get(page).text, "html.parser").find_all("a", href=re.compile(r"^/cricket-news/\d+/"))
+    for link in links:
+        title, number = _clean(link.get_text(" ")), link["href"].split("/")[2]
+        if not title or number in seen:
+            continue                                                  # the picture's link comes first, with no text
+        seen.add(number)
+        kind, intro = link.find_previous_sibling("span"), link.find_next_sibling("p")
+        rows.append({"key": f"cricbuzz:{number}", "title": title, "url": urljoin(CRICBUZZ_NEWS, link["href"]), "date": None,
+                     "detail": ". ".join(x for x in (_clean(intro.get_text(" ")) if intro else "",
+                                                     _clean(kind.get_text(" ")) if kind else "") if x)[:600]})
+    if not rows:
+        raise RuntimeError("no stories on cricbuzz.com/cricket-news (the page may have changed)")
+    return rows
+
+
 # CPCB's site was rebuilt around Dec 2 2026 (no more openpdffile links): its "Latest@CPCB" list comes from the site's
 # own data, each item's file named by a stable code.
 CPCB_LATEST = "https://cpcb.gov.in/backend/api/latest-cpcb/fetch"
@@ -1633,6 +1687,7 @@ HOME_READERS = {"eci": eci, "ncb": ncb, "lokpal": lokpal, "nse_filings": nse_fil
                 "dp_notifications": dp_notifications, "dp_gazette": dp_gazette, "dp_press": dp_press, "dp_whatsnew": dp_whatsnew,
                 "cbic_gst": _cbic_reader(1000001), "cbic_customs": _cbic_reader(1000002), "cbic_excise": _cbic_reader(1000003),
                 "dipam_circulars": dipam_circulars, "starlink_faq": starlink_faq, "kerala_prd": kerala_prd, "cpcb_latest": cpcb_latest, "starlink_updates": starlink_updates, "income_tax_news": income_tax_news, "gst_advisories": gst_advisories,
+                "cricinfo": cricinfo, "cricbuzz": cricbuzz,
                 "caqm": caqm, "delhi_traffic": delhi_traffic, "edudel_circulars": edudel_circulars, "ndmc_notices": ndmc_notices,
                 **{name: _dot_reader(cat) for name, cat in DOT_TABS.items()}}
 
@@ -1725,7 +1780,7 @@ def run(dry_run: bool = False) -> int:
     from . import parallel                                            # noqa: PLC0415
     jobs = [(_more_label(m), lambda m=m: read_more(m)) for m in more]
     for m, (label, found, exc) in zip(more, parallel.run(jobs)):
-        grp = "official" if m.get("ai") else "watch"
+        grp = m.get("group") or ("official" if m.get("ai") else "watch")
         catalogue.add((grp, m["source"], m["sub"]) if m.get("sub") else (grp, m["source"]))
         status.append((label, m["source"], exc, grp))
         if exc is not None:
@@ -1744,6 +1799,7 @@ def run(dry_run: bool = False) -> int:
                     "date": row["date"].isoformat() if row.get("date") else "",
                     "quiet": bool(row.get("settle") or (row.get("date") and row["date"] < old)),
                     **({"settle": True} if row.get("settle") else {}), **({"doc": row["doc"]} if row.get("doc") else {}),
+                    **({k: m[k] for k in ("rubric", "apart") if m.get(k)}),
                     **({"general_max": row["general_max"]} if "general_max" in row else {})}
             (screened if m.get("ai") else items).append(item)
         if dry_run:

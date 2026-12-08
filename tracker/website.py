@@ -51,6 +51,12 @@ def enabled() -> bool:
     return bool(_cfg().get("send"))
 
 
+def own_rubric() -> set:
+    """The sources judged against a rubric of their own ("rubric: sports"), by their key on the website."""
+    return {f"{m.get('group') or ('official' if m.get('ai') else 'watch')}|{m['source']}"
+            for m in _cfg().get("more") or [] if m.get("rubric") and m.get("ai") and m.get("source")}
+
+
 def general_on() -> bool:
     """Switch "site: general_scores": each desk's AI also gives the general desk's score
     (judge.GENERAL_ASK), sent beside the desk's own as "general"."""
@@ -97,6 +103,11 @@ def send(origin: str, items: list, *, view: str = "", sources: list | None = Non
     """
     if not enabled():
         return
+    if view == "bureau" and origin != "site":
+        # a source judged for the sports desk ("rubric" under "site: more:"; 2026-12-08) keeps that
+        # score on the website; the bureau desk's own is for its email alone
+        own = own_rubric()
+        items = [it for it in items if f"{it.get('grp')}|{it.get('source')}" not in own]
     catalogue: dict = {}
     for entry in sources or []:
         group, source, *rest = entry

@@ -1281,19 +1281,79 @@ site:
     # ~/.watch-env for that; until then its new stories wait unjudged and nothing new is sent.
     - {source: UN News, feed: "https://news.un.org/feed/subscribe/en/news/all/rss.xml", home_only: true, ai: true, new_ids: true}
     # --- Sports
-    - {source: BCCI, url: "https://www.bcci.tv/", match: "/news/article/", only: "^Press Releases", strip: "^Press Releases\\s*|\\s+(?:\\d+\\s*(?:[mhd]|mins?|hours?|days?) ago|just now|(?:Mon|Tue|Wed|Thu|Fri|Sat|Sun)\\s+\\d{1,2}\\s+[A-Z][a-z]{2}\\s+\\d{4},\\s+\\d{1,2}:\\d{2}\\s*[ap]m)$"}
-    - {source: ICC, url: "https://www.icc-cricket.com/media-releases", match: "/media-releases/[a-z0-9-]+$", strip: "^(Media Release|Online Media Zone)\\s*|\\s+\\d+[mhd]$|\\s+\\d{1,2}\\s+[A-Z][a-z]{2,8},?\\s+\\d{4}$", ai: true}
-    - {source: AIFF, url: "https://www.the-aiff.com/", match: "/article/", ai: true}
-    - {source: Hockey India, url: "https://www.hockeyindia.org/", match: "hockeyindia\\.org/news/(?!category/)", ai: true}
+    - {source: BCCI, url: "https://www.bcci.tv/", match: "/news/article/", only: "^Press Releases", strip: "^Press Releases\\s*|\\s+(?:\\d+\\s*(?:[mhd]|mins?|hours?|days?) ago|just now|(?:Mon|Tue|Wed|Thu|Fri|Sat|Sun)\\s+\\d{1,2}\\s+[A-Z][a-z]{2}\\s+\\d{4},\\s+\\d{1,2}:\\d{2}\\s*[ap]m)$", ai: true, group: watch, rubric: sports}
+    - {source: ICC, url: "https://www.icc-cricket.com/media-releases", match: "/media-releases/[a-z0-9-]+$", strip: "^(Media Release|Online Media Zone)\\s*|\\s+\\d+[mhd]$|\\s+\\d{1,2}\\s+[A-Z][a-z]{2,8},?\\s+\\d{4}$", ai: true, rubric: sports}
+    - {source: AIFF, url: "https://www.the-aiff.com/", match: "/article/", ai: true, rubric: sports}
+    - {source: Hockey India, url: "https://www.hockeyindia.org/", match: "hockeyindia\\.org/news/(?!category/)", ai: true, rubric: sports}
     # Added 2026-10-11, the user's choice
-    - {source: IOA, url: "https://olympic.ind.in/", match: "olympic\\.ind\\.in/wp-content/uploads/20\\d\\d/\\d\\d/.+\\.pdf$", strip: "^\\d+\\s+", exclude: "tender|quotation"}
-    - {source: BAI, url: "https://www.badmintonindia.org/", match: "/download/news/", exclude: "advertisement|tender"}
-    - {source: AFI, url: "https://indianathletics.in/", match: "indianathletics\\.in/[a-z0-9]+(-[a-z0-9]+){4,}/?$", strip: "\\s+Read More$", ai: true}
+    - {source: IOA, url: "https://olympic.ind.in/", match: "olympic\\.ind\\.in/wp-content/uploads/20\\d\\d/\\d\\d/.+\\.pdf$", strip: "^\\d+\\s+", exclude: "tender|quotation", ai: true, group: watch, rubric: sports}
+    - {source: BAI, url: "https://www.badmintonindia.org/", match: "/download/news/", exclude: "advertisement|tender", ai: true, group: watch, rubric: sports}
+    - {source: AFI, url: "https://indianathletics.in/", match: "indianathletics\\.in/[a-z0-9]+(-[a-z0-9]+){4,}/?$", strip: "\\s+Read More$", ai: true, rubric: sports}
+    # Added 2026-12-08 for one cricket reporter: the website shows them to no one else (ONLY_FOR there)
+    - {source: ESPNcricinfo, reader: cricinfo, ai: true, rubric: sports, apart: true}
+    - {source: Cricbuzz, reader: cricbuzz, ai: true, rubric: sports, apart: true}
 
   # The AI judges these once an hour (in the run after the hour, India time),
   # or sooner when 15 rows are waiting -- one request either way. false = in
   # every run, as soon as they appear, at a cost of more requests a day.
   ai_hourly: true
+
+  # The sports desk's own rubric, for the sources above marked "rubric: sports" (added
+  # 2026-12-08, the user's ask: cricket first, squads are big news, women's sport equal).
+  # India's squad for the Sri Lanka series had scored 3 for the general desk and 6 for the bureau.
+  sports: |
+    A PTI sports reporter in India. Cricket is the biggest sport for this
+    reporter's readers and comes first; every other sport is covered too.
+
+    WOMEN'S SPORT COUNTS EXACTLY AS MUCH AS MEN'S, in cricket and in every
+    other sport. Judge an item as if it were about the men's team, player or
+    event of the same level, and give it that score. Never mark an item
+    down, or call it niche, because it is about women.
+
+    SCORE 9-10:
+    - India's squad or team named for a series, tour or tournament, senior
+      men's or women's, and who is picked, dropped, rested or recalled
+    - India's captain, vice-captain or head coach named, replaced or leaving
+    - An India player ruled out, replaced, injured, retiring, suspended or
+      banned
+
+    SCORE 7-8:
+    - India A, under-19 and other age-group squads, boys' or girls'; squad
+      changes and replacements at any of these levels
+    - Squads, captains and coaches of other full-member (Test) nations, men's
+      or women's, above all of a side about to play India; their leading
+      players retiring, ruled out or banned
+    - IPL and WPL alike: auctions, retentions, trades, signings, captains,
+      coaches, owners, injuries and withdrawals
+    - BCCI, ICC and Asian Cricket Council decisions: schedules, venues,
+      hosts, rules, contracts, elections, money, sanctions, disputes
+    - Corruption, doping and illegal bowling action cases
+    - In other sports: India's teams and squads named for international
+      events, titles, medals and qualification won by Indians, federation
+      elections, bans, doping, coaches appointed or sacked
+    - Records and landmark results by India or an Indian
+
+    SCORE 4-6:
+    - A named senior player, coach or official saying something new on
+      selection, fitness, form or a dispute
+    - Domestic trophies decided (Ranji, Vijay Hazare, Syed Mushtaq Ali, the
+      women's domestic events); state squads only when an India player is in
+      them
+    - Other countries' internationals: results that decide a series
+    - RANKINGS NEVER SCORE BELOW 6: any new or updated rankings of players or
+      teams, men's or women's, in cricket or any other sport (ICC, BWF, ATP,
+      WTA, FIFA and the like). 7 or more when an Indian or India reaches the
+      top, or rises or falls sharply
+    - Ticket sales for a match or tournament: score 4
+
+    SCORE 3 OR LESS:
+    - Match previews, live and session updates, scorecards, routine match
+      reports, statistics and analysis pieces, opinion,
+      fantasy tips, podcasts, videos, nostalgia, birthdays
+    - Other countries' domestic matches and leagues, unless an Indian or a
+      world star is the news
+    - Sponsors, tenders, courses, eligibility lists, event
+      pages and promotion
 
   # What the AI looks for in the sources above marked "ai: true". A row scoring
   # at or above a person's bar reaches them; the website shows it as the score
