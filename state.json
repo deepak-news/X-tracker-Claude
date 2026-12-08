@@ -17979,7 +17979,7 @@
         "RBI notifications": "2026-12-07T17:36:17.155001+00:00"
       }
     },
-    "last_run": "2026-12-08T03:36:11.605782+00:00",
+    "last_run": "2026-12-08T03:48:12.946747+00:00",
     "pib_mark": 2346802,
     "seen": [
       "watch:bulletin:LS|2026-11-18|Bulletin-II",
@@ -21045,7 +21045,7 @@
       "site: WTO"
     ]
   },
-  "consecutive_failures": 3,
+  "consecutive_failures": 4,
   "dead_models": {
     "antigravity-preview-05-2026": "2026-11-26T07:18:25.391002+00:00",
     "antigravity-preview-09-2026": "2026-11-26T07:23:02.223668+00:00",
@@ -21079,7 +21079,7 @@
     "gemini-robotics-er-2-preview": "2026-11-26T06:23:11.042891+00:00",
     "lyria-3-clip-preview": "2026-11-26T01:50:38.799941+00:00",
     "lyria-3-pro-preview": "2026-11-26T01:50:38.799941+00:00",
-    "lyria-3.5": "2026-11-25T17:33:59.866630+00:00",
+    "lyria-3.5": "2026-12-08T03:46:18.319147+00:00",
     "nano-banana-pro-preview": "2026-11-26T01:02:25.451829+00:00"
   },
   "handled": [
@@ -37843,7 +37843,7 @@
       },
       "warned": "2026-12-08T03:35:43.187294+00:00"
     },
-    "last_run": "2026-12-08T03:35:45.015272+00:00",
+    "last_run": "2026-12-08T03:47:36.176261+00:00",
     "pib_mark": 2346802,
     "seen": [
       "pib:2338531",
@@ -42228,13 +42228,7 @@
   },
   "source_health": {
     "down": {
-      "News: Global AI": "2026-12-08T03:31:18.482309+00:00",
-      "News: Global chips": "2026-12-08T03:31:18.482309+00:00",
-      "News: India AI deeptech": "2026-12-08T03:31:18.482309+00:00",
-      "News: India telecom": "2026-12-08T03:31:18.482309+00:00",
-      "News: Indian IT majors": "2026-12-08T03:31:18.482309+00:00",
-      "News: Tech leaders": "2026-12-08T03:31:18.482309+00:00",
-      "REG NPCI": "2026-12-08T03:31:18.482309+00:00"
+      "News: India fintech": "2026-12-08T03:45:58.431346+00:00"
     }
   },
   "starlink_faq": {
@@ -45648,6 +45642,15 @@
           "Select cancel next to order details.",
           "Confirm the cancellation.",
           "This is available only while the order status is Pending.",
+          "If the customer cannot press the cancel button",
+          "Use this guidance when a customer says the cancel button is greyed out or cannot be pressed on the website or in the Starlink App.",
+          "The customer may also see the message \"You cannot cancel your order once it has been processed.\" This means the same thing.",
+          "Explain to the customer that the order has already been sent for processing and can no longer be cancelled before it ships.",
+          "Option 1: Refuse the package at delivery so it returns to the shipper.",
+          "Option 2: Cancel after delivery.",
+          "The cancel button becomes available again once the order is delivered.",
+          "This is expected behavior and does not count as a website or app error.",
+          "Trying again or switching platforms gives the same result.",
           "Cancel an order in the Starlink App",
           "Log in to the Starlink App.",
           "Select the orders page.",
@@ -56408,7 +56411,7 @@
         ]
       }
     },
-    "at": "2026-12-08T09:07:00.699988+05:30",
+    "at": "2026-12-08T09:19:06.228531+05:30",
     "missing": {},
     "pending": [
       {
@@ -56426,6 +56429,14 @@
         "title": "Starlink changed a Help Centre answer: Do you offer role based access control?",
         "until": "2026-12-09T03:03:44.096306+05:30",
         "url": "https://starlink.com/support/article/4c00bc5d-558b-f6ef-76fe-928e19cdb10c"
+      },
+      {
+        "date": "2026-12-08",
+        "detail": "In Orders > Update Order. Now says: \u201cIf the customer cannot press the cancel button\u201d \u201cUse this guidance when a customer says the cancel button is greyed out or cannot be pressed on the website or in the Starlink App.\u201d \u201cThe customer may also see the message \"You cannot cancel your order once it has been processed.\" This means the same thing.\u201d \u201cExplain to the customer that the order has already been sent for processing and can no longer be cancelled before it ships.\u201d \u201cOption 1: Refuse the package at delivery so it returns to the shipper.\u201d \u201cOption 2: Cancel after delivery.\u201d \u201cThe cancel button becomes available again once the order is delivered.\u201d \u201cThis is expected behavior and does not count as a website or app error.\u201d \u201cTrying again or switching platforms gives the same result.\u201d",
+        "key": "starlink-faq:a662800fcb8b5d5e",
+        "title": "Starlink changed a Help Centre answer: How do I cancel my shop order?",
+        "until": "2026-12-09T09:19:06.228531+05:30",
+        "url": "https://starlink.com/support/article/46fcbc54-5e06-eccb-4dcb-6bfee0e66d4e"
       }
     ]
   },
@@ -56445,7 +56456,7 @@
       "e-Gazette - MHA extraordinary",
       "e-Gazette - MeitY"
     ],
-    "last_server_run": "2026-12-08T03:33:49.182705+00:00",
+    "last_server_run": "2026-12-08T03:46:18.848591+00:00",
     "pages": {
       "https://www.enforcementdirectorate.gov.in/performance/performance-summary/": {
         "checked": "2026-12-08T02:17:44.272608+00:00",
@@ -70977,10 +70988,8 @@
     ],
     "gazette_scanned": [],
     "health": {},
-    "last_run": "2026-12-08T03:36:03.646736+00:00",
+    "last_run": "2026-12-08T03:48:03.405126+00:00",
     "seen": [
-      "x:2128733047570993638",
-      "x:2128733114356863066",
       "x:2128733282896351430",
       "x:2128733350697504894",
       "x:2128733535716696316",
@@ -73978,7 +73987,9 @@
       "x:2130139924234117489",
       "x:2130140002197901349",
       "x:2130141138350968836",
-      "x:2130141507898450334"
+      "x:2130141507898450334",
+      "x:2130145341693448302",
+      "x:2130145657981960438"
     ],
     "source_failures": {},
     "sources": []
