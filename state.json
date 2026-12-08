@@ -2,24 +2,6 @@
   "alerted": [
     {
       "at": "2026-12-01T13:31:59.388435+00:00",
-      "handle": "News: Big tech platforms",
-      "headline": "Persistent and Microsoft partner to accelerate enterprise agentic AI adoption",
-      "tier": 0,
-      "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxOM2FQQU5rb1lRaTdmMDFOeDlSbWFTX3pQUVBwd3V0aWlWOVNCaThuZTVPZkpBUV9nQUFUOG5QZmVacjlIeFUxVVowaUFDS2FTRm5KbmJlVFYxY0VaSHFfV3RiMTJjTkVONXhhbVprMTY3WFZ6QXBNRFB4TlJpLVlaanJOUjUteFhEamhRZi1MWkRIRzFFOE1BU1Q4bFdRRzBaYnRyeFBvOGI0WkJJUm80S1pzNFg4UDdNRGVaQ19jUUNwZkNxd0xOakk1ODg4MS02SHlqYktNOFNKZmplSWZKdlVsblRHcjBkZEp4Unhacldza2lhR19sV1BQalRrY0FMM2JRU0Rn0gGGAkFVX3lxTE4zYVBBTmtvWVFpN2YwMU54OVJtYVNfelBRUHB3dXRpaVY5U0JpOG5lNU9mSkFRX2dBQVQ4blBmZVpyOUh4VTFVWjBpQUNLYVNGbkpuYmVUVjFjRVpIcV9XdGIxMmNORU41eGFtWmsxNjdYVnpBcE1EUHhOUmktWVpqck5SNS14WERqaFFmLUxaREhHMUU4TUFTVDhsV1FHMFpidHJ4UG84YjRaQklSbzRLWnM0WDhQN01EZVpDX2NRQ3BmQ3F3TE5qSTU4ODgxLTZIeWpiS004U0pmamVJZkp2VWxuVEdyMGRkSnhSeFpyV3NraWFHX2xXUFBqVGtjQUwzYlFTRGc?oc=5",
-      "words": [
-        "accelerate",
-        "adoption",
-        "agentic",
-        "engineering",
-        "enterprise",
-        "launch",
-        "microsoft",
-        "persistent",
-        "programme"
-      ]
-    },
-    {
-      "at": "2026-12-01T13:31:59.388435+00:00",
       "handle": "News: India telecom",
       "headline": "India internet subscriber base reaches 1,133.54 million",
       "tier": 0,
@@ -7503,6 +7485,24 @@
         "publisher",
         "receives",
         "settlement"
+      ]
+    },
+    {
+      "at": "2026-12-08T08:35:43.980349+00:00",
+      "handle": "News: Global AI",
+      "headline": "OpenAI claims its AI model disproved 120-year-old mathematics conjecture",
+      "tier": 0,
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPM3g2Y3cyOFNhSjNGTDRQN282WkdvSGV6TnhwTExSVTdDV0RKdTJvbUlpY3VuN3Y4cVhzdFBrMGNmRlRmS2FGLWRPR3dmalZnUEN1MHFzQUNONWpzTXVqTXdmbzZsVjVZVGltLUNwUzFDUVV4VjZJTW5YbEpScW9RVVlGaEJuTEszLTlxNWVwSklrUndOSkFOc0lqWHFiaFFsVUdfNXBuMXBBNHVFZ3hv?oc=5",
+      "words": [
+        "120",
+        "claims",
+        "conjecture",
+        "disproved",
+        "mathematics",
+        "model",
+        "old",
+        "openai",
+        "year"
       ]
     }
   ],
@@ -17992,11 +17992,10 @@
     ],
     "health": {
       "down": {
-        "Gazette of India (Extraordinary)": "2026-12-08T07:59:53.676190+00:00",
         "State: Uttar Pradesh": "2026-12-08T07:16:50.207635+00:00"
       }
     },
-    "last_run": "2026-12-08T08:23:32.992285+00:00",
+    "last_run": "2026-12-08T08:42:42.300263+00:00",
     "pib_mark": 2346886,
     "seen": [
       "site:Delhi Police press releases|dp-press:11/18/2026 12:00:00 AM|IFSO UNIT, DELHI POLICE BUSTS RS 2.02 CRORE DIGITAL ARREST FRAUD THREE SYNDICATE OPERATIVES ARRESTED",
@@ -20501,6 +20500,44 @@
       "gazette:SG-DL-E-04122026-278417",
       "gazette:SG-DL-E-04122026-278419",
       "gazette:SG-DL-E-04122026-278418",
+      "page:https://www.pmindia.gov.in/en/news_updates/pms-address-at-the-shabad-kirtan-on-the-parkash-purab-of-sri-guru-nanak-dev-ji",
+      "site:ai:UN News|https://news.un.org/feed/view/en/story/2026/12/1168946",
+      "site:ai:UN News|https://news.un.org/feed/view/en/story/2026/12/1168944",
+      "site:ai:UN News|https://news.un.org/feed/view/en/story/2026/12/1168947",
+      "site:ai:UN News|https://news.un.org/feed/view/en/story/2026/12/1168945",
+      "page:https://information.up.gov.in/cabinetdec/2.pdf",
+      "page:https://information.up.gov.in/admin/UploadDocument/OtherPress/compressed_16052025123546PN-CM-Cabinet Decisions-15 May, 2025.pdf",
+      "page:https://information.up.gov.in/cabinetdec/3.pdf",
+      "page:https://information.up.gov.in/admin/UploadDocument/OtherPress/compressed_19052026114749PN-CM-Cabinet Decisions-18 May, 2026.pdf",
+      "page:https://information.up.gov.in/admin/UploadDocument/OtherPress/compressed_26092025105040PN-CM-Cabinet Decisions-26 September, 2025.pdf",
+      "page:https://information.up.gov.in/admin/UploadDocument/OtherPress/compressed_02092025105602PN-CM-Cabinet Decisions-02 September, 2025.pdf",
+      "page:https://information.up.gov.in/admin/UploadDocument/OtherPress/compressed_06012026072605PN-CM-Cabinet Decisions-06 January, 2026.pdf",
+      "page:https://information.up.gov.in/admin/UploadDocument/OtherPress/compressed_03072025062603PN-CM-Cabinet Decisions-03 July, 2025.pdf",
+      "page:https://information.up.gov.in/cabinetdec/4.pdf",
+      "page:https://information.up.gov.in/admin/UploadDocument/OtherPress/compressed_08082025010358PN-CM-Cabinet Decisions-07 August, 2025.pdf",
+      "page:https://information.up.gov.in/admin/UploadDocument/OtherPress/compressed_22072025095051PN-CM-Cabinet Decisions-22  July, 2025.pdf",
+      "page:https://information.up.gov.in/admin/UploadDocument/OtherPress/compressed_03062025103203PN-CM-Cabinet Decisions-03 June, 2025.pdf",
+      "page:https://information.up.gov.in/cabinetdec/1.pdf",
+      "page:https://information.up.gov.in/admin/UploadDocument/OtherPress/compressed_15112025081854PN-CM-Cabinet Decisions-14 November, 2025.pdf",
+      "page:https://information.up.gov.in/admin/UploadDocument/OtherPress/compressed_08042026022114PN-CM-Cabinet Decisions-07 April, 2026.pdf",
+      "page:https://information.up.gov.in/admin/UploadDocument/OtherPress/compressed_03122025053029PN-CM-Cabinet Decisions-02 December, 2025.pdf",
+      "page:https://information.up.gov.in/admin/UploadDocument/OtherPress/compressed_12062026035046PN-CM-Cabinet Decisions-03 June, 2026.pdf",
+      "page:https://information.up.gov.in/admin/UploadDocument/OtherPress/compressed_07072026043640PN-CM-Cabinet Decisions-06 July, 2026.pdf",
+      "page:https://information.up.gov.in/cabinetdec/5.pdf",
+      "page:https://information.up.gov.in/admin/UploadDocument/OtherPress/compressed_ce8f0109-428e-4e3e-b336-021544e0c8b7.pdf",
+      "page:https://information.up.gov.in/admin/UploadDocument/OtherPress/compressed_05052026043423PN-CM-Cabinet Decisions-04 May, 2026.pdf",
+      "page:https://information.up.gov.in/admin/UploadDocument/OtherPress/compressed_9504dbd2-a2de-4c67-89ed-1fe186195186.pdf",
+      "page:https://information.up.gov.in/admin/UploadDocument/OtherPress/compressed_24032026120147PN-CM-Cabinet Decisions-23 March, 2026.pdf",
+      "page:https://information.up.gov.in/admin/UploadDocument/OtherPress/compressed_30012026124433PN-CM-Cabinet Decisions-29 January, 2026.pdf",
+      "page:https://information.up.gov.in/admin/UploadDocument/OtherPress/compressed_24032026120646PN-CM-Cabinet Decisions-10 March, 2026.pdf",
+      "page:https://information.up.gov.in/admin/UploadDocument/OtherPress/compressed_17052025023902PN-CM-Cabinet Decisions-06 May, 2025.pdf",
+      "page:https://information.up.gov.in/admin/UploadDocument/OtherPress/compressed_dbf1be66-c31c-4fd1-af0a-4eb7b26aaf4d.pdf",
+      "page:https://information.up.gov.in/admin/UploadDocument/OtherPress/compressed_abf4006d-c3da-463a-a04e-421c002bc6a1.pdf",
+      "page:https://information.up.gov.in/admin/UploadDocument/OtherPress/compressed_d46542c3-c70e-4674-af6e-088e6a8b2fee.pdf",
+      "page:https://information.up.gov.in/admin/UploadDocument/OtherPress/compressed_501e33e4-5ce7-419e-85c4-1814ff1a73e6.pdf",
+      "page:https://www.pmindia.gov.in/en/news_updates/pm-greets-the-people-of-madurai-and-tamil-nadu-upon-arrival-in-madurai",
+      "page:https://www.pmindia.gov.in/en/news_updates/pm-shares-his-divine-experience-of-having-an-aerial-darshan-of-the-sacred-deepathoon-atop-thirupparankundram-hill-in-madurai",
+      "page:https://internal.imd.gov.in/press_release/20261029_pr_5447.pdf",
       "gazette:CG-WB-E-04122026-278432",
       "gazette:CG-DL-E-04122026-278426",
       "gazette:CG-DL-E-04122026-278425",
@@ -20561,43 +20598,6 @@
       "gazette:CG-CG-E-05122026-278481",
       "gazette:CG-CG-E-05122026-278483",
       "gazette:CG-CG-E-05122026-278482",
-      "page:https://www.pmindia.gov.in/en/news_updates/pms-address-at-the-shabad-kirtan-on-the-parkash-purab-of-sri-guru-nanak-dev-ji",
-      "site:ai:UN News|https://news.un.org/feed/view/en/story/2026/12/1168946",
-      "site:ai:UN News|https://news.un.org/feed/view/en/story/2026/12/1168944",
-      "site:ai:UN News|https://news.un.org/feed/view/en/story/2026/12/1168947",
-      "site:ai:UN News|https://news.un.org/feed/view/en/story/2026/12/1168945",
-      "page:https://information.up.gov.in/cabinetdec/2.pdf",
-      "page:https://information.up.gov.in/admin/UploadDocument/OtherPress/compressed_16052025123546PN-CM-Cabinet Decisions-15 May, 2025.pdf",
-      "page:https://information.up.gov.in/cabinetdec/3.pdf",
-      "page:https://information.up.gov.in/admin/UploadDocument/OtherPress/compressed_19052026114749PN-CM-Cabinet Decisions-18 May, 2026.pdf",
-      "page:https://information.up.gov.in/admin/UploadDocument/OtherPress/compressed_26092025105040PN-CM-Cabinet Decisions-26 September, 2025.pdf",
-      "page:https://information.up.gov.in/admin/UploadDocument/OtherPress/compressed_02092025105602PN-CM-Cabinet Decisions-02 September, 2025.pdf",
-      "page:https://information.up.gov.in/admin/UploadDocument/OtherPress/compressed_06012026072605PN-CM-Cabinet Decisions-06 January, 2026.pdf",
-      "page:https://information.up.gov.in/admin/UploadDocument/OtherPress/compressed_03072025062603PN-CM-Cabinet Decisions-03 July, 2025.pdf",
-      "page:https://information.up.gov.in/cabinetdec/4.pdf",
-      "page:https://information.up.gov.in/admin/UploadDocument/OtherPress/compressed_08082025010358PN-CM-Cabinet Decisions-07 August, 2025.pdf",
-      "page:https://information.up.gov.in/admin/UploadDocument/OtherPress/compressed_22072025095051PN-CM-Cabinet Decisions-22  July, 2025.pdf",
-      "page:https://information.up.gov.in/admin/UploadDocument/OtherPress/compressed_03062025103203PN-CM-Cabinet Decisions-03 June, 2025.pdf",
-      "page:https://information.up.gov.in/cabinetdec/1.pdf",
-      "page:https://information.up.gov.in/admin/UploadDocument/OtherPress/compressed_15112025081854PN-CM-Cabinet Decisions-14 November, 2025.pdf",
-      "page:https://information.up.gov.in/admin/UploadDocument/OtherPress/compressed_08042026022114PN-CM-Cabinet Decisions-07 April, 2026.pdf",
-      "page:https://information.up.gov.in/admin/UploadDocument/OtherPress/compressed_03122025053029PN-CM-Cabinet Decisions-02 December, 2025.pdf",
-      "page:https://information.up.gov.in/admin/UploadDocument/OtherPress/compressed_12062026035046PN-CM-Cabinet Decisions-03 June, 2026.pdf",
-      "page:https://information.up.gov.in/admin/UploadDocument/OtherPress/compressed_07072026043640PN-CM-Cabinet Decisions-06 July, 2026.pdf",
-      "page:https://information.up.gov.in/cabinetdec/5.pdf",
-      "page:https://information.up.gov.in/admin/UploadDocument/OtherPress/compressed_ce8f0109-428e-4e3e-b336-021544e0c8b7.pdf",
-      "page:https://information.up.gov.in/admin/UploadDocument/OtherPress/compressed_05052026043423PN-CM-Cabinet Decisions-04 May, 2026.pdf",
-      "page:https://information.up.gov.in/admin/UploadDocument/OtherPress/compressed_9504dbd2-a2de-4c67-89ed-1fe186195186.pdf",
-      "page:https://information.up.gov.in/admin/UploadDocument/OtherPress/compressed_24032026120147PN-CM-Cabinet Decisions-23 March, 2026.pdf",
-      "page:https://information.up.gov.in/admin/UploadDocument/OtherPress/compressed_30012026124433PN-CM-Cabinet Decisions-29 January, 2026.pdf",
-      "page:https://information.up.gov.in/admin/UploadDocument/OtherPress/compressed_24032026120646PN-CM-Cabinet Decisions-10 March, 2026.pdf",
-      "page:https://information.up.gov.in/admin/UploadDocument/OtherPress/compressed_17052025023902PN-CM-Cabinet Decisions-06 May, 2025.pdf",
-      "page:https://information.up.gov.in/admin/UploadDocument/OtherPress/compressed_dbf1be66-c31c-4fd1-af0a-4eb7b26aaf4d.pdf",
-      "page:https://information.up.gov.in/admin/UploadDocument/OtherPress/compressed_abf4006d-c3da-463a-a04e-421c002bc6a1.pdf",
-      "page:https://information.up.gov.in/admin/UploadDocument/OtherPress/compressed_d46542c3-c70e-4674-af6e-088e6a8b2fee.pdf",
-      "page:https://information.up.gov.in/admin/UploadDocument/OtherPress/compressed_501e33e4-5ce7-419e-85c4-1814ff1a73e6.pdf",
-      "page:https://www.pmindia.gov.in/en/news_updates/pm-greets-the-people-of-madurai-and-tamil-nadu-upon-arrival-in-madurai",
-      "page:https://www.pmindia.gov.in/en/news_updates/pm-shares-his-divine-experience-of-having-an-aerial-darshan-of-the-sacred-deepathoon-atop-thirupparankundram-hill-in-madurai",
       "gazette:CG-CG-E-05122026-278485",
       "gazette:CG-DL-E-05122026-278487",
       "gazette:CG-DL-E-05122026-278489",
@@ -20610,7 +20610,6 @@
       "gazette:CG-DL-E-07122026-278500",
       "gazette:CG-WB-E-07122026-278497",
       "gazette:CG-RJ-E-07122026-278496",
-      "page:https://internal.imd.gov.in/press_release/20261029_pr_5447.pdf",
       "feed:https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13771&Mode=0",
       "feed:https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13772&Mode=0",
       "feed:https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13773&Mode=0",
@@ -21001,9 +21000,6 @@
       "watch:meeting:LS|22730"
     ],
     "source_failures": {
-      "Gazette of India (Extraordinary)": {
-        "count": 2
-      },
       "State: Uttar Pradesh": {
         "count": 3,
         "until": "2026-12-08T13:58:12.917212+00:00"
@@ -21061,7 +21057,7 @@
       "site: WTO"
     ]
   },
-  "consecutive_failures": 0,
+  "consecutive_failures": 1,
   "dead_models": {
     "antigravity-preview-05-2026": "2026-11-26T07:18:25.391002+00:00",
     "antigravity-preview-09-2026": "2026-11-26T07:23:02.223668+00:00",
@@ -27100,7 +27096,7 @@
     "2346746",
     "2346874"
   ],
-  "last_digest_hour": "2026-12-08T13",
+  "last_digest_hour": "2026-12-08T14",
   "last_success": "2026-12-08T08:14:41.463570+00:00",
   "national": {
     "alerted": [
@@ -37852,14 +37848,13 @@
     "health": {
       "down": {
         "CBI": "2026-10-01T19:20:11.147171+00:00",
-        "Gazette of India (Extraordinary)": "2026-12-08T07:55:54.414252+00:00",
         "State: Maharashtra": "2026-10-01T19:20:11.147171+00:00",
         "State: Tamil Nadu": "2026-10-01T19:20:11.147171+00:00",
         "State: Uttar Pradesh": "2026-12-08T07:12:24.908028+00:00"
       },
       "warned": "2026-12-08T03:35:43.187294+00:00"
     },
-    "last_run": "2026-12-08T08:19:47.232566+00:00",
+    "last_run": "2026-12-08T08:39:11.515263+00:00",
     "pib_mark": 2346886,
     "seen": [
       "pib:2338531",
@@ -40305,6 +40300,45 @@
       "gazette:SG-DL-E-04122026-278417",
       "gazette:SG-DL-E-04122026-278418",
       "gazette:SG-DL-E-04122026-278419",
+      "page:https://www.pmindia.gov.in/en/news_updates/pms-address-at-the-shabad-kirtan-on-the-parkash-purab-of-sri-guru-nanak-dev-ji",
+      "site:ai:UN News|https://news.un.org/feed/view/en/story/2026/12/1168946",
+      "site:ai:UN News|https://news.un.org/feed/view/en/story/2026/12/1168945",
+      "site:ai:UN News|https://news.un.org/feed/view/en/story/2026/12/1168944",
+      "site:ai:UN News|https://news.un.org/feed/view/en/story/2026/12/1168947",
+      "page:https://information.up.gov.in/admin/UploadDocument/OtherPress/compressed_9504dbd2-a2de-4c67-89ed-1fe186195186.pdf",
+      "page:https://information.up.gov.in/admin/UploadDocument/OtherPress/compressed_26092025105040PN-CM-Cabinet Decisions-26 September, 2025.pdf",
+      "page:https://information.up.gov.in/admin/UploadDocument/OtherPress/compressed_03072025062603PN-CM-Cabinet Decisions-03 July, 2025.pdf",
+      "page:https://information.up.gov.in/admin/UploadDocument/OtherPress/compressed_19052026114749PN-CM-Cabinet Decisions-18 May, 2026.pdf",
+      "page:https://information.up.gov.in/admin/UploadDocument/OtherPress/compressed_30012026124433PN-CM-Cabinet Decisions-29 January, 2026.pdf",
+      "page:https://information.up.gov.in/admin/UploadDocument/OtherPress/compressed_22072025095051PN-CM-Cabinet Decisions-22  July, 2025.pdf",
+      "page:https://information.up.gov.in/admin/UploadDocument/OtherPress/compressed_17052025023902PN-CM-Cabinet Decisions-06 May, 2025.pdf",
+      "page:https://information.up.gov.in/admin/UploadDocument/OtherPress/compressed_24032026120147PN-CM-Cabinet Decisions-23 March, 2026.pdf",
+      "page:https://information.up.gov.in/admin/UploadDocument/OtherPress/compressed_07072026043640PN-CM-Cabinet Decisions-06 July, 2026.pdf",
+      "page:https://information.up.gov.in/admin/UploadDocument/OtherPress/compressed_08082025010358PN-CM-Cabinet Decisions-07 August, 2025.pdf",
+      "page:https://information.up.gov.in/admin/UploadDocument/OtherPress/compressed_16052025123546PN-CM-Cabinet Decisions-15 May, 2025.pdf",
+      "page:https://information.up.gov.in/admin/UploadDocument/OtherPress/compressed_12062026035046PN-CM-Cabinet Decisions-03 June, 2026.pdf",
+      "page:https://information.up.gov.in/admin/UploadDocument/OtherPress/compressed_05052026043423PN-CM-Cabinet Decisions-04 May, 2026.pdf",
+      "page:https://information.up.gov.in/admin/UploadDocument/OtherPress/compressed_08042026022114PN-CM-Cabinet Decisions-07 April, 2026.pdf",
+      "page:https://information.up.gov.in/cabinetdec/1.pdf",
+      "page:https://information.up.gov.in/admin/UploadDocument/OtherPress/compressed_02092025105602PN-CM-Cabinet Decisions-02 September, 2025.pdf",
+      "page:https://information.up.gov.in/admin/UploadDocument/OtherPress/compressed_06012026072605PN-CM-Cabinet Decisions-06 January, 2026.pdf",
+      "page:https://information.up.gov.in/cabinetdec/2.pdf",
+      "page:https://information.up.gov.in/admin/UploadDocument/OtherPress/compressed_03122025053029PN-CM-Cabinet Decisions-02 December, 2025.pdf",
+      "page:https://information.up.gov.in/cabinetdec/3.pdf",
+      "page:https://information.up.gov.in/admin/UploadDocument/OtherPress/compressed_03062025103203PN-CM-Cabinet Decisions-03 June, 2025.pdf",
+      "page:https://information.up.gov.in/admin/UploadDocument/OtherPress/compressed_ce8f0109-428e-4e3e-b336-021544e0c8b7.pdf",
+      "page:https://information.up.gov.in/admin/UploadDocument/OtherPress/compressed_15112025081854PN-CM-Cabinet Decisions-14 November, 2025.pdf",
+      "page:https://information.up.gov.in/cabinetdec/5.pdf",
+      "page:https://information.up.gov.in/cabinetdec/4.pdf",
+      "page:https://information.up.gov.in/admin/UploadDocument/OtherPress/compressed_24032026120646PN-CM-Cabinet Decisions-10 March, 2026.pdf",
+      "page:https://information.up.gov.in/admin/UploadDocument/OtherPress/compressed_dbf1be66-c31c-4fd1-af0a-4eb7b26aaf4d.pdf",
+      "page:https://information.up.gov.in/admin/UploadDocument/OtherPress/compressed_abf4006d-c3da-463a-a04e-421c002bc6a1.pdf",
+      "page:https://information.up.gov.in/admin/UploadDocument/OtherPress/compressed_d46542c3-c70e-4674-af6e-088e6a8b2fee.pdf",
+      "page:https://information.up.gov.in/admin/UploadDocument/OtherPress/compressed_501e33e4-5ce7-419e-85c4-1814ff1a73e6.pdf",
+      "page:https://www.pmindia.gov.in/en/news_updates/pm-greets-the-people-of-madurai-and-tamil-nadu-upon-arrival-in-madurai",
+      "page:https://www.pmindia.gov.in/en/news_updates/pm-shares-his-divine-experience-of-having-an-aerial-darshan-of-the-sacred-deepathoon-atop-thirupparankundram-hill-in-madurai",
+      "page:https://www.cbse.gov.in/cbsenew/documents/12_Circular_2026_02072026.pdf",
+      "page:https://internal.imd.gov.in/press_release/20261029_pr_5447.pdf",
       "gazette:CG-WB-E-04122026-278432",
       "gazette:CG-DL-E-04122026-278426",
       "gazette:CG-DL-E-04122026-278425",
@@ -40365,44 +40399,6 @@
       "gazette:CG-CG-E-05122026-278481",
       "gazette:CG-CG-E-05122026-278483",
       "gazette:CG-CG-E-05122026-278482",
-      "page:https://www.pmindia.gov.in/en/news_updates/pms-address-at-the-shabad-kirtan-on-the-parkash-purab-of-sri-guru-nanak-dev-ji",
-      "site:ai:UN News|https://news.un.org/feed/view/en/story/2026/12/1168946",
-      "site:ai:UN News|https://news.un.org/feed/view/en/story/2026/12/1168945",
-      "site:ai:UN News|https://news.un.org/feed/view/en/story/2026/12/1168944",
-      "site:ai:UN News|https://news.un.org/feed/view/en/story/2026/12/1168947",
-      "page:https://information.up.gov.in/admin/UploadDocument/OtherPress/compressed_9504dbd2-a2de-4c67-89ed-1fe186195186.pdf",
-      "page:https://information.up.gov.in/admin/UploadDocument/OtherPress/compressed_26092025105040PN-CM-Cabinet Decisions-26 September, 2025.pdf",
-      "page:https://information.up.gov.in/admin/UploadDocument/OtherPress/compressed_03072025062603PN-CM-Cabinet Decisions-03 July, 2025.pdf",
-      "page:https://information.up.gov.in/admin/UploadDocument/OtherPress/compressed_19052026114749PN-CM-Cabinet Decisions-18 May, 2026.pdf",
-      "page:https://information.up.gov.in/admin/UploadDocument/OtherPress/compressed_30012026124433PN-CM-Cabinet Decisions-29 January, 2026.pdf",
-      "page:https://information.up.gov.in/admin/UploadDocument/OtherPress/compressed_22072025095051PN-CM-Cabinet Decisions-22  July, 2025.pdf",
-      "page:https://information.up.gov.in/admin/UploadDocument/OtherPress/compressed_17052025023902PN-CM-Cabinet Decisions-06 May, 2025.pdf",
-      "page:https://information.up.gov.in/admin/UploadDocument/OtherPress/compressed_24032026120147PN-CM-Cabinet Decisions-23 March, 2026.pdf",
-      "page:https://information.up.gov.in/admin/UploadDocument/OtherPress/compressed_07072026043640PN-CM-Cabinet Decisions-06 July, 2026.pdf",
-      "page:https://information.up.gov.in/admin/UploadDocument/OtherPress/compressed_08082025010358PN-CM-Cabinet Decisions-07 August, 2025.pdf",
-      "page:https://information.up.gov.in/admin/UploadDocument/OtherPress/compressed_16052025123546PN-CM-Cabinet Decisions-15 May, 2025.pdf",
-      "page:https://information.up.gov.in/admin/UploadDocument/OtherPress/compressed_12062026035046PN-CM-Cabinet Decisions-03 June, 2026.pdf",
-      "page:https://information.up.gov.in/admin/UploadDocument/OtherPress/compressed_05052026043423PN-CM-Cabinet Decisions-04 May, 2026.pdf",
-      "page:https://information.up.gov.in/admin/UploadDocument/OtherPress/compressed_08042026022114PN-CM-Cabinet Decisions-07 April, 2026.pdf",
-      "page:https://information.up.gov.in/cabinetdec/1.pdf",
-      "page:https://information.up.gov.in/admin/UploadDocument/OtherPress/compressed_02092025105602PN-CM-Cabinet Decisions-02 September, 2025.pdf",
-      "page:https://information.up.gov.in/admin/UploadDocument/OtherPress/compressed_06012026072605PN-CM-Cabinet Decisions-06 January, 2026.pdf",
-      "page:https://information.up.gov.in/cabinetdec/2.pdf",
-      "page:https://information.up.gov.in/admin/UploadDocument/OtherPress/compressed_03122025053029PN-CM-Cabinet Decisions-02 December, 2025.pdf",
-      "page:https://information.up.gov.in/cabinetdec/3.pdf",
-      "page:https://information.up.gov.in/admin/UploadDocument/OtherPress/compressed_03062025103203PN-CM-Cabinet Decisions-03 June, 2025.pdf",
-      "page:https://information.up.gov.in/admin/UploadDocument/OtherPress/compressed_ce8f0109-428e-4e3e-b336-021544e0c8b7.pdf",
-      "page:https://information.up.gov.in/admin/UploadDocument/OtherPress/compressed_15112025081854PN-CM-Cabinet Decisions-14 November, 2025.pdf",
-      "page:https://information.up.gov.in/cabinetdec/5.pdf",
-      "page:https://information.up.gov.in/cabinetdec/4.pdf",
-      "page:https://information.up.gov.in/admin/UploadDocument/OtherPress/compressed_24032026120646PN-CM-Cabinet Decisions-10 March, 2026.pdf",
-      "page:https://information.up.gov.in/admin/UploadDocument/OtherPress/compressed_dbf1be66-c31c-4fd1-af0a-4eb7b26aaf4d.pdf",
-      "page:https://information.up.gov.in/admin/UploadDocument/OtherPress/compressed_abf4006d-c3da-463a-a04e-421c002bc6a1.pdf",
-      "page:https://information.up.gov.in/admin/UploadDocument/OtherPress/compressed_d46542c3-c70e-4674-af6e-088e6a8b2fee.pdf",
-      "page:https://information.up.gov.in/admin/UploadDocument/OtherPress/compressed_501e33e4-5ce7-419e-85c4-1814ff1a73e6.pdf",
-      "page:https://www.pmindia.gov.in/en/news_updates/pm-greets-the-people-of-madurai-and-tamil-nadu-upon-arrival-in-madurai",
-      "page:https://www.pmindia.gov.in/en/news_updates/pm-shares-his-divine-experience-of-having-an-aerial-darshan-of-the-sacred-deepathoon-atop-thirupparankundram-hill-in-madurai",
-      "page:https://www.cbse.gov.in/cbsenew/documents/12_Circular_2026_02072026.pdf",
       "gazette:CG-CG-E-05122026-278485",
       "gazette:CG-DL-E-05122026-278487",
       "gazette:CG-CG-E-05122026-278484",
@@ -40415,7 +40411,6 @@
       "gazette:CG-DL-E-07122026-278500",
       "gazette:CG-DL-E-07122026-278498",
       "gazette:CG-RJ-E-07122026-278496",
-      "page:https://internal.imd.gov.in/press_release/20261029_pr_5447.pdf",
       "page:https://irdai.gov.in/documents/37343/366347/%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A5%87%E0%A4%B8+%E0%A4%B5%E0%A4%BF%E0%A4%9C%E0%A5%8D%E0%A4%9E%E0%A4%AA%E0%A5%8D%E0%A4%A4%E0%A4%BF+-+%E0%A4%B8%E0%A4%BE%E0%A4%B0%E0%A5%8D%E0%A4%B5%E0%A4%9C%E0%A4%A8%E0%A4%BF%E0%A4%95+%E0%A4%AC%E0%A5%80%E0%A4%AE%E0%A4%BE+%E0%A4%B0%E0%A4%9C%E0%A4%BF%E0%A4%B8%E0%A5%8D%E0%A4%9F%E0%A5%8D%E0%A4%B0%E0%A5%80+Press+Release+-+Public+Insurance+Registry.pdf/d9a08715-52d4-d42c-b994-5286b16ff3c6",
       "page:https://irdai.gov.in/documents/37343/366347/%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A5%87%E0%A4%B8+%E0%A4%B5%E0%A4%BF%E0%A4%9C%E0%A5%8D%E0%A4%9E%E0%A4%AA%E0%A5%8D%E0%A4%A4%E0%A4%BF+-+%E0%A4%86%E0%A4%88%E0%A4%B8%E0%A5%80%E0%A4%86%E0%A4%88%E0%A4%B8%E0%A5%80%E0%A4%86%E0%A4%88+%E0%A4%B2%E0%A5%8B%E0%A4%AE%E0%A5%8D%E0%A4%AC%E0%A4%BE%E0%A4%B0%E0%A5%8D%E0%A4%A1+%E0%A4%9C%E0%A4%A8%E0%A4%B0%E0%A4%B2+%E0%A4%87%E0%A4%82%E0%A4%B6%E0%A5%8D%E0%A4%AF%E0%A5%8B%E0%A4%B0%E0%A5%87%E0%A4%82%E0%A4%B8+%E0%A4%95%E0%A4%82%E0%A4%AA%E0%A4%A8%E0%A5%80+%E0%A4%B2%E0%A4%BF%E0%A4%AE%E0%A4%BF%E0%A4%9F%E0%A5%87%E0%A4%A1+%E0%A4%95%E0%A5%87+%E0%A4%AE%E0%A4%BE%E0%A4%AE%E0%A4%B2%E0%A5%87+%E0%A4%AE%E0%A5%87%E0%A4%82+%E0%A4%86%E0%A4%A6%E0%A5%87%E0%A4%B6+_+Press+Release+-+Order+in+the+matter+of+ICICI+Lombard+General+Insurance+Co+Ltd.pdf/633f36dd-6a87-23cd-5aef-d7215ea5a52b",
       "page:https://irdai.gov.in/documents/37343/366347/%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A5%87%E0%A4%B8+%E0%A4%B5%E0%A4%BF%E0%A4%9C%E0%A5%8D%E0%A4%9E%E0%A4%AA%E0%A5%8D%E0%A4%A4%E0%A4%BF+-+%E0%A4%87%E0%A4%82%E0%A4%A1%E0%A4%B8%E0%A4%87%E0%A4%82%E0%A4%A1+%E0%A4%AC%E0%A5%88%E0%A4%82%E0%A4%95+%E0%A4%B2%E0%A4%BF%E0%A4%AE%E0%A4%BF%E0%A4%9F%E0%A5%87%E0%A4%A1+%28%E0%A4%95%E0%A5%89%E0%A4%B0%E0%A5%8D%E0%A4%AA%E0%A5%8B%E0%A4%B0%E0%A5%87%E0%A4%9F+%E0%A4%8F%E0%A4%9C%E0%A5%87%E0%A4%82%E0%A4%9F%29+%E0%A4%95%E0%A5%87+%E0%A4%AE%E0%A4%BE%E0%A4%AE%E0%A4%B2%E0%A5%87+%E0%A4%AE%E0%A5%87%E0%A4%82+%E0%A4%86%E0%A4%A6%E0%A5%87%E0%A4%B6+_+Press+Release+-+Order+in+the+matter+of+IndusInd+Bank+Limited+%28Corporate+Agent%29.pdf/be033d50-6a09-7f0e-2e37-46b184959412",
@@ -40868,9 +40863,6 @@
         "count": 19,
         "until": "2026-09-21T17:32:43.475440+00:00"
       },
-      "Gazette of India (Extraordinary)": {
-        "count": 2
-      },
       "State: Maharashtra": {
         "count": 19,
         "until": "2026-09-21T17:32:43.475440+00:00"
@@ -40939,26 +40931,7 @@
       "site: WTO"
     ]
   },
-  "news_queue": [
-    {
-      "headline": "OpenAI claims its AI model disproved 120-year-old mathematics conjecture",
-      "post": {
-        "created_at": "2026-12-08T04:42:27+00:00",
-        "handle": "News: Global AI",
-        "id": "1796704947268",
-        "is_reply": false,
-        "is_repost": false,
-        "likes": 0,
-        "origin": "NDTV",
-        "reposts": 0,
-        "text": "OpenAI Claims AI Model Has Disproved 120-Year-Old Mathematics Conjecture",
-        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPM3g2Y3cyOFNhSjNGTDRQN282WkdvSGV6TnhwTExSVTdDV0RKdTJvbUlpY3VuN3Y4cVhzdFBrMGNmRlRmS2FGLWRPR3dmalZnUEN1MHFzQUNONWpzTXVqTXdmbzZsVjVZVGltLUNwUzFDUVV4VjZJTW5YbEpScW9RVVlGaEJuTEszLTlxNWVwSklrUndOSkFOc0lqWHFiaFFsVUdfNXBuMXBBNHVFZ3hv?oc=5"
-      },
-      "queued_at": "2026-12-08T08:14:41.334910+00:00",
-      "score": 8.0,
-      "why": "This is a significant research announcement and mathematical breakthrough by a major AI firm."
-    }
-  ],
+  "news_queue": [],
   "page_links": {
     "Airtel": {
       "https://www.airtel.in/press-release/01-2016/airtel-expands-its-4g-footprint-across-15-towns-in-punjab-for-mobile-customers": "2026-09-17T07:46:50.716356+00:00",
@@ -42262,7 +42235,7 @@
   },
   "source_health": {
     "down": {
-      "REG NPCI": "2026-12-08T07:50:05.453988+00:00"
+      "Redseer": "2026-12-08T08:32:48.582643+00:00"
     }
   },
   "starlink_faq": {
@@ -56445,7 +56418,7 @@
         ]
       }
     },
-    "at": "2026-12-08T13:54:25.702521+05:30",
+    "at": "2026-12-08T14:13:34.056051+05:30",
     "missing": {},
     "pending": [
       {
@@ -56476,13 +56449,7 @@
   },
   "watch": {
     "health_server": {
-      "down": {
-        "e-Gazette - Home, Finance, Defence, Law, I&B": "2026-12-08T07:54:11.435403+00:00",
-        "e-Gazette - Law ministry": "2026-12-08T07:54:11.435403+00:00",
-        "e-Gazette - MHA and Finance": "2026-12-08T07:54:11.435403+00:00",
-        "e-Gazette - MHA extraordinary": "2026-12-08T07:54:11.435403+00:00",
-        "e-Gazette - MeitY": "2026-12-08T07:54:11.435403+00:00"
-      }
+      "down": {}
     },
     "introduced": [
       "DoPT EO - appointments and extensions (30 days)",
@@ -56496,17 +56463,17 @@
       "e-Gazette - MHA extraordinary",
       "e-Gazette - MeitY"
     ],
-    "last_server_run": "2026-12-08T08:14:42.007292+00:00",
+    "last_server_run": "2026-12-08T08:35:44.359701+00:00",
     "pages": {
       "https://www.enforcementdirectorate.gov.in/performance/performance-summary/": {
-        "checked": "2026-12-08T06:36:19.953159+00:00",
+        "checked": "2026-12-08T08:37:22.896469+00:00",
         "hash": "eac6b26a5cd6e9ac7f267bd88ce76f760e742c7852c6a223196cc04a575ff6ef",
         "lines": [
           "Sr.No | Title | Download"
         ]
       },
       "https://www.enforcementdirectorate.gov.in/performance/restitution-of-properties-assets/": {
-        "checked": "2026-12-08T06:36:08.644902+00:00",
+        "checked": "2026-12-08T08:37:14.706401+00:00",
         "hash": "88793739bdcf07239f85ad34eee8d947949c2cfb6c21d6adfb508d886f688b07",
         "lines": [
           "Sr. No. | Case Details | Quantum of Assets Restored (Rs. in Crore)",
@@ -56582,7 +56549,7 @@
         ]
       },
       "https://www.enforcementdirectorate.gov.in/performance/statistics/": {
-        "checked": "2026-12-08T06:36:14.228999+00:00",
+        "checked": "2026-12-08T08:37:18.802471+00:00",
         "hash": "7b3e28ce1fe3d4144d3c2ac8b8d392784ab8ea0889dd610a2bcd2c4902c1f6fe",
         "lines": [
           "Key details of PMLA cases up to 31.03.2026",
@@ -56636,11 +56603,11 @@
       },
       "last": {
         "calendar": "2026-12-08T06:03:51.843372+00:00",
-        "ls_reports": "2026-12-08T06:35:48.507298+00:00",
-        "rs_committee_press": "2026-12-08T06:36:01.571621+00:00",
-        "rs_press": "2026-12-08T06:35:58.020741+00:00",
-        "rs_reports": "2026-12-08T06:35:54.699896+00:00",
-        "rs_updates": "2026-12-08T06:36:03.382248+00:00"
+        "ls_reports": "2026-12-08T08:36:58.396568+00:00",
+        "rs_committee_press": "2026-12-08T08:37:08.662848+00:00",
+        "rs_press": "2026-12-08T08:37:05.401420+00:00",
+        "rs_reports": "2026-12-08T08:37:02.360424+00:00",
+        "rs_updates": "2026-12-08T08:37:10.542959+00:00"
       }
     },
     "scanned": [
@@ -71052,23 +71019,8 @@
     ],
     "gazette_scanned": [],
     "health": {},
-    "last_run": "2026-12-08T08:20:57.018157+00:00",
+    "last_run": "2026-12-08T08:41:03.748637+00:00",
     "seen": [
-      "x:2128757345257959934",
-      "x:2128757407895736829",
-      "x:2128757509527908568",
-      "x:2128757602209403298",
-      "x:2128757640591552846",
-      "x:2128757799278739606",
-      "x:2128757926433100064",
-      "x:2128757972423884851",
-      "x:2128758028040323377",
-      "x:2128758156096643201",
-      "x:2128758209334915078",
-      "x:2128758498012115129",
-      "x:2128758580207837603",
-      "x:2128759004721795479",
-      "x:2128759205838655504",
       "x:2128759359702523949",
       "x:2128759486601203726",
       "x:2128759496164217137",
@@ -74053,7 +74005,22 @@
       "x:2130213612220502229",
       "x:2130213868433748191",
       "x:2130214272492097940",
-      "x:2130214508144865695"
+      "x:2130214508144865695",
+      "x:2130215572080328962",
+      "x:2130215919221907883",
+      "x:2130216183307927829",
+      "x:2130216722242359640",
+      "x:2130216896905765044",
+      "x:2130216925602935012",
+      "x:2130217800673501459",
+      "x:2130217996039946446",
+      "x:2130218056156942570",
+      "x:2130218126679617710",
+      "x:2130218314467262776",
+      "x:2130218329193501095",
+      "x:2130218689882644835",
+      "x:2130219055277810043",
+      "x:2130219916653744223"
     ],
     "source_failures": {},
     "sources": []
