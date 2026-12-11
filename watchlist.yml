@@ -599,7 +599,7 @@ watch:
       mail_to: GAZETTE_DESKS:law
       mail_name: "Law Ministry Gazettes"
 
-    # Abhishek Shukla: Home Affairs and Finance. His address is in its own
+    # Abhishek Shukla: Home Affairs, Finance and (from Dec 11) Law. His address is in its own
     # GitHub secret, MHA_FINANCE_MAIL_TO.
     - name: e-Gazette - MHA and Finance
       label: "Gazette of India"
@@ -608,7 +608,17 @@ watch:
         - "Ministry of Home Affairs"
         - "Ministry of Finance"
       mail_to: MHA_FINANCE_MAIL_TO
-      mail_name: "MHA & Finance Gazettes"
+      mail_name: "MHA, Finance & Law Gazettes"
+
+    # Law ministry gazettes for him too (added 2026-12-11), in a block of its own so its
+    # first run notes what is already listed instead of mailing the backlog.
+    - name: e-Gazette - Law for MHA and Finance
+      label: "Gazette of India · Law ministry"
+      category: 6
+      ministries:
+        - "Ministry of Law"                        # covers "Law and Justice"
+      mail_to: MHA_FINANCE_MAIL_TO
+      mail_name: "MHA, Finance & Law Gazettes"
 
     # ---------------------------------------------------------------
     #  CBI FIRs -- every FIR the CBI registers, as it is published.
