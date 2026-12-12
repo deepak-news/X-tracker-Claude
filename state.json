@@ -1,6 +1,6 @@
 {
   "ai_last_fail": "2026-12-11T21:16:03.390325+00:00",
-  "ai_last_ok": "2026-12-12T00:04:51.496038+00:00",
+  "ai_last_ok": "2026-12-12T00:20:05.622145+00:00",
   "alerted": [
     {
       "at": "2026-12-05T06:31:19.681523+00:00",
@@ -17957,7 +17957,7 @@
     "health": {
       "down": {}
     },
-    "last_run": "2026-12-12T00:03:25.428538+00:00",
+    "last_run": "2026-12-12T00:18:15.248969+00:00",
     "pib_mark": 2348658,
     "seen": [
       "pib:2340912",
@@ -20437,6 +20437,7 @@
       "feed:http://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13785&Mode=0",
       "feed:http://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13777&Mode=0",
       "watch:meeting:LS|22759",
+      "site:GST Council|https://gstcouncil.gov.in/sites/default/files/2026-12/vacancy_circular_research_fellow_0.pdf",
       "feed:https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13747&Mode=0",
       "feed:https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13748&Mode=0",
       "feed:https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13749&Mode=0",
@@ -20885,7 +20886,6 @@
       "page:https://internal.imd.gov.in/press_release/20261211_pr_5572.pdf",
       "page:https://www.pmindia.gov.in/en/news_updates/pm-meets-with-the-president-of-the-czech-republic",
       "cci-merger:C-2026/09/1476|Terminated",
-      "site:GST Council|https://gstcouncil.gov.in/sites/default/files/2026-12/vacancy_circular_research_fellow_0.pdf",
       "feed:http://www.niti.gov.in/node/2489",
       "feed:http://www.niti.gov.in/node/2490",
       "feed:http://www.niti.gov.in/node/2491",
@@ -21054,8 +21054,6 @@
     "nano-banana-pro-preview": "2026-12-08T05:20:02.404319+00:00"
   },
   "handled": [
-    "1796422980996",
-    "1796425701958",
     "1796437671544",
     "1796453928305",
     "1796414592931",
@@ -25524,7 +25522,6 @@
     "1797015703621",
     "1796950217351",
     "1796955915205",
-    "1796963834727",
     "1796967016649",
     "1796983497361",
     "1796991963532",
@@ -25550,7 +25547,6 @@
     "1796990544604",
     "1796994035599",
     "1796998578823",
-    "1797001785374",
     "1797009840527",
     "1797011829469",
     "1792620089961",
@@ -25600,7 +25596,6 @@
     "1796977396626",
     "1796980456422",
     "1796983440648",
-    "1796985000252",
     "1796991773918",
     "1797013065495",
     "1796996520805",
@@ -25621,35 +25616,28 @@
     "1796980270738",
     "1796980272671",
     "1796982782925",
-    "1796985341695",
-    "1796986699059",
     "1796991446343",
     "1796994836772",
-    "1796997150274",
     "1797000438515",
     "1797002255863",
-    "1797002829886",
     "1797005220903",
     "1797006487863",
     "1797010723009",
-    "1797012341205",
     "1797028213921",
     "1796946601731",
     "1796948100204",
     "1796958901892",
-    "1796960382239",
     "1796961401213",
-    "1796970619115",
-    "1796972412940",
-    "1796980860562",
-    "1796982000326",
-    "1796983206312",
-    "1797003738580",
     "1797011769343",
-    "1797012960327",
-    "1797016747463",
-    "1797018002222",
     "1797024110266",
+    "1796954540878",
+    "1796973543991",
+    "1796981894263",
+    "1796989890252",
+    "1797011017612",
+    "1797012960135",
+    "1797015840683",
+    "1797027840284",
     "1749641400490",
     "1751544000582",
     "1752163200631",
@@ -26839,12 +26827,12 @@
     "1796949068611",
     "1796951100560",
     "1796951967580",
-    "1796954540878",
     "1796956154854",
     "1796958000581",
     "1796958281623",
     "1796959621385",
     "1796960017310",
+    "1796960382239",
     "1796961360274",
     "1796961919404",
     "1796962522136",
@@ -26854,6 +26842,7 @@
     "1796963169230",
     "1796963431081",
     "1796963504571",
+    "1796963834727",
     "1796963908123",
     "1796963976894",
     "1796965486165",
@@ -26866,12 +26855,13 @@
     "1796969888973",
     "1796969971658",
     "1796970372545",
+    "1796970619115",
     "1796970996207",
     "1796971170020",
     "1796971981964",
     "1796972192723",
+    "1796972412940",
     "1796973420072",
-    "1796973543991",
     "1796973685402",
     "1796974196532",
     "1796974735517",
@@ -26887,25 +26877,30 @@
     "1796979120125",
     "1796980620030",
     "1796980780816",
+    "1796980860562",
     "1796981223186",
     "1796981299233",
     "1796981347018",
-    "1796981894263",
+    "1796982000326",
     "1796982266510",
     "1796982382116",
     "1796982519516",
     "1796982677192",
     "1796983203898",
+    "1796983206312",
     "1796983288597",
     "1796984178121",
     "1796985000205",
+    "1796985000252",
     "1796985000262",
     "1796985120474",
     "1796985180356",
     "1796985180597",
+    "1796985341695",
     "1796985780691",
     "1796986213906",
     "1796986432177",
+    "1796986699059",
     "1796986722959",
     "1796987132877",
     "1796987196297",
@@ -26917,7 +26912,6 @@
     "1796988565371",
     "1796989260416",
     "1796989260958",
-    "1796989890252",
     "1796989931383",
     "1796990105260",
     "1796990640878",
@@ -26935,6 +26929,7 @@
     "1796995799030",
     "1796996675169",
     "1796996853898",
+    "1796997150274",
     "1796997885780",
     "1796998440823",
     "1796998903221",
@@ -26947,10 +26942,13 @@
     "1797000734408",
     "1797001174282",
     "1797001200694",
+    "1797001785374",
     "1797002435858",
     "1797002595616",
+    "1797002829886",
     "1797003031764",
     "1797003301202",
+    "1797003738580",
     "1797004143970",
     "1797004738032",
     "1797004767563",
@@ -26969,16 +26967,16 @@
     "1797009662100",
     "1797009900317",
     "1797010560890",
-    "1797011017612",
     "1797011100530",
     "1797011243452",
     "1797011255515",
     "1797011280149",
     "1797011760469",
     "1797011965238",
+    "1797012341205",
     "1797012434221",
     "1797012638972",
-    "1797012960135",
+    "1797012960327",
     "1797012960704",
     "1797012969483",
     "1797013080630",
@@ -26992,9 +26990,10 @@
     "1797015600570",
     "1797015600808",
     "1797015601941",
-    "1797015840683",
+    "1797016747463",
     "1797016828695",
     "1797017883469",
+    "1797018002222",
     "1797019500758",
     "1797020267782",
     "1797020400082",
@@ -27008,13 +27007,14 @@
     "1797025507621",
     "1797025755894",
     "1797026340548",
+    "1797026609408",
     "1797027018814",
-    "1797027840284",
     "1797028020579",
     "1797028096152",
     "1797028863472",
     "1797028939619",
     "1797031800747",
+    "1797033237539",
     "2344201",
     "2344284",
     "2344307",
@@ -27056,7 +27056,7 @@
     "2348656"
   ],
   "last_digest_hour": "2026-12-12T05",
-  "last_success": "2026-12-12T00:01:35.834097+00:00",
+  "last_success": "2026-12-12T00:16:37.948536+00:00",
   "national": {
     "alerted": [
       {
@@ -37838,7 +37838,7 @@
       },
       "warned": "2026-12-11T05:03:26.550129+00:00"
     },
-    "last_run": "2026-12-12T00:03:14.925004+00:00",
+    "last_run": "2026-12-12T00:18:03.457969+00:00",
     "pib_mark": 2348658,
     "seen": [
       "pib:2341216",
@@ -40256,6 +40256,7 @@
       "feed:https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64024",
       "feed:https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64028",
       "watch:meeting:LS|22759",
+      "site:GST Council|https://gstcouncil.gov.in/sites/default/files/2026-12/vacancy_circular_research_fellow_0.pdf",
       "feed:http://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64174",
       "feed:http://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64170",
       "feed:http://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64171",
@@ -40765,7 +40766,6 @@
       "page:https://www.pmindia.gov.in/en/news_updates/pm-meets-with-the-president-of-the-czech-republic",
       "cci-merger:C-2026/09/1476|Terminated",
       "feed:http://www.niti.gov.in/node/2489",
-      "site:GST Council|https://gstcouncil.gov.in/sites/default/files/2026-12/vacancy_circular_research_fellow_0.pdf",
       "feed:http://www.niti.gov.in/node/2490",
       "feed:https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/general-remittance-order-against-secunderabad-healthcare-limited-defaulter-pan-aaccs8246b-in-the-matter-of-secunderabad-healthcare-limited-under-recovery-certificate-no-7734-of-2024_106242.html",
       "feed:https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/general-remittance-order-against-r-ravichandran-defaulter-pan-ahjpr6079c-in-the-matter-of-teledata-technology-solutions-limited-under-recovery-certificate-no-6735-of-2023_106236.html",
@@ -40912,7 +40912,26 @@
       "site: WTO"
     ]
   },
-  "news_queue": [],
+  "news_queue": [
+    {
+      "headline": "Anthropic pauses some AI work and warns its technology has gotten riskier",
+      "post": {
+        "created_at": "2026-12-11T22:03:29+00:00",
+        "handle": "News: Global AI",
+        "id": "1797026609408",
+        "is_reply": false,
+        "is_repost": false,
+        "likes": 0,
+        "origin": "The Washington Post",
+        "reposts": 0,
+        "text": "Anthropic pauses some AI work and warns its technology has gotten riskier",
+        "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNQjdTdldsT0I1LTFLWkFsLUo5aTdkU0JnMkFEZ0RYYjE1cEdfelJTS0UwU1VhY2ZpclNNb2lQWE82Z09Ldi0xaDFMcm5EdHdUUjhtQXpKMWI3anczemo3QWtqSmQ2ak90MGlGSDFRTmZXUVpsb2daRjZIZFRHc2lsZFgtNDRZZUEzNGpSR0ZUalk2QnFSakliMW16RUtQYkd0NFA3R1Rrbm9jSzlqZnRSRmNPWGotYVhsRmZObjBnOURiZw?oc=5"
+      },
+      "queued_at": "2026-12-12T00:16:37.857428+00:00",
+      "score": 7.0,
+      "why": "Major AI company security disclosure by Anthropic, which is a wire story priority."
+    }
+  ],
   "page_links": {
     "Airtel": {
       "https://www.airtel.in/press-release/01-2016/airtel-expands-its-4g-footprint-across-15-towns-in-punjab-for-mobile-customers": "2026-09-17T07:46:50.716356+00:00",
@@ -42184,7 +42203,7 @@
     "naukri": 1796805337306,
     "news: big tech platforms": 1797027018814,
     "news: consumer internet india": 1797028213921,
-    "news: global ai": 1797031800747,
+    "news: global ai": 1797033237539,
     "news: global chips": 1797028863472,
     "news: global it services": 1797026340548,
     "news: india ai deeptech": 1797001785374,
@@ -42223,9 +42242,7 @@
     "zoho": 1796846733326
   },
   "source_health": {
-    "down": {
-      "News: India tech policy": "2026-12-12T00:01:31.200910+00:00"
-    }
+    "down": {}
   },
   "starlink_faq": {
     "articles": {
@@ -56338,7 +56355,7 @@
         ]
       }
     },
-    "at": "2026-12-12T05:34:22.749290+05:30",
+    "at": "2026-12-12T05:49:04.706943+05:30",
     "missing": {},
     "pending": [
       {
@@ -56448,17 +56465,17 @@
       "e-Gazette - MHA extraordinary",
       "e-Gazette - MeitY"
     ],
-    "last_server_run": "2026-12-12T00:01:36.148249+00:00",
+    "last_server_run": "2026-12-12T00:16:38.357109+00:00",
     "pages": {
       "https://www.enforcementdirectorate.gov.in/performance/performance-summary/": {
-        "checked": "2026-12-11T22:17:26.390003+00:00",
+        "checked": "2026-12-12T00:17:50.554692+00:00",
         "hash": "eac6b26a5cd6e9ac7f267bd88ce76f760e742c7852c6a223196cc04a575ff6ef",
         "lines": [
           "Sr.No | Title | Download"
         ]
       },
       "https://www.enforcementdirectorate.gov.in/performance/restitution-of-properties-assets/": {
-        "checked": "2026-12-11T22:17:18.399115+00:00",
+        "checked": "2026-12-12T00:17:42.962610+00:00",
         "hash": "88793739bdcf07239f85ad34eee8d947949c2cfb6c21d6adfb508d886f688b07",
         "lines": [
           "Sr. No. | Case Details | Quantum of Assets Restored (Rs. in Crore)",
@@ -56534,7 +56551,7 @@
         ]
       },
       "https://www.enforcementdirectorate.gov.in/performance/statistics/": {
-        "checked": "2026-12-11T22:17:22.444582+00:00",
+        "checked": "2026-12-12T00:17:46.808047+00:00",
         "hash": "7b3e28ce1fe3d4144d3c2ac8b8d392784ab8ea0889dd610a2bcd2c4902c1f6fe",
         "lines": [
           "Key details of PMLA cases up to 31.03.2026",
@@ -56589,10 +56606,10 @@
       "last": {
         "calendar": "2026-12-11T20:02:07.544783+00:00",
         "ls_reports": "2026-12-11T23:47:29.089456+00:00",
-        "rs_committee_press": "2026-12-11T22:17:13.119494+00:00",
-        "rs_press": "2026-12-11T22:17:08.111141+00:00",
-        "rs_reports": "2026-12-11T22:17:01.976076+00:00",
-        "rs_updates": "2026-12-11T22:17:14.500467+00:00"
+        "rs_committee_press": "2026-12-12T00:17:37.569594+00:00",
+        "rs_press": "2026-12-12T00:17:33.826943+00:00",
+        "rs_reports": "2026-12-12T00:17:29.288361+00:00",
+        "rs_updates": "2026-12-12T00:17:38.970940+00:00"
       }
     },
     "scanned": [
@@ -71691,7 +71708,7 @@
     ],
     "gazette_scanned": [],
     "health": {},
-    "last_run": "2026-12-12T00:03:18.008036+00:00",
+    "last_run": "2026-12-12T00:18:07.621470+00:00",
     "seen": [
       "x:2130274004275757264",
       "x:2130274051490971926",
