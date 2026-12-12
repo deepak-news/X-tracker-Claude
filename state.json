@@ -1,6 +1,6 @@
 {
   "ai_last_fail": "2026-12-11T21:16:03.390325+00:00",
-  "ai_last_ok": "2026-12-12T02:49:02.807572+00:00",
+  "ai_last_ok": "2026-12-12T03:05:30.344059+00:00",
   "alerted": [
     {
       "at": "2026-12-05T08:31:44.936899+00:00",
@@ -7400,29 +7400,6 @@
   ],
   "bureau": {
     "alerted": [
-      {
-        "at": "2026-11-22T12:53:43.923142+00:00",
-        "handle": "PIB Ministry of Culture",
-        "headline": "First SCO Civilisational Dialogue Forum concludes in New Delhi, reaffirming shared heritage",
-        "tier": 1,
-        "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2339975",
-        "words": [
-          "among",
-          "civilisational",
-          "concludes",
-          "cooperation",
-          "cultural",
-          "culture",
-          "delhi",
-          "dialogue",
-          "first",
-          "forum",
-          "heritage",
-          "member",
-          "ministry",
-          "nations"
-        ]
-      },
       {
         "at": "2026-11-22T13:08:47.166963+00:00",
         "handle": "PIB Ministry of Home Affairs",
@@ -16211,6 +16188,29 @@
           "gazette",
           "indirect"
         ]
+      },
+      {
+        "at": "2026-12-12T03:04:08.569360+00:00",
+        "handle": "MEA press releases",
+        "headline": "External Affairs Minister Dr. S. Jaishankar attends Canada-India AI Hackathon closing ceremony in Toronto",
+        "tier": 1,
+        "url": "https://www.mea.gov.in/press-releases?dtl/42051/External_Affairs_Minister_attends_CanadaIndia_AI_Hackathon_in_Toronto",
+        "words": [
+          "2026",
+          "affai",
+          "affairs",
+          "attends",
+          "canada",
+          "december",
+          "external",
+          "hackathon",
+          "mea",
+          "minister",
+          "press",
+          "releases",
+          "text",
+          "toronto"
+        ]
       }
     ],
     "gazette_mark": 278647,
@@ -17958,10 +17958,9 @@
     "health": {
       "down": {}
     },
-    "last_run": "2026-12-12T02:47:36.670993+00:00",
+    "last_run": "2026-12-12T03:04:08.579603+00:00",
     "pib_mark": 2348658,
     "seen": [
-      "site:ai:UN News|https://news.un.org/feed/view/en/story/2026/11/1168862",
       "site:Delhi Police press releases|dp-press:11/24/2026 12:00:00 AM|EAST DISTRICT POLICE INTENSIFIES WOMEN AND CHILD SAFETY CAMPAIGN THROUGH SELF DEFENCE TRAINING, AWARENESS PROGRAMMES AND SPECIAL PATROLLING",
       "site:Delhi Police press releases|dp-press:11/24/2026 12:00:00 AM|FIRING INCIDENT SOLVED BY PS NAND NAGRI OF NORTH EAST DISTRICT. TWO ACCUSED ARRESTED FOR FIRING AT A SHOP IN SUNDER NAGRI.",
       "site:ICC|https://www.icc-cricket.com/media-releases/icc-women-s-emerging-nations-trophy-stars-contintue-to-rise-in-icc-women-s-t20i-player-rankings",
@@ -20457,16 +20456,6 @@
       "feed:http://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13781&Mode=0",
       "feed:http://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13785&Mode=0",
       "feed:http://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13777&Mode=0",
-      "feed:http://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64171",
-      "feed:http://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64173",
-      "feed:http://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64177",
-      "feed:http://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64176",
-      "feed:http://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64179",
-      "feed:http://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64178",
-      "feed:http://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64174",
-      "feed:http://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64172",
-      "feed:http://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64175",
-      "feed:http://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64170",
       "site:ai:UN News|https://news.un.org/feed/view/en/story/2026/12/1168984",
       "feed:https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64024",
       "feed:https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64025",
@@ -20478,6 +20467,17 @@
       "feed:https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64021",
       "feed:https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64022",
       "feed:https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64023",
+      "mea:42003",
+      "feed:http://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64171",
+      "feed:http://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64173",
+      "feed:http://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64177",
+      "feed:http://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64176",
+      "feed:http://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64179",
+      "feed:http://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64178",
+      "feed:http://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64174",
+      "feed:http://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64172",
+      "feed:http://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64175",
+      "feed:http://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64170",
       "feed:https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13747&Mode=0",
       "feed:https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13748&Mode=0",
       "feed:https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13749&Mode=0",
@@ -20708,7 +20708,6 @@
       "mea:41994",
       "mea:41995",
       "mea:42011",
-      "mea:42003",
       "mea:42006",
       "mea:42010",
       "mea:42012",
@@ -20960,7 +20959,8 @@
       "site:ai:UN News|https://news.un.org/feed/view/en/story/2026/12/1168985",
       "site:ai:UN News|https://news.un.org/feed/view/en/story/2026/12/1168990",
       "site:ai:UN News|https://news.un.org/feed/view/en/story/2026/12/1168992",
-      "site:ai:UN News|https://news.un.org/feed/view/en/story/2026/12/1168993"
+      "site:ai:UN News|https://news.un.org/feed/view/en/story/2026/12/1168993",
+      "mea:42051"
     ],
     "source_failures": {},
     "sources": [
@@ -25622,7 +25622,6 @@
     "1797004738032",
     "1797001676694",
     "1797007452009",
-    "1797011760469",
     "1796961401213",
     "1796971981964",
     "1796980456422",
@@ -25640,21 +25639,23 @@
     "1797009900317",
     "1797039515772",
     "1797040143750",
-    "1795680621267",
-    "1796823116921",
     "1796971399248",
-    "1796979022449",
-    "1796980272671",
-    "1796982382116",
     "1796986800098",
     "1796992425563",
-    "1796994035177",
-    "1797000045645",
-    "1797002255863",
     "1797009778727",
     "1797024233380",
-    "1797026340548",
-    "1797041698002",
+    "1792620089961",
+    "1792674949626",
+    "1796960017310",
+    "1796965486165",
+    "1796967673153",
+    "1796977062523",
+    "1796977080387",
+    "1796978757071",
+    "1796987196297",
+    "1796988420662",
+    "1796990760173",
+    "1797033352702",
     "1749641400490",
     "1751544000582",
     "1752163200631",
@@ -26338,13 +26339,11 @@
     "1792584020171",
     "1792587694944",
     "1792601156549",
-    "1792620089961",
     "1792623686741",
     "1792656948850",
     "1792664152667",
     "1792674055003",
     "1792674175067",
-    "1792674949626",
     "1792679424591",
     "1792692083301",
     "1792699200319",
@@ -26605,6 +26604,7 @@
     "1795596352201",
     "1795603559558",
     "1795633200135",
+    "1795680621267",
     "1795683602638",
     "1795726800304",
     "1795778583364",
@@ -26771,6 +26771,7 @@
     "1796817659871",
     "1796818498050",
     "1796821200905",
+    "1796823116921",
     "1796824855248",
     "1796826600347",
     "1796829256389",
@@ -26844,7 +26845,6 @@
     "1796958000581",
     "1796958281623",
     "1796959621385",
-    "1796960017310",
     "1796960382239",
     "1796961360274",
     "1796961919404",
@@ -26856,9 +26856,7 @@
     "1796963504571",
     "1796963908123",
     "1796963976894",
-    "1796965486165",
     "1796965531993",
-    "1796967673153",
     "1796968498543",
     "1796968745811",
     "1796969874349",
@@ -26878,12 +26876,11 @@
     "1796976000284",
     "1796976593404",
     "1796976635565",
-    "1796977062523",
-    "1796977080387",
     "1796977483038",
     "1796978280367",
-    "1796978757071",
+    "1796979022449",
     "1796979120125",
+    "1796980272671",
     "1796980620030",
     "1796980780816",
     "1796980860562",
@@ -26893,6 +26890,7 @@
     "1796981400686",
     "1796982000326",
     "1796982266510",
+    "1796982382116",
     "1796982519516",
     "1796982677192",
     "1796983203898",
@@ -26909,9 +26907,7 @@
     "1796986213906",
     "1796986722959",
     "1796987132877",
-    "1796987196297",
     "1796987753004",
-    "1796988420662",
     "1796988557944",
     "1796988561198",
     "1796988563652",
@@ -26921,7 +26917,6 @@
     "1796989931383",
     "1796990105260",
     "1796990640878",
-    "1796990760173",
     "1796991198990",
     "1796993605185",
     "1796993610544",
@@ -26929,6 +26924,7 @@
     "1796993614163",
     "1796993616867",
     "1796994012881",
+    "1796994035177",
     "1796994035380",
     "1796994180687",
     "1796995799030",
@@ -26940,11 +26936,13 @@
     "1796999073005",
     "1796999279034",
     "1796999535767",
+    "1797000045645",
     "1797000210854",
     "1797000472911",
     "1797000734408",
     "1797001174282",
     "1797001200694",
+    "1797002255863",
     "1797002435858",
     "1797002595616",
     "1797003301202",
@@ -26970,6 +26968,7 @@
     "1797011243452",
     "1797011255515",
     "1797011280149",
+    "1797011760469",
     "1797011965238",
     "1797012434221",
     "1797012638972",
@@ -27001,6 +27000,7 @@
     "1797024706862",
     "1797025507621",
     "1797025755894",
+    "1797026340548",
     "1797026609408",
     "1797027018814",
     "1797027840284",
@@ -27010,12 +27010,12 @@
     "1797028939619",
     "1797031800747",
     "1797033237539",
-    "1797033352702",
     "1797034620798",
     "1797035100495",
     "1797037200328",
     "1797039780722",
     "1797040619925",
+    "1797041698002",
     "2344201",
     "2344284",
     "2344307",
@@ -27057,7 +27057,7 @@
     "2348656"
   ],
   "last_digest_hour": "2026-12-12T08",
-  "last_success": "2026-12-12T02:46:08.642088+00:00",
+  "last_success": "2026-12-12T03:01:40.857970+00:00",
   "national": {
     "alerted": [
       {
@@ -37834,16 +37834,14 @@
     "health": {
       "down": {
         "CBI": "2026-10-01T19:20:11.147171+00:00",
-        "NPCI": "2026-12-12T02:47:20.369396+00:00",
         "State: Maharashtra": "2026-10-01T19:20:11.147171+00:00",
         "State: Tamil Nadu": "2026-10-01T19:20:11.147171+00:00"
       },
       "warned": "2026-12-11T05:03:26.550129+00:00"
     },
-    "last_run": "2026-12-12T02:47:21.351437+00:00",
+    "last_run": "2026-12-12T03:03:51.810391+00:00",
     "pib_mark": 2348658,
     "seen": [
-      "pib:2341271",
       "pib:2341320",
       "pib:2341316",
       "pib:2341296",
@@ -40289,6 +40287,7 @@
       "feed:http://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64178",
       "feed:http://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64173",
       "site:ai:UN News|https://news.un.org/feed/view/en/story/2026/12/1168984",
+      "mea:42003",
       "feed:https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64023",
       "feed:https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64021",
       "feed:https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64030",
@@ -40586,7 +40585,6 @@
       "mea:41803",
       "mea:41040",
       "mea:41880",
-      "mea:42003",
       "mea:42006",
       "mea:42010",
       "mea:42012",
@@ -40842,15 +40840,13 @@
       "site:ai:UN News|https://news.un.org/feed/view/en/story/2026/12/1168985",
       "site:ai:UN News|https://news.un.org/feed/view/en/story/2026/12/1168990",
       "site:ai:UN News|https://news.un.org/feed/view/en/story/2026/12/1168992",
-      "site:ai:UN News|https://news.un.org/feed/view/en/story/2026/12/1168993"
+      "site:ai:UN News|https://news.un.org/feed/view/en/story/2026/12/1168993",
+      "mea:42051"
     ],
     "source_failures": {
       "CBI": {
         "count": 19,
         "until": "2026-09-21T17:32:43.475440+00:00"
-      },
-      "NPCI": {
-        "count": 1
       },
       "State: Maharashtra": {
         "count": 19,
@@ -42229,8 +42225,8 @@
   },
   "source_health": {
     "down": {
-      "News: Global IT services": "2026-12-12T02:46:04.149187+00:00",
-      "REG NPCI": "2026-12-12T02:46:04.149187+00:00"
+      "News: India AI deeptech": "2026-12-12T03:01:39.082233+00:00",
+      "News: India semiconductors": "2026-12-12T03:01:39.082233+00:00"
     }
   },
   "starlink_faq": {
@@ -56344,7 +56340,7 @@
         ]
       }
     },
-    "at": "2026-12-12T08:18:33.600731+05:30",
+    "at": "2026-12-12T08:35:04.291456+05:30",
     "missing": {},
     "pending": [
       {
@@ -56438,7 +56434,7 @@
       "e-Gazette - MHA extraordinary",
       "e-Gazette - MeitY"
     ],
-    "last_server_run": "2026-12-12T02:46:09.010745+00:00",
+    "last_server_run": "2026-12-12T03:01:41.251622+00:00",
     "pages": {
       "https://www.enforcementdirectorate.gov.in/performance/performance-summary/": {
         "checked": "2026-12-12T02:33:23.466158+00:00",
@@ -71704,13 +71700,8 @@
     ],
     "gazette_scanned": [],
     "health": {},
-    "last_run": "2026-12-12T02:47:28.544502+00:00",
+    "last_run": "2026-12-12T03:03:58.236573+00:00",
     "seen": [
-      "x:2130286777600762338",
-      "x:2130286865131721002",
-      "x:2130286955439272110",
-      "x:2130287274298589445",
-      "x:2130287332775399706",
       "x:2130287773190123645",
       "x:2130287938374377854",
       "x:2130288351240712405",
@@ -74705,7 +74696,12 @@
       "x:2131578445310403007",
       "x:2131580098759508463",
       "x:2131580133320646970",
-      "x:2131580374916423948"
+      "x:2131580374916423948",
+      "x:2131580734351843608",
+      "x:2131581222971453446",
+      "x:2131582446848405518",
+      "x:2131583597043990990",
+      "x:2131584830231990691"
     ],
     "source_failures": {},
     "sources": []
