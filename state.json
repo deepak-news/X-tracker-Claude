@@ -1,26 +1,7 @@
 {
   "ai_last_fail": "2026-12-11T21:16:03.390325+00:00",
-  "ai_last_ok": "2026-12-12T13:19:58.251097+00:00",
+  "ai_last_ok": "2026-12-12T13:35:49.703446+00:00",
   "alerted": [
-    {
-      "at": "2026-12-06T04:31:15.132265+00:00",
-      "handle": "News: Consumer internet India",
-      "headline": "FDA crackdown on quick commerce stores in Pune",
-      "tier": 0,
-      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOOHFmQ2h4RUNpZlVkOGRpTW5Rb1NOZ3J5T2hqZUxLMjdCLVVGYUdYOEI4WHZqTXdFNXprbjhncEdaNnozNWpMNXU3eFhha0d0UVNZbE1zRXRYcDdsRkhtXzFxZWJpNHJaLWpQMVR2V2dkbHVNbWtBeE50QTRxYkVNVkxOaFp4S2lxTktEWHg4dHhpaW9QVUV0TW5uUF9WTHZMeHlMY2RMamVYMWE5eXg3T09POEE5UmZJMFRoTUFZcDJobkJEN1NqVXBtUVdxeHJKRDJ6MHRQd2RJWlpUd3fSAeMBQVVfeXFMTlp2ZUlJeW53em9kTFA1R2dnSmJ5aU04RGJRUFB0RWdOQzEwLWdvdzZ2a3hYYWRvRVVKYkpCaG9ZRVI0a3JpZzZZTi1Icm9XWnhyamVUb0hWUFNFOHdKTXBSY1dXR1pMc1BGbDNkUlBmQ1NPNklkV1hjNlZxUGxWN0hlMlY4b2ZHdUdOU0J4Z1ZnMjhEMGNYUzJ4LUFQVzFaRzYtaHVmLTczZzk1TUJYZ3FFb3k4clJwRDB6VEo4YVIzaWwwUmhzVEVWYlhsMlkwRkxvSGxUZGJJbC13Y1lhX2JBZm8?oc=5",
-      "words": [
-        "blinkit",
-        "commerce",
-        "crackdown",
-        "fda",
-        "lapses",
-        "other",
-        "pune",
-        "quick",
-        "stores",
-        "zepto"
-      ]
-    },
     {
       "at": "2026-12-06T06:16:14.505353+00:00",
       "handle": "Cognizant",
@@ -7400,32 +7381,28 @@
         "sam",
         "takes"
       ]
+    },
+    {
+      "at": "2026-12-12T13:31:18.146362+00:00",
+      "handle": "News: Global AI",
+      "headline": "OpenAI plans major investment in Telangana AI infrastructure and data centres",
+      "tier": 0,
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOVTRtZ2lUdW9PSmpiYnpoSzhJOWhMQ1k0bENHQlByQi1xM0xVdHFzTWdoWEM3dlc0bTRjYkd1eHVOalhpYjdQcFhTbHlwSmg2N1h6dFByNTUwQWVOV2xrVTZ6bllMQTFaNXVCVTJYbHE2MXp1RFlLWTdkS0F5NWd5cDZyWTFySFk1OVRpaHJCdHBjZ3hZVzZpdjlnbTJNMXYtMXAwbXpxT1Zaekk1WHlQRGtyS21vb1ROTWl2YkJMOEo1U21PQllDUnY5RHhOSVhpZndkTGNNNURfd9IB3wFBVV95cUxOdTZpSDdxeHg2RGZGanYtNFZpZ1ozRkZvMHhiVTZFY25vRlBoNmROZngxNi1tbHJTeFBraHhrUGFMdDBQT0dqRUd1RmppdGNuUFNFY2JFVmJXd0c2TG1qNHlqY1ZudDVfTmZnRVNLa2U1N1JNNUpZX1R4M1lyQ2prOGVNbi1vdXlDY2Y4Qkxsc09jNEo2c2JZdE12U3VsWHdIM0tOemdMenQzWjkteDRTU2xHOVY0aHd5dkF4aVZQZV81eGI3clVoTi1IRFhmSUViaWtJYi1tRkYtRWNueVdB?oc=5",
+      "words": [
+        "centres",
+        "chart",
+        "computing",
+        "data",
+        "infrastructure",
+        "investment",
+        "major",
+        "openai",
+        "telangana"
+      ]
     }
   ],
   "bureau": {
     "alerted": [
-      {
-        "at": "2026-11-23T10:47:17.704601+00:00",
-        "handle": "MEA press releases",
-        "headline": "India and Nepal issue joint press release following bilateral talks in New Delhi",
-        "tier": 1,
-        "url": "https://www.mea.gov.in/press-releases?dtl/41993/Joint_Press_Release_on_the_State_Visit_of_the_Prime_Minister_of_Nepal_to_India_November_2223_2026",
-        "words": [
-          "2026",
-          "joint",
-          "mea",
-          "minister",
-          "nepal",
-          "november",
-          "press",
-          "prime",
-          "release",
-          "releases",
-          "state",
-          "text",
-          "visit"
-        ]
-      },
       {
         "at": "2026-11-23T11:06:27.190449+00:00",
         "handle": "Gazette Ministry of Commerce and Industry",
@@ -16225,9 +16202,32 @@
           "sect",
           "section"
         ]
+      },
+      {
+        "at": "2026-12-12T13:34:09.037269+00:00",
+        "handle": "Gazette Ministry of Home Affairs",
+        "headline": "Government notifies commencement date for Union Territories Laws Amendment Act",
+        "tier": 1,
+        "url": "https://egazette.gov.in/WriteReadData/2026/278702.pdf",
+        "words": [
+          "12th",
+          "2026",
+          "act",
+          "affairs",
+          "amendment",
+          "appointment",
+          "date",
+          "day",
+          "december",
+          "extraordinary",
+          "gazette",
+          "home",
+          "laws",
+          "ministry"
+        ]
       }
     ],
-    "gazette_mark": 278701,
+    "gazette_mark": 278702,
     "gazette_scanned": [
       "CG-BR-E-06102026-276862",
       "CG-BR-E-06102026-276876",
@@ -18006,15 +18006,15 @@
       "CG-DL-E-12122026-278698",
       "CG-DL-E-12122026-278700",
       "CG-DL-E-12122026-278687",
-      "CG-DL-E-12122026-278701"
+      "CG-DL-E-12122026-278701",
+      "CG-DL-E-12122026-278702"
     ],
     "health": {
       "down": {}
     },
-    "last_run": "2026-12-12T13:17:59.547523+00:00",
+    "last_run": "2026-12-12T13:34:09.046507+00:00",
     "pib_mark": 2348842,
     "seen": [
-      "pib:2341174",
       "pib:2341185",
       "pib:2341193",
       "pib:2341194",
@@ -20487,16 +20487,6 @@
       "gazette:CG-AP-E-11122026-278642",
       "gazette:CG-WB-E-11122026-278643",
       "gazette:CG-MH-E-11122026-278644",
-      "feed:http://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64184",
-      "feed:http://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64182",
-      "feed:http://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64180",
-      "feed:http://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64183",
-      "feed:http://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64185",
-      "feed:http://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64187",
-      "feed:http://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64181",
-      "feed:http://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64186",
-      "feed:http://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64188",
-      "feed:http://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64189",
       "gazette:CG-MH-E-11122026-278646",
       "gazette:CG-MH-E-11122026-278645",
       "feed:https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64024",
@@ -20509,6 +20499,17 @@
       "feed:https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64021",
       "feed:https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64022",
       "feed:https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64023",
+      "gazette:CG-MH-E-11122026-278647",
+      "feed:http://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64184",
+      "feed:http://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64182",
+      "feed:http://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64180",
+      "feed:http://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64183",
+      "feed:http://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64185",
+      "feed:http://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64187",
+      "feed:http://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64181",
+      "feed:http://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64186",
+      "feed:http://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64188",
+      "feed:http://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64189",
       "feed:https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13747&Mode=0",
       "feed:https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13748&Mode=0",
       "feed:https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13749&Mode=0",
@@ -20519,7 +20520,6 @@
       "feed:https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13754&Mode=0",
       "feed:https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13755&Mode=0",
       "feed:https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13753&Mode=0",
-      "gazette:CG-MH-E-11122026-278647",
       "gazette:CG-DL-E-12122026-278620",
       "gazette:CG-DL-E-12122026-278655",
       "gazette:CG-DL-E-12122026-278654",
@@ -21013,7 +21013,8 @@
       "pib:2348836",
       "gazette:CG-DL-E-12122026-278687",
       "pib:2348842",
-      "gazette:CG-DL-E-12122026-278701"
+      "gazette:CG-DL-E-12122026-278701",
+      "gazette:CG-DL-E-12122026-278702"
     ],
     "source_failures": {},
     "sources": [
@@ -21108,9 +21109,6 @@
     "nano-banana-pro-preview": "2026-12-08T05:20:02.404319+00:00"
   },
   "handled": [
-    "1796533237852",
-    "1796461200129",
-    "1796495233242",
     "1796500172658",
     "1796504724428",
     "1796515200745",
@@ -25655,9 +25653,6 @@
     "1796990780916",
     "1797009778727",
     "1797012960704",
-    "1797017883469",
-    "1797045464836",
-    "1797059433179",
     "1796991446343",
     "1796991773918",
     "1797011280149",
@@ -25674,12 +25669,6 @@
     "1797004767563",
     "1797031424202",
     "1797043134505",
-    "1797047801904",
-    "1797054473561",
-    "1797058163586",
-    "1797060632856",
-    "1797073179864",
-    "1797076368477",
     "1750840795868",
     "1753336790111",
     "1753961193710",
@@ -25693,12 +25682,29 @@
     "1792620089961",
     "1792674949626",
     "1797011017612",
-    "1797015600485",
-    "1797028863472",
     "1797071381296",
     "1797073009193",
-    "1797073800491",
-    "1797074014168",
+    "1796995438341",
+    "1797002829886",
+    "1797012341205",
+    "1797012350149",
+    "1797019500758",
+    "1797049137100",
+    "1797049833270",
+    "1797051580168",
+    "1797054854885",
+    "1797055200014",
+    "1797063636857",
+    "1797068722312",
+    "1797069510881",
+    "1797071628503",
+    "1797074246771",
+    "1797076219845",
+    "1797076368319",
+    "1797078380269",
+    "1797078406753",
+    "1797079057951",
+    "1797080460066",
     "1749641400490",
     "1751544000582",
     "1752163200631",
@@ -26897,7 +26903,6 @@
     "1796993614163",
     "1796993616867",
     "1796994012881",
-    "1796995438341",
     "1796996675169",
     "1796996853898",
     "1796997885780",
@@ -26912,7 +26917,6 @@
     "1797001174282",
     "1797001785374",
     "1797002435858",
-    "1797002829886",
     "1797003738580",
     "1797004804991",
     "1797004928193",
@@ -26929,19 +26933,18 @@
     "1797009662100",
     "1797010320523",
     "1797011100530",
-    "1797012341205",
-    "1797012350149",
     "1797012434221",
     "1797012638972",
     "1797012960327",
     "1797013080630",
     "1797014584617",
+    "1797015600485",
     "1797015600570",
     "1797015601941",
     "1797016747463",
+    "1797017883469",
     "1797018002222",
     "1797018898985",
-    "1797019500758",
     "1797019669226",
     "1797019669699",
     "1797020267782",
@@ -26958,6 +26961,7 @@
     "1797028020579",
     "1797028096152",
     "1797028213921",
+    "1797028863472",
     "1797028939619",
     "1797031800747",
     "1797033237539",
@@ -26970,37 +26974,38 @@
     "1797042600583",
     "1797043143537",
     "1797045203186",
+    "1797045464836",
     "1797045761610",
     "1797046117647",
     "1797046500585",
     "1797047191354",
+    "1797047801904",
     "1797047869659",
     "1797048017084",
     "1797048176956",
     "1797048882774",
-    "1797049137100",
     "1797049440608",
     "1797049740951",
-    "1797049833270",
     "1797050224796",
     "1797050318779",
     "1797051300616",
     "1797051540072",
-    "1797051580168",
     "1797053107568",
     "1797054120489",
     "1797054179708",
-    "1797054854885",
-    "1797055200014",
+    "1797054473561",
     "1797055410760",
     "1797055500686",
     "1797056115563",
     "1797056964564",
     "1797057000231",
+    "1797058163586",
     "1797058620951",
     "1797058769387",
     "1797058789880",
+    "1797059433179",
     "1797060598569",
+    "1797060632856",
     "1797060690379",
     "1797060736790",
     "1797060890243",
@@ -27010,7 +27015,6 @@
     "1797062443107",
     "1797062700104",
     "1797062937180",
-    "1797063636857",
     "1797063701815",
     "1797064200562",
     "1797064262979",
@@ -27030,9 +27034,8 @@
     "1797068256264",
     "1797068418557",
     "1797068617114",
-    "1797068722312",
     "1797068802827",
-    "1797069510881",
+    "1797069329341",
     "1797069575841",
     "1797069600163",
     "1797069600530",
@@ -27040,33 +27043,31 @@
     "1797070620411",
     "1797070985080",
     "1797071520419",
-    "1797071628503",
     "1797072649711",
     "1797072942118",
     "1797073020528",
     "1797073133180",
+    "1797073179864",
     "1797073380619",
     "1797073784164",
-    "1797074246771",
+    "1797073800491",
+    "1797074014168",
     "1797074355786",
     "1797074640173",
     "1797074954782",
     "1797075106710",
     "1797075360605",
-    "1797076219845",
-    "1797076368319",
+    "1797076368477",
     "1797076521255",
     "1797076920126",
     "1797077253330",
     "1797077580936",
-    "1797078380269",
-    "1797078406753",
     "1797078674296",
-    "1797079057951",
     "1797079593276",
     "1797080393254",
-    "1797080460066",
+    "1797080460013",
     "1797080805871",
+    "1797081120511",
     "2344201",
     "2344284",
     "2344307",
@@ -27109,8 +27110,8 @@
     "2348812",
     "2348827"
   ],
-  "last_digest_hour": "2026-12-12T18",
-  "last_success": "2026-12-12T13:16:06.435131+00:00",
+  "last_digest_hour": "2026-12-12T19",
+  "last_success": "2026-12-12T13:31:18.240482+00:00",
   "national": {
     "alerted": [
       {
@@ -35896,9 +35897,8 @@
         ]
       }
     ],
-    "gazette_mark": 278701,
+    "gazette_mark": 278702,
     "gazette_scanned": [
-      "CG-DL-E-29092026-276617",
       "CG-DL-E-29092026-276609",
       "CG-DL-E-29092026-276612",
       "CG-DL-E-29092026-276616",
@@ -37897,7 +37897,8 @@
       "CG-DL-E-12122026-278698",
       "CG-DL-E-12122026-278700",
       "CG-DL-E-12122026-278687",
-      "CG-DL-E-12122026-278701"
+      "CG-DL-E-12122026-278701",
+      "CG-DL-E-12122026-278702"
     ],
     "health": {
       "down": {
@@ -37907,10 +37908,9 @@
       },
       "warned": "2026-12-12T05:03:42.130627+00:00"
     },
-    "last_run": "2026-12-12T13:17:30.125809+00:00",
+    "last_run": "2026-12-12T13:33:27.924209+00:00",
     "pib_mark": 2348842,
     "seen": [
-      "pib:2341892",
       "pib:2341877",
       "pib:2341737",
       "pib:2341812",
@@ -40325,16 +40325,6 @@
       "gazette:CG-AP-E-11122026-278642",
       "gazette:CG-MH-E-11122026-278646",
       "gazette:CG-MH-E-11122026-278645",
-      "feed:https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64023",
-      "feed:https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64021",
-      "feed:https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64030",
-      "feed:https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64026",
-      "feed:https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64025",
-      "feed:https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64029",
-      "feed:https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64022",
-      "feed:https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64027",
-      "feed:https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64024",
-      "feed:https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64028",
       "feed:http://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64187",
       "feed:http://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64185",
       "feed:http://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64184",
@@ -40345,6 +40335,17 @@
       "feed:http://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64182",
       "feed:http://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64183",
       "feed:http://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64188",
+      "gazette:CG-MH-E-11122026-278647",
+      "feed:https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64023",
+      "feed:https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64021",
+      "feed:https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64030",
+      "feed:https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64026",
+      "feed:https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64025",
+      "feed:https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64029",
+      "feed:https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64022",
+      "feed:https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64027",
+      "feed:https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64024",
+      "feed:https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64028",
       "feed:http://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13777&Mode=0",
       "feed:http://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13785&Mode=0",
       "feed:http://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13781&Mode=0",
@@ -40355,7 +40356,6 @@
       "feed:http://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13778&Mode=0",
       "feed:http://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13780&Mode=0",
       "feed:http://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13782&Mode=0",
-      "gazette:CG-MH-E-11122026-278647",
       "gazette:CG-DL-E-12122026-278620",
       "gazette:CG-DL-E-12122026-278655",
       "gazette:CG-DL-E-12122026-278654",
@@ -40909,7 +40909,8 @@
       "pib:2348836",
       "gazette:CG-DL-E-12122026-278687",
       "pib:2348842",
-      "gazette:CG-DL-E-12122026-278701"
+      "gazette:CG-DL-E-12122026-278701",
+      "gazette:CG-DL-E-12122026-278702"
     ],
     "source_failures": {
       "CBI": {
@@ -40981,26 +40982,7 @@
       "site: WTO"
     ]
   },
-  "news_queue": [
-    {
-      "headline": "OpenAI plans major investment in Telangana AI infrastructure and data centres",
-      "post": {
-        "created_at": "2026-12-12T12:07:33+00:00",
-        "handle": "News: Global AI",
-        "id": "1797077253330",
-        "is_reply": false,
-        "is_repost": false,
-        "likes": 0,
-        "origin": "Telegraph India",
-        "reposts": 0,
-        "text": "OpenAI to chart major Telangana investment in AI infrastructure, data centres and computing",
-        "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOVTRtZ2lUdW9PSmpiYnpoSzhJOWhMQ1k0bENHQlByQi1xM0xVdHFzTWdoWEM3dlc0bTRjYkd1eHVOalhpYjdQcFhTbHlwSmg2N1h6dFByNTUwQWVOV2xrVTZ6bllMQTFaNXVCVTJYbHE2MXp1RFlLWTdkS0F5NWd5cDZyWTFySFk1OVRpaHJCdHBjZ3hZVzZpdjlnbTJNMXYtMXAwbXpxT1Zaekk1WHlQRGtyS21vb1ROTWl2YkJMOEo1U21PQllDUnY5RHhOSVhpZndkTGNNNURfd9IB3wFBVV95cUxOdTZpSDdxeHg2RGZGanYtNFZpZ1ozRkZvMHhiVTZFY25vRlBoNmROZngxNi1tbHJTeFBraHhrUGFMdDBQT0dqRUd1RmppdGNuUFNFY2JFVmJXd0c2TG1qNHlqY1ZudDVfTmZnRVNLa2U1N1JNNUpZX1R4M1lyQ2prOGVNbi1vdXlDY2Y4Qkxsc09jNEo2c2JZdE12U3VsWHdIM0tOemdMenQzWjkteDRTU2xHOVY0aHd5dkF4aVZQZV81eGI3clVoTi1IRFhmSUViaWtJYi1tRkYtRWNueVdB?oc=5"
-      },
-      "queued_at": "2026-12-12T12:45:57.536065+00:00",
-      "score": 8.0,
-      "why": "This is a significant new investment and partnership deal by a major AI company in India."
-    }
-  ],
+  "news_queue": [],
   "page_links": {
     "Airtel": {
       "https://www.airtel.in/press-release/01-2016/airtel-expands-its-4g-footprint-across-15-towns-in-punjab-for-mobile-customers": "2026-09-17T07:46:50.716356+00:00",
@@ -42205,7 +42187,7 @@
       "meeting:RS|2403",
       "meeting:RS|2415"
     ],
-    "sent_on": "2026-12-11"
+    "sent_on": "2026-12-12"
   },
   "seen": {
     "airtel": 1791353787219,
@@ -42270,9 +42252,9 @@
     "microsoft service status": 1796755553446,
     "mistral ai": 1796299209792,
     "naukri": 1796805337306,
-    "news: big tech platforms": 1797080460066,
+    "news: big tech platforms": 1797081120511,
     "news: consumer internet india": 1797076368477,
-    "news: global ai": 1797080805871,
+    "news: global ai": 1797081120511,
     "news: global chips": 1797080393254,
     "news: global it services": 1797068141997,
     "news: india ai deeptech": 1797073800491,
@@ -56424,7 +56406,7 @@
         ]
       }
     },
-    "at": "2026-12-12T18:48:59.401619+05:30",
+    "at": "2026-12-12T19:05:19.648933+05:30",
     "missing": {},
     "pending": [
       {
@@ -56518,17 +56500,17 @@
       "e-Gazette - MHA extraordinary",
       "e-Gazette - MeitY"
     ],
-    "last_server_run": "2026-12-12T13:16:06.956518+00:00",
+    "last_server_run": "2026-12-12T13:31:18.661132+00:00",
     "pages": {
       "https://www.enforcementdirectorate.gov.in/performance/performance-summary/": {
-        "checked": "2026-12-12T11:32:36.331046+00:00",
+        "checked": "2026-12-12T13:33:07.874153+00:00",
         "hash": "eac6b26a5cd6e9ac7f267bd88ce76f760e742c7852c6a223196cc04a575ff6ef",
         "lines": [
           "Sr.No | Title | Download"
         ]
       },
       "https://www.enforcementdirectorate.gov.in/performance/restitution-of-properties-assets/": {
-        "checked": "2026-12-12T11:32:29.044913+00:00",
+        "checked": "2026-12-12T13:32:59.767635+00:00",
         "hash": "88793739bdcf07239f85ad34eee8d947949c2cfb6c21d6adfb508d886f688b07",
         "lines": [
           "Sr. No. | Case Details | Quantum of Assets Restored (Rs. in Crore)",
@@ -56604,7 +56586,7 @@
         ]
       },
       "https://www.enforcementdirectorate.gov.in/performance/statistics/": {
-        "checked": "2026-12-12T11:32:32.647819+00:00",
+        "checked": "2026-12-12T13:33:03.827970+00:00",
         "hash": "7b3e28ce1fe3d4144d3c2ac8b8d392784ab8ea0889dd610a2bcd2c4902c1f6fe",
         "lines": [
           "Key details of PMLA cases up to 31.03.2026",
@@ -56659,14 +56641,13 @@
       "last": {
         "calendar": "2026-12-12T08:16:26.518087+00:00",
         "ls_reports": "2026-12-12T12:32:34.925613+00:00",
-        "rs_committee_press": "2026-12-12T11:32:23.327122+00:00",
-        "rs_press": "2026-12-12T11:32:18.473336+00:00",
-        "rs_reports": "2026-12-12T11:32:14.375256+00:00",
-        "rs_updates": "2026-12-12T11:32:25.225803+00:00"
+        "rs_committee_press": "2026-12-12T13:32:53.832146+00:00",
+        "rs_press": "2026-12-12T13:32:49.340286+00:00",
+        "rs_reports": "2026-12-12T13:32:45.095535+00:00",
+        "rs_updates": "2026-12-12T13:32:55.605131+00:00"
       }
     },
     "scanned": [
-      "CG-DL-E-05112026-277692",
       "CG-DL-E-05112026-277693",
       "CG-DL-E-05112026-277695",
       "CG-DL-E-05112026-277697",
@@ -57123,6 +57104,7 @@
       "CG-DL-E-12122026-278698",
       "CG-DL-E-12122026-278700",
       "CG-DL-E-12122026-278701",
+      "CG-DL-E-12122026-278702",
       "CG-DL-E-13102026-277090",
       "CG-DL-E-13102026-277094",
       "CG-DL-E-13102026-277095",
@@ -59738,7 +59720,10 @@
       "gazette:CG-DL-E-12122026-278700|MHA_FINANCE_MAIL_TO",
       "gazette:CG-DL-E-12122026-278701|GAZETTE_MAIL_TO",
       "gazette:CG-DL-E-12122026-278701|GAZETTE_DESKS:law",
-      "gazette:CG-DL-E-12122026-278701|MHA_FINANCE_MAIL_TO"
+      "gazette:CG-DL-E-12122026-278701|MHA_FINANCE_MAIL_TO",
+      "gazette:CG-DL-E-12122026-278702",
+      "gazette:CG-DL-E-12122026-278702|GAZETTE_MAIL_TO",
+      "gazette:CG-DL-E-12122026-278702|MHA_FINANCE_MAIL_TO"
     ]
   },
   "x_test": {
@@ -71674,17 +71659,8 @@
     ],
     "gazette_scanned": [],
     "health": {},
-    "last_run": "2026-12-12T13:17:38.704098+00:00",
+    "last_run": "2026-12-12T13:33:38.920097+00:00",
     "seen": [
-      "x:2130576444028035168",
-      "x:2130576447358267819",
-      "x:2130576486277234734",
-      "x:2130576840716955694",
-      "x:2130576978768240906",
-      "x:2130576989228789928",
-      "x:2130577079511224459",
-      "x:2130577104047894954",
-      "x:2130577539966091611",
       "x:2130577567027769602",
       "x:2130578624847999015",
       "x:2130579357420962118",
@@ -74675,7 +74651,16 @@
       "x:2131737729436352562",
       "x:2131737747899777083",
       "x:2131737819282546867",
-      "x:2131738237056254428"
+      "x:2131738237056254428",
+      "x:2131739669264306420",
+      "x:2131740169208562079",
+      "x:2131741501403402743",
+      "x:2131741648937967955",
+      "x:2131741796766286093",
+      "x:2131741903205126246",
+      "x:2131742029424300395",
+      "x:2131742449311895652",
+      "x:2131742457331368189"
     ],
     "source_failures": {},
     "sources": []
