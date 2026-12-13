@@ -1,6 +1,6 @@
 {
   "ai_last_fail": "2026-12-11T21:16:03.390325+00:00",
-  "ai_last_ok": "2026-12-13T09:36:04.689534+00:00",
+  "ai_last_ok": "2026-12-13T09:49:44.272658+00:00",
   "alerted": [
     {
       "at": "2026-12-06T11:31:29.176062+00:00",
@@ -7404,51 +7404,6 @@
   ],
   "bureau": {
     "alerted": [
-      {
-        "at": "2026-11-24T19:25:17.989778+00:00",
-        "handle": "Gazette Ministry of Fisheries, Animal Husbandry and Dairying",
-        "headline": "Government amends First Schedule of Indian Veterinary Council Act",
-        "tier": 1,
-        "url": "https://egazette.gov.in/WriteReadData/2026/278156.pdf",
-        "words": [
-          "1984",
-          "act",
-          "ani",
-          "animal",
-          "council",
-          "dairying",
-          "department",
-          "extraordinary",
-          "fisheries",
-          "gazette",
-          "husbandry",
-          "ministry",
-          "veterinary"
-        ]
-      },
-      {
-        "at": "2026-11-24T19:25:17.989778+00:00",
-        "handle": "Gazette Rajya Sabha Secretariat",
-        "headline": "Rajya Sabha member Dr. Ramrao Sakharam Wadkute passes away",
-        "tier": 1,
-        "url": "https://egazette.gov.in/WriteReadData/2026/278155.pdf",
-        "words": [
-          "2026",
-          "away",
-          "extraordinary",
-          "gazette",
-          "issued",
-          "member",
-          "nov",
-          "part",
-          "passed",
-          "rajya",
-          "ramrao",
-          "sabha",
-          "sakharam",
-          "secretariat"
-        ]
-      },
       {
         "at": "2026-11-24T19:25:17.989778+00:00",
         "handle": "Gazette Ministry of Health and Family Welfare",
@@ -16230,6 +16185,52 @@
           "minister",
           "ministry"
         ]
+      },
+      {
+        "at": "2026-12-13T09:48:03.308421+00:00",
+        "handle": "PMO",
+        "headline": "India and Canada issue joint statement to elevate strategic partnership",
+        "tier": 1,
+        "url": "https://www.pmindia.gov.in/en/news_updates/india-canada-joint-statement",
+        "words": [
+          "article",
+          "canada",
+          "carney",
+          "future",
+          "honourable",
+          "invitation",
+          "joint",
+          "mark",
+          "minister",
+          "our",
+          "pmo",
+          "prime",
+          "published",
+          "relations"
+        ]
+      },
+      {
+        "at": "2026-12-13T09:48:03.308421+00:00",
+        "handle": "Delhi Police press releases",
+        "headline": "Delhi Police arrests 41 in nationwide crackdown on 84 crore cyber fraud",
+        "tier": 1,
+        "url": "https://delhipolice.gov.in/Images/newpressrelease/29927_13%2012%2026%20IFSO%20NBFC%20%20CYBER%20FRAUDSTERS.pdf",
+        "words": [
+          "accused",
+          "against",
+          "all",
+          "arrests",
+          "cases",
+          "cyber",
+          "delhi",
+          "fraud",
+          "fraudst",
+          "frozen",
+          "ifso",
+          "involving",
+          "nationwide",
+          "nbfcs"
+        ]
       }
     ],
     "gazette_mark": 278722,
@@ -18043,17 +18044,11 @@
       "CG-DL-E-12122026-278722"
     ],
     "health": {
-      "down": {
-        "IRDAI": "2026-12-13T09:34:37.775533+00:00"
-      }
+      "down": {}
     },
-    "last_run": "2026-12-13T09:34:44.361915+00:00",
-    "pib_mark": 2349045,
+    "last_run": "2026-12-13T09:48:03.419298+00:00",
+    "pib_mark": 2349048,
     "seen": [
-      "site:ai:UN News|https://news.un.org/feed/view/en/story/2026/11/1168876",
-      "site:ai:UN News|https://news.un.org/feed/view/en/story/2026/11/1168874",
-      "feed:https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64037",
-      "feed:https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64038",
       "mea:41963",
       "feed:https://www.telangana.gov.in/news/2026/11/honble-cm-sri-a-revanth-reddy-along-with-honble-leader-of-opposition-in-lok-sabha-sri-rahul-gandhi-participates-in-valedictory-session-of-bharat-summit-2026-at-hicc-madhapur-hyd/",
       "page:https://internal.imd.gov.in/press_release/20261018_pr_5415.pdf",
@@ -20582,6 +20577,8 @@
       "feed:http://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64186",
       "feed:http://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64188",
       "feed:http://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64189",
+      "page:https://internal.imd.gov.in/press_release/20261105_pr_5469.pdf",
+      "page:https://www.pmindia.gov.in/en/news_updates/pm-shares-sanskrit-subhashitam-emphasizing-on-confidence-courage-and-an-unwavering-spirit-of-determination",
       "page:https://irdai.gov.in/documents/37343/366347/%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A5%87%E0%A4%B8+%E0%A4%B5%E0%A4%BF%E0%A4%9C%E0%A5%8D%E0%A4%9E%E0%A4%AA%E0%A5%8D%E0%A4%A4%E0%A4%BF+-+%E0%A4%B5%E0%A4%BF%E0%A4%A4%E0%A4%B0%E0%A4%A3+%E0%A4%B8%E0%A5%81%E0%A4%A7%E0%A4%BE%E0%A4%B0%E0%A5%8B%E0%A4%82+%E0%A4%AA%E0%A4%B0+%E0%A4%AA%E0%A4%B0%E0%A4%BE%E0%A4%AE%E0%A4%B0%E0%A5%8D%E0%A4%B6+%E0%A4%AA%E0%A4%A4%E0%A5%8D%E0%A4%B0+_+Press+Release+-+Consultation+paper+on+Distribution+Reforms+23.09.2026.pdf/95851fbc-e04f-3460-f244-3380505066e0",
       "page:https://irdai.gov.in/documents/37343/366347/%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A5%87%E0%A4%B8+%E0%A4%B5%E0%A4%BF%E0%A4%9C%E0%A5%8D%E0%A4%9E%E0%A4%AA%E0%A5%8D%E0%A4%A4%E0%A4%BF+-+%E0%A4%95%E0%A5%87%E0%A4%A8%E0%A4%B0%E0%A4%BE+%E0%A4%8F%E0%A4%9A%E0%A4%8F%E0%A4%B8%E0%A4%AC%E0%A5%80%E0%A4%B8%E0%A5%80+%E0%A4%B2%E0%A4%BE%E0%A4%87%E0%A4%AB+%E0%A4%87%E0%A4%82%E0%A4%B6%E0%A5%8D%E0%A4%AF%E0%A5%8B%E0%A4%B0%E0%A5%87%E0%A4%82%E0%A4%B8+%E0%A4%95%E0%A5%87+%E0%A4%AE%E0%A4%BE%E0%A4%AE%E0%A4%B2%E0%A5%87+%E0%A4%AE%E0%A5%87%E0%A4%82+%E0%A4%86%E0%A4%A6%E0%A5%87%E0%A4%B6+10.09.2026+_+Press+Release+-+Order+in+the+matter+of+Canara+HSBC+Life+Insurance+10.09.2026.pdf/b4a26c30-5ea7-061e-e8e5-9840db08c65d",
       "page:https://irdai.gov.in/documents/37343/366347/%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A5%87%E0%A4%B8+%E0%A4%B5%E0%A4%BF%E0%A4%9C%E0%A5%8D%E0%A4%9E%E0%A4%AA%E0%A5%8D%E0%A4%A4%E0%A4%BF+-+%E0%A4%87%E0%A4%82%E0%A4%A1%E0%A4%B8%E0%A4%87%E0%A4%82%E0%A4%A1+%E0%A4%AC%E0%A5%88%E0%A4%82%E0%A4%95+%E0%A4%B2%E0%A4%BF%E0%A4%AE%E0%A4%BF%E0%A4%9F%E0%A5%87%E0%A4%A1+%28%E0%A4%95%E0%A5%89%E0%A4%B0%E0%A5%8D%E0%A4%AA%E0%A5%8B%E0%A4%B0%E0%A5%87%E0%A4%9F+%E0%A4%8F%E0%A4%9C%E0%A5%87%E0%A4%82%E0%A4%9F%29+%E0%A4%95%E0%A5%87+%E0%A4%AE%E0%A4%BE%E0%A4%AE%E0%A4%B2%E0%A5%87+%E0%A4%AE%E0%A5%87%E0%A4%82+%E0%A4%86%E0%A4%A6%E0%A5%87%E0%A4%B6+_+Press+Release+-+Order+in+the+matter+of+IndusInd+Bank+Limited+%28Corporate+Agent%29.pdf/be033d50-6a09-7f0e-2e37-46b184959412",
@@ -20602,7 +20599,6 @@
       "page:https://irdai.gov.in/documents/37343/366347/%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A5%87%E0%A4%B8+%E0%A4%B5%E0%A4%BF%E0%A4%9C%E0%A5%8D%E0%A4%9E%E0%A4%AA%E0%A5%8D%E0%A4%A4%E0%A4%BF+-+%E0%A4%9C%E0%A4%A8%E0%A4%B0%E0%A4%BE%E0%A4%B2%E0%A5%80+%E0%A4%B8%E0%A5%87%E0%A4%82%E0%A4%9F%E0%A5%8D%E0%A4%B0%E0%A4%B2+%E0%A4%87%E0%A4%82%E0%A4%B6%E0%A5%8D%E0%A4%AF%E0%A5%8B%E0%A4%B0%E0%A5%87%E0%A4%82%E0%A4%B8+%E0%A4%95%E0%A4%82%E0%A4%AA%E0%A4%A8%E0%A5%80+%E0%A4%B2%E0%A4%BF%E0%A4%AE%E0%A4%BF%E0%A4%9F%E0%A5%87%E0%A4%A1+%E0%A4%95%E0%A5%87+%E0%A4%AE%E0%A4%BE%E0%A4%AE%E0%A4%B2%E0%A5%87+%E0%A4%AE%E0%A5%87%E0%A4%82+%E0%A4%86%E0%A4%A6%E0%A5%87%E0%A4%B6+_+Press+Release+-+Order+in+matter+of+Generali+Central+Insurance+Company+limited.pdf/3cf2eda1-d447-b086-84f4-27ec20265ca9",
       "page:https://irdai.gov.in/documents/37343/366347/%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A5%87%E0%A4%B8+%E0%A4%B5%E0%A4%BF%E0%A4%9C%E0%A5%8D%E0%A4%9E%E0%A4%AA%E0%A5%8D%E0%A4%A4%E0%A4%BF-%E0%A4%9A%E0%A5%8B%E0%A4%B2%E0%A4%BE%E0%A4%AE%E0%A4%82%E0%A4%A1%E0%A4%B2%E0%A4%AE+%E0%A4%8F%E0%A4%AE%E0%A4%8F%E0%A4%B8+%E0%A4%9C%E0%A4%A8%E0%A4%B0%E0%A4%B2+%E0%A4%87%E0%A4%82%E0%A4%B6%E0%A5%8D%E0%A4%AF%E0%A5%8B%E0%A4%B0%E0%A5%87%E0%A4%82%E0%A4%B8+%E0%A4%95%E0%A4%82%E0%A4%AA%E0%A4%A8%E0%A5%80+%E0%A4%B2%E0%A4%BF%E0%A4%AE%E0%A4%BF%E0%A4%9F%E0%A5%87%E0%A4%A1+%E0%A4%94%E0%A4%B0+%E0%A4%B2%E0%A5%88%E0%A4%82%E0%A4%A1%E0%A4%AE%E0%A4%BE%E0%A4%B0%E0%A5%8D%E0%A4%95+%E0%A4%87%E0%A4%82%E0%A4%B6%E0%A5%8D%E0%A4%AF%E0%A5%8B%E0%A4%B0%E0%A5%87%E0%A4%82%E0%A4%B8+%E0%A4%AC%E0%A5%8D%E0%A4%B0%E0%A5%8B%E0%A4%95%E0%A4%B0%E0%A5%8D%E0%A4%B8+%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%BE%E0%A4%87%E0%A4%B5%E0%A5%87%E0%A4%9F+%E0%A4%B2%E0%A4%BF%E0%A4%AE%E0%A4%BF%E0%A4%9F%E0%A5%87%E0%A4%A1+%E0%A4%95%E0%A5%87+%E0%A4%AE%E0%A4%BE%E0%A4%AE%E0%A4%B2%E0%A5%8B%E0%A4%82+%E0%A4%AE%E0%A5%87%E0%A4%82+%E0%A4%86%E0%A4%A6%E0%A5%87%E0%A4%B6+_+Press+release+Orders+in+the+matter+of+Cholamandalam+MS+General+Insurance+Company+Ltd+and+Landmark+Insurance+Brokers+Pvt.pdf/196cc695-fde8-65f3-cd2f-c8a889b8d984",
       "page:https://irdai.gov.in/documents/37343/366347/%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A5%87%E0%A4%B8+%E0%A4%B5%E0%A4%BF%E0%A4%9C%E0%A5%8D%E0%A4%9E%E0%A4%AA%E0%A5%8D%E0%A4%A4%E0%A4%BF+-+%E0%A4%8F%E0%A4%9A%E0%A4%A1%E0%A5%80%E0%A4%8F%E0%A4%AB%E0%A4%B8%E0%A5%80%E0%A4%8F%E0%A4%B0%E0%A5%8D%E0%A4%97%E0%A5%8B+%E0%A4%9C%E0%A4%A8%E0%A4%B0%E0%A4%B2+%E0%A4%87%E0%A4%82%E0%A4%B6%E0%A5%8D%E0%A4%AF%E0%A5%8B%E0%A4%B0%E0%A5%87%E0%A4%82%E0%A4%B8+%E0%A4%95%E0%A4%82%E0%A4%AA%E0%A4%A8%E0%A5%80+%E0%A4%B2%E0%A4%BF%E0%A4%AE%E0%A4%BF%E0%A4%9F%E0%A5%87%E0%A4%A1+%E0%A4%95%E0%A5%87+%E0%A4%AE%E0%A4%BE%E0%A4%AE%E0%A4%B2%E0%A5%87+%E0%A4%AE%E0%A5%87%E0%A4%82+%E0%A4%86%E0%A4%A6%E0%A5%87%E0%A4%B6+Press+Release+-+Order+in+the+matter+of+HDFC+Ergo+General+Insurance+Company+Limited.pdf/24ecec67-15de-abc4-3728-dacb7a1da728",
-      "page:https://internal.imd.gov.in/press_release/20261105_pr_5469.pdf",
       "feed:https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64024",
       "feed:https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64025",
       "feed:https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64026",
@@ -20964,7 +20960,6 @@
       "mea:42044",
       "mea:42045",
       "page:https://www.pmindia.gov.in/en/news_updates/pms-press-statement-during-a-joint-press-statement-with-the-prime-minister-of-the-czech-republic",
-      "page:https://www.pmindia.gov.in/en/news_updates/pm-shares-sanskrit-subhashitam-emphasizing-on-confidence-courage-and-an-unwavering-spirit-of-determination",
       "page:https://www.pmindia.gov.in/en/news_updates/pm-pays-tribute-to-shri-pranab-mukherjee-on-his-birth-anniversary-2",
       "page:https://internal.imd.gov.in/press_release/20261211_pr_5569.pdf",
       "mea:42043",
@@ -21049,13 +21044,13 @@
       "mea:42057",
       "pib:2349042",
       "pib:2349045",
-      "page:https://internal.imd.gov.in/press_release/20261213_pr_5580.pdf"
+      "page:https://internal.imd.gov.in/press_release/20261213_pr_5580.pdf",
+      "site:Delhi Police press releases|dp-press:12/13/2026 12:00:00 AM|Nationwide operation against cyber fraud on NBFCs, IFSO, Delhi Police arrests 41 accused from all over India in seven cases involving \u20b984 crore, \u20b927 crore frozen.",
+      "site:ICC|release|phase-1-of-ticket-sales-to-icc-men-s-cricket-world-cup-2027-opens-on-14-december",
+      "page:https://www.pmindia.gov.in/en/news_updates/india-canada-joint-statement",
+      "pib:2349048"
     ],
-    "source_failures": {
-      "IRDAI": {
-        "count": 1
-      }
-    },
+    "source_failures": {},
     "sources": [
       "CCI",
       "CERT-In",
@@ -21148,13 +21143,6 @@
     "nano-banana-pro-preview": "2026-12-08T05:20:02.404319+00:00"
   },
   "handled": [
-    "1796568512260",
-    "1796576372561",
-    "1796571583369",
-    "1796581771575",
-    "1796562218605",
-    "1796579195981",
-    "1796594820295",
     "1796572133636",
     "1796584480804",
     "1796555950298",
@@ -25448,7 +25436,6 @@
     "1796989260958",
     "1797013260672",
     "1797056369305",
-    "1797068757894",
     "1797071469962",
     "1796989931383",
     "1796990105260",
@@ -25776,16 +25763,21 @@
     "1797067000061",
     "1797067047239",
     "1797067768824",
-    "1797077580936",
     "1797078380617",
-    "1797088545354",
     "1797092159850",
-    "1797119593267",
-    "1797119667706",
-    "1797129211375",
-    "1797134811305",
     "1797137001954",
-    "1797142956720",
+    "1797068095186",
+    "1797068141997",
+    "1797068203450",
+    "1797068418557",
+    "1797068756140",
+    "1797069575841",
+    "1797100276476",
+    "1797105690768",
+    "1797129211176",
+    "1797132968000",
+    "1797144960798",
+    "1797148633371",
     "1749641400490",
     "1751544000582",
     "1752163200631",
@@ -26998,13 +26990,8 @@
     "1797028939619",
     "1797033600223",
     "1797033600260",
-    "1797068095186",
-    "1797068141997",
-    "1797068203450",
-    "1797068418557",
-    "1797068756140",
+    "1797068757894",
     "1797068802827",
-    "1797069575841",
     "1797069600530",
     "1797069600692",
     "1797069649020",
@@ -27020,6 +27007,7 @@
     "1797075360605",
     "1797076368588",
     "1797077398510",
+    "1797077580936",
     "1797078674296",
     "1797079082345",
     "1797080460013",
@@ -27034,7 +27022,9 @@
     "1797085350297",
     "1797086601742",
     "1797087661257",
+    "1797087762288",
     "1797087780067",
+    "1797088545354",
     "1797088952905",
     "1797089587579",
     "1797090160280",
@@ -27045,17 +27035,18 @@
     "1797093000535",
     "1797093474886",
     "1797093941933",
+    "1797094392008",
     "1797094920086",
     "1797095052532",
     "1797095220126",
     "1797096475491",
-    "1797100276476",
-    "1797105690768",
     "1797110086413",
     "1797110719738",
     "1797115740420",
     "1797117600132",
     "1797119389445",
+    "1797119593267",
+    "1797119667706",
     "1797121380597",
     "1797121810491",
     "1797123744528",
@@ -27065,12 +27056,11 @@
     "1797127577741",
     "1797128791957",
     "1797129042787",
-    "1797129211176",
+    "1797129211375",
     "1797129865108",
     "1797130175092",
     "1797131273450",
     "1797132540978",
-    "1797132968000",
     "1797133326439",
     "1797133513479",
     "1797133609008",
@@ -27079,7 +27069,9 @@
     "1797134246059",
     "1797134404053",
     "1797134738740",
+    "1797134811305",
     "1797134886729",
+    "1797135120325",
     "1797135279010",
     "1797135809784",
     "1797136003757",
@@ -27091,18 +27083,21 @@
     "1797139727531",
     "1797139915131",
     "1797140100912",
+    "1797140615389",
+    "1797140748971",
+    "1797140837961",
     "1797141660956",
     "1797141848811",
+    "1797142956720",
     "1797144540745",
     "1797144761923",
+    "1797144793864",
     "1797144829127",
     "1797144840991",
-    "1797144960798",
     "1797145876062",
     "1797146343221",
     "1797147169601",
     "1797147600584",
-    "1797148633371",
     "1797148680078",
     "1797152639073",
     "1797153430023",
@@ -27150,52 +27145,9 @@
     "2348827"
   ],
   "last_digest_hour": "2026-12-13T15",
-  "last_success": "2026-12-13T09:31:32.014415+00:00",
+  "last_success": "2026-12-13T09:46:13.010912+00:00",
   "national": {
     "alerted": [
-      {
-        "at": "2026-11-16T21:32:15.831969+00:00",
-        "handle": "Quake USGS",
-        "headline": "Magnitude 6.6 earthquake -- 151 km WSW of Tual, Indonesia.",
-        "tier": 1,
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000tymu",
-        "words": [
-          "151",
-          "deep",
-          "earthquake",
-          "indonesia",
-          "ist",
-          "magnitude",
-          "nov",
-          "reported",
-          "tual",
-          "usgs",
-          "wsw"
-        ]
-      },
-      {
-        "at": "2026-11-17T06:17:29.248221+00:00",
-        "handle": "PIB Ministry of Defence",
-        "headline": "Defence Minister Rajnath Singh to hold 2+2 ministerial dialogue in Tokyo",
-        "tier": 1,
-        "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2337279",
-        "words": [
-          "4th",
-          "attend",
-          "bilateral",
-          "counterpart",
-          "defence",
-          "dialogue",
-          "his",
-          "hold",
-          "japan",
-          "japanese",
-          "mantri",
-          "ministerial",
-          "ministry",
-          "raksha"
-        ]
-      },
       {
         "at": "2026-11-17T07:03:05.574015+00:00",
         "handle": "PIB Ministry of Agriculture & Farmers Welfare",
@@ -35925,6 +35877,49 @@
           "minister",
           "ministry"
         ]
+      },
+      {
+        "at": "2026-12-13T09:47:30.914273+00:00",
+        "handle": "Delhi Police press releases",
+        "headline": "Delhi Police arrests 41 people across India in an 84 crore cyber fraud crackdown.",
+        "tier": 1,
+        "url": "https://delhipolice.gov.in/Images/newpressrelease/29927_13%2012%2026%20IFSO%20NBFC%20%20CYBER%20FRAUDSTERS.pdf",
+        "words": [
+          "accused",
+          "against",
+          "all",
+          "arrests",
+          "cases",
+          "cyber",
+          "delhi",
+          "fraud",
+          "fraudst",
+          "frozen",
+          "ifso",
+          "involving",
+          "nationwide",
+          "nbfcs"
+        ]
+      },
+      {
+        "at": "2026-12-13T09:47:30.914273+00:00",
+        "handle": "ICC",
+        "headline": "Phase one of ticket sales for the ICC Men's Cricket World Cup 2027 opens December 14.",
+        "tier": 1,
+        "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNUXhrbF85cTJWV0cwZjBUcjdzTWlsNmtPWU5IaHdaQ0h5WGlEV240enEtUVV2LTN4dDlBbF8yRmFYU19aa1JQSmtfdVVpRTYwdkpMaUVNcEQzcWRZc0ZiWUNKUnpVYkxtUDVCTnhUXzR2NGFoME5TMF9rUGd1RzFIQlMxU0RtUGo1Qzl6TUZiOFhCNVdXUElVNGY2NlI3X2J3eTFfT0lwNGtCaFlBeU50TFVuTnkzYnVEejBiTWxFbjE?oc=5",
+        "words": [
+          "2027",
+          "cricket",
+          "cup",
+          "december",
+          "icc",
+          "men",
+          "opens",
+          "phase",
+          "sales",
+          "ticket",
+          "world"
+        ]
       }
     ],
     "gazette_mark": 278722,
@@ -37938,13 +37933,9 @@
       },
       "warned": "2026-12-13T05:17:35.615173+00:00"
     },
-    "last_run": "2026-12-13T09:33:01.892484+00:00",
-    "pib_mark": 2349045,
+    "last_run": "2026-12-13T09:47:30.974801+00:00",
+    "pib_mark": 2349048,
     "seen": [
-      "site:Delhi Police press releases|dp-press:11/26/2026 12:00:00 AM|MAJOR INTERNATIONAL CYBER FRAUD, CYBER SLAVERY AND HUMAN TRAFFICKING NETWORK BUSTED BY INTER STATE CELL, CRIME BRANCH 164 FOREIGN NATIONALS RESCUED FROM ALLEGED ILLEGAL CONFINEMENT",
-      "site:ICC|https://www.icc-cricket.com/media-releases/curtain-falls-on-icc-women-s-emerging-nations-trophy-2026-as-sri-lanka-complete-a-perfect-eight",
-      "site:ai:UN News|https://news.un.org/feed/view/en/story/2026/11/1168884",
-      "site:ai:UN News|https://news.un.org/feed/view/en/story/2026/11/1168883",
       "feed:https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64042",
       "site:ai:UN News|https://news.un.org/feed/view/en/story/2026/11/1168878",
       "quake:usgs:us6000udq5",
@@ -40393,16 +40384,6 @@
       "mea:41776",
       "page:https://www.cbse.gov.in/cbsenew/documents/Extension_Last_Date_Private_Students_XII_Supplementary_2026_07072026.pdf",
       "page:https://www.cbse.gov.in/cbsenew/documents/Extension_Last_Date_LOC_Regular_Students_XII_Supplementary_2026_07072026.pdf",
-      "feed:https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13747&Mode=0",
-      "feed:https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13748&Mode=0",
-      "feed:https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13749&Mode=0",
-      "feed:https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13750&Mode=0",
-      "feed:https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13751&Mode=0",
-      "feed:https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13752&Mode=0",
-      "feed:https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13755&Mode=0",
-      "feed:https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13756&Mode=0",
-      "feed:https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13754&Mode=0",
-      "feed:https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13753&Mode=0",
       "feed:http://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64187",
       "feed:http://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64185",
       "feed:http://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64184",
@@ -40414,16 +40395,6 @@
       "feed:http://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64183",
       "feed:http://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64188",
       "page:https://internal.imd.gov.in/press_release/20261105_pr_5469.pdf",
-      "feed:https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64023",
-      "feed:https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64021",
-      "feed:https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64030",
-      "feed:https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64026",
-      "feed:https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64025",
-      "feed:https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64029",
-      "feed:https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64022",
-      "feed:https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64027",
-      "feed:https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64024",
-      "feed:https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64028",
       "feed:http://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13777&Mode=0",
       "feed:http://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13785&Mode=0",
       "feed:http://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13781&Mode=0",
@@ -40434,6 +40405,27 @@
       "feed:http://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13778&Mode=0",
       "feed:http://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13780&Mode=0",
       "feed:http://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13782&Mode=0",
+      "page:https://www.pmindia.gov.in/en/news_updates/pm-shares-sanskrit-subhashitam-emphasizing-on-confidence-courage-and-an-unwavering-spirit-of-determination",
+      "feed:https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13747&Mode=0",
+      "feed:https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13748&Mode=0",
+      "feed:https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13749&Mode=0",
+      "feed:https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13750&Mode=0",
+      "feed:https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13751&Mode=0",
+      "feed:https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13752&Mode=0",
+      "feed:https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13755&Mode=0",
+      "feed:https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13756&Mode=0",
+      "feed:https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13754&Mode=0",
+      "feed:https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13753&Mode=0",
+      "feed:https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64023",
+      "feed:https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64021",
+      "feed:https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64030",
+      "feed:https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64026",
+      "feed:https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64025",
+      "feed:https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64029",
+      "feed:https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64022",
+      "feed:https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64027",
+      "feed:https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64024",
+      "feed:https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64028",
       "page:https://www.cbse.gov.in/cbsenew/documents/Provisions_students_participating_10122026.pdf",
       "page:https://www.cbse.gov.in/cbsenew/documents/Strict_Compliance_attendance_10122026.pdf",
       "cci-merger:C-2026/09/1471|Approved",
@@ -40855,7 +40847,6 @@
       "mea:42044",
       "mea:42045",
       "page:https://www.pmindia.gov.in/en/news_updates/pms-press-statement-during-a-joint-press-statement-with-the-prime-minister-of-the-czech-republic",
-      "page:https://www.pmindia.gov.in/en/news_updates/pm-shares-sanskrit-subhashitam-emphasizing-on-confidence-courage-and-an-unwavering-spirit-of-determination",
       "page:https://www.pmindia.gov.in/en/news_updates/pm-pays-tribute-to-shri-pranab-mukherjee-on-his-birth-anniversary-2",
       "page:https://internal.imd.gov.in/press_release/20261211_pr_5569.pdf",
       "mea:42046",
@@ -40940,7 +40931,11 @@
       "mea:42057",
       "pib:2349042",
       "page:https://internal.imd.gov.in/press_release/20261213_pr_5580.pdf",
-      "pib:2349045"
+      "pib:2349045",
+      "page:https://www.pmindia.gov.in/en/news_updates/india-canada-joint-statement",
+      "site:ICC|release|phase-1-of-ticket-sales-to-icc-men-s-cricket-world-cup-2027-opens-on-14-december",
+      "pib:2349048",
+      "site:Delhi Police press releases|dp-press:12/13/2026 12:00:00 AM|Nationwide operation against cyber fraud on NBFCs, IFSO, Delhi Police arrests 41 accused from all over India in seven cases involving \u20b984 crore, \u20b927 crore frozen."
     ],
     "source_failures": {
       "CBI": {
@@ -41012,7 +41007,44 @@
       "site: WTO"
     ]
   },
-  "news_queue": [],
+  "news_queue": [
+    {
+      "headline": "Carlsberg India IPO to launch on December 17 via OFS",
+      "post": {
+        "created_at": "2026-12-13T04:12:00+00:00",
+        "handle": "News: Consumer internet India",
+        "id": "1797135120325",
+        "is_reply": false,
+        "is_repost": false,
+        "likes": 0,
+        "origin": "Moneycontrol",
+        "reposts": 0,
+        "text": "Carlsberg India IPO to hit Dalal Street on December 17 with pure OFS",
+        "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQdzJYcGxPTm91ZWhsUFRCdkFfMlg4bkZucmlrTlhTcW1aVER3bTlmeWZiSzdnWUhSVU9TRkc1UVdCcnFCZXBTa0RSRDNqbkplTkhPUU0yUWFDVm81OHN0Ym9YTFd0OWFia1AwczEyS2ZQMmFfNFN2Y1gtTE1NSlg4RTk5Y000UllVMkdTS0RaUkZqSEFiTWFSdVJ1NDBpSEZfeTVhdWVSYVdRa1BQd1NFcDVBMzQ5aVZKQ2ZFeDEtTEk0YnRJcF80NzRTcFA5UdIBzgFBVV95cUxQdzJYcGxPTm91ZWhsUFRCdkFfMlg4bkZucmlrTlhTcW1aVER3bTlmeWZiSzdnWUhSVU9TRkc1UVdCcnFCZXBTa0RSRDNqbkplTkhPUU0yUWFDVm81OHN0Ym9YTFd0OWFia1AwczEyS2ZQMmFfNFN2Y1gtTE1NSlg4RTk5Y000UllVMkdTS0RaUkZqSEFiTWFSdVJ1NDBpSEZfeTVhdWVSYVdRa1BQd1NFcDVBMzQ5aVZKQ2ZFeDEtTEk0YnRJcF80NzRTcFA5UQ?oc=5"
+      },
+      "queued_at": "2026-12-13T09:46:12.929513+00:00",
+      "score": 8.0,
+      "why": "IPO filings and listings are priority stories for the IT/Business beat."
+    },
+    {
+      "headline": "PepsiCo to invest Rs 5,700 crore in India by 2030",
+      "post": {
+        "created_at": "2026-12-13T05:43:35+00:00",
+        "handle": "News: Consumer internet India",
+        "id": "1797140615389",
+        "is_reply": false,
+        "is_repost": false,
+        "likes": 0,
+        "origin": "Moneycontrol",
+        "reposts": 0,
+        "text": "PepsiCo plans Rs 5,700 crore investment in India by 2030, targets to double business in five years",
+        "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNZkNwTHdXblZ6dngtc0ZpYk1Pd01TUXBBYVJ0UEpDMmgtbkh5MmFYWDN4NVhNVkZzNG9uNjZUS2hwSjM1WGgwVjhjVVk5N2xIbDViLTlCWk9FZ2RkQnhYZVgxbzc1MzQ2Ymd5NDVDQ0ZSUmFSTndaRDdXUEdubmozNkM2dnZkbWZiOVI2cU5CQ0FEQVF5MGhSZ3RjdG11dzc3c0RwNEp2em40bzNCNjQ3TEFHaWVqWlBySHBLSzhyS2RQVElydU40YjVxc2dkR3hHcldWamxjLU9PS3V2YUhXQVdxRnFVOWxBTktWUWNGY9IB7wFBVV95cUxNZkNwTHdXblZ6dngtc0ZpYk1Pd01TUXBBYVJ0UEpDMmgtbkh5MmFYWDN4NVhNVkZzNG9uNjZUS2hwSjM1WGgwVjhjVVk5N2xIbDViLTlCWk9FZ2RkQnhYZVgxbzc1MzQ2Ymd5NDVDQ0ZSUmFSTndaRDdXUEdubmozNkM2dnZkbWZiOVI2cU5CQ0FEQVF5MGhSZ3RjdG11dzc3c0RwNEp2em40bzNCNjQ3TEFHaWVqWlBySHBLSzhyS2RQVElydU40YjVxc2dkR3hHcldWamxjLU9PS3V2YUhXQVdxRnFVOWxBTktWUWNGYw?oc=5"
+      },
+      "queued_at": "2026-12-13T09:46:12.929513+00:00",
+      "score": 8.0,
+      "why": "Large capital expenditure commitments in India are significant business news."
+    }
+  ],
   "page_links": {
     "Airtel": {
       "https://www.airtel.in/press-release/01-2016/airtel-expands-its-4g-footprint-across-15-towns-in-punjab-for-mobile-customers": "2026-09-17T07:46:50.716356+00:00",
@@ -42283,7 +42315,7 @@
     "mistral ai": 1796299209792,
     "naukri": 1796805337306,
     "news: big tech platforms": 1797148680078,
-    "news: consumer internet india": 1797137882192,
+    "news: consumer internet india": 1797144793864,
     "news: global ai": 1797153430023,
     "news: global chips": 1797148810139,
     "news: global it services": 1797135279010,
@@ -42324,7 +42356,7 @@
   },
   "source_health": {
     "down": {
-      "News: Global chips": "2026-12-13T09:31:30.214852+00:00"
+      "News: India edtech gaming": "2026-12-13T09:46:04.659988+00:00"
     }
   },
   "starlink_faq": {
@@ -56438,7 +56470,7 @@
         ]
       }
     },
-    "at": "2026-12-13T15:05:35.081879+05:30",
+    "at": "2026-12-13T15:18:54.971562+05:30",
     "missing": {},
     "pending": []
   },
@@ -56459,7 +56491,7 @@
       "e-Gazette - MHA extraordinary",
       "e-Gazette - MeitY"
     ],
-    "last_server_run": "2026-12-13T09:31:32.404285+00:00",
+    "last_server_run": "2026-12-13T09:46:13.377861+00:00",
     "pages": {
       "https://www.enforcementdirectorate.gov.in/performance/performance-summary/": {
         "checked": "2026-12-13T09:02:24.311690+00:00",
@@ -56599,7 +56631,7 @@
       },
       "last": {
         "calendar": "2026-12-13T08:46:15.305734+00:00",
-        "ls_reports": "2026-12-13T07:46:36.727949+00:00",
+        "ls_reports": "2026-12-13T09:46:45.548245+00:00",
         "rs_committee_press": "2026-12-13T09:02:10.526166+00:00",
         "rs_press": "2026-12-13T09:02:06.312614+00:00",
         "rs_reports": "2026-12-13T09:02:02.737666+00:00",
@@ -59688,31 +59720,6 @@
   },
   "x_test": {
     "alerted": [
-      {
-        "at": "2026-12-07T09:18:03.718649+00:00",
-        "headline": "Allahabad High Court stayed judgments quashing provincial civil services examination results.",
-        "url": "https://x.com/barandbench/status/2129865283972309281",
-        "words": [
-          "2024",
-          "2025",
-          "allahabad",
-          "apo",
-          "barandbench",
-          "breaking",
-          "court",
-          "final",
-          "high",
-          "https",
-          "judgments",
-          "news",
-          "pcs",
-          "prelims",
-          "quashing",
-          "result",
-          "stays",
-          "www"
-        ]
-      },
       {
         "at": "2026-12-07T09:32:53.039250+00:00",
         "headline": "Delhi Police arrests extortion syndicate member with assets worth ten crore rupees",
@@ -71576,26 +71583,49 @@
           "union",
           "years"
         ]
+      },
+      {
+        "at": "2026-12-13T09:47:43.993643+00:00",
+        "headline": "Government launches National Military Drone Technology Hub with large funding at IIT Kanpur.",
+        "url": "https://x.com/PIB_India/status/2132048494932447570",
+        "words": [
+          "500",
+          "chief",
+          "counter",
+          "development",
+          "drive",
+          "drone",
+          "funding",
+          "gov",
+          "https",
+          "hub",
+          "iit",
+          "indigenous",
+          "initial",
+          "kanpur",
+          "know",
+          "launch",
+          "mantri",
+          "military",
+          "minister",
+          "mod",
+          "more",
+          "myogiadityanath",
+          "national",
+          "pib",
+          "pressreleasedetail",
+          "rajnathsingh",
+          "raksha",
+          "technologies",
+          "technology",
+          "www"
+        ]
       }
     ],
     "gazette_scanned": [],
     "health": {},
-    "last_run": "2026-12-13T09:33:12.871714+00:00",
+    "last_run": "2026-12-13T09:47:43.993929+00:00",
     "seen": [
-      "x:2130859992383361226",
-      "x:2130860055474110853",
-      "x:2130860164622569700",
-      "x:2130860166937723284",
-      "x:2130860347334807709",
-      "x:2130862420872810842",
-      "x:2130862487746867653",
-      "x:2130862909207310464",
-      "x:2130863636281540906",
-      "x:2130863826593546503",
-      "x:2130864166907138559",
-      "x:2130864426421256628",
-      "x:2130864584093532374",
-      "x:2130865084155252976",
       "x:2130865129747341563",
       "x:2130865796977226042",
       "x:2130867441442148803",
@@ -74581,7 +74611,21 @@
       "x:2132043036804665770",
       "x:2132043214576406845",
       "x:2132043613291094151",
-      "x:2132044453301149893"
+      "x:2132044453301149893",
+      "x:2132045217805262901",
+      "x:2132045360403222983",
+      "x:2132045659016696160",
+      "x:2132045678528667891",
+      "x:2132045702973009978",
+      "x:2132045907109757056",
+      "x:2132046766694662596",
+      "x:2132047222867099756",
+      "x:2132047557807292853",
+      "x:2132047625834975741",
+      "x:2132048031373746298",
+      "x:2132048177964732908",
+      "x:2132048494932447570",
+      "x:2132048636867436548"
     ],
     "source_failures": {},
     "sources": []
