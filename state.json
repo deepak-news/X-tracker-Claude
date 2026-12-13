@@ -1,6 +1,6 @@
 {
   "ai_last_fail": "2026-12-11T21:16:03.390325+00:00",
-  "ai_last_ok": "2026-12-13T18:34:11.483915+00:00",
+  "ai_last_ok": "2026-12-13T18:47:18.471196+00:00",
   "alerted": [
     {
       "at": "2026-12-07T01:31:12.403529+00:00",
@@ -18028,7 +18028,7 @@
     "health": {
       "down": {}
     },
-    "last_run": "2026-12-13T18:32:54.816231+00:00",
+    "last_run": "2026-12-13T18:47:27.845759+00:00",
     "pib_mark": 2349179,
     "seen": [
       "feed:https://www.sebi.gov.in/enforcement/recovery-proceedings/nov-2026/release-order-dated-16-11-2026-issued-under-rc-no-1060-of-2016-drawn-against-jigar-praful-ghoghari-in-the-matter-of-goldstone-technologies-limited-_105903.html",
@@ -20549,6 +20549,7 @@
       "site:Delhi Police press releases|dp-press:12/13/2026 12:00:00 AM|ONE MISSING 06 YEAR OLD GIRL SAFELY TRACED AND REUNITED WITH HER FAMILY WITHIN A FEW HOURS UNDER OPERATION MILAP.",
       "site:Delhi Police press releases|dp-press:12/13/2026 12:00:00 AM|CENTRAL DISTRICT POLICE CONVENED DARYAGANJ SUB DIVISIONAL RWA/MWA MEETING AT PS JAMA MASJID, COMPREHENSIVE MEASURES DISCUSSED TO ADDRESS LOCAL GRIEVANCES, TRAFFIC CONGESTION AND ENCROACHMENTS.",
       "certin:CIAD-2026-0060",
+      "site:Delhi Police press releases|dp-press:12/13/2026 12:00:00 AM|ANTI NARCOTICS SQUAD, OUTER NORTH DISTRICT, SECURES PREVENTIVE DETENTION OF HABITUAL FEMALE DRUG TRAFFICKER UNDER PITNDPS ACT, 1988.",
       "feed:https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13776&Mode=0",
       "feed:https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13777&Mode=0",
       "feed:https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13779&Mode=0",
@@ -20999,7 +21000,6 @@
       "pib:2348968",
       "mea:42056",
       "pib:2348984",
-      "site:Delhi Police press releases|dp-press:12/13/2026 12:00:00 AM|ANTI NARCOTICS SQUAD, OUTER NORTH DISTRICT, SECURES PREVENTIVE DETENTION OF HABITUAL FEMALE DRUG TRAFFICKER UNDER PITNDPS ACT, 1988.",
       "pib:2349005",
       "site:Delhi Police press releases|dp-press:12/13/2026 12:00:00 AM|MAJOR FINANCIAL ACTION AGAINST DRUG TRAFFICKING, COMPETENT AUTHORITY CONFIRMS FREEZING OF RS 64.62 LAKH RECOVERED DRUG MONEY PERTAINING TO MAIN LADY KINGPIN UNDER NDPS ACT, 1985.",
       "pib:2349013",
@@ -21125,9 +21125,6 @@
     "nano-banana-pro-preview": "2026-12-08T05:20:02.404319+00:00"
   },
   "handled": [
-    "1796605408643",
-    "1796610000436",
-    "1796611765898",
     "1796612481186",
     "1796615940986",
     "1796535008149",
@@ -25743,9 +25740,6 @@
     "1797100276476",
     "1797140164943",
     "1797143769420",
-    "1797175052265",
-    "1797178458876",
-    "1797180279985",
     "1794528000353",
     "1797101266998",
     "1797119667706",
@@ -25754,6 +25748,13 @@
     "1797157455784",
     "1797162720300",
     "1797168868057",
+    "1797148810139",
+    "1797157733465",
+    "1797168473135",
+    "1797171750270",
+    "1797173920887",
+    "1797174279297",
+    "1797178458365",
     "1749641400490",
     "1751544000582",
     "1752163200631",
@@ -27014,7 +27015,6 @@
     "1797148325469",
     "1797148633371",
     "1797148680078",
-    "1797148810139",
     "1797151893235",
     "1797152639073",
     "1797153430023",
@@ -27026,7 +27026,6 @@
     "1797156054999",
     "1797156450192",
     "1797157513314",
-    "1797157733465",
     "1797157800228",
     "1797157946563",
     "1797157954918",
@@ -27049,7 +27048,6 @@
     "1797166817143",
     "1797168078653",
     "1797168421703",
-    "1797168473135",
     "1797168600745",
     "1797168861104",
     "1797168861110",
@@ -27059,29 +27057,31 @@
     "1797170472135",
     "1797170588707",
     "1797171467307",
-    "1797171750270",
     "1797172080956",
     "1797173292324",
-    "1797173920887",
     "1797173924014",
     "1797174000137",
     "1797174002800",
-    "1797174279297",
     "1797174540940",
+    "1797175052265",
     "1797175920772",
     "1797176791817",
     "1797177420731",
-    "1797178458365",
+    "1797178458876",
     "1797179166784",
     "1797179756647",
+    "1797180279985",
     "1797180520516",
     "1797181200563",
     "1797181885279",
+    "1797182136743",
     "1797182880300",
     "1797183000728",
     "1797183060621",
     "1797186180801",
+    "1797186186064",
     "1797186262165",
+    "1797186335723",
     "2344201",
     "2344284",
     "2344307",
@@ -27127,7 +27127,7 @@
     "2349176"
   ],
   "last_digest_hour": "2026-12-14T00",
-  "last_success": "2026-12-13T18:31:51.929393+00:00",
+  "last_success": "2026-12-13T18:46:37.201079+00:00",
   "national": {
     "alerted": [
       {
@@ -37906,7 +37906,7 @@
     "health": {
       "down": {}
     },
-    "last_run": "2026-12-13T18:32:31.727999+00:00",
+    "last_run": "2026-12-13T18:47:13.910609+00:00",
     "pib_mark": 2349179,
     "seen": [
       "feed:https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64044",
@@ -40367,6 +40367,7 @@
       "site:Delhi Police press releases|dp-press:12/13/2026 12:00:00 AM|ONE MISSING 06 YEAR OLD GIRL SAFELY TRACED AND REUNITED WITH HER FAMILY WITHIN A FEW HOURS UNDER OPERATION MILAP.",
       "site:Delhi Police press releases|dp-press:12/13/2026 12:00:00 AM|CENTRAL DISTRICT POLICE CONVENED DARYAGANJ SUB DIVISIONAL RWA/MWA MEETING AT PS JAMA MASJID, COMPREHENSIVE MEASURES DISCUSSED TO ADDRESS LOCAL GRIEVANCES, TRAFFIC CONGESTION AND ENCROACHMENTS.",
       "certin:CIAD-2026-0060",
+      "site:Delhi Police press releases|dp-press:12/13/2026 12:00:00 AM|ANTI NARCOTICS SQUAD, OUTER NORTH DISTRICT, SECURES PREVENTIVE DETENTION OF HABITUAL FEMALE DRUG TRAFFICKER UNDER PITNDPS ACT, 1988.",
       "feed:http://www.presidentofindia.gov.in/speeches/bhaarata-kai-raasatarapatai-saraimatai-daraaupadai-mauramau-kaa-atala-baihaarai-0",
       "feed:http://www.presidentofindia.gov.in/speeches/address-honble-president-india-smt-droupadi-murmu-national-scientific-convention",
       "feed:http://www.presidentofindia.gov.in/speeches/bhaarata-kai-raasatarapatai-saraimatai-daraaupadai-mauramau-kaa-sanvaidhaana-daivasa-kae-0",
@@ -40876,7 +40877,6 @@
       "pib:2348968",
       "mea:42056",
       "pib:2348984",
-      "site:Delhi Police press releases|dp-press:12/13/2026 12:00:00 AM|ANTI NARCOTICS SQUAD, OUTER NORTH DISTRICT, SECURES PREVENTIVE DETENTION OF HABITUAL FEMALE DRUG TRAFFICKER UNDER PITNDPS ACT, 1988.",
       "pib:2349005",
       "site:Delhi Police press releases|dp-press:12/13/2026 12:00:00 AM|MAJOR FINANCIAL ACTION AGAINST DRUG TRAFFICKING, COMPETENT AUTHORITY CONFIRMS FREEZING OF RS 64.62 LAKH RECOVERED DRUG MONEY PERTAINING TO MAIN LADY KINGPIN UNDER NDPS ACT, 1985.",
       "pib:2349013",
@@ -42237,13 +42237,13 @@
     "microsoft service status": 1796755553446,
     "mistral ai": 1796299209792,
     "naukri": 1796805337306,
-    "news: big tech platforms": 1797180279985,
+    "news: big tech platforms": 1797186335723,
     "news: consumer internet india": 1797180520516,
     "news: global ai": 1797186262165,
     "news: global chips": 1797186180801,
     "news: global it services": 1797183000728,
-    "news: india ai deeptech": 1797169469426,
-    "news: india edtech gaming": 1797173924014,
+    "news: india ai deeptech": 1797186186064,
+    "news: india edtech gaming": 1797182136743,
     "news: india fintech": 1797156054999,
     "news: india semiconductors": 1797139915131,
     "news: india tech policy": 1797175920772,
@@ -56391,7 +56391,7 @@
         ]
       }
     },
-    "at": "2026-12-14T00:03:42.038929+05:30",
+    "at": "2026-12-14T00:18:13.077675+05:30",
     "missing": {},
     "pending": []
   },
@@ -56412,7 +56412,7 @@
       "e-Gazette - MHA extraordinary",
       "e-Gazette - MeitY"
     ],
-    "last_server_run": "2026-12-13T18:31:52.490318+00:00",
+    "last_server_run": "2026-12-13T18:46:37.636781+00:00",
     "pages": {
       "https://www.enforcementdirectorate.gov.in/performance/performance-summary/": {
         "checked": "2026-12-13T17:47:23.771340+00:00",
@@ -71495,10 +71495,8 @@
     ],
     "gazette_scanned": [],
     "health": {},
-    "last_run": "2026-12-13T18:32:39.956899+00:00",
+    "last_run": "2026-12-13T18:47:20.443039+00:00",
     "seen": [
-      "x:2130953414767181942",
-      "x:2130953442592190573",
       "x:2130954284829495394",
       "x:2130954958900187335",
       "x:2130955063963033980",
@@ -74496,7 +74494,9 @@
       "x:2132179471457571156",
       "x:2132179832914190519",
       "x:2132180839421329737",
-      "x:2132180860938166451"
+      "x:2132180860938166451",
+      "x:2132183369383592385",
+      "x:2132183594592510298"
     ],
     "source_failures": {},
     "sources": []
