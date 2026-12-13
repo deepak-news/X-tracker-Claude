@@ -734,6 +734,12 @@ def collect(cfg: dict, scanned: set, memory: dict | None = None, report: list | 
     for key in cfg.get("from_site") or []:
         readers.append((FROM_SITE + key.split("|", 1)[-1], lambda key=key: _from_site(cfg, key)))
 
+    # A source no longer on this desk's list (CBI, Maharashtra and Tamil Nadu, taken off in October) has no reader
+    # to clear its old failures, so the "down for a day" email named it every day (Dec 13 2026)
+    here = {name for name, _ in readers}
+    for name in [n for n in health if n not in here]:
+        health.pop(name)
+
     jobs = []
     for name, read in readers:
         record = health.get(name) or {}

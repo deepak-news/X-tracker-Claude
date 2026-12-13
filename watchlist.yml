@@ -599,7 +599,7 @@ watch:
       mail_to: GAZETTE_DESKS:law
       mail_name: "Law Ministry Gazettes"
 
-    # Abhishek Shukla: Home Affairs, Finance and (from Dec 11) Law. His address is in its own
+    # Home and Finance desk: Home Affairs, Finance and (from Dec 11) Law. The address is in its own
     # GitHub secret, MHA_FINANCE_MAIL_TO.
     - name: e-Gazette - MHA and Finance
       label: "Gazette of India"
@@ -664,7 +664,7 @@ watch:
     # ---------------------------------------------------------------
     - name: Parliament
       sansad: true
-      mail_to: GAZETTE_MAIL_TO       # Achinta and Deepak, in the Gazette Alerts email
+      mail_to: GAZETTE_MAIL_TO       # in the Gazette Alerts email
 
       # Nov 27 2026: a bill can be put on the bills list before it is
       # introduced (no date yet). It is reported once as "published on the
@@ -1176,7 +1176,7 @@ site:
     # them; these do not). In the state's own language where that is all it publishes; the AI
     # judges each new release and writes its headline in English.
     - {source: States, sub: Maharashtra, feed: "https://mahasamvad.in/feed/", ai: true, home_only: true, settle_before: "2026-11-23"}   # refuses GitHub and the relay (403): read by the Mac since Nov 22
-    - {source: States, sub: Kerala, reader: kerala_prd, settle_before: "2026-12-07", exclude: "^Council of Ministers$|ടെന്‍ഡര്‍|ടെൻഡർ|ലേലം|താത്കാലിക നിയമനം|ക്വട്ടേഷന്‍|ക്വട്ടേഷൻ|താൽക്കാലിക നിയമനം", ai: true}   # "exclude" applies to feeds since Nov 22; the site types Malayalam with one-character chillus
+    - {source: States, sub: Kerala, reader: kerala_prd, home_only: true, settle_before: "2026-12-13", exclude: "^Council of Ministers$|ടെന്‍ഡര്‍|ടെൻഡർ|ലേലം|താത്കാലിക നിയമനം|ക്വട്ടേഷന്‍|ക്വട്ടേഷൻ|താൽക്കാലിക നിയമനം", ai: true}   # "exclude" applies to feeds since Nov 22; the site types Malayalam with one-character chillus
     - {source: States, sub: Madhya Pradesh, reader: mp_news, ai: true, home_only: true, settle_before: "2026-11-23"}   # mpinfo.org's news service, Hindi; answers only the Mac (Nov 22)
     # Karnataka's and Gujarat's CM sites refuse GitHub and Cloudflare alike: read by the Mac, as
     # every-row sources the general desk's AI scores afterwards (general_fill), not under "States"

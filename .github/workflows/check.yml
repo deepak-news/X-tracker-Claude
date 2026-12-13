@@ -91,7 +91,7 @@ jobs:
           WATCH_MAIL_TO: ${{ secrets.WATCH_MAIL_TO }}
           MAIL_TO: ${{ secrets.MAIL_TO }}          # MeitY gazettes go to the Tech Desk
           GAZETTE_MAIL_TO: ${{ secrets.GAZETTE_MAIL_TO }}
-          MHA_FINANCE_MAIL_TO: ${{ secrets.MHA_FINANCE_MAIL_TO }}   # Abhishek's MHA and Finance gazettes
+          MHA_FINANCE_MAIL_TO: ${{ secrets.MHA_FINANCE_MAIL_TO }}   # the Home and Finance desk's gazettes
           # Every reporter's own gazette list, one line per desk.
           GAZETTE_DESKS: ${{ secrets.GAZETTE_DESKS }}
         run: |
@@ -124,7 +124,7 @@ jobs:
       # reads X, judged and emailed to X_TEST_MAIL_TO only. Its own step, so it
       # cannot touch the others. Does nothing until X_FEED_URL and
       # X_TEST_MAIL_TO both exist.
-      - name: Check X posts (trial, to Deepak only)
+      - name: Check X posts (trial, to one person)
         if: always() && inputs.mode != 'test-email'
         timeout-minutes: 6
         env:
@@ -195,6 +195,18 @@ jobs:
           else
             python -m tracker.site_sources
           fi
+
+      # The AI silent for an hour or more: an email, then every six hours. Here because GitHub
+      # runs its own hourly schedule (watchdog.yml) only every 7 to 18 hours.
+      - name: Check the AI is answering
+        if: always() && inputs.mode != 'test-email'
+        timeout-minutes: 2
+        env:
+          GMAIL_USER: ${{ secrets.GMAIL_USER }}
+          GMAIL_APP_PASSWORD: ${{ secrets.GMAIL_APP_PASSWORD }}
+          MAIL_TO: ${{ secrets.MAIL_TO }}
+          ADMIN_MAIL_TO: ${{ secrets.ADMIN_MAIL_TO }}
+        run: python -m tracker.watchdog --ai
 
       - name: Remember what we have already seen
         if: always()

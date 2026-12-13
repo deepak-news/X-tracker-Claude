@@ -166,7 +166,7 @@ def merge(ours: dict, theirs: dict) -> dict:
     for name, when in (ours.get("dead_models") or {}).items():
         dead[name] = max(when, dead.get(name, ""))
     merged["dead_models"] = dead
-    for field in ("ai_last_ok", "ai_last_fail"):
+    for field in ("ai_last_ok", "ai_last_fail", "ai_warned"):
         latest = max(ours.get(field) or "", theirs.get(field) or "")
         if latest:
             merged[field] = latest

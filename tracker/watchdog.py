@@ -107,15 +107,17 @@ def ai_stalled(state: dict, now: dt.datetime):
 
 
 def check_ai(now: dt.datetime) -> None:
-    from .main import load_state                                      # noqa: PLC0415
-    gap = ai_stalled(load_state(), now)
+    """Run at the end of every tracker run (check.yml). GitHub's own hourly schedule really runs this file every
+    7 to 18 hours (Dec 2026), far too seldom for a stall; when it last wrote is kept in state.json."""
+    from .main import load_state, save_state                          # noqa: PLC0415
+    state = load_state()
+    gap = ai_stalled(state, now)
     if gap is None:
         print("The AI is answering.")
         return
     print(f"AI STALLED: no usable answer for {gap:.0f} minutes.")
-    first = gap < AI_LATE_MINUTES + WINDOW_MINUTES
-    reminder = gap >= REMIND_EVERY_MINUTES and (gap % REMIND_EVERY_MINUTES) < WINDOW_MINUTES
-    if not (first or reminder):
+    warned = state.get("ai_warned") or ""
+    if warned and (now - dt.datetime.fromisoformat(warned)).total_seconds() < REMIND_EVERY_MINUTES * 60:
         return
     email_out.send(
         "Tracker: the AI has stopped scoring",
@@ -132,9 +134,17 @@ def check_ai(now: dt.datetime) -> None:
         recipient_env=email_out.ADMIN_ENV,
         sender_name=email_out.mail_name("maintenance"),
     )
+    state["ai_warned"] = now.isoformat()
+    save_state(state)
 
 
 def main() -> int:
+    if "--ai" in sys.argv:
+        try:
+            check_ai(dt.datetime.now(dt.timezone.utc))
+        except Exception as exc:  # noqa: BLE001
+            print(f"Could not check the AI: {exc}")
+        return 0
     token = os.environ.get("GITHUB_TOKEN", "").strip()
     repo = os.environ.get("GITHUB_REPOSITORY", "").strip()
     if not token or not repo:
@@ -142,10 +152,6 @@ def main() -> int:
         return 0
 
     now = dt.datetime.now(dt.timezone.utc)
-    try:
-        check_ai(now)
-    except Exception as exc:  # noqa: BLE001
-        print(f"Could not check the AI: {exc}")
     runs = _get(f"/repos/{repo}/actions/workflows/{WORKFLOW}/runs?per_page=30", token)["workflow_runs"]
     verdict = assess(runs, now)
 

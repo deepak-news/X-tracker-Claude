@@ -732,6 +732,29 @@ def _tidy_outlet(name: str) -> str:
     return name if " " in name else name[:1].upper() + name[1:]
 
 
+# Google News turns away a burst of searches from one address ("429", about 14 of the Tech Desk's at a time), so the
+# searches go one after another with a short pause, and one refused is asked once more later (Dec 13 2026)
+NEWS_PAUSE_S = 1.2
+NEWS_RETRY_S = 12
+_news_turn = threading.Lock()
+
+
+def _news_in_turn(read):
+    def once():
+        with _news_turn:
+            try:
+                return read()
+            finally:
+                time.sleep(NEWS_PAUSE_S)
+    try:
+        return once()
+    except requests.HTTPError as exc:
+        if getattr(exc.response, "status_code", None) not in (429, 503):
+            raise
+    time.sleep(NEWS_RETRY_S)
+    return once()
+
+
 def _google_news(query: str, label: str, outlets=None) -> list[Post]:
     url = ("https://news.google.com/rss/search?q=" + quote_plus(f"{query} when:1d")
            + "&hl=en-IN&gl=IN&ceid=IN:en")
@@ -880,7 +903,7 @@ def collect(cfg: dict, page_memory: dict | None = None):
     outlets = {str(o).lower().strip() for o in (sources.get("news_outlets") or [])}
     for topic in sources.get("google_news") or []:
         label = f"News: {topic['name']}"
-        jobs.append((label, lambda topic=topic, label=label: _google_news(topic["q"], label, outlets),
+        jobs.append((label, lambda topic=topic, label=label: _news_in_turn(lambda: _google_news(topic["q"], label, outlets)),
                      lambda n, label=label: f"  {label}: {n} items", label))
 
     results = parallel.run([(name, read) for name, read, _, _ in jobs])
