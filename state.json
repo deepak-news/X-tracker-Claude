@@ -1,26 +1,7 @@
 {
   "ai_last_fail": "2026-12-11T21:16:03.390325+00:00",
-  "ai_last_ok": "2026-12-13T15:19:10.766763+00:00",
+  "ai_last_ok": "2026-12-13T15:35:15.313629+00:00",
   "alerted": [
-    {
-      "at": "2026-12-06T20:31:19.849328+00:00",
-      "handle": "News: Global AI",
-      "headline": "Anthropic and OpenAI warn US agencies of AI encryption threat",
-      "tier": 0,
-      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQUzZjdUhDMUY1UWVvdmYtN0FjZ2NoVVV3akFIclE2TEV1UzEzWldjZmg0UF94QjE4Q0c0NHpqWDMzdXhvc0JZOTJiLVRDRG54R25JWjQwNkZKdkRaWTdOX05vdlVOWDZPVkZ5UzduOXoycjluZW1tVlVPem1FYkVtWUI2WWtiZjQydmRxOEgwSlFES3dqYWlkMElVbDNudjZBQzhZOWVoU1hZaHY1N3V4Rm1JdGo5VmE3RGQ0MnpzNWpsb2s0OEdJazVTWVFnbTZoNm5oX3JxMNIB3AFBVV95cUxQOHBtcGRwQjhVeDBiUDhBM2RBRFN2c0lqRF9oVmRaYWZJaU1XR3pTc1hucWxSSWtNcXR1N2lNLUYteVE1T19rOTJqX1BzemlyVWVxN2NyMlhYdjRXWGt4MU9iazYzTkR0SVFoT2ZaNEpKbUEycC1xUGh1aHQ0OGV6MEtDRzFBVWRSWVNiZENLRDFNbXQxTTZENVRheUQtZVVSd1U0My1lZW10UGxrVWk3S1BVam5Jclh1ZHVBeDNmRWo0N3V0U2hqVmZVazItLWVLSW43U1hVa3FDaXU5?oc=5",
-      "words": [
-        "about",
-        "agencies",
-        "anthropic",
-        "encryption",
-        "intelligence",
-        "openai",
-        "potential",
-        "report",
-        "threat",
-        "warn"
-      ]
-    },
     {
       "at": "2026-12-07T01:31:12.403529+00:00",
       "handle": "News: Indian IT majors",
@@ -7391,6 +7372,24 @@
         "veo",
         "want",
         "year"
+      ]
+    },
+    {
+      "at": "2026-12-13T15:31:31.683053+00:00",
+      "handle": "News: Indian IT majors",
+      "headline": "Premji Invest commits Rs 1,000 crore to deeptech infrastructure",
+      "tier": 0,
+      "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOM3BMOG1lWTlUdzl1a1ZKU19HV0pxQXNYazEtU0FWcUpsWk14VS1aU2ZkbFdORF93bHE5WDdwc0RySmNjZ1JzSFhkUFpPblNFQ0tHblRxenlOdHN2OFJIdW1KMnYwU0Nac2wwUlR2aTJxU3dWakF5eEtydVVqRWlaZlNNazhxQ1NpV2duSWZDbktCaHlncEwzNjBHVGdvNGk5X1FZaUJtQy1jMmg3anRlY1l3c19UVTNPU285QU1WM0pUU3ZoZWRmUjFheHd1RTdsZzZuTy13cWR3VHNTWDJWb2phb0JJMXlVbURfS1QzWGxuYUnSAfgBQVVfeXFMTnFiNG81d0pESGZ0NzNjZkFqUmZES1pfR0RvaUg0cG51ZVBlVFc1WUNSaVV1WXl2LTVBQk45V3ZfRUp5cGkxSk9mNGV0c21WZ0ktXy1QRWlDbGdjWXotUk1SekhuY2xNYVN3OUt5TXVkUVJKZGxrdWV3dnd5WnVjUWJpR2JycFM5S0MtVVFUa3lzbFk4NXBmM3RISF9VRnUxVU1aVExIbmpTZ2xLSGpGdnBKdW94X1hRWmNFeU0wSGtCcU9GbkpyZTNUMU54alBnZVY4cFlidThENnFhcFZ1M2RBZ2JoMGVuMEpLc2hQOEpCbUR3WWttcGo?oc=5",
+      "words": [
+        "000",
+        "beyond",
+        "commits",
+        "deeptech",
+        "equities",
+        "infra",
+        "invest",
+        "looks",
+        "premji"
       ]
     }
   ],
@@ -16215,7 +16214,7 @@
         ]
       }
     ],
-    "gazette_mark": 278722,
+    "gazette_mark": 278723,
     "gazette_scanned": [
       "CG-BR-E-06102026-276862",
       "CG-BR-E-06102026-276876",
@@ -18023,17 +18022,15 @@
       "CG-DL-E-12122026-278720",
       "CG-DL-E-12122026-278716",
       "CG-DL-E-12122026-278721",
-      "CG-DL-E-12122026-278722"
+      "CG-DL-E-12122026-278722",
+      "SG-DL-E-13122026-278723"
     ],
     "health": {
       "down": {}
     },
-    "last_run": "2026-12-13T15:17:13.500176+00:00",
-    "pib_mark": 2349174,
+    "last_run": "2026-12-13T15:33:15.289215+00:00",
+    "pib_mark": 2349177,
     "seen": [
-      "feed:https://www.sebi.gov.in/enforcement/recovery-proceedings/nov-2026/release-order-unickon-securities-pvt-ltd-defaulter-pan-aapfs5325p-in-the-matter-of-unickon-securities-pvt-ltd-under-recovery-certificate-no-8735-of-2025_105842.html",
-      "feed:https://www.sebi.gov.in/enforcement/orders/nov-2026/appeal-no-7156-of-2026-filed-by-b-venkataramani_105798.html",
-      "feed:https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64040",
       "feed:https://www.sebi.gov.in/enforcement/recovery-proceedings/nov-2026/notice-of-attachment-dated-november-16-2026-issued-under-rc-no-9308-of-2026-drawn-against-niranjan-d-agarwal-in-the-matter-of-kalahridhaan-trendz-limited_105901.html",
       "feed:https://www.sebi.gov.in/enforcement/recovery-proceedings/nov-2026/general-remittance-advice-against-mr-biplab-talukdar-pan-aeqpt3738n-mr-nirmalendu-bhowmik-pan-asfpb6456j-mr-pintu-roy-pan-akspr6350a-mr-santanu-chakraborty-pan-aegpc4802c-and-mr-v-_105907.html",
       "feed:https://www.sebi.gov.in/enforcement/recovery-proceedings/nov-2026/release-order-dated-16-11-2026-issued-under-rc-no-1060-of-2016-drawn-against-jigar-praful-ghoghari-in-the-matter-of-goldstone-technologies-limited-_105903.html",
@@ -20443,25 +20440,6 @@
       "gazette:CG-DL-E-12122026-278681",
       "gazette:CG-DL-E-12122026-278679",
       "gazette:CG-DL-E-12122026-278682",
-      "gazette:CG-DL-E-12122026-278683",
-      "gazette:CG-DL-E-12122026-278685",
-      "gazette:CG-DL-E-12122026-278698",
-      "gazette:CG-DL-E-12122026-278684",
-      "gazette:CG-DL-E-12122026-278686",
-      "gazette:CG-DL-E-12122026-278700",
-      "gazette:CG-DL-E-12122026-278697",
-      "gazette:CG-DL-E-12122026-278696",
-      "gazette:CG-DL-E-12122026-278687",
-      "gazette:CG-DL-E-12122026-278701",
-      "gazette:CG-DL-E-12122026-278702",
-      "gazette:CG-DL-E-12122026-278695",
-      "gazette:CG-DL-E-12122026-278694",
-      "gazette:CG-DL-E-12122026-278691",
-      "gazette:CG-DL-E-12122026-278692",
-      "gazette:CG-DL-E-12122026-278693",
-      "gazette:CG-DL-E-12122026-278689",
-      "gazette:CG-DL-E-12122026-278699",
-      "gazette:CG-DL-E-12122026-278688",
       "site:Delhi Police press releases|dp-press:12/12/2026 12:00:00 AM|ONE ACCUSED ARRESTED WITH ILLEGAL COUNTRY MADE PISTOL BY ALERT CHETAK MOTORCYCLE PATROLLING TEAM OF PS SEELAMPUR OF NORTH EAST DISTRICT.",
       "site:Delhi Police press releases|dp-press:12/12/2026 12:00:00 AM|ALERT BEAT STAFF OF PS NAND NAGRI ARRESTED ONE ACCUSED WITH 3,350 QUARTERS OF ILLICIT COUNTRY MADE LIQUOR.",
       "site:Delhi Police press releases|dp-press:12/12/2026 12:00:00 AM|THEFT CASE WORKED OUT BY PS HARSH VIHAR THREE BURGLARS ARRESTED IN ANOTHER THEFT CASE.",
@@ -20539,16 +20517,6 @@
       "feed:http://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64186",
       "feed:http://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64188",
       "feed:http://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64189",
-      "feed:https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13747&Mode=0",
-      "feed:https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13748&Mode=0",
-      "feed:https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13749&Mode=0",
-      "feed:https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13750&Mode=0",
-      "feed:https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13751&Mode=0",
-      "feed:https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13752&Mode=0",
-      "feed:https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13756&Mode=0",
-      "feed:https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13754&Mode=0",
-      "feed:https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13755&Mode=0",
-      "feed:https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13753&Mode=0",
       "feed:http://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13783&Mode=0",
       "feed:http://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13778&Mode=0",
       "feed:http://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13784&Mode=0",
@@ -20559,6 +20527,35 @@
       "feed:http://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13781&Mode=0",
       "feed:http://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13785&Mode=0",
       "feed:http://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13777&Mode=0",
+      "gazette:CG-DL-E-12122026-278683",
+      "gazette:CG-DL-E-12122026-278685",
+      "gazette:CG-DL-E-12122026-278698",
+      "gazette:CG-DL-E-12122026-278684",
+      "gazette:CG-DL-E-12122026-278686",
+      "gazette:CG-DL-E-12122026-278700",
+      "gazette:CG-DL-E-12122026-278697",
+      "gazette:CG-DL-E-12122026-278696",
+      "gazette:CG-DL-E-12122026-278687",
+      "gazette:CG-DL-E-12122026-278701",
+      "gazette:CG-DL-E-12122026-278702",
+      "gazette:CG-DL-E-12122026-278695",
+      "gazette:CG-DL-E-12122026-278694",
+      "gazette:CG-DL-E-12122026-278691",
+      "gazette:CG-DL-E-12122026-278692",
+      "gazette:CG-DL-E-12122026-278693",
+      "gazette:CG-DL-E-12122026-278689",
+      "gazette:CG-DL-E-12122026-278699",
+      "gazette:CG-DL-E-12122026-278688",
+      "feed:https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13747&Mode=0",
+      "feed:https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13748&Mode=0",
+      "feed:https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13749&Mode=0",
+      "feed:https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13750&Mode=0",
+      "feed:https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13751&Mode=0",
+      "feed:https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13752&Mode=0",
+      "feed:https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13756&Mode=0",
+      "feed:https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13754&Mode=0",
+      "feed:https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13755&Mode=0",
+      "feed:https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13753&Mode=0",
       "feed:https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64024",
       "feed:https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64025",
       "feed:https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64026",
@@ -21030,7 +21027,10 @@
       "pib:2349137",
       "pib:2349170",
       "pib:2349169",
-      "pib:2349174"
+      "pib:2349174",
+      "pib:2349177",
+      "gazette:SG-DL-E-13122026-278723",
+      "pib:2349176"
     ],
     "source_failures": {},
     "sources": [
@@ -21125,9 +21125,6 @@
     "nano-banana-pro-preview": "2026-12-08T05:20:02.404319+00:00"
   },
   "handled": [
-    "1795500004031",
-    "1796604617898",
-    "1796605631670",
     "1796610631109",
     "1796528880314",
     "1796532021846",
@@ -25722,7 +25719,6 @@
     "1797129211375",
     "1797132466688",
     "1797133326738",
-    "1797137210572",
     "1797165830286",
     "1792620089961",
     "1792674949626",
@@ -25737,7 +25733,6 @@
     "1797144840991",
     "1797146343221",
     "1797148810139",
-    "1797168600745",
     "1797171750270",
     "1797134811305",
     "1797135054507",
@@ -25752,13 +25747,12 @@
     "1797169623132",
     "1797087751707",
     "1797087762288",
-    "1797110400073",
-    "1797110719738",
-    "1797115740420",
-    "1797119389445",
     "1797123744528",
-    "1797134738740",
-    "1797156054999",
+    "1797088952905",
+    "1797100276476",
+    "1797132540978",
+    "1797155081157",
+    "1797170461165",
     "1749641400490",
     "1751544000582",
     "1752163200631",
@@ -26971,7 +26965,6 @@
     "1797028939619",
     "1797033600223",
     "1797033600260",
-    "1797088952905",
     "1797089587579",
     "1797090160280",
     "1797091320533",
@@ -26983,10 +26976,13 @@
     "1797095220126",
     "1797096475491",
     "1797098212752",
-    "1797100276476",
     "1797101266998",
     "1797105690768",
+    "1797110400073",
+    "1797110719738",
+    "1797115740420",
     "1797118980824",
+    "1797119389445",
     "1797119667706",
     "1797121380597",
     "1797121810491",
@@ -26998,7 +26994,6 @@
     "1797129360512",
     "1797129865108",
     "1797130175092",
-    "1797132540978",
     "1797132968000",
     "1797133513479",
     "1797133609008",
@@ -27006,12 +27001,14 @@
     "1797133860271",
     "1797134246059",
     "1797134404053",
+    "1797134738740",
     "1797134886729",
     "1797135120325",
     "1797135279010",
     "1797135886586",
     "1797136003757",
     "1797136258158",
+    "1797137210572",
     "1797137616154",
     "1797137882125",
     "1797138574180",
@@ -27039,11 +27036,12 @@
     "1797153430023",
     "1797154285866",
     "1797154620795",
-    "1797155081157",
     "1797155109730",
     "1797155927557",
+    "1797156054999",
     "1797156450192",
     "1797157455784",
+    "1797157513314",
     "1797157800228",
     "1797158030046",
     "1797159679976",
@@ -27069,12 +27067,13 @@
     "1797168078653",
     "1797168464703",
     "1797168473135",
+    "1797168600745",
     "1797168861104",
     "1797168861110",
     "1797169006647",
     "1797169300913",
     "1797169469426",
-    "1797170461165",
+    "1797170460684",
     "1797171467307",
     "1797172080956",
     "1797172108208",
@@ -27124,35 +27123,13 @@
     "2348656",
     "2348812",
     "2348827",
-    "2349080"
+    "2349080",
+    "2349176"
   ],
-  "last_digest_hour": "2026-12-13T20",
-  "last_success": "2026-12-13T15:16:07.961068+00:00",
+  "last_digest_hour": "2026-12-13T21",
+  "last_success": "2026-12-13T15:31:31.773297+00:00",
   "national": {
     "alerted": [
-      {
-        "at": "2026-11-17T08:16:56.903908+00:00",
-        "handle": "IMD",
-        "headline": "Cyclonic Storm Akvan to intensify into a Very Severe Cyclonic Storm by November 19",
-        "tier": 1,
-        "url": "https://internal.imd.gov.in/press_release/20261117_pr_5497.pdf",
-        "words": [
-          "1325",
-          "17th",
-          "2026",
-          "article",
-          "date",
-          "department",
-          "earth",
-          "government",
-          "imd",
-          "issue",
-          "meteorological",
-          "ministry",
-          "november",
-          "press"
-        ]
-      },
       {
         "at": "2026-11-17T10:03:05.690863+00:00",
         "handle": "PIB Ministry of Commerce & Industry",
@@ -35898,11 +35875,33 @@
           "narco",
           "traffickers"
         ]
+      },
+      {
+        "at": "2026-12-13T15:32:51.195024+00:00",
+        "handle": "Gazette Government of The National Capital Territory of Delhi",
+        "headline": "Delhi declares public holiday on December 14 for Guru Tegh Bahadur's Martyrdom Day",
+        "tier": 1,
+        "url": "https://egazette.gov.in/WriteReadData/2026/278723.pdf",
+        "words": [
+          "admi",
+          "bahadur",
+          "capital",
+          "delhi",
+          "extraordinary",
+          "gazette",
+          "general",
+          "government",
+          "guru",
+          "holiday",
+          "national",
+          "public",
+          "sri",
+          "teg"
+        ]
       }
     ],
-    "gazette_mark": 278722,
+    "gazette_mark": 278723,
     "gazette_scanned": [
-      "CG-DL-E-30092026-276643",
       "CG-DL-E-30092026-276644",
       "CG-AP-E-30092026-276647",
       "CG-DL-E-30092026-276645",
@@ -37901,7 +37900,8 @@
       "CG-DL-E-12122026-278720",
       "CG-DL-E-12122026-278716",
       "CG-DL-E-12122026-278721",
-      "CG-DL-E-12122026-278722"
+      "CG-DL-E-12122026-278722",
+      "SG-DL-E-13122026-278723"
     ],
     "health": {
       "down": {
@@ -37912,12 +37912,9 @@
       },
       "warned": "2026-12-13T05:17:35.615173+00:00"
     },
-    "last_run": "2026-12-13T15:16:52.218825+00:00",
-    "pib_mark": 2349174,
+    "last_run": "2026-12-13T15:32:51.213121+00:00",
+    "pib_mark": 2349177,
     "seen": [
-      "gazette:CG-DL-E-24112026-278145",
-      "gazette:CG-DL-E-24112026-278151",
-      "gazette:CG-DL-E-24112026-278150",
       "feed:https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64043",
       "gazette:CG-DL-E-24112026-278152",
       "feed:https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64044",
@@ -40263,25 +40260,6 @@
       "gazette:CG-DL-E-12122026-278681",
       "gazette:CG-DL-E-12122026-278679",
       "gazette:CG-DL-E-12122026-278682",
-      "gazette:CG-DL-E-12122026-278686",
-      "gazette:CG-DL-E-12122026-278683",
-      "gazette:CG-DL-E-12122026-278696",
-      "gazette:CG-DL-E-12122026-278684",
-      "gazette:CG-DL-E-12122026-278697",
-      "gazette:CG-DL-E-12122026-278700",
-      "gazette:CG-DL-E-12122026-278698",
-      "gazette:CG-DL-E-12122026-278685",
-      "gazette:CG-DL-E-12122026-278687",
-      "gazette:CG-DL-E-12122026-278701",
-      "gazette:CG-DL-E-12122026-278702",
-      "gazette:CG-DL-E-12122026-278695",
-      "gazette:CG-DL-E-12122026-278694",
-      "gazette:CG-DL-E-12122026-278691",
-      "gazette:CG-DL-E-12122026-278692",
-      "gazette:CG-DL-E-12122026-278689",
-      "gazette:CG-DL-E-12122026-278693",
-      "gazette:CG-DL-E-12122026-278699",
-      "gazette:CG-DL-E-12122026-278688",
       "site:Delhi Police press releases|dp-press:12/12/2026 12:00:00 AM|ONE ACCUSED ARRESTED WITH ILLEGAL COUNTRY MADE PISTOL BY ALERT CHETAK MOTORCYCLE PATROLLING TEAM OF PS SEELAMPUR OF NORTH EAST DISTRICT.",
       "site:Delhi Police press releases|dp-press:12/12/2026 12:00:00 AM|ALERT BEAT STAFF OF PS NAND NAGRI ARRESTED ONE ACCUSED WITH 3,350 QUARTERS OF ILLICIT COUNTRY MADE LIQUOR.",
       "site:Delhi Police press releases|dp-press:12/12/2026 12:00:00 AM|THEFT CASE WORKED OUT BY PS HARSH VIHAR THREE BURGLARS ARRESTED IN ANOTHER THEFT CASE.",
@@ -40383,6 +40361,25 @@
       "feed:https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64027",
       "feed:https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64024",
       "feed:https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64028",
+      "gazette:CG-DL-E-12122026-278686",
+      "gazette:CG-DL-E-12122026-278683",
+      "gazette:CG-DL-E-12122026-278696",
+      "gazette:CG-DL-E-12122026-278684",
+      "gazette:CG-DL-E-12122026-278697",
+      "gazette:CG-DL-E-12122026-278700",
+      "gazette:CG-DL-E-12122026-278698",
+      "gazette:CG-DL-E-12122026-278685",
+      "gazette:CG-DL-E-12122026-278687",
+      "gazette:CG-DL-E-12122026-278701",
+      "gazette:CG-DL-E-12122026-278702",
+      "gazette:CG-DL-E-12122026-278695",
+      "gazette:CG-DL-E-12122026-278694",
+      "gazette:CG-DL-E-12122026-278691",
+      "gazette:CG-DL-E-12122026-278692",
+      "gazette:CG-DL-E-12122026-278689",
+      "gazette:CG-DL-E-12122026-278693",
+      "gazette:CG-DL-E-12122026-278699",
+      "gazette:CG-DL-E-12122026-278688",
       "feed:http://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64187",
       "feed:http://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64185",
       "feed:http://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64184",
@@ -40914,7 +40911,10 @@
       "pib:2349142",
       "pib:2349170",
       "pib:2349169",
-      "pib:2349174"
+      "pib:2349174",
+      "gazette:SG-DL-E-13122026-278723",
+      "pib:2349176",
+      "pib:2349177"
     ],
     "source_failures": {
       "CBI": {
@@ -42271,7 +42271,7 @@
     "news: india semiconductors": 1797139915131,
     "news: india tech policy": 1797169623132,
     "news: india telecom": 1797155081157,
-    "news: indian it majors": 1797164070996,
+    "news: indian it majors": 1797170460684,
     "news: indian it midcaps": 1797137882192,
     "news: pib releases": 1790159940641,
     "news: tech leaders": 1797168861110,
@@ -42282,7 +42282,7 @@
     "phonepe": 1795585549470,
     "pib communications": 2348812,
     "pib meity": 2347005,
-    "pib science and technology": 2349080,
+    "pib science and technology": 2349176,
     "razorpay": 1796899081980,
     "redseer": 1796983288597,
     "reg cci": 1796774400562,
@@ -42301,9 +42301,7 @@
     "zoho": 1797019669699
   },
   "source_health": {
-    "down": {
-      "News: India fintech": "2026-12-13T15:16:02.748711+00:00"
-    }
+    "down": {}
   },
   "starlink_faq": {
     "articles": {
@@ -56416,7 +56414,7 @@
         ]
       }
     },
-    "at": "2026-12-13T20:48:10.887930+05:30",
+    "at": "2026-12-13T21:04:10.140045+05:30",
     "missing": {},
     "pending": []
   },
@@ -56437,17 +56435,17 @@
       "e-Gazette - MHA extraordinary",
       "e-Gazette - MeitY"
     ],
-    "last_server_run": "2026-12-13T15:16:08.484878+00:00",
+    "last_server_run": "2026-12-13T15:31:32.195602+00:00",
     "pages": {
       "https://www.enforcementdirectorate.gov.in/performance/performance-summary/": {
-        "checked": "2026-12-13T13:32:21.575370+00:00",
+        "checked": "2026-12-13T15:32:30.297160+00:00",
         "hash": "eac6b26a5cd6e9ac7f267bd88ce76f760e742c7852c6a223196cc04a575ff6ef",
         "lines": [
           "Sr.No | Title | Download"
         ]
       },
       "https://www.enforcementdirectorate.gov.in/performance/restitution-of-properties-assets/": {
-        "checked": "2026-12-13T13:32:13.596527+00:00",
+        "checked": "2026-12-13T15:32:21.498436+00:00",
         "hash": "88793739bdcf07239f85ad34eee8d947949c2cfb6c21d6adfb508d886f688b07",
         "lines": [
           "Sr. No. | Case Details | Quantum of Assets Restored (Rs. in Crore)",
@@ -56523,7 +56521,7 @@
         ]
       },
       "https://www.enforcementdirectorate.gov.in/performance/statistics/": {
-        "checked": "2026-12-13T13:32:17.428808+00:00",
+        "checked": "2026-12-13T15:32:25.679798+00:00",
         "hash": "7b3e28ce1fe3d4144d3c2ac8b8d392784ab8ea0889dd610a2bcd2c4902c1f6fe",
         "lines": [
           "Key details of PMLA cases up to 31.03.2026",
@@ -56578,14 +56576,13 @@
       "last": {
         "calendar": "2026-12-13T14:46:22.527388+00:00",
         "ls_reports": "2026-12-13T14:02:06.028371+00:00",
-        "rs_committee_press": "2026-12-13T13:32:07.526664+00:00",
-        "rs_press": "2026-12-13T13:32:02.491096+00:00",
-        "rs_reports": "2026-12-13T13:31:57.506678+00:00",
-        "rs_updates": "2026-12-13T13:32:09.584970+00:00"
+        "rs_committee_press": "2026-12-13T15:32:15.498058+00:00",
+        "rs_press": "2026-12-13T15:32:10.705926+00:00",
+        "rs_reports": "2026-12-13T15:32:05.934731+00:00",
+        "rs_updates": "2026-12-13T15:32:17.321756+00:00"
       }
     },
     "scanned": [
-      "CG-DL-E-05122026-278472",
       "CG-DL-E-05122026-278473",
       "CG-DL-E-05122026-278476",
       "CG-DL-E-05122026-278477",
@@ -58536,6 +58533,7 @@
       "SG-DL-E-13112026-277887",
       "SG-DL-E-13112026-277898",
       "SG-DL-E-13112026-277900",
+      "SG-DL-E-13122026-278723",
       "SG-DL-E-14102026-277132",
       "SG-DL-E-14102026-277152",
       "SG-DL-E-15092026-276193",
@@ -71538,15 +71536,8 @@
     ],
     "gazette_scanned": [],
     "health": {},
-    "last_run": "2026-12-13T15:16:59.866982+00:00",
+    "last_run": "2026-12-13T15:33:01.853315+00:00",
     "seen": [
-      "x:2130941264329891897",
-      "x:2130941737606828062",
-      "x:2130942360578298256",
-      "x:2130942748564095185",
-      "x:2130943043499155612",
-      "x:2130943101900394588",
-      "x:2130943102135546235",
       "x:2130943103125037163",
       "x:2130943141213770013",
       "x:2130943316649017425",
@@ -74539,7 +74530,14 @@
       "x:2132128630482534536",
       "x:2132131026852090310",
       "x:2132131374530547731",
-      "x:2132131729909694475"
+      "x:2132131729909694475",
+      "x:2132131859656212913",
+      "x:2132132109611573413",
+      "x:2132132436159173070",
+      "x:2132133238194012486",
+      "x:2132133272780206102",
+      "x:2132134076761178321",
+      "x:2132134117575974933"
     ],
     "source_failures": {},
     "sources": []
