@@ -1,6 +1,6 @@
 {
   "ai_last_fail": "2026-12-11T21:16:03.390325+00:00",
-  "ai_last_ok": "2026-12-13T19:34:06.260119+00:00",
+  "ai_last_ok": "2026-12-13T19:47:20.660510+00:00",
   "alerted": [
     {
       "at": "2026-12-07T01:31:12.403529+00:00",
@@ -18028,11 +18028,9 @@
     "health": {
       "down": {}
     },
-    "last_run": "2026-12-13T19:32:43.749337+00:00",
+    "last_run": "2026-12-13T19:47:21.926060+00:00",
     "pib_mark": 2349179,
     "seen": [
-      "feed:https://www.sebi.gov.in/enforcement/recovery-proceedings/nov-2026/release-order-dated-16-11-2026-issued-under-rc-no-1060-of-2016-drawn-against-jigar-praful-ghoghari-in-the-matter-of-goldstone-technologies-limited-_105903.html",
-      "feed:https://www.sebi.gov.in/enforcement/recovery-proceedings/nov-2026/notices-of-attachment-of-bank-accounts-with-ap-no-15887-of-2026-dated-november-17-2026-against-sadhana-paresh-kariya-pan-ajhpk6018n-in-the-matter-of-anugrah-stock-and-broking-private-limited-und-_105893.html",
       "page:https://internal.imd.gov.in/press_release/20261019_pr_5417.pdf",
       "feed:https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64041",
       "feed:http://www.presidentofindia.gov.in/speeches/bhaarata-kai-raasatarapatai-saraimatai-daraaupadai-mauramau-kaa-naasaika",
@@ -21030,7 +21028,9 @@
       "site:Delhi Police press releases|dp-press:12/13/2026 12:00:00 AM|MAJOR CRACKDOWN ON STREET CRIME, NORTH WEST DISTRICT POLICE WORKS OUT ROBBERY AND SNATCHING CASES.",
       "site:ICC|release|paudel-fined-for-breaching-icc-code-of-conduct",
       "gazette:SG-DL-E-13122026-278723",
-      "page:https://www.pmindia.gov.in/en/news_updates/pm-greets-citizens-on-the-fifth-anniversary-of-inauguration-of-shri-kashi-vishwanath-dham"
+      "page:https://www.pmindia.gov.in/en/news_updates/pm-greets-citizens-on-the-fifth-anniversary-of-inauguration-of-shri-kashi-vishwanath-dham",
+      "site:ai:UN News|https://news.un.org/feed/view/en/story/2026/12/1168994",
+      "site:ai:UN News|https://news.un.org/feed/view/en/story/2026/12/1168986"
     ],
     "source_failures": {},
     "sources": [
@@ -21125,8 +21125,6 @@
     "nano-banana-pro-preview": "2026-12-08T05:20:02.404319+00:00"
   },
   "handled": [
-    "1796613960970",
-    "1796616945041",
     "1796619010977",
     "1796535239704",
     "1796570314687",
@@ -25745,24 +25743,12 @@
     "1797168868057",
     "1797173920949",
     "1797174279297",
-    "1797175052265",
-    "1797180279985",
     "1797186635936",
-    "1797110719738",
-    "1797115740420",
-    "1797119389445",
-    "1797129865108",
-    "1797133609008",
-    "1797134738740",
-    "1797135886586",
-    "1797139727512",
-    "1797144540745",
-    "1797148325469",
-    "1797155081157",
-    "1797156054999",
     "1797162720300",
-    "1797182136743",
     "1797189351849",
+    "1797128791957",
+    "1797168473135",
+    "1797170588707",
     "1749641400490",
     "1751544000582",
     "1752163200631",
@@ -26976,41 +26962,50 @@
     "1797033600260",
     "1797105690768",
     "1797110400073",
+    "1797110719738",
+    "1797115740420",
     "1797118980824",
+    "1797119389445",
     "1797121380597",
     "1797121810491",
     "1797125520206",
     "1797127577741",
     "1797128460589",
-    "1797128791957",
     "1797129042787",
     "1797129211375",
     "1797129360512",
+    "1797129865108",
     "1797132540978",
     "1797132968000",
     "1797133513479",
+    "1797133609008",
     "1797133791683",
     "1797133860271",
     "1797134246059",
     "1797134404053",
+    "1797134738740",
     "1797134886729",
     "1797135120325",
     "1797135279010",
+    "1797135886586",
     "1797136003757",
     "1797137210572",
     "1797137616154",
     "1797137882125",
     "1797138574180",
+    "1797139727512",
     "1797140100912",
     "1797140615389",
     "1797140837961",
     "1797141848378",
     "1797144023980",
+    "1797144540745",
     "1797144761923",
     "1797144829127",
     "1797145876062",
     "1797146343876",
     "1797147169601",
+    "1797148325469",
     "1797148633371",
     "1797148680078",
     "1797151893235",
@@ -27018,8 +27013,10 @@
     "1797153430023",
     "1797154285866",
     "1797154620795",
+    "1797155081157",
     "1797155109730",
     "1797155927557",
+    "1797156054999",
     "1797156450192",
     "1797157513314",
     "1797157800228",
@@ -27044,7 +27041,6 @@
     "1797166817143",
     "1797168078653",
     "1797168421703",
-    "1797168473135",
     "1797168600745",
     "1797168861104",
     "1797168861110",
@@ -27052,7 +27048,6 @@
     "1797169469426",
     "1797170151208",
     "1797170472135",
-    "1797170588707",
     "1797171467307",
     "1797172080956",
     "1797173292324",
@@ -27060,23 +27055,28 @@
     "1797174000137",
     "1797174002800",
     "1797174540940",
+    "1797175052265",
     "1797175920772",
     "1797176791817",
     "1797177420731",
     "1797178458365",
     "1797179166784",
     "1797179756647",
+    "1797180279985",
     "1797180520516",
     "1797181200563",
     "1797181885279",
+    "1797182136743",
     "1797182880300",
     "1797183000728",
     "1797183060621",
     "1797184344148",
+    "1797184664682",
     "1797186180801",
     "1797186186064",
     "1797186262165",
     "1797186335723",
+    "1797186883844",
     "1797187280233",
     "1797188340801",
     "1797188400262",
@@ -27127,7 +27127,7 @@
     "2349176"
   ],
   "last_digest_hour": "2026-12-14T01",
-  "last_success": "2026-12-13T19:31:54.594123+00:00",
+  "last_success": "2026-12-13T19:46:31.561673+00:00",
   "national": {
     "alerted": [
       {
@@ -37906,11 +37906,9 @@
     "health": {
       "down": {}
     },
-    "last_run": "2026-12-13T19:32:29.162255+00:00",
+    "last_run": "2026-12-13T19:47:08.537211+00:00",
     "pib_mark": 2349179,
     "seen": [
-      "feed:https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64044",
-      "gazette:CG-DL-E-24112026-278153",
       "gazette:CG-DL-E-24112026-278154",
       "gazette:CG-DL-E-24112026-278155",
       "gazette:CG-DL-E-24112026-278156",
@@ -40908,7 +40906,9 @@
       "site:ICC|release|paudel-fined-for-breaching-icc-code-of-conduct",
       "page:https://www.cbse.gov.in/cbsenew/documents/CTET_Press_Release_13122026.pdf",
       "gazette:SG-DL-E-13122026-278723",
-      "page:https://www.pmindia.gov.in/en/news_updates/pm-greets-citizens-on-the-fifth-anniversary-of-inauguration-of-shri-kashi-vishwanath-dham"
+      "page:https://www.pmindia.gov.in/en/news_updates/pm-greets-citizens-on-the-fifth-anniversary-of-inauguration-of-shri-kashi-vishwanath-dham",
+      "site:ai:UN News|https://news.un.org/feed/view/en/story/2026/12/1168994",
+      "site:ai:UN News|https://news.un.org/feed/view/en/story/2026/12/1168986"
     ],
     "source_failures": {},
     "sources": [
@@ -42246,7 +42246,7 @@
     "news: global it services": 1797189570170,
     "news: india ai deeptech": 1797186186064,
     "news: india edtech gaming": 1797182136743,
-    "news: india fintech": 1797156054999,
+    "news: india fintech": 1797186883844,
     "news: india semiconductors": 1797139915131,
     "news: india tech policy": 1797188340801,
     "news: india telecom": 1797155081157,
@@ -42280,10 +42280,7 @@
     "zoho": 1797019669699
   },
   "source_health": {
-    "down": {
-      "News: India fintech": "2026-12-13T19:31:48.585384+00:00",
-      "News: India telecom": "2026-12-13T19:31:48.585384+00:00"
-    }
+    "down": {}
   },
   "starlink_faq": {
     "articles": {
@@ -56396,7 +56393,7 @@
         ]
       }
     },
-    "at": "2026-12-14T01:03:35.302132+05:30",
+    "at": "2026-12-14T01:18:08.605488+05:30",
     "missing": {},
     "pending": []
   },
@@ -56417,7 +56414,7 @@
       "e-Gazette - MHA extraordinary",
       "e-Gazette - MeitY"
     ],
-    "last_server_run": "2026-12-13T19:31:55.005432+00:00",
+    "last_server_run": "2026-12-13T19:46:31.926988+00:00",
     "pages": {
       "https://www.enforcementdirectorate.gov.in/performance/performance-summary/": {
         "checked": "2026-12-13T17:47:23.771340+00:00",
@@ -71506,9 +71503,8 @@
     ],
     "gazette_scanned": [],
     "health": {},
-    "last_run": "2026-12-13T19:32:35.743752+00:00",
+    "last_run": "2026-12-13T19:47:12.669233+00:00",
     "seen": [
-      "x:2130955183228354772",
       "x:2130955275503091786",
       "x:2130955367693840445",
       "x:2130955646552158688",
@@ -74507,7 +74503,8 @@
       "x:2132186912240836828",
       "x:2132188722322174143",
       "x:2132189807996801451",
-      "x:2132195657054142830"
+      "x:2132195657054142830",
+      "x:2132196211079954662"
     ],
     "source_failures": {},
     "sources": []
