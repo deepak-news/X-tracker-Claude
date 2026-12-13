@@ -1,6 +1,6 @@
 {
   "ai_last_fail": "2026-12-11T21:16:03.390325+00:00",
-  "ai_last_ok": "2026-12-13T12:35:43.176585+00:00",
+  "ai_last_ok": "2026-12-13T12:50:47.203326+00:00",
   "alerted": [
     {
       "at": "2026-12-06T15:31:28.413925+00:00",
@@ -18039,11 +18039,9 @@
       "CG-DL-E-12122026-278722"
     ],
     "health": {
-      "down": {
-        "IRDAI": "2026-12-13T12:33:54.837090+00:00"
-      }
+      "down": {}
     },
-    "last_run": "2026-12-13T12:33:56.253022+00:00",
+    "last_run": "2026-12-13T12:48:17.160908+00:00",
     "pib_mark": 2349080,
     "seen": [
       "feed:https://www.telangana.gov.in/news/press-releases/2026/11/8%e0%b0%b5-%e0%b0%96%e0%b1%87%e0%b0%b2%e0%b1%8b-%e0%b0%87%e0%b0%82%e0%b0%a1%e0%b0%bf%e0%b0%af%e0%b0%be-%e0%b0%af%e0%b1%82%e0%b0%a4%e0%b1%8d-%e0%b0%97%e0%b1%87%e0%b0%ae%e0%b1%8d%e0%b0%b8%e0%b1%8d/",
@@ -21047,11 +21045,7 @@
       "site:ICC|release|paudel-fined-for-breaching-icc-code-of-conduct",
       "pib:2349080"
     ],
-    "source_failures": {
-      "IRDAI": {
-        "count": 1
-      }
-    },
+    "source_failures": {},
     "sources": [
       "CCI",
       "CERT-In",
@@ -21144,12 +21138,6 @@
     "nano-banana-pro-preview": "2026-12-08T05:20:02.404319+00:00"
   },
   "handled": [
-    "1796577360033",
-    "1796582340100",
-    "1796603400970",
-    "1796605128485",
-    "1796527500811",
-    "1796548709001",
     "1796549630860",
     "1796556960614",
     "1796588944670",
@@ -25746,7 +25734,6 @@
     "1797075524990",
     "1797080460013",
     "1797117600132",
-    "1797127202464",
     "1797072780172",
     "1797073020996",
     "1797073784164",
@@ -25756,7 +25743,6 @@
     "1797158030517",
     "1797074640173",
     "1797074954782",
-    "1797081780514",
     "1797075181651",
     "1797075360605",
     "1797090267157",
@@ -25764,12 +25750,10 @@
     "1797129211375",
     "1797135054507",
     "1797135809784",
-    "1797148810139",
     "1797153721613",
     "1797156930141",
     "1797159875412",
     "1797076368588",
-    "1797110400073",
     "1797127575412",
     "1797141848811",
     "1792620089961",
@@ -25777,8 +25761,13 @@
     "1797077398510",
     "1797100276476",
     "1797093941933",
-    "1797110086413",
     "1797159661165",
+    "1797079082345",
+    "1797081780889",
+    "1797086601742",
+    "1797088545354",
+    "1797133326439",
+    "1797155081157",
     "1749641400490",
     "1751544000582",
     "1752163200631",
@@ -26991,9 +26980,8 @@
     "1797028939619",
     "1797033600223",
     "1797033600260",
-    "1797079082345",
     "1797081525535",
-    "1797081780889",
+    "1797081780514",
     "1797082098264",
     "1797082308691",
     "1797082651330",
@@ -27001,12 +26989,11 @@
     "1797084513159",
     "1797084750663",
     "1797085087835",
-    "1797086601742",
+    "1797086601213",
     "1797087661257",
     "1797087751707",
     "1797087762288",
     "1797087780067",
-    "1797088545354",
     "1797088952905",
     "1797089587579",
     "1797090160280",
@@ -27022,6 +27009,8 @@
     "1797096475491",
     "1797098212752",
     "1797105690768",
+    "1797110086413",
+    "1797110400073",
     "1797110719738",
     "1797115740420",
     "1797119389445",
@@ -27031,6 +27020,7 @@
     "1797123744528",
     "1797124351870",
     "1797125520206",
+    "1797127202464",
     "1797127577741",
     "1797128791957",
     "1797129042787",
@@ -27040,7 +27030,6 @@
     "1797130175092",
     "1797132540978",
     "1797132968000",
-    "1797133326439",
     "1797133513479",
     "1797133609008",
     "1797133791683",
@@ -27080,12 +27069,12 @@
     "1797148325469",
     "1797148633371",
     "1797148680078",
+    "1797148810139",
     "1797151893235",
     "1797152639073",
     "1797153430023",
     "1797154285866",
     "1797154620795",
-    "1797155081157",
     "1797155109730",
     "1797155927557",
     "1797156054999",
@@ -27102,6 +27091,11 @@
     "1797161664514",
     "1797162722579",
     "1797164070996",
+    "1797165199728",
+    "1797165420670",
+    "1797165567101",
+    "1797165763036",
+    "1797165793640",
     "2344201",
     "2344284",
     "2344307",
@@ -27146,7 +27140,7 @@
     "2349080"
   ],
   "last_digest_hour": "2026-12-13T18",
-  "last_success": "2026-12-13T12:31:16.325694+00:00",
+  "last_success": "2026-12-13T12:46:41.821251+00:00",
   "national": {
     "alerted": [
       {
@@ -37929,14 +37923,13 @@
     "health": {
       "down": {
         "CBI": "2026-10-01T19:20:11.147171+00:00",
-        "NPCI": "2026-12-13T12:32:36.241298+00:00",
         "President of India": "2026-12-13T10:18:01.571819+00:00",
         "State: Maharashtra": "2026-10-01T19:20:11.147171+00:00",
         "State: Tamil Nadu": "2026-10-01T19:20:11.147171+00:00"
       },
       "warned": "2026-12-13T05:17:35.615173+00:00"
     },
-    "last_run": "2026-12-13T12:32:37.812472+00:00",
+    "last_run": "2026-12-13T12:47:54.940887+00:00",
     "pib_mark": 2349080,
     "seen": [
       "gazette:CG-MH-E-23112026-278140",
@@ -40381,8 +40374,6 @@
       "page:https://internal.imd.gov.in/press_release/20261104_pr_5468.pdf",
       "site:ai:UN News|https://news.un.org/feed/view/en/story/2026/12/1168987",
       "mea:41776",
-      "page:https://www.cbse.gov.in/cbsenew/documents/Extension_Last_Date_Private_Students_XII_Supplementary_2026_07072026.pdf",
-      "page:https://www.cbse.gov.in/cbsenew/documents/Extension_Last_Date_LOC_Regular_Students_XII_Supplementary_2026_07072026.pdf",
       "page:https://internal.imd.gov.in/press_release/20261105_pr_5469.pdf",
       "page:https://www.pmindia.gov.in/en/news_updates/pm-shares-sanskrit-subhashitam-emphasizing-on-confidence-courage-and-an-unwavering-spirit-of-determination",
       "feed:http://www.presidentofindia.gov.in/speeches/bhaarata-kai-raasatarapatai-saraimatai-daraaupadai-mauramau-kaa-atala-baihaarai-0",
@@ -40405,16 +40396,6 @@
       "feed:http://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64182",
       "feed:http://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64183",
       "feed:http://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64188",
-      "feed:http://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13777&Mode=0",
-      "feed:http://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13785&Mode=0",
-      "feed:http://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13781&Mode=0",
-      "feed:http://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13784&Mode=0",
-      "feed:http://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13779&Mode=0",
-      "feed:http://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13776&Mode=0",
-      "feed:http://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13783&Mode=0",
-      "feed:http://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13778&Mode=0",
-      "feed:http://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13780&Mode=0",
-      "feed:http://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13782&Mode=0",
       "feed:https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13747&Mode=0",
       "feed:https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13748&Mode=0",
       "feed:https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13749&Mode=0",
@@ -40425,6 +40406,20 @@
       "feed:https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13756&Mode=0",
       "feed:https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13754&Mode=0",
       "feed:https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13753&Mode=0",
+      "page:https://www.cbse.gov.in/cbsenew/documents/Provisions_students_participating_10122026.pdf",
+      "page:https://www.cbse.gov.in/cbsenew/documents/Strict_Compliance_attendance_10122026.pdf",
+      "page:https://www.cbse.gov.in/cbsenew/documents/Extension_Last_Date_Private_Students_XII_Supplementary_2026_07072026.pdf",
+      "page:https://www.cbse.gov.in/cbsenew/documents/Extension_Last_Date_LOC_Regular_Students_XII_Supplementary_2026_07072026.pdf",
+      "feed:http://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13777&Mode=0",
+      "feed:http://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13785&Mode=0",
+      "feed:http://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13781&Mode=0",
+      "feed:http://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13784&Mode=0",
+      "feed:http://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13779&Mode=0",
+      "feed:http://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13776&Mode=0",
+      "feed:http://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13783&Mode=0",
+      "feed:http://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13778&Mode=0",
+      "feed:http://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13780&Mode=0",
+      "feed:http://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13782&Mode=0",
       "feed:https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64023",
       "feed:https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64021",
       "feed:https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64030",
@@ -40455,8 +40450,6 @@
       "page:https://irdai.gov.in/documents/37343/366347/%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A5%87%E0%A4%B8+%E0%A4%B5%E0%A4%BF%E0%A4%9C%E0%A5%8D%E0%A4%9E%E0%A4%AA%E0%A5%8D%E0%A4%A4%E0%A4%BF-%E0%A4%9A%E0%A5%8B%E0%A4%B2%E0%A4%BE%E0%A4%AE%E0%A4%82%E0%A4%A1%E0%A4%B2%E0%A4%AE+%E0%A4%8F%E0%A4%AE%E0%A4%8F%E0%A4%B8+%E0%A4%9C%E0%A4%A8%E0%A4%B0%E0%A4%B2+%E0%A4%87%E0%A4%82%E0%A4%B6%E0%A5%8D%E0%A4%AF%E0%A5%8B%E0%A4%B0%E0%A5%87%E0%A4%82%E0%A4%B8+%E0%A4%95%E0%A4%82%E0%A4%AA%E0%A4%A8%E0%A5%80+%E0%A4%B2%E0%A4%BF%E0%A4%AE%E0%A4%BF%E0%A4%9F%E0%A5%87%E0%A4%A1+%E0%A4%94%E0%A4%B0+%E0%A4%B2%E0%A5%88%E0%A4%82%E0%A4%A1%E0%A4%AE%E0%A4%BE%E0%A4%B0%E0%A5%8D%E0%A4%95+%E0%A4%87%E0%A4%82%E0%A4%B6%E0%A5%8D%E0%A4%AF%E0%A5%8B%E0%A4%B0%E0%A5%87%E0%A4%82%E0%A4%B8+%E0%A4%AC%E0%A5%8D%E0%A4%B0%E0%A5%8B%E0%A4%95%E0%A4%B0%E0%A5%8D%E0%A4%B8+%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%BE%E0%A4%87%E0%A4%B5%E0%A5%87%E0%A4%9F+%E0%A4%B2%E0%A4%BF%E0%A4%AE%E0%A4%BF%E0%A4%9F%E0%A5%87%E0%A4%A1+%E0%A4%95%E0%A5%87+%E0%A4%AE%E0%A4%BE%E0%A4%AE%E0%A4%B2%E0%A5%8B%E0%A4%82+%E0%A4%AE%E0%A5%87%E0%A4%82+%E0%A4%86%E0%A4%A6%E0%A5%87%E0%A4%B6+_+Press+release+Orders+in+the+matter+of+Cholamandalam+MS+General+Insurance+Company+Ltd+and+Landmark+Insurance+Brokers+Pvt.pdf/196cc695-fde8-65f3-cd2f-c8a889b8d984",
       "page:https://irdai.gov.in/documents/37343/366347/%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A5%87%E0%A4%B8+%E0%A4%B5%E0%A4%BF%E0%A4%9C%E0%A5%8D%E0%A4%9E%E0%A4%AA%E0%A5%8D%E0%A4%A4%E0%A4%BF+-+%E0%A4%9C%E0%A4%A8%E0%A4%B0%E0%A4%BE%E0%A4%B2%E0%A5%80+%E0%A4%B8%E0%A5%87%E0%A4%82%E0%A4%9F%E0%A5%8D%E0%A4%B0%E0%A4%B2+%E0%A4%87%E0%A4%82%E0%A4%B6%E0%A5%8D%E0%A4%AF%E0%A5%8B%E0%A4%B0%E0%A5%87%E0%A4%82%E0%A4%B8+%E0%A4%95%E0%A4%82%E0%A4%AA%E0%A4%A8%E0%A5%80+%E0%A4%B2%E0%A4%BF%E0%A4%AE%E0%A4%BF%E0%A4%9F%E0%A5%87%E0%A4%A1+%E0%A4%95%E0%A5%87+%E0%A4%AE%E0%A4%BE%E0%A4%AE%E0%A4%B2%E0%A5%87+%E0%A4%AE%E0%A5%87%E0%A4%82+%E0%A4%86%E0%A4%A6%E0%A5%87%E0%A4%B6+_+Press+Release+-+Order+in+matter+of+Generali+Central+Insurance+Company+limited.pdf/3cf2eda1-d447-b086-84f4-27ec20265ca9",
       "page:https://irdai.gov.in/documents/37343/366347/%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A5%87%E0%A4%B8+%E0%A4%B5%E0%A4%BF%E0%A4%9C%E0%A5%8D%E0%A4%9E%E0%A4%AA%E0%A5%8D%E0%A4%A4%E0%A4%BF+-+%E0%A4%8F%E0%A4%9A%E0%A4%A1%E0%A5%80%E0%A4%8F%E0%A4%AB%E0%A4%B8%E0%A5%80%E0%A4%8F%E0%A4%B0%E0%A5%8D%E0%A4%97%E0%A5%8B+%E0%A4%9C%E0%A4%A8%E0%A4%B0%E0%A4%B2+%E0%A4%87%E0%A4%82%E0%A4%B6%E0%A5%8D%E0%A4%AF%E0%A5%8B%E0%A4%B0%E0%A5%87%E0%A4%82%E0%A4%B8+%E0%A4%95%E0%A4%82%E0%A4%AA%E0%A4%A8%E0%A5%80+%E0%A4%B2%E0%A4%BF%E0%A4%AE%E0%A4%BF%E0%A4%9F%E0%A5%87%E0%A4%A1+%E0%A4%95%E0%A5%87+%E0%A4%AE%E0%A4%BE%E0%A4%AE%E0%A4%B2%E0%A5%87+%E0%A4%AE%E0%A5%87%E0%A4%82+%E0%A4%86%E0%A4%A6%E0%A5%87%E0%A4%B6+Press+Release+-+Order+in+the+matter+of+HDFC+Ergo+General+Insurance+Company+Limited.pdf/24ecec67-15de-abc4-3728-dacb7a1da728",
-      "page:https://www.cbse.gov.in/cbsenew/documents/Provisions_students_participating_10122026.pdf",
-      "page:https://www.cbse.gov.in/cbsenew/documents/Strict_Compliance_attendance_10122026.pdf",
       "cci-merger:C-2026/09/1471|Approved",
       "cci-pr:media-gallery|720",
       "cci-merger:C-2026/09/1462|Approved",
@@ -40944,9 +40937,6 @@
       "CBI": {
         "count": 19,
         "until": "2026-09-21T17:32:43.475440+00:00"
-      },
-      "NPCI": {
-        "count": 1
       },
       "President of India": {
         "count": 3,
@@ -42287,9 +42277,9 @@
     "microsoft service status": 1796755553446,
     "mistral ai": 1796299209792,
     "naukri": 1796805337306,
-    "news: big tech platforms": 1797161422063,
-    "news: consumer internet india": 1797161664514,
-    "news: global ai": 1797162722579,
+    "news: big tech platforms": 1797165793640,
+    "news: consumer internet india": 1797165199728,
+    "news: global ai": 1797165567101,
     "news: global chips": 1797159679300,
     "news: global it services": 1797154285866,
     "news: india ai deeptech": 1797155927557,
@@ -42328,7 +42318,9 @@
     "zoho": 1797019669699
   },
   "source_health": {
-    "down": {}
+    "down": {
+      "REG NPCI": "2026-12-13T12:46:36.847676+00:00"
+    }
   },
   "starlink_faq": {
     "articles": {
@@ -56441,7 +56433,7 @@
         ]
       }
     },
-    "at": "2026-12-13T18:04:57.739604+05:30",
+    "at": "2026-12-13T18:19:56.017998+05:30",
     "missing": {},
     "pending": []
   },
@@ -56462,7 +56454,7 @@
       "e-Gazette - MHA extraordinary",
       "e-Gazette - MeitY"
     ],
-    "last_server_run": "2026-12-13T12:31:16.795652+00:00",
+    "last_server_run": "2026-12-13T12:46:42.303525+00:00",
     "pages": {
       "https://www.enforcementdirectorate.gov.in/performance/performance-summary/": {
         "checked": "2026-12-13T11:17:40.304472+00:00",
@@ -71572,24 +71564,8 @@
     ],
     "gazette_scanned": [],
     "health": {},
-    "last_run": "2026-12-13T12:32:46.147137+00:00",
+    "last_run": "2026-12-13T12:48:07.321244+00:00",
     "seen": [
-      "x:2130912926316048870",
-      "x:2130913575715955013",
-      "x:2130913881120010673",
-      "x:2130913913382527205",
-      "x:2130913964054008205",
-      "x:2130914124863557705",
-      "x:2130914554767151546",
-      "x:2130914655715635273",
-      "x:2130914838809563194",
-      "x:2130915322563867080",
-      "x:2130916232409055647",
-      "x:2130916525267980604",
-      "x:2130916910229487666",
-      "x:2130917088445575261",
-      "x:2130917179470365054",
-      "x:2130917408781250838",
       "x:2130918119313170909",
       "x:2130918192054718848",
       "x:2130918204092649500",
@@ -74573,7 +74549,23 @@
       "x:2132088373083066575",
       "x:2132088486530552281",
       "x:2132088601613860888",
-      "x:2132088722737009006"
+      "x:2132088722737009006",
+      "x:2132090568092098785",
+      "x:2132090662388470018",
+      "x:2132090784015110307",
+      "x:2132090878365958476",
+      "x:2132091623320564190",
+      "x:2132091762290364579",
+      "x:2132091901012549924",
+      "x:2132092321206555131",
+      "x:2132092385303921063",
+      "x:2132092392723698161",
+      "x:2132092535669670307",
+      "x:2132092579806314887",
+      "x:2132092613855744121",
+      "x:2132092667396051077",
+      "x:2132093614024974779",
+      "x:2132093749673304084"
     ],
     "source_failures": {},
     "sources": []
