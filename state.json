@@ -1,82 +1,7 @@
 {
   "ai_last_fail": "2026-12-11T21:16:03.390325+00:00",
-  "ai_last_ok": "2026-12-14T09:24:28.527814+00:00",
+  "ai_last_ok": "2026-12-14T09:39:53.393138+00:00",
   "alerted": [
-    {
-      "at": "2026-12-07T09:31:45.405067+00:00",
-      "handle": "News: Indian IT majors",
-      "headline": "Coforge launches AI-native engineering organisation Cereleon",
-      "tier": 0,
-      "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxOaW9oUkViU18zTjBRQVdiOHRnLWozd095ZW5nX0JxUmU1SlAzNEpleTRJVDJLUTVyUzJzOXNRMzBDcTJsVmhJRmRkY3R6c2EtcDV0bndSOUZXc0ZlNmRFVnNFa0ppaFNlU20wMk5PNjZNT2JtVGNtV0VJVHFJclZaOTFjM01GWWdnd09UdGZYa1ZXc21Fb3FhLWZVdC0yUnJkekpHdFhsS3pNMGQ0VUhmeWR3bmFmZ05KNkJ5TnlzeWI1N01KMDdmR3Z4Zm8yN2JiVVNNS1hXSzhwYy10ZlZseXhBcUlIcjlNTEhTbFBwenVfbE5ZTTZ2UWFtR0pGQ1hzZk5WVUhFaGx5d9IBigJBVV95cUxOaW9oUkViU18zTjBRQVdiOHRnLWozd095ZW5nX0JxUmU1SlAzNEpleTRJVDJLUTVyUzJzOXNRMzBDcTJsVmhJRmRkY3R6c2EtcDV0bndSOUZXc0ZlNmRFVnNFa0ppaFNlU20wMk5PNjZNT2JtVGNtV0VJVHFJclZaOTFjM01GWWdnd09UdGZYa1ZXc21Fb3FhLWZVdC0yUnJkekpHdFhsS3pNMGQ0VUhmeWR3bmFmZ05KNkJ5TnlzeWI1N01KMDdmR3Z4Zm8yN2JiVVNNS1hXSzhwYy10ZlZseXhBcUlIcjlNTEhTbFBwenVfbE5ZTTZ2UWFtR0pGQ1hzZk5WVUhFaGx5dw?oc=5",
-      "words": [
-        "accelerate",
-        "cereleon",
-        "coforge",
-        "engineering",
-        "enterprise",
-        "launches",
-        "native",
-        "organisation",
-        "transformation"
-      ]
-    },
-    {
-      "at": "2026-12-07T11:31:22.721143+00:00",
-      "handle": "News: India fintech",
-      "headline": "Razorpay crosses $100 billion in platform TPV within nine years",
-      "tier": 0,
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQV0dFdEZZb21UUWRDdFRpOGNQVm50dVVkWE9kRHI3MldQSkZFblhqcXM2ZENkRm5BOTlwWWZGZlBsMTR4SlREbFYzTEZhS0FLZDVHOWl6cldqcHRqSmNxQUEycHpOYkg1amdGa1NfcndhaDc2Y2UtYUU2WkU4by1LdS14SkwxWkhVNkZEbG1RYTVjMkladDFwRlpSalJGZVZfcUdaRm83Tl92VDFna0lz0gGvAUFVX3lxTFBXR0V0RllvbVRRZEN0VGk4Y1BWbnR1VWRYT2REcjcyV1BKRkVuWGpxczZkQ2RGbkE5OXBZZkZmUGwxNHhKVERsVjNMRmFLQUtkNUc5aXpyV2pwdGpKY3FBQTJwek5iSDVqZ0ZrU19yd2FoNzZjZS1hRTZaRThvLUt1LXhKTDFaSFU2RkRsbVFhNWMySVp0MXBGWlJqUkZlVl9xR1pGbzdOX3ZUMWdrSXM?oc=5",
-      "words": [
-        "100",
-        "crosses",
-        "drhp",
-        "inception",
-        "nine",
-        "platform",
-        "razorpay",
-        "tpv",
-        "within",
-        "years"
-      ]
-    },
-    {
-      "at": "2026-12-07T11:31:22.721143+00:00",
-      "handle": "News: Consumer internet India",
-      "headline": "Lenskart invests in AI customer engagement startup Comify",
-      "tier": 0,
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPWm5xaklWYWhVQkxkTEZ4bDZfbXBtWks1ZVhJdVhncjUtVG1QTDV0ZmtsYnhxZjdsZ0M3WGpGMDR2R0RyMTI1MGNmX1gyZ0xwV2JraWFYQmdGNUxpM1N4WWZsRGpDUU5Wck5ucnNydUtyN3BGNjhJY09kOGs0ZFlpY24zNUI?oc=5",
-      "words": [
-        "bets",
-        "comify",
-        "customer",
-        "engagement",
-        "lenskart",
-        "startup"
-      ]
-    },
-    {
-      "at": "2026-12-07T12:01:42.977811+00:00",
-      "handle": "PIB Science and Technology",
-      "headline": "Govt rolls out \u20b92,000 crore through TDB and \u20b91,000 crore via BIRAC under RDI fund",
-      "tier": 1,
-      "url": "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2346647",
-      "words": [
-        "000",
-        "available",
-        "birac",
-        "boost",
-        "fund",
-        "government",
-        "industry",
-        "innovation",
-        "jitendra",
-        "lakh",
-        "makes",
-        "out",
-        "part",
-        "participation"
-      ]
-    },
     {
       "at": "2026-12-07T12:31:29.296610+00:00",
       "handle": "News: Big tech platforms",
@@ -7415,6 +7340,84 @@
         "groww",
         "lakh",
         "months"
+      ]
+    },
+    {
+      "at": "2026-12-14T09:31:59.984614+00:00",
+      "handle": "News: Indian IT midcaps",
+      "headline": "Black Box secures record Rs 5,000 crore US data centre contract",
+      "tier": 0,
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQblQ5a1I5eGsyV3ZRUHB3NXA2X0dEbDFfYlNYNElDcERzWXdPcE1NNHFueW5Yd1ZNbEV3RV9vWHhMNTU2cXZGS29CX0hObnhiVFdzb2hjYkNRdjlBZnhDWTV5T1ZnY09BbUFoVG5pUUFPLU11TkhrN3FXN3R0VWpHdGE3TGh4VW5aTXZubzFVNUk0SEFzWDV2Sl9HVTdZcFNBM0RDWXJ1SllRM0h4Wndxd19YUGxidnVVRUhlT2ZPak83a3R0Ti1LWV9sRVp6MUVIODFVMXlOaVpoQTNLMXZkcHlR0gHnAUFVX3lxTE05ZnQ0Q2piRWFSNElsM3llX2dpM3RHeVlJZ0RzcTJheHRPY0hqeEV6cmthVTVKQWowMEd3UTRDdEx2Y0FZcThxM0pkRUhVRnNTUGxjNlU5RHVLQlhlc2pVQVo4RWtTTEhoLVNGMnFPZk1LRjJBQjQ1c3ZWakt2VEd2eWMteE9Id2E0OXlFNVNXVnZJSnpuSjF4enJlVmJFc0dkUjc5X0tXc1pudnhjV1E4UGpodEU3dWdaM0s2WFBoWWVRVERneGRNbHV4bllZTXdNMlVpS3dobVFnNHZjNDFKYTNBU2w3dw?oc=5",
+      "words": [
+        "000",
+        "black",
+        "box",
+        "centre",
+        "ceo",
+        "contract",
+        "data",
+        "exclusive",
+        "execution",
+        "growth",
+        "outlook",
+        "record",
+        "sanjeev",
+        "secures"
+      ]
+    },
+    {
+      "at": "2026-12-14T09:31:59.984614+00:00",
+      "handle": "News: India AI deeptech",
+      "headline": "KnackLabs partners with Sarvam AI for mid-market transformation",
+      "tier": 0,
+      "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQWGtUaUY4M1ZpQWI1M0VpN0RUd1o3NGxTWlJZNXdQVl85MWRlRExKS0h6ZExTcHg4VnZTMW1Kbi1xLUhBSkszems1aWwwaDlHaXRKdFd5UW5LTlQzWUVHYUZqSU13V0lEbHRoajNPYXdOV1cza3h5OGh1N1FLQ21Qa00zUGNqR19VblBNLUF0cW85YW1tMU5HdU1vODh4WEdjWHNDRVYxTjNPSDdGQ3JxV1RIT2lQM19iS0s3TmhjTlVHM3lSbjdaTEUySHdwODE5QnlBVVJsLUdmeko2T0NqRzFwSjY2OXFQd1dFSDZvNnlhZDjSAfoBQVVfeXFMT1pINjlDYW5GUU16dG1mazRac3BJTjVvdnNmWGFKV1htM3VuRkIzNTJ5VFhlWUNjNlJ4b2JINlF5N2Y2ODVzNlI3R05YMHJyVHQxYjB1eTZUYXN6ckxLWFVCUFZmc01TdDFLNDlYbGg2OWthOGtFeG9KejFfb1VRU1hIbTdtY0ozTE1MWFZHS0g5WnhFYzBmellkSHRWSkZaa3JjdXgtWVdzX3VPeXFBTlNKLTN6T2RKX2JFREJxWUJsZUJ3ckRkYlZ6Rjg5THplT2haWUI4ZnFyVHFFQ1VRX3c4QWR6ak5rUzJEaXVUN2N4TGVYZ0FNX3hmUQ?oc=5",
+      "words": [
+        "accelerate",
+        "companies",
+        "knacklabs",
+        "market",
+        "mid",
+        "partners",
+        "sarvam",
+        "transformation"
+      ]
+    },
+    {
+      "at": "2026-12-14T09:31:59.984614+00:00",
+      "handle": "News: Global chips",
+      "headline": "Samsung and Intel partner to bring AI courses to Galaxy Book users in India",
+      "tier": 0,
+      "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNSXJOc0l3Rzl1TGtqaUVNc3E1eUVLb0N6eGpBRGJVUFRTQzdCOFNPS2U1N0p0V195dThlOXNZWVlTV2RTMGtVZGMzVzJKZ2hQa2cyWGhoVEJSV0ZkUzZ3anl6ZEhPVV9SeGgycFhSQ1IyUXdCTFduSGJMSm5sUFJvTGNmTm5uR1JzRlhFTVd2RVI1TlhhaWlVYzlfeUJpMlpZQWZuVkdHby02c1hjMEpRWlJhVjlIOGpTN3AwcTJDcFJwZ0Nfdzc0YU9Vd2l1UjhLdWIybHEySk5FaDg5YUo4OUUyN0g0b0tlTmk1MEtMQVdmalExb3NR0gH8AUFVX3lxTE9neXh1cTh0TmY4UnlmU1RmTTVDcEhSUFI4WDFDV05WbjVqV3FXeFhXUTgyeHdud2s0ZV8tcy15aTIzV2JUbWJNbmZGcS13MThZalNHOExtcXZ2Z1ZFUDFOdXJXWnRXZkZXYmxyMnVOTW5DOGFQdXVSWEcyNXMwcld0cHQtMkF1ZkY1OTF2YjJiOU5jbTBhaFB5eFNPSmNJLUJPdVRTZ25WeXV4Y0J3aGZBa0dydDNqZndYOTdWZ0ZHZWdIUkRWQzAzb2x3SFMxS2VlWEk0ODBURVgwQmpkSlE3WGFOUWNDUE12WUxrVlpWSEFEQ0R1bkxwVjFQUA?oc=5",
+      "words": [
+        "book",
+        "bring",
+        "courses",
+        "galaxy",
+        "intel",
+        "learning",
+        "partner",
+        "samsung",
+        "users"
+      ]
+    },
+    {
+      "at": "2026-12-14T09:31:59.984614+00:00",
+      "handle": "News: Global AI",
+      "headline": "Demis Hassabis steps down as Google DeepMind CEO",
+      "tier": 0,
+      "url": "https://news.google.com/rss/articles/CBMinwJBVV95cUxNejhzZnR3UWt0SWxxZ1Y5aHlYMEVJU1FhLUZZOC15b0JmTUpKT3FhVHNOdk1iZm5LM1lVU01SRmtBSUF3UzhWVXVGZElNTjlMRlVaUUlnWFBycWxvV3hxNUIwdHJFNTRFLXpNWlo3Zm85RUFtMlFBNHpQQ1VKMUhxRU1iLURKS2FEWnVYSlJpTDRaVWNjR0dhSnJFdHE3YUNUd2RSdTJQNHdZeHlmNzRNUnN1RXFmbUhYZktxTlZ2T1kwNGhId01DekI2WDg0bDlKeEIxUUFVb1dqMU8xRjhmSUFnYXZvNVZaZGNINW5GT1o1bkR6UnN1VGlKb0ItcURTM0wxWlo4SEFieklTSnAwaENGV19DTEo2UENURVNINNIBpAJBVV95cUxOQV9hTU1Nd2hVbExMYW5IZjlETUQ4VXY4MUlzQzNaSjY1SDB6U2ZZSnNFWWZZdi1RTnRocDA4RU5RczViaXB2eGFsdmNtcWcyZkowWGNuaHlXVDhqcEFQUFhnSzV4enlQdXJrdlFRYVVOMDFBUWlVdEhCZmZ0NUE0WWRTU1VaX1RSb1ZMOHNMcDhoT0RrZ2U3YVk4ampqbEtRMDlXZWQzLWlLenYxNlZpN1Rtb3JibDlvVEYyYUgyczRpTTc2MDFBWjBwSjhXQV8xY0JwVzNJNk1idDY3MzFiWUlVaTA0cFB5amtzLXZPNmgzNlFJRU5hN0g0M1hlMU9tUGV0WEttQkUxaWpXd01jNXRHS2ZadGJ2UWliZXVHc0JMVUl1?oc=5",
+      "words": [
+        "ceo",
+        "deepmind",
+        "demis",
+        "gemini",
+        "google",
+        "hassabis",
+        "models",
+        "reveals",
+        "stepped",
+        "took",
+        "working"
       ]
     }
   ],
@@ -18054,11 +18057,9 @@
         "Gazette of India (Extraordinary)": "2026-12-14T09:22:36.308205+00:00"
       }
     },
-    "last_run": "2026-12-14T09:22:42.170548+00:00",
-    "pib_mark": 2349309,
+    "last_run": "2026-12-14T09:38:19.491635+00:00",
+    "pib_mark": 2349319,
     "seen": [
-      "pib:2342122",
-      "pib:2342087",
       "pib:2342002",
       "pib:2342012",
       "pib:2342088",
@@ -20609,6 +20610,7 @@
       "gazette:CG-DL-E-14122026-278726",
       "gazette:CG-DL-E-14122026-278730",
       "gazette:CG-DL-E-14122026-278725",
+      "feed:http://www.niti.gov.in/whats-new/india-science-and-technology-st-scoreboard",
       "feed:http://www.presidentofindia.gov.in/speeches/bhaarata-kai-raasatarapatai-saraimatai-daraaupadai-mauramau-kaa-atala-baihaarai-0",
       "feed:http://www.presidentofindia.gov.in/speeches/address-honble-president-india-smt-droupadi-murmu-national-scientific-convention",
       "feed:http://www.presidentofindia.gov.in/speeches/bhaarata-kai-raasatarapatai-saraimatai-daraaupadai-mauramau-kaa-sanvaidhaana-daivasa-kae-0",
@@ -20955,7 +20957,6 @@
       "page:https://internal.imd.gov.in/press_release/20261209_pr_5561.pdf",
       "page:https://internal.imd.gov.in/press_release/20261209_pr_5562.pdf",
       "certin:CIAD-2026-0064",
-      "feed:http://www.niti.gov.in/whats-new/india-science-and-technology-st-scoreboard",
       "feed:https://www.sebi.gov.in/enforcement/orders/dec-2026/settlement-order-in-the-matter-of-pl-capital-markets-private-limited_106160.html",
       "feed:https://www.sebi.gov.in/https://www.sebi.gov.in/sebi_data/commondocs/dec-2026/Extension%20of%20timelines%20for%20compliance_p.pdf",
       "feed:https://www.sebi.gov.in/https://www.sebi.gov.in/sebi_data/commondocs/dec-2026/Appeal%20No.%207176%20of%202026%20filed%20by%20Amit%20Jain%20-420_p.pdf",
@@ -21056,11 +21057,13 @@
       "page:https://internal.imd.gov.in/press_release/20261214_pr_5581.pdf",
       "page:https://www.pmindia.gov.in/en/news_updates/pm-pays-tributes-to-sri-guru-teg-bahadur-ji-on-his-shaheedi-diwas",
       "pib:2349309",
-      "page:https://www.pmindia.gov.in/en/news_updates/pm-shares-sanskrit-subhashitam-invoking-the-nurturing-and-sustaining-power-of-mother-earth"
+      "page:https://www.pmindia.gov.in/en/news_updates/pm-shares-sanskrit-subhashitam-invoking-the-nurturing-and-sustaining-power-of-mother-earth",
+      "feed:http://www.niti.gov.in/node/2493",
+      "pib:2349319"
     ],
     "source_failures": {
       "Gazette of India (Extraordinary)": {
-        "count": 1
+        "count": 2
       }
     },
     "sources": [
@@ -21155,10 +21158,6 @@
     "nano-banana-pro-preview": "2026-12-08T05:20:02.404319+00:00"
   },
   "handled": [
-    "1796637819761",
-    "1796643497304",
-    "1796650962898",
-    "1796653147332",
     "1796657749263",
     "1796657922975",
     "1796659200951",
@@ -25509,7 +25508,6 @@
     "1797183000728",
     "1797210949828",
     "1797211745194",
-    "1797217087653",
     "1797221608618",
     "1797222813580",
     "1797223239181",
@@ -25571,7 +25569,6 @@
     "1797148633371",
     "1797168868057",
     "1797177766297",
-    "1797193433220",
     "1797225780735",
     "1797231638660",
     "1797233392064",
@@ -25608,16 +25605,6 @@
     "1797233840530",
     "1797234613162",
     "1797235047920",
-    "1750840795868",
-    "1753336790111",
-    "1753961193710",
-    "1754545309003",
-    "1754606387717",
-    "1755841628620",
-    "1757481986537",
-    "1758090767738",
-    "1759477382598",
-    "1759811990847",
     "1797214415039",
     "1797215460793",
     "1797216016738",
@@ -25675,11 +25662,8 @@
     "1797152639073",
     "1797207660895",
     "1797211832350",
-    "1797213927866",
     "1797214260907",
-    "1797214348371",
     "1797218185510",
-    "1797219938335",
     "1797220756471",
     "1797222184806",
     "1797223639778",
@@ -25689,21 +25673,59 @@
     "1797226314210",
     "1797226352369",
     "1797227508999",
-    "1797231986404",
-    "1797232483774",
     "1797233392910",
     "1797235047141",
+    "1791773775131",
+    "1791862571309",
+    "1793074782477",
+    "1794965360967",
+    "1794970712906",
+    "1794978283878",
+    "1795147653052",
+    "1796180331378",
+    "1796697269749",
+    "1796697310588",
+    "1797154285866",
+    "1797168861110",
+    "1797176791817",
+    "1797211176783",
+    "1797211300168",
+    "1797211768440",
+    "1797213927291",
+    "1797214348465",
+    "1797216170459",
+    "1797216420928",
+    "1797221237604",
+    "1797227008874",
+    "1797227205455",
+    "1797227861653",
+    "1797229746067",
+    "1797234847918",
+    "1797235079111",
+    "1797235404897",
+    "1797236087490",
+    "1797237560995",
     "1749641400490",
+    "1750840795868",
     "1751544000582",
     "1752163200631",
     "1752580800211",
     "1752753600530",
     "1753200000005",
+    "1753336790111",
     "1753876800267",
+    "1753961193710",
     "1754049600122",
+    "1754545309003",
+    "1754606387717",
+    "1755841628620",
     "1756785600988",
     "1756814400090",
     "1757401200278",
+    "1757481986537",
+    "1758090767738",
+    "1759477382598",
+    "1759811990847",
     "1761307200724",
     "1763553600182",
     "1764691200824",
@@ -26324,12 +26346,10 @@
     "1791486107373",
     "1791544947234",
     "1791551784486",
-    "1791773775131",
     "1791810000950",
     "1791810089770",
     "1791833520206",
     "1791844487553",
-    "1791862571309",
     "1791891075350",
     "1791907146918",
     "1791907312985",
@@ -26391,7 +26411,6 @@
     "1793026944369",
     "1793028836603",
     "1793046600281",
-    "1793074782477",
     "1793082675043",
     "1793088000032",
     "1793105955691",
@@ -26552,9 +26571,6 @@
     "1794960000084",
     "1794960000820",
     "1794960000916",
-    "1794965360967",
-    "1794970712906",
-    "1794978283878",
     "1794981600834",
     "1794988285142",
     "1794988800025",
@@ -26591,7 +26607,6 @@
     "1795132800580",
     "1795132800645",
     "1795132800698",
-    "1795147653052",
     "1795165260241",
     "1795168800643",
     "1795170338390",
@@ -26690,7 +26705,6 @@
     "1796169600950",
     "1796173500277",
     "1796174340328",
-    "1796180331378",
     "1796188759071",
     "1796198400041",
     "1796202000431",
@@ -26759,8 +26773,6 @@
     "1796688000171",
     "1796688000309",
     "1796688000625",
-    "1796697269749",
-    "1796697310588",
     "1796706000580",
     "1796706030703",
     "1796716800082",
@@ -26896,7 +26908,6 @@
     "1797028939619",
     "1797033600223",
     "1797033600260",
-    "1797154285866",
     "1797155109730",
     "1797155927557",
     "1797156054999",
@@ -26907,12 +26918,10 @@
     "1797161289189",
     "1797165830286",
     "1797168431703",
-    "1797168861110",
     "1797169469426",
     "1797170604939",
     "1797173924014",
     "1797174540940",
-    "1797176791817",
     "1797178407835",
     "1797178458365",
     "1797180520516",
@@ -26921,6 +26930,7 @@
     "1797186186064",
     "1797186883792",
     "1797192720724",
+    "1797193433220",
     "1797201648274",
     "1797204454048",
     "1797208200094",
@@ -26932,18 +26942,15 @@
     "1797210557558",
     "1797210935479",
     "1797211114136",
-    "1797211176783",
-    "1797211300168",
     "1797211309481",
-    "1797211768440",
     "1797211800399",
     "1797211851397",
     "1797213060531",
     "1797213521465",
     "1797213718151",
     "1797213727481",
-    "1797213927291",
-    "1797214348465",
+    "1797213927866",
+    "1797214348371",
     "1797214385081",
     "1797214440208",
     "1797214548417",
@@ -26951,12 +26958,11 @@
     "1797215350258",
     "1797215400070",
     "1797215451463",
-    "1797216170459",
-    "1797216420928",
     "1797216490471",
     "1797216720943",
     "1797216749934",
     "1797216914299",
+    "1797217087653",
     "1797217387806",
     "1797217495699",
     "1797217500735",
@@ -26975,9 +26981,9 @@
     "1797219540189",
     "1797219620055",
     "1797219806105",
+    "1797219938335",
     "1797220187118",
     "1797220741306",
-    "1797221237604",
     "1797221471598",
     "1797221819979",
     "1797221820072",
@@ -27027,15 +27033,12 @@
     "1797226791427",
     "1797226946854",
     "1797227004940",
-    "1797227008874",
     "1797227063894",
     "1797227179570",
-    "1797227205455",
     "1797227274800",
     "1797227466422",
     "1797227640429",
     "1797227640618",
-    "1797227861653",
     "1797227989596",
     "1797228000598",
     "1797228000672",
@@ -27048,7 +27051,6 @@
     "1797229078336",
     "1797229140245",
     "1797229538434",
-    "1797229746067",
     "1797229910094",
     "1797230181026",
     "1797230640996",
@@ -27061,9 +27063,11 @@
     "1797231712920",
     "1797231718026",
     "1797231867650",
+    "1797231986404",
     "1797232410450",
     "1797232440488",
     "1797232467039",
+    "1797232483774",
     "1797232603371",
     "1797232640559",
     "1797232865381",
@@ -27082,9 +27086,7 @@
     "1797234613181",
     "1797234828343",
     "1797234845388",
-    "1797234847918",
     "1797234922551",
-    "1797235079111",
     "1797235080364",
     "1797235102742",
     "1797235113086",
@@ -27092,17 +27094,16 @@
     "1797235200970",
     "1797235304192",
     "1797235320734",
-    "1797235404897",
     "1797235740633",
     "1797235823491",
-    "1797236087490",
     "1797236100911",
     "1797236160270",
     "1797236318537",
+    "1797236322455",
     "1797237010446",
     "1797237077244",
     "1797237420793",
-    "1797237560995",
+    "1797237560753",
     "1797237588835",
     "1797237709789",
     "1797237833502",
@@ -27111,7 +27112,9 @@
     "1797238824825",
     "1797238920440",
     "1797239226170",
+    "1797239340257",
     "1797239516225",
+    "1797239851586",
     "2344201",
     "2344284",
     "2344307",
@@ -27156,8 +27159,8 @@
     "2349080",
     "2349176"
   ],
-  "last_digest_hour": "2026-12-14T14",
-  "last_success": "2026-12-14T09:16:18.930906+00:00",
+  "last_digest_hour": "2026-12-14T15",
+  "last_success": "2026-12-14T09:32:00.064812+00:00",
   "national": {
     "alerted": [
       {
@@ -37924,14 +37927,13 @@
     ],
     "health": {
       "down": {
-        "Gazette of India (Extraordinary)": "2026-12-14T09:20:07.146082+00:00"
+        "Gazette of India (Extraordinary)": "2026-12-14T09:20:07.146082+00:00",
+        "NPCI": "2026-12-14T09:36:13.444257+00:00"
       }
     },
-    "last_run": "2026-12-14T09:20:38.072680+00:00",
-    "pib_mark": 2349309,
+    "last_run": "2026-12-14T09:36:18.785421+00:00",
+    "pib_mark": 2349319,
     "seen": [
-      "feed:https://www.sebi.gov.in/enforcement/recovery-proceedings/nov-2026/cancellation-of-recovery-certificate-no-4948-of-2022-issued-against-l-muneashwari-abwpl2445f-l-naga-rama-krishna-adrpl5494m-and-m-s-kepler-information-systems-private-limited-aaeck5818r-in-the-_105873.html",
-      "feed:https://www.sebi.gov.in/filings/public-issues/aug-2026/muthoot-fincorp-limited-drhp_103697.html",
       "gazette:CG-DL-E-25112026-278173",
       "gazette:CG-DL-E-25112026-278172",
       "gazette:CG-TL-E-25112026-278171",
@@ -40422,6 +40424,7 @@
       "gazette:CG-DL-E-14122026-278729",
       "gazette:CG-DL-E-14122026-278726",
       "gazette:CG-DL-E-14122026-278725",
+      "feed:http://www.niti.gov.in/whats-new/india-science-and-technology-st-scoreboard",
       "feed:http://www.presidentofindia.gov.in/speeches/bhaarata-kai-raasatarapatai-saraimatai-daraaupadai-mauramau-kaa-atala-baihaarai-0",
       "feed:http://www.presidentofindia.gov.in/speeches/address-honble-president-india-smt-droupadi-murmu-national-scientific-convention",
       "feed:http://www.presidentofindia.gov.in/speeches/bhaarata-kai-raasatarapatai-saraimatai-daraaupadai-mauramau-kaa-sanvaidhaana-daivasa-kae-0",
@@ -40823,7 +40826,6 @@
       "page:https://internal.imd.gov.in/press_release/20261209_pr_5561.pdf",
       "page:https://internal.imd.gov.in/press_release/20261209_pr_5562.pdf",
       "certin:CIAD-2026-0064",
-      "feed:http://www.niti.gov.in/whats-new/india-science-and-technology-st-scoreboard",
       "feed:https://www.sebi.gov.in/https://www.sebi.gov.in/sebi_data/commondocs/dec-2026/Appeal%20No.%207176%20of%202026%20filed%20by%20Amit%20Jain%20-420_p.pdf",
       "feed:https://www.sebi.gov.in/https://www.sebi.gov.in/sebi_data/commondocs/dec-2026/Extension%20of%20timelines%20for%20compliance_p.pdf",
       "feed:https://www.sebi.gov.in/enforcement/orders/dec-2026/settlement-order-in-the-matter-of-pl-capital-markets-private-limited_106160.html",
@@ -40929,10 +40931,15 @@
       "pib:2349288",
       "page:https://www.pmindia.gov.in/en/news_updates/pm-pays-tributes-to-sri-guru-teg-bahadur-ji-on-his-shaheedi-diwas",
       "page:https://www.pmindia.gov.in/en/news_updates/pm-shares-sanskrit-subhashitam-invoking-the-nurturing-and-sustaining-power-of-mother-earth",
-      "pib:2349309"
+      "pib:2349309",
+      "feed:http://www.niti.gov.in/node/2493",
+      "pib:2349319"
     ],
     "source_failures": {
       "Gazette of India (Extraordinary)": {
+        "count": 2
+      },
+      "NPCI": {
         "count": 1
       }
     },
@@ -40992,62 +40999,7 @@
       "site: WTO"
     ]
   },
-  "news_queue": [
-    {
-      "headline": "Black Box secures record Rs 5,000 crore US data centre contract",
-      "post": {
-        "created_at": "2026-12-14T07:06:26+00:00",
-        "handle": "News: Indian IT midcaps",
-        "id": "1797231986404",
-        "is_reply": false,
-        "is_repost": false,
-        "likes": 0,
-        "origin": "ET Now",
-        "reposts": 0,
-        "text": "Black Box secures record Rs 5,000 crore US data centre contract; CEO Sanjeev Verma shares execution timeline, growth outlook | Exclusive",
-        "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQblQ5a1I5eGsyV3ZRUHB3NXA2X0dEbDFfYlNYNElDcERzWXdPcE1NNHFueW5Yd1ZNbEV3RV9vWHhMNTU2cXZGS29CX0hObnhiVFdzb2hjYkNRdjlBZnhDWTV5T1ZnY09BbUFoVG5pUUFPLU11TkhrN3FXN3R0VWpHdGE3TGh4VW5aTXZubzFVNUk0SEFzWDV2Sl9HVTdZcFNBM0RDWXJ1SllRM0h4Wndxd19YUGxidnVVRUhlT2ZPak83a3R0Ti1LWV9sRVp6MUVIODFVMXlOaVpoQTNLMXZkcHlR0gHnAUFVX3lxTE05ZnQ0Q2piRWFSNElsM3llX2dpM3RHeVlJZ0RzcTJheHRPY0hqeEV6cmthVTVKQWowMEd3UTRDdEx2Y0FZcThxM0pkRUhVRnNTUGxjNlU5RHVLQlhlc2pVQVo4RWtTTEhoLVNGMnFPZk1LRjJBQjQ1c3ZWakt2VEd2eWMteE9Id2E0OXlFNVNXVnZJSnpuSjF4enJlVmJFc0dkUjc5X0tXc1pudnhjV1E4UGpodEU3dWdaM0s2WFBoWWVRVERneGRNbHV4bllZTXdNMlVpS3dobVFnNHZjNDFKYTNBU2w3dw?oc=5"
-      },
-      "queued_at": "2026-12-14T08:46:26.602907+00:00",
-      "score": 8.0,
-      "why": "A massive deal won by an Indian firm's subsidiary with significant figures."
-    },
-    {
-      "headline": "KnackLabs partners with Sarvam AI for mid-market transformation",
-      "post": {
-        "created_at": "2026-12-14T08:41:49+00:00",
-        "handle": "News: India AI deeptech",
-        "id": "1797237709789",
-        "is_reply": false,
-        "is_repost": false,
-        "likes": 0,
-        "origin": "BusinessLine",
-        "reposts": 0,
-        "text": "KnackLabs partners with Sarvam to accelerate AI transformation for Indian mid-market companies",
-        "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQWGtUaUY4M1ZpQWI1M0VpN0RUd1o3NGxTWlJZNXdQVl85MWRlRExKS0h6ZExTcHg4VnZTMW1Kbi1xLUhBSkszems1aWwwaDlHaXRKdFd5UW5LTlQzWUVHYUZqSU13V0lEbHRoajNPYXdOV1cza3h5OGh1N1FLQ21Qa00zUGNqR19VblBNLUF0cW85YW1tMU5HdU1vODh4WEdjWHNDRVYxTjNPSDdGQ3JxV1RIT2lQM19iS0s3TmhjTlVHM3lSbjdaTEUySHdwODE5QnlBVVJsLUdmeko2T0NqRzFwSjY2OXFQd1dFSDZvNnlhZDjSAfoBQVVfeXFMT1pINjlDYW5GUU16dG1mazRac3BJTjVvdnNmWGFKV1htM3VuRkIzNTJ5VFhlWUNjNlJ4b2JINlF5N2Y2ODVzNlI3R05YMHJyVHQxYjB1eTZUYXN6ckxLWFVCUFZmc01TdDFLNDlYbGg2OWthOGtFeG9KejFfb1VRU1hIbTdtY0ozTE1MWFZHS0g5WnhFYzBmellkSHRWSkZaa3JjdXgtWVdzX3VPeXFBTlNKLTN6T2RKX2JFREJxWUJsZUJ3ckRkYlZ6Rjg5THplT2haWUI4ZnFyVHFFQ1VRX3c4QWR6ak5rUzJEaXVUN2N4TGVYZ0FNX3hmUQ?oc=5"
-      },
-      "queued_at": "2026-12-14T09:02:01.899073+00:00",
-      "score": 7.0,
-      "why": "This is a confirmed industry partnership between tech companies involving AI implementation."
-    },
-    {
-      "headline": "Samsung and Intel partner to bring AI courses to Galaxy Book users in India",
-      "post": {
-        "created_at": "2026-12-14T09:02:00+00:00",
-        "handle": "News: Global chips",
-        "id": "1797238920440",
-        "is_reply": false,
-        "is_repost": false,
-        "likes": 0,
-        "origin": "The Times of India",
-        "reposts": 0,
-        "text": "Samsung, Intel partner to bring AI learning courses to Galaxy Book users in India",
-        "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNSXJOc0l3Rzl1TGtqaUVNc3E1eUVLb0N6eGpBRGJVUFRTQzdCOFNPS2U1N0p0V195dThlOXNZWVlTV2RTMGtVZGMzVzJKZ2hQa2cyWGhoVEJSV0ZkUzZ3anl6ZEhPVV9SeGgycFhSQ1IyUXdCTFduSGJMSm5sUFJvTGNmTm5uR1JzRlhFTVd2RVI1TlhhaWlVYzlfeUJpMlpZQWZuVkdHby02c1hjMEpRWlJhVjlIOGpTN3AwcTJDcFJwZ0Nfdzc0YU9Vd2l1UjhLdWIybHEySk5FaDg5YUo4OUUyN0g0b0tlTmk1MEtMQVdmalExb3NR0gH8AUFVX3lxTE9neXh1cTh0TmY4UnlmU1RmTTVDcEhSUFI4WDFDV05WbjVqV3FXeFhXUTgyeHdud2s0ZV8tcy15aTIzV2JUbWJNbmZGcS13MThZalNHOExtcXZ2Z1ZFUDFOdXJXWnRXZkZXYmxyMnVOTW5DOGFQdXVSWEcyNXMwcld0cHQtMkF1ZkY1OTF2YjJiOU5jbTBhaFB5eFNPSmNJLUJPdVRTZ25WeXV4Y0J3aGZBa0dydDNqZndYOTdWZ0ZHZWdIUkRWQzAzb2x3SFMxS2VlWEk0ODBURVgwQmpkSlE3WGFOUWNDUE12WUxrVlpWSEFEQ0R1bkxwVjFQUA?oc=5"
-      },
-      "queued_at": "2026-12-14T09:16:18.818667+00:00",
-      "score": 7.0,
-      "why": "A confirmed partnership between major tech companies with a direct India launch angle."
-    }
-  ],
+  "news_queue": [],
   "page_links": {
     "Airtel": {
       "https://www.airtel.in/press-release/01-2016/airtel-expands-its-4g-footprint-across-15-towns-in-punjab-for-mobile-customers": "2026-09-17T07:46:50.716356+00:00",
@@ -42325,7 +42277,7 @@
     "naukri": 1796805337306,
     "news: big tech platforms": 1797238328288,
     "news: consumer internet india": 1797237560995,
-    "news: global ai": 1797239516225,
+    "news: global ai": 1797239851586,
     "news: global chips": 1797238920440,
     "news: global it services": 1797235080364,
     "news: india ai deeptech": 1797237709789,
@@ -42364,7 +42316,9 @@
     "zoho": 1797019669699
   },
   "source_health": {
-    "down": {}
+    "down": {
+      "REG NPCI": "2026-12-14T09:31:53.135732+00:00"
+    }
   },
   "starlink_faq": {
     "articles": {
@@ -56477,7 +56431,7 @@
         ]
       }
     },
-    "at": "2026-12-14T14:53:33.809037+05:30",
+    "at": "2026-12-14T15:09:06.409213+05:30",
     "missing": {},
     "pending": []
   },
@@ -56505,17 +56459,17 @@
       "e-Gazette - MHA extraordinary",
       "e-Gazette - MeitY"
     ],
-    "last_server_run": "2026-12-14T09:16:19.470827+00:00",
+    "last_server_run": "2026-12-14T09:32:00.432994+00:00",
     "pages": {
       "https://www.enforcementdirectorate.gov.in/performance/performance-summary/": {
-        "checked": "2026-12-14T07:32:49.492866+00:00",
+        "checked": "2026-12-14T09:34:30.605444+00:00",
         "hash": "eac6b26a5cd6e9ac7f267bd88ce76f760e742c7852c6a223196cc04a575ff6ef",
         "lines": [
           "Sr.No | Title | Download"
         ]
       },
       "https://www.enforcementdirectorate.gov.in/performance/restitution-of-properties-assets/": {
-        "checked": "2026-12-14T07:32:41.160608+00:00",
+        "checked": "2026-12-14T09:34:21.765120+00:00",
         "hash": "88793739bdcf07239f85ad34eee8d947949c2cfb6c21d6adfb508d886f688b07",
         "lines": [
           "Sr. No. | Case Details | Quantum of Assets Restored (Rs. in Crore)",
@@ -56591,7 +56545,7 @@
         ]
       },
       "https://www.enforcementdirectorate.gov.in/performance/statistics/": {
-        "checked": "2026-12-14T07:32:45.421520+00:00",
+        "checked": "2026-12-14T09:34:26.196741+00:00",
         "hash": "7b3e28ce1fe3d4144d3c2ac8b8d392784ab8ea0889dd610a2bcd2c4902c1f6fe",
         "lines": [
           "Key details of PMLA cases up to 31.03.2026",
@@ -56645,11 +56599,11 @@
       },
       "last": {
         "calendar": "2026-12-14T09:18:11.094749+00:00",
-        "ls_reports": "2026-12-14T07:32:21.971797+00:00",
-        "rs_committee_press": "2026-12-14T07:32:34.578280+00:00",
-        "rs_press": "2026-12-14T07:32:30.292728+00:00",
-        "rs_reports": "2026-12-14T07:32:26.399269+00:00",
-        "rs_updates": "2026-12-14T07:32:36.466497+00:00"
+        "ls_reports": "2026-12-14T09:33:58.563154+00:00",
+        "rs_committee_press": "2026-12-14T09:34:15.450919+00:00",
+        "rs_press": "2026-12-14T09:34:10.514793+00:00",
+        "rs_reports": "2026-12-14T09:34:06.380015+00:00",
+        "rs_updates": "2026-12-14T09:34:17.324309+00:00"
       }
     },
     "scanned": [
@@ -71663,19 +71617,8 @@
     ],
     "gazette_scanned": [],
     "health": {},
-    "last_run": "2026-12-14T09:20:53.917907+00:00",
+    "last_run": "2026-12-14T09:36:29.763908+00:00",
     "seen": [
-      "x:2131071036938695101",
-      "x:2131071137031610676",
-      "x:2131071450232869178",
-      "x:2131071688595111979",
-      "x:2131073014704074932",
-      "x:2131073299832869144",
-      "x:2131075229938241702",
-      "x:2131075323345432919",
-      "x:2131076002717798676",
-      "x:2131076989893456306",
-      "x:2131077772936355866",
       "x:2131077945620086944",
       "x:2131078635503468985",
       "x:2131078997157327032",
@@ -74664,7 +74607,18 @@
       "x:2132404353692799185",
       "x:2132404389872824687",
       "x:2132404405630816638",
-      "x:2132404721654858187"
+      "x:2132404721654858187",
+      "x:2132405069807321269",
+      "x:2132405234525958480",
+      "x:2132405415929659659",
+      "x:2132405795220541602",
+      "x:2132406572873814516",
+      "x:2132407432957804942",
+      "x:2132407532488659330",
+      "x:2132407639720218794",
+      "x:2132407858926866879",
+      "x:2132408330438299859",
+      "x:2132408501490311579"
     ],
     "source_failures": {},
     "sources": []
