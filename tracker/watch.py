@@ -35,7 +35,8 @@ import re
 import sys
 import tempfile
 import time
-from dataclasses import dataclass, field
+from urllib.parse import quote
+from dataclasses import dataclass, field, replace
 
 import requests
 import urllib3
@@ -243,14 +244,51 @@ def _dopt(entry: dict) -> list:
             continue
         link = row.find("a", href=True)
         items.append(Item(
-            # The order number alone repeats across years; pairing it with the
-            # order date makes a key that is unique and never changes.
-            key=f"dopt:{_tidy(order_no)}|{_tidy(date)}",
+            # The order number repeats across years, and two orders of one day can
+            # share it (36/02/2026 on Dec 8, 2026: the second was never sent), so
+            # the order's own PDF is part of its key too (2026-12-14).
+            key=f"dopt:{_tidy(order_no)}|{_tidy(date)}|"
+                + (link["href"].split("?")[0].rstrip("/").rsplit("/", 1)[-1] if link else _tidy(officers)[:60]),
             source=entry["name"],
             title=f"{_tidy(order_no)} - {_tidy(date)}",
             detail=_tidy(officers),
             url=link["href"] if link else entry["url"],
         ))
+    return items
+
+
+LOKPAL_API = "https://lokpal.gov.in/api/judgement-order/"
+
+
+def _lokpal_orders(entry: dict) -> list:
+    """One of the Lokpal's lists of orders ("lokpal: final-orders"), from the data its own page
+    reads, newest upload first. Old orders are often put up years later, so what is new goes by
+    the site's own number for each order, never by the order's date, which the title gives."""
+    response = requests.get(LOKPAL_API + entry["lokpal"], headers=BROWSER, timeout=TIMEOUT, verify=tls.bundle())
+    response.raise_for_status()
+    rows = response.json().get("data") or []
+    if not rows:
+        raise RuntimeError("no orders in the Lokpal's list (the site may have changed)")
+    items, titles = [], set()
+    for row in sorted(rows, key=lambda r: -int(r.get("id") or 0)):
+        if not row.get("id"):
+            continue
+        case = (f"complaint {row['registration_no']}/{row['registration_year']}" if row.get("registration_no")
+                else f"diary no. {row.get('diary_no')}/{row.get('diary_year')}")
+        try:
+            day = dt.date.fromisoformat(str(row.get("order_date"))[:10])
+            when = f", dated {day:%b} {day.day}, {day.year}"
+        except ValueError:
+            when = ""
+        title = f"Lokpal {entry['kind']} in {case}{when}"
+        if title in titles:                       # two orders in one case on one day stay two
+            title += f" (order {row['id']})"
+        titles.add(title)
+        remark = _tidy(BeautifulSoup(str(row.get("notable_conditional_remark") or ""), "html.parser").get_text(" "))
+        items.append(Item(key=f"lokpal:{row['id']}", source=entry["name"], title=title,
+                          detail=remark[:1200] if len(remark) > 40 else "",      # not "FINAL", "other order"
+                          url=quote(str(row.get("digitally_sign_pdf") or "https://lokpal.gov.in/orders/" + entry["lokpal"]), safe=":/?=&%"),
+                          mail_to=entry.get("mail_to") or RECIPIENT_ENV))
     return items
 
 
@@ -622,7 +660,8 @@ BADGE = {"dopt": ("#1d4ed8", "DoPT ORDER"),
          "meeting": ("#0e7490", "COMMITTEE MEETING"),
          "pr": ("#a16207", "PRESS RELEASE"),
          "notice": ("#b45309", "NOTICE"),
-         "cbi": ("#7f1d1d", "CBI FIR")}
+         "cbi": ("#7f1d1d", "CBI FIR"),
+         "lokpal": ("#7c2d12", "LOKPAL ORDER")}
 
 
 CBI_LIST = "https://cbi.gov.in/view-fir"
@@ -651,7 +690,7 @@ def build_email(items: list, gap_note: str = "", name: str = "") -> tuple:
                  "synopsis": "synopsis", "papers": "papers laid",
                  "bill": "bills", "report": "committee reports",
                  "meeting": "committee meetings", "pr": "press releases",
-                 "notice": "notices", "cbi": "CBI FIRs"}
+                 "notice": "notices", "cbi": "CBI FIRs", "lokpal": "Lokpal orders"}
         subject = (f"{len(items)} government updates: "
                    + ", ".join(sorted(names.get(k, k) for k in kinds)))
 
@@ -783,6 +822,7 @@ def run(dry_run: bool) -> int:
                 catch_up.add(recipient)
     introduced = set(memory["introduced"])
     quiet = set()
+    copies, quiet_keys, met = set(), set(), set()      # "also_to", below
 
     already = set(seen)
     for entry in uploads:
@@ -801,10 +841,24 @@ def run(dry_run: bool) -> int:
                          lambda: _sansad(entry, memory) if entry.get("sansad")
                          else _egazette(entry, scanned) if entry.get("category")
                          else _cbi_fir(entry) if entry.get("cbi")
+                         else _lokpal_orders(entry) if entry.get("lokpal")
                          else _dopt(entry))
             print(f"  {entry['name']}: {len(items)} row(s) on the page")
             found.extend(items)
             worked.append(entry["name"])
+            # "also_to": the same rows to a second list, each remembered apart (so one list's
+            # failed email never repeats the other's) and never handed to the website twice.
+            # A list added later starts from now: what is already on the page is only noted.
+            for extra in entry.get("also_to") or []:
+                if not email_out.recipient_setting(extra):
+                    continue
+                again = [replace(i, key=f"{i.key}|{extra}", mail_to=extra) for i in items]
+                tag = f"{entry['name']}|{extra}"
+                if tag not in introduced:
+                    quiet_keys |= {i.key for i in again}
+                met.add(tag)
+                copies |= {i.key for i in again}
+                found.extend(again)
         except Exception as exc:                                  # noqa: BLE001
             print(f"  ! {entry['name']} failed: {exc}")
             failed.append(entry["name"])
@@ -844,6 +898,16 @@ def run(dry_run: bool) -> int:
                "step \"Check the watched government pages\")."),
         dry_run=dry_run)
 
+    # Once only: orders remembered by number and date, before the PDF joined the key, are not new.
+    listed = [i for i in found if i.key.startswith("dopt:") and i.key not in copies]
+    if listed and not memory.get("dopt_by_pdf"):
+        for item in listed:
+            if "|".join(item.key.split("|")[:2]) in already and item.key not in already:
+                already.add(item.key)
+                seen.append(item.key)
+        if not any(name.startswith("DoPT") for name in failed):
+            memory["dopt_by_pdf"] = True
+
     # "already" is the memory as it stood before this run started.
     #
     # The DoPT reports deliberately overlap -- today's order also sits on the
@@ -868,11 +932,17 @@ def run(dry_run: bool) -> int:
         print(f"New watch(es) {', '.join(sorted(quiet))}: noting {len(noted)} "
               f"item(s) already listed, sending nothing.")
         fresh = [item for item in fresh if item.source not in quiet]
+    if quiet_keys:
+        noted = len(fresh)
+        fresh = [item for item in fresh if item.key not in quiet_keys]
+        print(f"New list for a watch: noting {noted - len(fresh)} item(s) already listed, sending nothing.")
+    # a watch that could not be read on its first run is still new next time
+    quiet -= set(failed)
 
     # The website gets every new row too, whoever its email goes to (website.py)
     # pages read every two hours or so, so the website does not count them late in between
     slow = {website.watch_source(e["name"])[0]: every for e in page_cfg.get("urls") or []}
-    website.send("watch", website.watch_items(fresh), dry_run=dry_run,
+    website.send("watch", website.watch_items([i for i in fresh if i.key not in copies]), dry_run=dry_run,
                  sources=website.watch_sources(worked + failed), failed=failed,
                  status=[(*st, slow.get(st[1], 0)) for st in website.status("watch", [(n, None) for n in worked] +
                                                      [(n, RuntimeError("could not be read this run")) for n in failed],
@@ -925,7 +995,7 @@ def run(dry_run: bool) -> int:
             if item.key not in already and item.key not in unsent:
                 already.add(item.key)
                 seen.append(item.key)
-        memory["introduced"] = sorted(introduced | quiet)
+        memory["introduced"] = sorted(introduced | quiet | met)
         memory["seen"] = seen[-MEMORY:]
         memory["pages"] = pages
         memory["scanned"] = sorted(scanned)[-MEMORY:]

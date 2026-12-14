@@ -547,10 +547,12 @@ watch:
     - name: DoPT EO - today's orders
       url: "https://doptcirculars.nic.in/EODivisionReport.aspx?Report=1"
       home_only: true
+      also_to: [ORDERS_MAIL_TO]      # the DoPT & Lokpal Orders mail, below
 
     - name: DoPT EO - this week's orders
       url: "https://doptcirculars.nic.in/EODivisionReport.aspx?Report=2"
       home_only: true
+      also_to: [ORDERS_MAIL_TO]      # the DoPT & Lokpal Orders mail, below
 
     # e-Gazette Category 6 is "Extra Ordinary", and lists every ministry
     # together, so it is filtered down to one. The text below need only be
@@ -631,6 +633,45 @@ watch:
       home_only: true
       mail_to: CBI_MAIL_TO
       mail_name: "CBI FIRs"
+
+    # ---------------------------------------------------------------
+    #  LOKPAL ORDERS -- every order put up in the four lists on
+    #  lokpal.gov.in/orders (added 2026-12-14). Read only from the Mac:
+    #  the site refuses GitHub. They go to the website as "Lokpal orders"
+    #  and by email, with every DoPT order ("also_to", above), to the
+    #  addresses in ~/.watch-env on the Mac, as ORDERS_MAIL_TO.
+    # ---------------------------------------------------------------
+    - name: Lokpal orders - Final orders
+      url: "https://lokpal.gov.in/orders/final-orders"
+      lokpal: final-orders
+      kind: final order
+      home_only: true
+      mail_to: ORDERS_MAIL_TO
+      mail_name: "DoPT & Lokpal Orders"
+
+    - name: Lokpal orders - Conditional orders
+      url: "https://lokpal.gov.in/orders/conditional-orders"
+      lokpal: conditional-orders
+      kind: conditional order
+      home_only: true
+      mail_to: ORDERS_MAIL_TO
+      mail_name: "DoPT & Lokpal Orders"
+
+    - name: Lokpal orders - Notable orders
+      url: "https://lokpal.gov.in/orders/notable-orders"
+      lokpal: notable-orders
+      kind: notable order
+      home_only: true
+      mail_to: ORDERS_MAIL_TO
+      mail_name: "DoPT & Lokpal Orders"
+
+    - name: Lokpal orders - Other orders
+      url: "https://lokpal.gov.in/orders/other-orders"
+      lokpal: other-orders
+      kind: order
+      home_only: true
+      mail_to: ORDERS_MAIL_TO
+      mail_name: "DoPT & Lokpal Orders"
 
     # MeitY gazettes, straight to the Tech Desk inbox (MAIL_TO) under the
     # Tech Desk's own name. Every one is sent -- no AI in between -- since
