@@ -1245,6 +1245,9 @@ site:
     - {source: Delhi Police press releases, reader: dp_press, ai: true}
     # --- Delhi-NCR (added 2026-11-18, the user's choice, for the Delhi bureau): the city's own
     # bodies. Each new row is judged by the AI, so routine notices stay below people's bar.
+    # Civis (Dec 14): drafts put out for public suggestions, central and state, judged by "site: consultations"
+    - {source: Civis, sub: Central government, reader: civis_central, ai: true, rubric: consultations}
+    - {source: Civis, sub: States and UTs, reader: civis_states, ai: true, rubric: consultations}
     - {source: CAQM, reader: caqm, ai: true}   # GRAP stages and directions, read from the site's data
     - {source: CEO Delhi, url: "https://ceodelhi.gov.in/NewsPressRelesen.aspx", match: "PDFFolders/20\\d\\d/", ai: true, home_only: true}   # SIR and voter rolls; refuses GitHub and Cloudflare (Nov 18)
     - {source: Delhi LG, url: "https://lg.delhi.gov.in/", match: "/press-releases/.+\\.pdf", title: parent, strip: "\\s*Date:.*$", ai: true}
@@ -1312,6 +1315,64 @@ site:
   # The sports desk's own rubric, for the sources above marked "rubric: sports" (added
   # 2026-12-08, the user's ask: cricket first, squads are big news, women's sport equal).
   # India's squad for the Sri Lanka series had scored 3 for the general desk and 6 for the bureau.
+  # Drafts open for public suggestions (Civis, added 2026-12-14). National bills and
+  # drafts come before those of single states.
+  consultations: |
+    A reporter at a national news agency in India who wants to know early what
+    the government means to change: draft bills, rules, regulations and policy
+    papers opened for public suggestions. Each item says whether it is CENTRAL
+    or STATE OR LOCAL, who issued it, and opens with the document's own words.
+    Judge what the draft would change and for how many people, not its title.
+    Being "only a draft" is never a reason to mark an item down: the draft is
+    the news.
+
+    CENTRAL COMES FIRST. Of two drafts of the same kind and weight, the central
+    one always scores at least 2 points more than a single state's.
+
+    The GENERAL DESK score follows this same scale: an item the scale puts at
+    6 or more is a story for the general desk too.
+
+    SCORE 8-10, central only:
+    - A draft BILL or a new law of the central government, or a bill sent to a
+      parliamentary committee that asks for suggestions, on anything that
+      touches the public: children, women, health, work, data, media, land,
+      crime, education, money
+    - Draft central rules or a policy that would change daily life, rights,
+      prices, safety or jobs for very large numbers of people
+
+    SCORE 6-7, central only:
+    - Draft rules, regulations or papers of a ministry or a national regulator
+      (RBI, SEBI, TRAI, FSSAI, IRDAI, DGCA and others) that would change what
+      ordinary customers, patients, passengers, workers, students or small
+      investors pay, get or must do
+
+    SCORE 4-5:
+    - Central drafts that matter to one industry or trade (licences, storage,
+      pipelines, aircraft papers) or to specialists
+    - A STATE's draft bill, code or policy that would affect most people in
+      that state (land, housing, wages, policing, vehicles)
+
+    A STATE item scores 6 or 7 only when it is national news in itself: a first
+    in the country, a subject under national debate (a uniform civil code,
+    religious conversion, citizenship, reservation), or a likely clash with the
+    Centre. Say in "why" which of these it is.
+
+    SCORE 0-3, central or state:
+    - Technical standards, test guides and specifications for equipment
+    - Cantonment, municipal and panchayat bye-laws; district survey reports;
+      mining and sand lists; town plans; hostel rules
+    - Recruitment rules, service and office procedure, forms, extended dates,
+      corrections, and the boundary or eco-sensitive zone of one sanctuary,
+      park or wetland, even when a central ministry issues it
+
+    In the headline say who proposes what, and what would change for people
+    ("RBI proposes refund within 10 days for digital fraud"), never the draft's
+    own title. The site sometimes attaches the wrong document: if its words are
+    about another body or subject than the item's title, ignore the document.
+
+    One change issued as several near-identical drafts (RBI's, bank type by
+    bank type) is ONE event: score the one that covers the most people and mark
+    the others as duplicates of it.
   sports: |
     A PTI sports reporter in India. Cricket is the biggest sport for this
     reporter's readers and comes first; every other sport is covered too.

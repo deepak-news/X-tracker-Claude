@@ -1712,7 +1712,43 @@ def starlink_updates() -> list:
     return rows
 
 
-HOME_READERS = {"eci": eci, "ncb": ncb, "lokpal": lokpal, "nse_filings": nse_filings, "mp_news": mp_news, "upsc": upsc_updates, "dgca_traffic": dgca_traffic, "dp_standing": dp_standing, "dp_circulars": dp_circulars,
+# Civis (added 2026-12-14): draft bills, rules and papers the central government, regulators and the
+# states have put out for suggestions, in one list. Read from the data the site's own pages use; robots.txt allows it.
+CIVIS_API = "https://api.civis.vote/graphql"
+CIVIS_QUERY = """{consultationList(perPage: 100, page: 1, statusFilter: "published", sort: response_deadline, sortDirection: desc)
+  {data {id title responseDeadline publishedAt url department {name level}}}}"""
+# the site files some central bodies under the states (the National Medical Commission, CAQM, the DG Shipping)
+CIVIS_CENTRAL = re.compile(r"\b(?:Ministry|National|Central|Lok ?Sabha|Rajya ?Sabha|Directorate General|Commission for Air Quality)\b|\bof India\b", re.I)
+CIVIS_STATE = re.compile(r"\bGovernment of (?!India\b)|\bState\b|\bUnion Territory\b|\bUT\b|Municipal", re.I)
+
+
+def _civis(central: bool):
+    def read() -> list:
+        answer = requests.post(CIVIS_API, json={"query": CIVIS_QUERY}, headers=HEADERS, timeout=40)
+        answer.raise_for_status()
+        data = ((answer.json().get("data") or {}).get("consultationList") or {}).get("data") or []
+        if not data:
+            raise RuntimeError("no open consultations in Civis's list (the site may have changed)")
+        rows = []
+        for doc in data:
+            title, dept = _clean(doc.get("title")), doc.get("department") or {}
+            body = _clean(dept.get("name")) or "not named"
+            is_central = not CIVIS_STATE.search(body) and (dept.get("level") == "national" or bool(CIVIS_CENTRAL.search(body)))
+            if not (doc.get("id") and title) or is_central != central:
+                continue
+            stamp = lambda v: dt.datetime.fromisoformat(v.replace("Z", "+00:00")).astimezone(IST).date() if v else None
+            out, end = stamp(doc.get("publishedAt")), stamp(doc.get("responseDeadline"))
+            detail = f"{'CENTRAL' if central else 'STATE OR LOCAL'} draft, open for public suggestions. Issued by: {body}."
+            if end:
+                detail += f" Suggestions until {end:%b} {end.day}, {end.year}."
+            rows.append({"key": f"civis:{doc['id']}", "title": title, "detail": detail, "date": out,
+                         "url": f"https://www.civis.vote/consultations/{doc['id']}/read",
+                         **({"doc": doc["url"]} if str(doc.get("url") or "").lower().split("?")[0].endswith(".pdf") else {})})
+        return rows
+    return read
+
+
+HOME_READERS = {"civis_central": _civis(True), "civis_states": _civis(False), "eci": eci, "ncb": ncb, "lokpal": lokpal, "nse_filings": nse_filings, "mp_news": mp_news, "upsc": upsc_updates, "dgca_traffic": dgca_traffic, "dp_standing": dp_standing, "dp_circulars": dp_circulars,
                 "dp_notifications": dp_notifications, "dp_gazette": dp_gazette, "dp_press": dp_press, "dp_whatsnew": dp_whatsnew,
                 "cbic_gst": _cbic_reader(1000001), "cbic_customs": _cbic_reader(1000002), "cbic_excise": _cbic_reader(1000003),
                 "dipam_circulars": dipam_circulars, "starlink_faq": starlink_faq, "kerala_prd": kerala_prd, "cpcb_latest": cpcb_latest, "starlink_updates": starlink_updates, "income_tax_news": income_tax_news, "gst_advisories": gst_advisories,
