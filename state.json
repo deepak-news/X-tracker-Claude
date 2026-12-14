@@ -1,6 +1,6 @@
 {
   "ai_last_fail": "2026-12-11T21:16:03.390325+00:00",
-  "ai_last_ok": "2026-12-14T00:31:39.380357+00:00",
+  "ai_last_ok": "2026-12-14T00:47:28.959579+00:00",
   "alerted": [
     {
       "at": "2026-12-07T01:31:12.403529+00:00",
@@ -18023,10 +18023,11 @@
     ],
     "health": {
       "down": {
-        "President of India": "2026-12-13T20:51:27.119428+00:00"
+        "President of India": "2026-12-13T20:51:27.119428+00:00",
+        "State: Telangana": "2026-12-14T00:47:46.137021+00:00"
       }
     },
-    "last_run": "2026-12-14T00:32:29.178386+00:00",
+    "last_run": "2026-12-14T00:47:47.599820+00:00",
     "pib_mark": 2349197,
     "seen": [
       "feed:https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64041",
@@ -20587,6 +20588,16 @@
       "site:ICC|release|phase-1-of-ticket-sales-to-icc-men-s-cricket-world-cup-2027-opens-on-14-december",
       "site:Delhi Police press releases|dp-press:12/13/2026 12:00:00 AM|MAJOR CRACKDOWN ON STREET CRIME, NORTH WEST DISTRICT POLICE WORKS OUT ROBBERY AND SNATCHING CASES.",
       "site:ICC|release|paudel-fined-for-breaching-icc-code-of-conduct",
+      "feed:https://www.telangana.gov.in/videos/2026/11/honble-chief-minister-sri-a-revanth-reddy-participated-in-invest-telangana-global-summit-2026-curtain-raiser-at-new-delhi-2/",
+      "feed:https://www.telangana.gov.in/news/press-releases/2026/11/honble-cm-sri-a-revanth-reddy-participates-in-curtain-raiser-of-telangana-climate-conclave-at-itc-kakatiya-begumpet-hyderabad-invest-telangana-global-summit-2026/",
+      "feed:https://www.telangana.gov.in/news/press-releases/2026/12/%e0%b0%88-%e0%b0%a8%e0%b1%86%e0%b0%b2-7-8-9-%e0%b0%a4%e0%b1%87%e0%b0%a6%e0%b1%80%e0%b0%b2%e0%b1%8d%e0%b0%b2%e0%b1%8b-%e0%b0%ad%e0%b0%be%e0%b0%b0%e0%b0%a4%e0%b1%8d-%e0%b0%ab%e0%b1%8d%e0%b0%af/",
+      "feed:https://www.telangana.gov.in/news/press-releases/2026/12/honble-cm-sri-a-revanth-reddy-participates-in-the-education-conclave-and-education-research-skilling-expo-2026-at-bharat-future-city/",
+      "feed:https://www.telangana.gov.in/news/press-releases/2026/12/honble-chief-minister-sri-a-revanth-reddy-witness-operation-shakti-joint-military-aerial-demonstration-air-show-at-bharat-future-city/",
+      "feed:https://www.telangana.gov.in/news/press-releases/2026/12/%e0%b0%a4%e0%b1%86%e0%b0%b2%e0%b0%82%e0%b0%97%e0%b0%be%e0%b0%a3%e0%b0%b2%e0%b1%8b-%e0%b0%aa%e0%b1%86%e0%b0%9f%e0%b1%8d%e0%b0%9f%e0%b1%81%e0%b0%ac%e0%b0%a1%e0%b1%81%e0%b0%b2%e0%b0%95%e0%b1%81-%e0%b0%aa/",
+      "feed:https://www.telangana.gov.in/news/press-releases/2026/12/honble-chief-minister-sri-a-revanth-reddy-with-honble-governor-sri-shiv-pratapvshukla-witness-operation-shakti-joint-military-aerial-demonstration-air/",
+      "feed:https://www.telangana.gov.in/news/press-releases/2026/12/honble-cm-sri-a-revanth-reddy-participated-in-the-virtual-groundbreaking-ceremony-of-meil-groups-proposed-%e2%82%b910000-crore-integrated-electric-vehicle-manufacturing-ecosystem-i/",
+      "feed:https://www.telangana.gov.in/news/press-releases/2026/12/%e0%b0%ae%e0%b1%81%e0%b0%96%e0%b1%8d%e0%b0%af%e0%b0%ae%e0%b0%82%e0%b0%a4%e0%b1%8d%e0%b0%b0%e0%b0%bf-%e0%b0%b6%e0%b1%8d%e0%b0%b0%e0%b1%80-%e0%b0%8e-%e0%b0%b0%e0%b1%87%e0%b0%b5%e0%b0%82%e0%b0%a4-6/",
+      "feed:https://www.telangana.gov.in/news/press-releases/2026/12/honble-cm-sri-a-revanth-reddy-participates-in-the-valedictory-session-of-invest-telangana-global-summit-2026-at-bharat-future-city-hyd/",
       "feed:https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13776&Mode=0",
       "feed:https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13777&Mode=0",
       "feed:https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13779&Mode=0",
@@ -20674,12 +20685,6 @@
       "page:https://information.up.gov.in/admin/UploadDocument/OtherPress/compressed_abf4006d-c3da-463a-a04e-421c002bc6a1.pdf",
       "page:https://information.up.gov.in/admin/UploadDocument/OtherPress/compressed_d46542c3-c70e-4674-af6e-088e6a8b2fee.pdf",
       "page:https://information.up.gov.in/admin/UploadDocument/OtherPress/compressed_501e33e4-5ce7-419e-85c4-1814ff1a73e6.pdf",
-      "feed:https://www.telangana.gov.in/videos/2026/11/honble-chief-minister-sri-a-revanth-reddy-participated-in-invest-telangana-global-summit-2026-curtain-raiser-at-new-delhi-2/",
-      "feed:https://www.telangana.gov.in/news/press-releases/2026/11/honble-cm-sri-a-revanth-reddy-participates-in-curtain-raiser-of-telangana-climate-conclave-at-itc-kakatiya-begumpet-hyderabad-invest-telangana-global-summit-2026/",
-      "feed:https://www.telangana.gov.in/news/press-releases/2026/12/%e0%b0%88-%e0%b0%a8%e0%b1%86%e0%b0%b2-7-8-9-%e0%b0%a4%e0%b1%87%e0%b0%a6%e0%b1%80%e0%b0%b2%e0%b1%8d%e0%b0%b2%e0%b1%8b-%e0%b0%ad%e0%b0%be%e0%b0%b0%e0%b0%a4%e0%b1%8d-%e0%b0%ab%e0%b1%8d%e0%b0%af/",
-      "feed:https://www.telangana.gov.in/news/press-releases/2026/12/honble-cm-sri-a-revanth-reddy-participates-in-the-education-conclave-and-education-research-skilling-expo-2026-at-bharat-future-city/",
-      "feed:https://www.telangana.gov.in/news/press-releases/2026/12/honble-chief-minister-sri-a-revanth-reddy-witness-operation-shakti-joint-military-aerial-demonstration-air-show-at-bharat-future-city/",
-      "feed:https://www.telangana.gov.in/news/press-releases/2026/12/%e0%b0%a4%e0%b1%86%e0%b0%b2%e0%b0%82%e0%b0%97%e0%b0%be%e0%b0%a3%e0%b0%b2%e0%b1%8b-%e0%b0%aa%e0%b1%86%e0%b0%9f%e0%b1%8d%e0%b0%9f%e0%b1%81%e0%b0%ac%e0%b0%a1%e0%b1%81%e0%b0%b2%e0%b0%95%e0%b1%81-%e0%b0%aa/",
       "page:https://www.pmindia.gov.in/en/news_updates/pms-interaction-with-beneficiaries-and-speech-while-distribution-of-property-cards-under-svamitva-scheme",
       "page:https://www.pmindia.gov.in/en/news_updates/pm-remembers-the-legendary-singer-mohammed-rafi-on-his-100th-birth-anniversary",
       "mea:39662",
@@ -20936,10 +20941,6 @@
       "mea:42041",
       "page:https://internal.imd.gov.in/press_release/20261210_pr_5564.pdf",
       "page:https://internal.imd.gov.in/press_release/20261210_pr_5566.pdf",
-      "feed:https://www.telangana.gov.in/news/press-releases/2026/12/honble-chief-minister-sri-a-revanth-reddy-with-honble-governor-sri-shiv-pratapvshukla-witness-operation-shakti-joint-military-aerial-demonstration-air/",
-      "feed:https://www.telangana.gov.in/news/press-releases/2026/12/honble-cm-sri-a-revanth-reddy-participated-in-the-virtual-groundbreaking-ceremony-of-meil-groups-proposed-%e2%82%b910000-crore-integrated-electric-vehicle-manufacturing-ecosystem-i/",
-      "feed:https://www.telangana.gov.in/news/press-releases/2026/12/%e0%b0%ae%e0%b1%81%e0%b0%96%e0%b1%8d%e0%b0%af%e0%b0%ae%e0%b0%82%e0%b0%a4%e0%b1%8d%e0%b0%b0%e0%b0%bf-%e0%b0%b6%e0%b1%8d%e0%b0%b0%e0%b1%80-%e0%b0%8e-%e0%b0%b0%e0%b1%87%e0%b0%b5%e0%b0%82%e0%b0%a4-6/",
-      "feed:https://www.telangana.gov.in/news/press-releases/2026/12/honble-cm-sri-a-revanth-reddy-participates-in-the-valedictory-session-of-invest-telangana-global-summit-2026-at-bharat-future-city-hyd/",
       "feed:http://www.niti.gov.in/node/2485",
       "feed:http://www.niti.gov.in/whats-new/trade-watch-quarterly-july-septemberq2-fy27",
       "feed:https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/notice-of-demand-under-recovery-certificate-number-9336-of-2026-dated-december-10-2026-issued-to-ms-prasanna-lakshmi-atluri-butpa3403m-defaulter-in-the-matter-of-shares-bazaar-pvt-ltd-resear-_106183.html",
@@ -21034,6 +21035,9 @@
       "President of India": {
         "count": 3,
         "until": "2026-12-14T03:17:04.608252+00:00"
+      },
+      "State: Telangana": {
+        "count": 1
       }
     },
     "sources": [
@@ -21128,13 +21132,6 @@
     "nano-banana-pro-preview": "2026-12-08T05:20:02.404319+00:00"
   },
   "handled": [
-    "1796580902705",
-    "1796613516780",
-    "1796622600285",
-    "1796553000081",
-    "1796572133925",
-    "1796579004131",
-    "1796585400056",
     "1796605841831",
     "1796610426387",
     "1796612548560",
@@ -25704,7 +25701,6 @@
     "1797115740420",
     "1797155081157",
     "1797173920949",
-    "1797186635936",
     "1797165830366",
     "1797170151208",
     "1791773775131",
@@ -25733,7 +25729,6 @@
     "1797173920887",
     "1797179166784",
     "1797182880300",
-    "1797193214731",
     "1797201648379",
     "1797120540180",
     "1797137210572",
@@ -25751,28 +25746,19 @@
     "1759811990847",
     "1797121380597",
     "1797121810491",
-    "1797131273607",
-    "1797132968000",
-    "1797141848378",
-    "1797148633371",
-    "1797155109730",
-    "1797155927557",
-    "1797156450192",
     "1797157946563",
-    "1797160630154",
     "1797165047005",
-    "1797165830286",
-    "1797166817143",
     "1797169300913",
-    "1797169469426",
-    "1797170472135",
-    "1797173924014",
-    "1797178946012",
-    "1797182136743",
-    "1797186186064",
     "1797193433220",
-    "1797202919296",
     "1797204454217",
+    "1797127202464",
+    "1797131273450",
+    "1797168868057",
+    "1797175052265",
+    "1797177766297",
+    "1797180279985",
+    "1797205088634",
+    "1797205369270",
     "1749641400490",
     "1751544000582",
     "1752163200631",
@@ -26985,12 +26971,12 @@
     "1797033600223",
     "1797033600260",
     "1797125520206",
-    "1797127202464",
     "1797129211375",
     "1797129360512",
     "1797129865108",
-    "1797131273450",
+    "1797131273607",
     "1797132540978",
+    "1797132968000",
     "1797133513479",
     "1797133609008",
     "1797133860271",
@@ -27008,22 +26994,28 @@
     "1797139727512",
     "1797140615389",
     "1797140837961",
+    "1797141848378",
     "1797144023980",
     "1797144540745",
     "1797144829127",
     "1797145876062",
     "1797147169601",
     "1797148325469",
+    "1797148633371",
     "1797148680078",
     "1797151893235",
     "1797152639073",
     "1797153430023",
     "1797154285866",
+    "1797155109730",
+    "1797155927557",
     "1797156054999",
+    "1797156450192",
     "1797157513314",
     "1797157954918",
     "1797159900433",
     "1797160080540",
+    "1797160630154",
     "1797161013601",
     "1797161664514",
     "1797162722579",
@@ -27031,34 +27023,39 @@
     "1797165199728",
     "1797165420670",
     "1797165567101",
+    "1797165830286",
     "1797165860683",
+    "1797166817143",
     "1797168078653",
     "1797168421703",
     "1797168600745",
     "1797168861104",
     "1797168861110",
-    "1797168868057",
+    "1797169469426",
+    "1797170472135",
     "1797171086208",
     "1797173292324",
+    "1797173924014",
     "1797174000137",
     "1797174002800",
     "1797174540940",
-    "1797175052265",
     "1797175920772",
     "1797176791817",
     "1797177420731",
-    "1797177766297",
     "1797178458365",
+    "1797178946012",
     "1797179756647",
-    "1797180279985",
     "1797180520516",
     "1797181200563",
     "1797181885279",
+    "1797182136743",
     "1797183000728",
     "1797183060621",
     "1797184344148",
     "1797186180801",
+    "1797186186064",
     "1797186335723",
+    "1797186635936",
     "1797186883792",
     "1797187280233",
     "1797188340801",
@@ -27067,6 +27064,7 @@
     "1797189317325",
     "1797189570170",
     "1797192720724",
+    "1797193214731",
     "1797194788576",
     "1797195120956",
     "1797195678845",
@@ -27074,17 +27072,23 @@
     "1797198665297",
     "1797199200741",
     "1797201465192",
+    "1797201648274",
     "1797202482838",
     "1797202860936",
+    "1797202919296",
     "1797203040490",
     "1797203100295",
     "1797204073082",
     "1797204194652",
     "1797204240478",
     "1797204454048",
-    "1797205088634",
-    "1797205369270",
     "1797206170155",
+    "1797207660895",
+    "1797208200094",
+    "1797208200557",
+    "1797208380826",
+    "1797208792586",
+    "1797208800361",
     "2344201",
     "2344284",
     "2344307",
@@ -27130,7 +27134,7 @@
     "2349176"
   ],
   "last_digest_hour": "2026-12-14T06",
-  "last_success": "2026-12-14T00:31:42.213244+00:00",
+  "last_success": "2026-12-14T00:46:41.221603+00:00",
   "national": {
     "alerted": [
       {
@@ -37900,10 +37904,11 @@
     ],
     "health": {
       "down": {
-        "President of India": "2026-12-13T20:51:04.253327+00:00"
+        "President of India": "2026-12-13T20:51:04.253327+00:00",
+        "RBI notifications": "2026-12-14T00:47:15.443746+00:00"
       }
     },
-    "last_run": "2026-12-14T00:32:18.120609+00:00",
+    "last_run": "2026-12-14T00:47:16.830944+00:00",
     "pib_mark": 2349197,
     "seen": [
       "gazette:CG-DL-E-24112026-278156",
@@ -40911,6 +40916,9 @@
       "President of India": {
         "count": 3,
         "until": "2026-12-14T03:16:45.694387+00:00"
+      },
+      "RBI notifications": {
+        "count": 1
       }
     },
     "sources": [
@@ -40969,7 +40977,26 @@
       "site: WTO"
     ]
   },
-  "news_queue": [],
+  "news_queue": [
+    {
+      "headline": "IndiGo cancels flights following global Microsoft Azure outage",
+      "post": {
+        "created_at": "2026-12-14T00:40:00+00:00",
+        "handle": "News: Big tech platforms",
+        "id": "1797208800361",
+        "is_reply": false,
+        "is_repost": false,
+        "likes": 0,
+        "origin": "ANI News",
+        "reposts": 0,
+        "text": "IndiGo adjusts flight schedule, cancels services amid Microsoft Azure outage; Aviation Ministry monitoring situation",
+        "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxOSm5FTWlBMi1pMDVUcEVWbGU2bjFGNVYtdkhuXzlURmo2MHZDeWpsWlJIWkU3TGtoZnNDeGRDZ213eDVQREJZQUtSOXBTekRFbUlVWHp3MDBLdnZCenVHWnZ0TWhBYjI2eENKRFpNQnBRQy1JRngtQ0t4X2ZiTkY2NmQtcnl6MXhFZkdlUVM0dEpNN1dxb2U0cHpvUDRpajI4cUhhY0xYbmVvY3BMX0FieFFkeXRubkdkN0N0X1VLaHBmZk53WXBfWDR5LUFNQm5fcGhoa0NaSDlFN1hJc1ZEdmdJNnlpYWU3YU9xaDNtaTFPa0E3aXE2Q0FWU2FyM3hiN2dmRTVmZ0ZZMkE?oc=5"
+      },
+      "queued_at": "2026-12-14T00:46:41.137270+00:00",
+      "score": 8.0,
+      "why": "Significant operational impact on critical infrastructure and aviation due to a major tech outage."
+    }
+  ],
   "page_links": {
     "Airtel": {
       "https://www.airtel.in/press-release/01-2016/airtel-expands-its-4g-footprint-across-15-towns-in-punjab-for-mobile-customers": "2026-09-17T07:46:50.716356+00:00",
@@ -42243,21 +42270,21 @@
     "microsoft service status": 1797199275347,
     "mistral ai": 1796299209792,
     "naukri": 1796805337306,
-    "news: big tech platforms": 1797205369270,
-    "news: consumer internet india": 1797180520516,
+    "news: big tech platforms": 1797208800361,
+    "news: consumer internet india": 1797208200094,
     "news: global ai": 1797204073082,
     "news: global chips": 1797206170155,
     "news: global it services": 1797202482838,
     "news: india ai deeptech": 1797186186064,
-    "news: india edtech gaming": 1797193214731,
+    "news: india edtech gaming": 1797207660895,
     "news: india fintech": 1797186883844,
     "news: india semiconductors": 1797204454217,
     "news: india tech policy": 1797188340801,
     "news: india telecom": 1797193433220,
-    "news: indian it majors": 1797201648379,
+    "news: indian it majors": 1797208200557,
     "news: indian it midcaps": 1797137882192,
     "news: pib releases": 1790159940641,
-    "news: tech leaders": 1797202919296,
+    "news: tech leaders": 1797208380826,
     "nvidia": 1796746323602,
     "nvidia blog": 1796922035953,
     "openai": 1797015600570,
@@ -42284,10 +42311,7 @@
     "zoho": 1797019669699
   },
   "source_health": {
-    "down": {
-      "News: India AI deeptech": "2026-12-14T00:31:36.221992+00:00",
-      "News: India edtech gaming": "2026-12-14T00:31:36.221992+00:00"
-    }
+    "down": {}
   },
   "starlink_faq": {
     "articles": {
@@ -56400,7 +56424,7 @@
         ]
       }
     },
-    "at": "2026-12-14T06:03:11.423234+05:30",
+    "at": "2026-12-14T06:18:28.824462+05:30",
     "missing": {},
     "pending": []
   },
@@ -56421,7 +56445,7 @@
       "e-Gazette - MHA extraordinary",
       "e-Gazette - MeitY"
     ],
-    "last_server_run": "2026-12-14T00:31:42.627339+00:00",
+    "last_server_run": "2026-12-14T00:46:41.596802+00:00",
     "pages": {
       "https://www.enforcementdirectorate.gov.in/performance/performance-summary/": {
         "checked": "2026-12-13T23:02:48.038982+00:00",
@@ -71512,12 +71536,8 @@
     ],
     "gazette_scanned": [],
     "health": {},
-    "last_run": "2026-12-14T00:32:21.466929+00:00",
+    "last_run": "2026-12-14T00:47:30.970086+00:00",
     "seen": [
-      "x:2130957849983697233",
-      "x:2130958263223283715",
-      "x:2130958276103716923",
-      "x:2130958310430155103",
       "x:2130958534280130677",
       "x:2130958726060482757",
       "x:2130959423124508877",
@@ -74513,7 +74533,11 @@
       "x:2132235680311062797",
       "x:2132240590784045323",
       "x:2132248711074103645",
-      "x:2132266753556369891"
+      "x:2132266753556369891",
+      "x:2132271853398098082",
+      "x:2132271945169121546",
+      "x:2132272718804586804",
+      "x:2132274656396886127"
     ],
     "source_failures": {},
     "sources": []
