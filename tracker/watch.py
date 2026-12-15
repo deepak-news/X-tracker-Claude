@@ -35,7 +35,7 @@ import re
 import sys
 import tempfile
 import time
-from urllib.parse import quote
+from urllib.parse import quote, urljoin
 from dataclasses import dataclass, field, replace
 
 import requests
@@ -222,8 +222,30 @@ def _tidy(text: str) -> str:
 # ----------------------------------------------------------------- uploads
 
 def _dopt(entry: dict) -> list:
-    """DoPT EO Division orders: one row per order, with a PDF beside it."""
-    soup = _fetch(entry["url"])
+    """DoPT EO Division orders: one row per order, with a PDF beside it.
+
+    "choose" picks one of the report's own buttons first ("rb_ExtensionBoth": the Extensions
+    report opens on CSS officers only, and "Both" lists everyone). It is the page's own form,
+    the one a reader's click sends; the captcha box beside it is only for the search."""
+    if entry.get("choose"):
+        session = requests.Session()
+        first = _fetch(entry["url"], session)
+        form = {i["name"]: i.get("value", "") for i in first.find_all("input")
+                if i.get("name") and (i.get("type") or "").lower() not in ("radio", "checkbox", "submit", "image", "button")}
+        for box in first.find_all("select"):
+            pick = box.find("option", selected=True) or box.find("option")
+            if box.get("name"):
+                form[box["name"]] = pick.get("value", "") if pick else ""
+        form.update({"__EVENTTARGET": entry["choose"], "__EVENTARGUMENT": "", entry["choose"]: entry["choose"]})
+        response = session.post(entry["url"], data=form, timeout=TIMEOUT, verify=_verify(entry["url"]),
+                                headers={**BROWSER, "Referer": entry["url"]}, proxies=_proxies(entry["url"]) or None)
+        response.raise_for_status()
+        soup = BeautifulSoup(response.text, "html.parser")
+        button = soup.find("input", id=entry["choose"])
+        if not button or not button.has_attr("checked"):
+            raise RuntimeError(f"could not pick {entry['choose']} on the report")
+    else:
+        soup = _fetch(entry["url"])
     table = _table_with(soup, "order no", "date")
     if table is None:
         # A report with nothing in it simply draws no table -- the promotions
@@ -248,11 +270,15 @@ def _dopt(entry: dict) -> list:
             # share it (36/02/2026 on Dec 8, 2026: the second was never sent), so
             # the order's own PDF is part of its key too (2026-12-14).
             key=f"dopt:{_tidy(order_no)}|{_tidy(date)}|"
-                + (link["href"].split("?")[0].rstrip("/").rsplit("/", 1)[-1] if link else _tidy(officers)[:60]),
+                + (link["href"].split("?")[0].rstrip("/").rsplit("/", 1)[-1] if link else _tidy(officers)[:60])
+                # a report read for one list alone is keyed as the "also_to" copy of the same
+                # order is, so an order on both is sent to that list once (2026-12-15)
+                + (f"|{entry['mail_to']}" if entry.get("mail_to") else ""),
             source=entry["name"],
             title=f"{_tidy(order_no)} - {_tidy(date)}",
             detail=_tidy(officers),
             url=link["href"] if link else entry["url"],
+            mail_to=entry.get("mail_to") or RECIPIENT_ENV,
         ))
     return items
 
@@ -289,6 +315,46 @@ def _lokpal_orders(entry: dict) -> list:
                           detail=remark[:1200] if len(remark) > 40 else "",      # not "FINAL", "other order"
                           url=quote(str(row.get("digitally_sign_pdf") or "https://lokpal.gov.in/orders/" + entry["lokpal"]), safe=":/?=&%"),
                           mail_to=entry.get("mail_to") or RECIPIENT_ENV))
+    return items
+
+
+NIA_PAGES = 10    # the whole list is four pages of 25; this is room to grow
+
+
+def _nia_cases(entry: dict) -> list:
+    """NIA cases ("View FIR"): every case the NIA lists, each with its own page holding the FIR.
+    The whole list is read -- about a hundred cases -- since it is not strictly newest first.
+    The case number is written two ways for two cases ("RC -06" and "RC-06"), so each case is
+    known by its own page's address."""
+    items = []
+    for page in range(NIA_PAGES):
+        soup = _fetch(entry["url"] + (f"?page={page}" if page else ""))
+        table = _table_with(soup, "case no", "case title")
+        if table is None:
+            if page:
+                break
+            raise RuntimeError("the cases table was not where it usually is")
+        rows = [row for row in table.find_all("tr")[1:] if len(row.find_all("td")) >= 4]
+        for row in rows:
+            cells = _cells(row)
+            case_no, title = _tidy(cells[2]), _tidy(cells[3])
+            group = _tidy(cells[4]) if len(cells) > 4 else ""
+            link = row.find("a", href=True)
+            url = urljoin(entry["url"], link["href"]) if link else entry["url"]
+            if not case_no:
+                continue
+            items.append(Item(
+                key="nia:" + (link["href"].rstrip("/").rsplit("/", 1)[-1] if link else case_no),
+                source=entry["name"],
+                title=f"NIA case {case_no}",
+                detail=(title + (f" (organisation/gang: {group})" if group else ""))[:1200],
+                url=url,
+                mail_to=entry.get("mail_to") or RECIPIENT_ENV,
+            ))
+        if not soup.find("a", href=f"?page={page + 1}"):
+            break
+    if not items:
+        raise RuntimeError("no cases in the NIA's list (the site may have changed)")
     return items
 
 
@@ -661,7 +727,8 @@ BADGE = {"dopt": ("#1d4ed8", "DoPT ORDER"),
          "pr": ("#a16207", "PRESS RELEASE"),
          "notice": ("#b45309", "NOTICE"),
          "cbi": ("#7f1d1d", "CBI FIR"),
-         "lokpal": ("#7c2d12", "LOKPAL ORDER")}
+         "lokpal": ("#7c2d12", "LOKPAL ORDER"),
+         "nia": ("#7f1d1d", "NIA CASE")}
 
 
 CBI_LIST = "https://cbi.gov.in/view-fir"
@@ -690,7 +757,8 @@ def build_email(items: list, gap_note: str = "", name: str = "") -> tuple:
                  "synopsis": "synopsis", "papers": "papers laid",
                  "bill": "bills", "report": "committee reports",
                  "meeting": "committee meetings", "pr": "press releases",
-                 "notice": "notices", "cbi": "CBI FIRs", "lokpal": "Lokpal orders"}
+                 "notice": "notices", "cbi": "CBI FIRs", "lokpal": "Lokpal orders",
+                 "nia": "NIA cases"}
         subject = (f"{len(items)} government updates: "
                    + ", ".join(sorted(names.get(k, k) for k in kinds)))
 
@@ -842,6 +910,7 @@ def run(dry_run: bool) -> int:
                          else _egazette(entry, scanned) if entry.get("category")
                          else _cbi_fir(entry) if entry.get("cbi")
                          else _lokpal_orders(entry) if entry.get("lokpal")
+                         else _nia_cases(entry) if entry.get("nia")
                          else _dopt(entry))
             print(f"  {entry['name']}: {len(items)} row(s) on the page")
             found.extend(items)

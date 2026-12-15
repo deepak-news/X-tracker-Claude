@@ -507,6 +507,8 @@ def watch_items(items) -> list:
 
 def watch_source(name: str) -> tuple:
     """"e-Gazette - MHA extraordinary" -> ("e-Gazette", "MHA extraordinary")."""
+    if name.startswith("DoPT all orders"):
+        return "DoPT all orders", name.partition(" - ")[2].strip()
     if name.startswith("DoPT"):
         return "DoPT", "Orders"
     if name == "CBI FIRs":

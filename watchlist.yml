@@ -547,12 +547,37 @@ watch:
     - name: DoPT EO - today's orders
       url: "https://doptcirculars.nic.in/EODivisionReport.aspx?Report=1"
       home_only: true
-      also_to: [ORDERS_MAIL_TO]      # the DoPT & Lokpal Orders mail, below
+      also_to: [ORDERS_MAIL_TO]      # the DoPT, Lokpal & NIA mail, below
 
     - name: DoPT EO - this week's orders
       url: "https://doptcirculars.nic.in/EODivisionReport.aspx?Report=2"
       home_only: true
-      also_to: [ORDERS_MAIL_TO]      # the DoPT & Lokpal Orders mail, below
+      also_to: [ORDERS_MAIL_TO]      # the DoPT, Lokpal & NIA mail, below
+
+    # The three thirty-day reports by kind -- appointments, extensions and
+    # other orders -- with CSS and other services together ("Both"), for
+    # the DoPT & Lokpal mail alone (ORDERS_MAIL_TO) and the website source
+    # "DoPT all orders" (added 2026-12-15). An order also on the two reports
+    # above reaches that mail once. "choose" clicks the report's own "Both"
+    # button where it does not open on it.
+    - name: DoPT all orders - Appointments
+      url: "https://doptcirculars.nic.in/EODivisionReport.aspx?Report=3"
+      home_only: true
+      mail_to: ORDERS_MAIL_TO
+      mail_name: "DoPT, Lokpal & NIA"
+
+    - name: DoPT all orders - Extensions
+      url: "https://doptcirculars.nic.in/EODivisionReport.aspx?Report=4"
+      choose: rb_ExtensionBoth
+      home_only: true
+      mail_to: ORDERS_MAIL_TO
+      mail_name: "DoPT, Lokpal & NIA"
+
+    - name: DoPT all orders - Other orders
+      url: "https://doptcirculars.nic.in/EODivisionReport.aspx?Report=6"
+      home_only: true
+      mail_to: ORDERS_MAIL_TO
+      mail_name: "DoPT, Lokpal & NIA"
 
     # e-Gazette Category 6 is "Extra Ordinary", and lists every ministry
     # together, so it is filtered down to one. The text below need only be
@@ -647,7 +672,7 @@ watch:
       kind: final order
       home_only: true
       mail_to: ORDERS_MAIL_TO
-      mail_name: "DoPT & Lokpal Orders"
+      mail_name: "DoPT, Lokpal & NIA"
 
     - name: Lokpal orders - Conditional orders
       url: "https://lokpal.gov.in/orders/conditional-orders"
@@ -655,7 +680,7 @@ watch:
       kind: conditional order
       home_only: true
       mail_to: ORDERS_MAIL_TO
-      mail_name: "DoPT & Lokpal Orders"
+      mail_name: "DoPT, Lokpal & NIA"
 
     - name: Lokpal orders - Notable orders
       url: "https://lokpal.gov.in/orders/notable-orders"
@@ -663,7 +688,7 @@ watch:
       kind: notable order
       home_only: true
       mail_to: ORDERS_MAIL_TO
-      mail_name: "DoPT & Lokpal Orders"
+      mail_name: "DoPT, Lokpal & NIA"
 
     - name: Lokpal orders - Other orders
       url: "https://lokpal.gov.in/orders/other-orders"
@@ -671,7 +696,20 @@ watch:
       kind: order
       home_only: true
       mail_to: ORDERS_MAIL_TO
-      mail_name: "DoPT & Lokpal Orders"
+      mail_name: "DoPT, Lokpal & NIA"
+
+    # ---------------------------------------------------------------
+    #  NIA CASES -- every case on the NIA's "View FIR" list, each linked
+    #  to its own page with the FIR (added 2026-12-15). Read from the Mac,
+    #  where the ORDERS_MAIL_TO addresses are; to the same mail and to
+    #  the website as "NIA cases".
+    # ---------------------------------------------------------------
+    - name: NIA cases - FIRs
+      url: "https://nia.mha.gov.in/en/nia-cases"
+      nia: true
+      home_only: true
+      mail_to: ORDERS_MAIL_TO
+      mail_name: "DoPT, Lokpal & NIA"
 
     # MeitY gazettes, straight to the Tech Desk inbox (MAIL_TO) under the
     # Tech Desk's own name. Every one is sent -- no AI in between -- since
