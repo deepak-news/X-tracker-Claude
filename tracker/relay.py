@@ -42,9 +42,13 @@ def _call(method: str, path: str, **kwargs) -> requests.Response:
     for attempt in (1, 2):
         response = requests.request(method, base + path, timeout=TIMEOUT,
                                     headers={"x-relay-token": os.environ["RELAY_TOKEN"].strip()}, **kwargs)
-        # a government site that did not answer Mumbai in time (522, 524) usually does a moment later
-        if response.status_code in (522, 524) and attempt == 1:
-            time.sleep(3)
+        # a government site that did not answer Mumbai in time (522, 524) usually does a moment
+        # later; a refusal (403) can come when Cloudflare ran the relay outside Mumbai that once,
+        # or the site was briefly cross (Maharashtra and CISCE, 2026-12-15, fine a minute later)
+        outside = path in ("/fetch", "/dopt") and not response.headers.get("cf-placement", "").startswith("remote-BOM")
+        if attempt == 1 and (response.status_code in (522, 524) or (response.status_code == 403 and path != "/beat")
+                             or (outside and not response.ok)):
+            time.sleep(5)
             continue
         break
     response.raise_for_status()
