@@ -1,6 +1,6 @@
 {
   "ai_last_fail": "2026-12-15T16:25:26.091231+00:00",
-  "ai_last_ok": "2026-12-15T16:50:04.311223+00:00",
+  "ai_last_ok": "2026-12-15T17:13:17.318943+00:00",
   "alerted": [
     {
       "at": "2026-12-08T12:31:28.319075+00:00",
@@ -7458,29 +7458,6 @@
   ],
   "bureau": {
     "alerted": [
-      {
-        "at": "2026-11-26T13:04:32.639841+00:00",
-        "handle": "PIB Ministry of Road Transport & Highways",
-        "headline": "Nitin Gadkari announces national highway projects worth \u20b975,000 crore for West Bengal",
-        "tier": 1,
-        "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2342122",
-        "words": [
-          "000",
-          "announces",
-          "bengal",
-          "gadkari",
-          "highway",
-          "highways",
-          "minister",
-          "ministry",
-          "national",
-          "nitin",
-          "projects",
-          "road",
-          "transport",
-          "union"
-        ]
-      },
       {
         "at": "2026-11-26T13:04:32.639841+00:00",
         "handle": "Delhi Police press releases",
@@ -16273,9 +16250,32 @@
           "summit",
           "text"
         ]
+      },
+      {
+        "at": "2026-12-15T17:11:34.228865+00:00",
+        "handle": "Gazette Ministry of Finance",
+        "headline": "Government imposes anti-dumping duty on copper data cable imports from China",
+        "tier": 1,
+        "url": "https://egazette.gov.in/WriteReadData/2026/278806.pdf",
+        "words": [
+          "add",
+          "board",
+          "cables",
+          "central",
+          "copper",
+          "customs",
+          "data",
+          "department",
+          "extraordinary",
+          "finance",
+          "gazette",
+          "impose",
+          "indirect",
+          "ministry"
+        ]
       }
     ],
-    "gazette_mark": 278804,
+    "gazette_mark": 278806,
     "gazette_scanned": [
       "CG-BR-E-06102026-276862",
       "CG-BR-E-06102026-276876",
@@ -18154,19 +18154,18 @@
       "CG-DL-E-15122026-278798",
       "SG-DL-E-15122026-278803",
       "SG-DL-E-15122026-278804",
-      "CG-MH-E-15122026-278802"
+      "CG-MH-E-15122026-278802",
+      "CG-DL-E-15122026-278806",
+      "SG-DL-E-15122026-278805"
     ],
     "health": {
       "down": {
         "IRDAI": "2026-12-15T15:19:42.563993+00:00"
       }
     },
-    "last_run": "2026-12-15T16:47:53.052681+00:00",
-    "pib_mark": 2350063,
+    "last_run": "2026-12-15T17:11:34.301959+00:00",
+    "pib_mark": 2350125,
     "seen": [
-      "gazette:CG-DL-E-27112026-278204",
-      "gazette:CG-DL-E-27112026-278203",
-      "gazette:CG-DL-E-27112026-278202",
       "gazette:CG-DL-E-27112026-278205",
       "page:https://internal.imd.gov.in/press_release/20261021_pr_5421.pdf",
       "gazette:CG-DL-E-27112026-278206",
@@ -21163,7 +21162,10 @@
       "mea:42067",
       "mea:42068",
       "gazette:CG-MH-E-15122026-278802",
-      "watch:meeting:LS|22776"
+      "watch:meeting:LS|22776",
+      "pib:2350125",
+      "gazette:SG-DL-E-15122026-278805",
+      "gazette:CG-DL-E-15122026-278806"
     ],
     "source_failures": {
       "IRDAI": {
@@ -21233,7 +21235,7 @@
     "deep-research-preview-04-2026": "2026-11-26T04:53:34.785697+00:00",
     "gemini-2.5-computer-use-preview-10-2025": "2026-12-08T03:33:47.895830+00:00",
     "gemini-2.5-flash": "2026-12-11T10:07:48.110781+00:00",
-    "gemini-2.5-flash-lite": "2026-12-11T10:18:24.827732+00:00",
+    "gemini-2.5-flash-lite": "2026-12-15T17:05:21.552084+00:00",
     "gemini-3-flash-preview": "2026-12-11T14:42:39.503471+00:00",
     "gemini-3.1-flash-lite": "2026-12-08T04:35:32.943755+00:00",
     "gemini-3.1-flash-lite-preview": "2026-12-08T04:27:03.754572+00:00",
@@ -21263,13 +21265,6 @@
     "nano-banana-pro-preview": "2026-12-08T05:20:02.404319+00:00"
   },
   "handled": [
-    "1796772435020",
-    "1796700812700",
-    "1796744040141",
-    "1796762531584",
-    "1796764820747",
-    "1796688528888",
-    "1796741583573",
     "1796748047871",
     "1796760526934",
     "1796767809179",
@@ -25749,54 +25744,60 @@
     "1797276576606",
     "1797276837393",
     "1797286860383",
-    "1797294600763",
     "1797296802520",
-    "1797298676528",
-    "1797299174893",
-    "1797299640529",
     "1797303787772",
     "1797305199515",
-    "1797306191606",
     "1797307862178",
     "1797311561480",
     "1797311635649",
     "1797319184239",
     "1797321888841",
-    "1797322482676",
     "1797323986607",
     "1797326885541",
     "1797327423804",
-    "1797327783290",
-    "1797327864619",
     "1797327929860",
     "1797329006185",
     "1797331003910",
-    "1797332577204",
     "1797333003502",
     "1797333902554",
     "1797334046391",
-    "1797334264312",
     "1797334362757",
     "1797334650145",
-    "1797334980401",
-    "1797335581447",
     "1797339567108",
-    "1797340757420",
     "1797340808664",
-    "1797342253065",
     "1797343200209",
-    "1797344775128",
     "1797345352941",
     "1797346107382",
     "1797346127831",
-    "1797346420712",
-    "1797347414600",
     "1797347473870",
     "1797348491468",
     "1797349390164",
     "1797349664314",
     "1797350856379",
     "1797351066292",
+    "1792623686741",
+    "1796918400222",
+    "1797269132020",
+    "1797273195325",
+    "1797276540338",
+    "1797293682935",
+    "1797299174211",
+    "1797299260607",
+    "1797305206569",
+    "1797309359711",
+    "1797315085424",
+    "1797315814434",
+    "1797317700334",
+    "1797323297736",
+    "1797326887751",
+    "1797328800944",
+    "1797335052941",
+    "1797337545314",
+    "1797341790800",
+    "1797342583303",
+    "1797347226978",
+    "1797348480575",
+    "1797348825082",
     "1749641400490",
     "1750840795868",
     "1751544000582",
@@ -26482,7 +26483,6 @@
     "1792584020171",
     "1792587694944",
     "1792601156549",
-    "1792623686741",
     "1792656948850",
     "1792664152667",
     "1792674055003",
@@ -26900,7 +26900,6 @@
     "1796912537362",
     "1796914800983",
     "1796916600537",
-    "1796918400222",
     "1796918449311",
     "1796922000040",
     "1796922000259",
@@ -26971,7 +26970,6 @@
     "1797267600822",
     "1797267600905",
     "1797267657467",
-    "1797269132020",
     "1797270711020",
     "1797270836194",
     "1797271200580",
@@ -26980,9 +26978,7 @@
     "1797272212795",
     "1797272252061",
     "1797272988621",
-    "1797273195325",
     "1797273300309",
-    "1797276540338",
     "1797276544464",
     "1797277620867",
     "1797278400476",
@@ -26995,16 +26991,17 @@
     "1797292800078",
     "1797292800116",
     "1797292800712",
-    "1797293682935",
     "1797294600248",
     "1797294600517",
+    "1797294600763",
     "1797297441687",
     "1797297947460",
     "1797298253562",
     "1797298260649",
+    "1797298676528",
     "1797299158967",
-    "1797299174211",
-    "1797299260607",
+    "1797299174893",
+    "1797299640529",
     "1797299820900",
     "1797300026155",
     "1797300747816",
@@ -27018,14 +27015,13 @@
     "1797303600873",
     "1797303787686",
     "1797304777073",
-    "1797305206569",
     "1797305445228",
     "1797305972726",
+    "1797306191606",
     "1797306733445",
     "1797308612928",
     "1797308657137",
     "1797308940287",
-    "1797309359711",
     "1797310162137",
     "1797311179981",
     "1797312384427",
@@ -27037,11 +27033,9 @@
     "1797314326153",
     "1797314400972",
     "1797314845733",
-    "1797315085424",
     "1797315258074",
     "1797315351412",
     "1797315377310",
-    "1797315814434",
     "1797316151705",
     "1797316200155",
     "1797316302171",
@@ -27051,7 +27045,6 @@
     "1797316906940",
     "1797317155932",
     "1797317266781",
-    "1797317700334",
     "1797318265699",
     "1797319097584",
     "1797319188685",
@@ -27065,7 +27058,7 @@
     "1797321771779",
     "1797321780747",
     "1797322192350",
-    "1797323297736",
+    "1797322482676",
     "1797323628015",
     "1797323727569",
     "1797323981124",
@@ -27080,7 +27073,6 @@
     "1797325226759",
     "1797325670547",
     "1797325766491",
-    "1797326887751",
     "1797327008745",
     "1797327068851",
     "1797327111402",
@@ -27088,10 +27080,11 @@
     "1797327510224",
     "1797327591933",
     "1797327604436",
+    "1797327783290",
     "1797327824064",
     "1797327831271",
+    "1797327864619",
     "1797327872179",
-    "1797328800944",
     "1797328832805",
     "1797329040401",
     "1797329444912",
@@ -27112,9 +27105,11 @@
     "1797331811990",
     "1797332401962",
     "1797332407244",
+    "1797332415941",
     "1797332429468",
     "1797332516351",
     "1797332517215",
+    "1797332577204",
     "1797332722576",
     "1797332811504",
     "1797333041448",
@@ -27123,13 +27118,15 @@
     "1797333660608",
     "1797334206074",
     "1797334256781",
+    "1797334264312",
     "1797334271642",
     "1797334273579",
     "1797334276925",
     "1797334962101",
-    "1797335052941",
+    "1797334980401",
     "1797335400610",
     "1797335431912",
+    "1797335581447",
     "1797335700776",
     "1797335820308",
     "1797336001610",
@@ -27137,7 +27134,6 @@
     "1797336838615",
     "1797337048777",
     "1797337172896",
-    "1797337545314",
     "1797337693035",
     "1797337777088",
     "1797338534066",
@@ -27151,15 +27147,15 @@
     "1797339840270",
     "1797340643027",
     "1797340693550",
+    "1797340757420",
     "1797340999456",
     "1797341051436",
     "1797341279333",
     "1797341401255",
     "1797341430901",
     "1797341758997",
-    "1797341790800",
     "1797342062592",
-    "1797342583303",
+    "1797342253065",
     "1797342634002",
     "1797342960646",
     "1797343049779",
@@ -27179,6 +27175,7 @@
     "1797344404016",
     "1797344583073",
     "1797344770394",
+    "1797344775128",
     "1797344976332",
     "1797345360979",
     "1797345460659",
@@ -27188,29 +27185,34 @@
     "1797345840862",
     "1797346080205",
     "1797346140372",
+    "1797346420712",
     "1797346747294",
     "1797346800229",
     "1797346988331",
-    "1797347226978",
+    "1797347414600",
     "1797347474457",
     "1797348109749",
     "1797348120815",
     "1797348300307",
     "1797348349110",
-    "1797348480575",
     "1797348659260",
     "1797348759456",
-    "1797348825082",
     "1797348844161",
     "1797348916324",
     "1797349087411",
     "1797349604100",
+    "1797350397288",
     "1797350400988",
+    "1797350403588",
     "1797350867931",
     "1797350953388",
     "1797351960728",
     "1797352078468",
     "1797352200092",
+    "1797352642547",
+    "1797353150401",
+    "1797354000079",
+    "1797354089962",
     "1797368400478",
     "2344201",
     "2344284",
@@ -27265,7 +27267,7 @@
     "2349960"
   ],
   "last_digest_hour": "2026-12-15T22",
-  "last_success": "2026-12-15T16:46:28.928112+00:00",
+  "last_success": "2026-12-15T17:02:26.452489+00:00",
   "national": {
     "alerted": [
       {
@@ -36018,10 +36020,8 @@
         ]
       }
     ],
-    "gazette_mark": 278804,
+    "gazette_mark": 278806,
     "gazette_scanned": [
-      "CG-DL-E-02102026-276717",
-      "CG-DL-E-02102026-276710",
       "CG-DL-E-02102026-276718",
       "CG-DL-E-02102026-276719",
       "CG-DL-E-02102026-276715",
@@ -38019,18 +38019,18 @@
       "CG-DL-E-15122026-278798",
       "SG-DL-E-15122026-278803",
       "SG-DL-E-15122026-278804",
-      "CG-MH-E-15122026-278802"
+      "CG-MH-E-15122026-278802",
+      "CG-DL-E-15122026-278806",
+      "SG-DL-E-15122026-278805"
     ],
     "health": {
       "down": {
         "IRDAI": "2026-12-15T15:18:01.610324+00:00"
       }
     },
-    "last_run": "2026-12-15T16:47:17.108815+00:00",
+    "last_run": "2026-12-15T17:05:23.561650+00:00",
     "pib_mark": 2350063,
     "seen": [
-      "cci-pr:media-gallery|716",
-      "cci-pr:media-gallery|713",
       "cci-pr:media-gallery|714",
       "cci-pr:media-gallery|715",
       "site:Delhi Police press releases|dp-press:11/29/2026 12:00:00 AM|The Special Cell Eastern Range of the Delhi Police has arrested an active member of Trans Yamuna Area Gang",
@@ -41028,7 +41028,9 @@
       "mea:42067",
       "gazette:CG-MH-E-15122026-278802",
       "mea:42068",
-      "watch:meeting:LS|22776"
+      "watch:meeting:LS|22776",
+      "gazette:CG-DL-E-15122026-278806",
+      "gazette:SG-DL-E-15122026-278805"
     ],
     "source_failures": {
       "IRDAI": {
@@ -41923,7 +41925,8 @@
       "https://news.linkedin.com/2026/the-job-search-isn-t-broken--the-rules-changed": "2026-09-17T12:02:31.458819+00:00",
       "https://news.linkedin.com/2026/top-mbas": "2026-09-17T07:46:59.333799+00:00",
       "https://news.linkedin.com/2026/top-startups-2026": "2026-10-14T18:16:01.657284+00:00",
-      "https://news.linkedin.com/2026/why-do-job-seekers-stay-silent-on-scams-linkedin-research-on-scam-stigma-and-how-to-verify-a-job": "2026-12-09T13:31:56.148622+00:00"
+      "https://news.linkedin.com/2026/why-do-job-seekers-stay-silent-on-scams-linkedin-research-on-scam-stigma-and-how-to-verify-a-job": "2026-12-09T13:31:56.148622+00:00",
+      "https://news.linkedin.com/2026/your-leaders-are-part-of-your-brand-now-you-can-measure-their-impact-with-the-expansion-of-premium-company-page": "2026-12-15T17:01:29.637477+00:00"
     },
     "Microsoft service status": {
       "azure|Azure|Current Status   Over 99.99% of impacted VMs reported as recovered.  Azure Datab": "2026-12-14T04:31:08.624982+00:00",
@@ -42377,7 +42380,7 @@
     "capgemini": 1797329916881,
     "cognizant": 1796754688252,
     "flipkart": 1796886092669,
-    "google": 1797346800229,
+    "google": 1797354000079,
     "google cloud": 1797339600202,
     "google deepmind": 1797001174282,
     "google india": 1797228000983,
@@ -42385,7 +42388,7 @@
     "ibm": 1796916600537,
     "intel": 1795469400465,
     "lenovo": 1797000210854,
-    "linkedin": 1796823116921,
+    "linkedin": 1797354089962,
     "meta": 1797335431912,
     "microsoft": 1796731202663,
     "microsoft india": 1797211832350,
@@ -42393,7 +42396,7 @@
     "mistral ai": 1796299209792,
     "naukri": 1797321717322,
     "news: big tech platforms": 1797351960728,
-    "news: consumer internet india": 1797349087411,
+    "news: consumer internet india": 1797353150401,
     "news: global ai": 1797352078468,
     "news: global chips": 1797352200092,
     "news: global it services": 1797344583073,
@@ -42433,7 +42436,9 @@
     "zoho": 1797272988621
   },
   "source_health": {
-    "down": {}
+    "down": {
+      "News: India semiconductors": "2026-12-15T17:02:13.070927+00:00"
+    }
   },
   "starlink_faq": {
     "articles": {
@@ -44336,8 +44341,10 @@
       "2ad522e5-fc06-8577-3a37-aa5ec06dd4c5": {
         "q": "Where can Starlink Mini be used for Aviation?",
         "s": [
-          "In the US, you can use Starlink in motion with certain service plans in locations authorized for in motion aviation use.",
-          "In motion use is not permitted for Standard and Priority service plans, as described in the Fair Use Policy.",
+          "In the US, you can use Starlink in motion with certain service plans in locations authorized for in-motion aviation use.",
+          "In-motion use isn't permitted on Standard and Priority service plans, as described in the Fair Use Policy.",
+          "General Aviation service plans are available in these locations.",
+          "Business Aviation service plans are available in these locations",
           "Related Topics: Where is Starlink authorized for in motion aviation use?"
         ]
       },
@@ -52211,7 +52218,7 @@
           "Our Support team is available 24/7 to help.",
           "If you're on a Business Aviation plan, you also have access to our 24/7/365 Aviation Support Hotline.",
           "You'll find the number on the Support page in your Starlink account.",
-          "To learn more about our other Starlink services, check out our FAQ."
+          "If you would like to learn more about our other Starlink services, please check out our comprehensive FAQ."
         ]
       },
       "a9804871-85db-237a-54cb-cbe8587c7be9": {
@@ -56546,7 +56553,7 @@
         ]
       }
     },
-    "at": "2026-12-15T22:18:40.798839+05:30",
+    "at": "2026-12-15T22:42:30.312268+05:30",
     "missing": {},
     "pending": [
       {
@@ -56572,6 +56579,22 @@
         "title": "Starlink changed a Help Centre answer: What if I have further Starlink Aviation questions or run into issues?",
         "until": "2026-12-16T22:18:40.798839+05:30",
         "url": "https://starlink.com/support/article/a8bc2042-745e-c9b8-4c0d-9ae469038381"
+      },
+      {
+        "date": "2026-12-15",
+        "detail": "In Aviation > Starlink Mini for Aviation. Now says: \u201cIn the US, you can use Starlink in motion with certain service plans in locations authorized for in-motion aviation use.\u201d \u201cIn-motion use isn't permitted on Standard and Priority service plans, as described in the Fair Use Policy.\u201d \u201cGeneral Aviation service plans are available in these locations.\u201d \u201cBusiness Aviation service plans are available in these locations\u201d | No longer says: \u201cIn the US, you can use Starlink in motion with certain service plans in locations authorized for in motion aviation use.\u201d \u201cIn motion use is not permitted for Standard and Priority service plans, as described in the Fair Use Policy.\u201d",
+        "key": "starlink-faq:408ce52a64faad1b",
+        "title": "Starlink changed a Help Centre answer: Where can Starlink Mini be used for Aviation?",
+        "until": "2026-12-16T22:42:30.312268+05:30",
+        "url": "https://starlink.com/support/article/2ad522e5-fc06-8577-3a37-aa5ec06dd4c5"
+      },
+      {
+        "date": "2026-12-15",
+        "detail": "In Aviation > Starlink Mini for Aviation. Now says: \u201cIf you would like to learn more about our other Starlink services, please check out our comprehensive FAQ.\u201d | No longer says: \u201cTo learn more about our other Starlink services, check out our FAQ.\u201d",
+        "key": "starlink-faq:d8a93e5c015c8e6d",
+        "title": "Starlink changed a Help Centre answer: What if I have further Starlink Aviation questions or run into issues?",
+        "until": "2026-12-16T22:42:30.312268+05:30",
+        "url": "https://starlink.com/support/article/a8bc2042-745e-c9b8-4c0d-9ae469038381"
       }
     ]
   },
@@ -56594,7 +56617,7 @@
       "e-Gazette - MHA extraordinary",
       "e-Gazette - MeitY"
     ],
-    "last_server_run": "2026-12-15T16:46:30.038628+00:00",
+    "last_server_run": "2026-12-15T17:02:27.857874+00:00",
     "pages": {
       "https://www.enforcementdirectorate.gov.in/performance/performance-summary/": {
         "checked": "2026-12-15T15:48:17.317599+00:00",
@@ -56742,8 +56765,6 @@
       }
     },
     "scanned": [
-      "CG-DL-E-06112026-277732",
-      "CG-DL-E-06112026-277733",
       "CG-DL-E-06112026-277734",
       "CG-DL-E-06112026-277735",
       "CG-DL-E-06112026-277736",
@@ -57297,6 +57318,7 @@
       "CG-DL-E-15122026-278792",
       "CG-DL-E-15122026-278796",
       "CG-DL-E-15122026-278798",
+      "CG-DL-E-15122026-278806",
       "CG-DL-E-16092026-276231",
       "CG-DL-E-16092026-276232",
       "CG-DL-E-16092026-276233",
@@ -58697,6 +58719,7 @@
       "SG-DL-E-15102026-277183",
       "SG-DL-E-15122026-278803",
       "SG-DL-E-15122026-278804",
+      "SG-DL-E-15122026-278805",
       "SG-DL-E-16092026-276235",
       "SG-DL-E-16092026-276244",
       "SG-DL-E-16112026-277926",
@@ -59846,7 +59869,9 @@
       "meeting:LS|22774",
       "bulletin:LS|2026-12-15|Bulletin-II",
       "bulletin:RS|2026-12-15|Bulletin Part-II",
-      "meeting:LS|22776"
+      "meeting:LS|22776",
+      "gazette:CG-DL-E-15122026-278806|GAZETTE_MAIL_TO",
+      "gazette:CG-DL-E-15122026-278806|MHA_FINANCE_MAIL_TO"
     ]
   },
   "x_test": {
@@ -71632,15 +71657,8 @@
     ],
     "gazette_scanned": [],
     "health": {},
-    "last_run": "2026-12-15T16:47:43.671956+00:00",
+    "last_run": "2026-12-15T17:11:02.461487+00:00",
     "seen": [
-      "x:2131746232330760382",
-      "x:2131746894187729235",
-      "x:2131747327073542617",
-      "x:2131747812224483634",
-      "x:2131747845460152724",
-      "x:2131748535251128636",
-      "x:2131749290985083107",
       "x:2131749386053107911",
       "x:2131750925782090062",
       "x:2131750925966479495",
@@ -74633,7 +74651,14 @@
       "x:2132874548555194439",
       "x:2132874951334256711",
       "x:2132878182730825741",
-      "x:2132878249214828647"
+      "x:2132878249214828647",
+      "x:2132879461297344860",
+      "x:2132879608643297684",
+      "x:2132880042468548965",
+      "x:2132883383051256010",
+      "x:2132883631555383649",
+      "x:2132884131659100425",
+      "x:2132884257509130255"
     ],
     "source_failures": {},
     "sources": []
