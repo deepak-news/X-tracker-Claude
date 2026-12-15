@@ -195,6 +195,9 @@ jobs:
         timeout-minutes: 8
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          # the Mac's pages, read here through the relay when the Mac is off (tracker/relay.py)
+          RELAY_URL: ${{ secrets.RELAY_URL }}
+          RELAY_TOKEN: ${{ secrets.RELAY_TOKEN }}
         run: |
           pip install --quiet "curl_cffi>=0.7" || echo "curl_cffi did not install; MCA is skipped this run"
           if [ "${{ inputs.mode }}" = "dry-run" ]; then

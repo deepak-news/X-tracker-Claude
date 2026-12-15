@@ -21,7 +21,14 @@ from urllib.parse import urlparse
 import requests
 
 STALE_MINUTES = 40          # the Mac runs every 15 minutes; two missed runs and a bit
-HOSTS = ("doptcirculars.nic.in", "lokpal.gov.in", "nia.mha.gov.in", "cbi.gov.in")
+HOSTS = ("doptcirculars.nic.in", "lokpal.gov.in", "nia.mha.gov.in", "cbi.gov.in",
+         # the website-only pages the Mac reads (site_sources.py); the relay allows these too
+         "mahasamvad.in", "pressrelease.kerala.gov.in", "cm.karnataka.gov.in", "cmogujarat.gov.in",
+         "ceouttarpradesh.nic.in", "upsc.gov.in", "www.upsc.gov.in", "ncdc.mohfw.gov.in", "cisce.org",
+         "ceodelhi.gov.in", "www.du.ac.in", "www.eci.gov.in", "www.epfindia.gov.in", "www.epfo.gov.in", "www.aicte.gov.in",
+         "ncert.nic.in", "ndma.gov.in", "news.un.org")
+# Website-only pages left to the Mac even when it is off: these refused Mumbai too (2026-12-15)
+MAC_ONLY_READERS = ("mp_news", "ncb")
 TIMEOUT = 60
 ACTIVE = False              # True while GitHub is reading the Mac's sources through the relay
 
@@ -32,8 +39,14 @@ def configured() -> bool:
 
 def _call(method: str, path: str, **kwargs) -> requests.Response:
     base = os.environ["RELAY_URL"].strip().rstrip("/")
-    response = requests.request(method, base + path, timeout=TIMEOUT,
-                                headers={"x-relay-token": os.environ["RELAY_TOKEN"].strip()}, **kwargs)
+    for attempt in (1, 2):
+        response = requests.request(method, base + path, timeout=TIMEOUT,
+                                    headers={"x-relay-token": os.environ["RELAY_TOKEN"].strip()}, **kwargs)
+        # a government site that did not answer Mumbai in time (522, 524) usually does a moment later
+        if response.status_code in (522, 524) and attempt == 1:
+            time.sleep(3)
+            continue
+        break
     response.raise_for_status()
     return response
 
@@ -45,6 +58,15 @@ def routed(url: str) -> bool:
 
 def fetch(url: str) -> str:
     return _call("GET", "/fetch", params={"u": url}).text
+
+
+def response(url: str, params=None) -> requests.Response:
+    """The page as a response, as requests.get gives it (site_sources.py)."""
+    if params:
+        url = requests.Request("GET", url, params=params).prepare().url
+    answer = _call("GET", "/fetch", params={"u": url})
+    answer.url = url
+    return answer
 
 
 def dopt(url: str, choose: str) -> str:

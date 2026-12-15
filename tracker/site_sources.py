@@ -85,7 +85,7 @@ import feedparser
 import requests
 from bs4 import BeautifulSoup
 
-from . import judge, regulators, tls, website
+from . import judge, regulators, relay, tls, website
 
 TIMEOUT = 40
 MAX_AGE_DAYS = 21
@@ -98,8 +98,11 @@ def _clean(text) -> str:
 
 
 def _get(url: str, **kw):
-    # verify: the usual trust store plus tracker/certs, for sites that leave part of their chain out (NCERT)
-    response = requests.get(url, **{"headers": HEADERS, "timeout": TIMEOUT, "verify": tls.bundle(), **kw})
+    if relay.routed(url):             # GitHub, standing in for the Mac (relay.py)
+        response = relay.response(url, kw.get("params"))
+    else:
+        # verify: the usual trust store plus tracker/certs, for sites that leave part of their chain out (NCERT)
+        response = requests.get(url, **{"headers": HEADERS, "timeout": TIMEOUT, "verify": tls.bundle(), **kw})
     response.raise_for_status()
     # a page that names no character set is read as Latin-1, which garbles "Air India's"
     if (response.encoding or "").lower() in ("", "iso-8859-1"):
@@ -1803,8 +1806,24 @@ def run(dry_run: bool = False) -> int:
     judge.STOP_AT = time.monotonic() + AI_UNTIL
     home = os.environ.get("WATCH_HOME") == "1"          # the Mac's copy (run-watch.sh)
     names = [] if home else website._cfg().get("pages") or []
+    # GitHub stands in for the Mac when it has gone quiet (relay.py): the Mac's pages are read
+    # through the relay in Mumbai. The website already knows which rows it has, so nothing is
+    # handed over or judged twice.
+    standing_in = False
+    if not home and relay.configured():
+        try:
+            standing_in, why = relay.mac_is_quiet()
+            print(f"The Mac's pages: {'read here through the relay' if standing_in else 'left to the Mac'} ({why}).")
+        except Exception as exc:                                      # noqa: BLE001
+            print(f"The Mac's pages: left to the Mac (relay not reachable: {str(exc)[:80]})")
+    if dry_run and not home and os.environ.get("RELAY_STAND_IN_TEST") == "1":
+        standing_in = True
+        print("The Mac's pages: read here through the relay (trial)")
+    relay.ACTIVE = standing_in
     more = [m for m in website._cfg().get("more") or []
-            if m.get("source") and (m.get("url") or m.get("feed") or m.get("reader")) and bool(m.get("home_only")) == home]
+            if m.get("source") and (m.get("url") or m.get("feed") or m.get("reader"))
+            and (bool(m.get("home_only")) == home
+                 or (standing_in and m.get("home_only") and m.get("reader") not in relay.MAC_ONLY_READERS))]
     if not website.enabled() or not (names or more):
         print("No website-only pages to read (\"site:\" in watchlist.yml).")
         return 0
