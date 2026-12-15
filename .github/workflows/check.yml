@@ -94,6 +94,13 @@ jobs:
           MHA_FINANCE_MAIL_TO: ${{ secrets.MHA_FINANCE_MAIL_TO }}   # the Home and Finance desk's gazettes
           # Every reporter's own gazette list, one line per desk.
           GAZETTE_DESKS: ${{ secrets.GAZETTE_DESKS }}
+          # Standing in for the Mac when it is off (tracker/relay.py, 2026-12-15): the relay in
+          # Mumbai, and the Mac's own mail lists for DoPT, the orders mail and CBI FIRs.
+          RELAY_URL: ${{ secrets.RELAY_URL }}
+          RELAY_TOKEN: ${{ secrets.RELAY_TOKEN }}
+          MAC_WATCH_MAIL_TO: ${{ secrets.MAC_WATCH_MAIL_TO }}
+          ORDERS_MAIL_TO: ${{ secrets.ORDERS_MAIL_TO }}
+          CBI_MAIL_TO: ${{ secrets.CBI_MAIL_TO }}
         run: |
           if [ "${{ inputs.mode }}" = "dry-run" ]; then
             python -m tracker.watch --dry-run

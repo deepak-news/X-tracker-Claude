@@ -115,6 +115,7 @@ LIST_NAMES = {RECIPIENT_ENV: "Tech Desk", "WATCH_MAIL_TO": "DoPT, MHA & ED Watch
               "MHA_FINANCE_MAIL_TO": "MHA, Finance & Law Gazettes",
               "BUREAU_MAIL_TO": "National Bureau",
               "ORDERS_MAIL_TO": "DoPT, Lokpal & NIA",
+              "MAC_WATCH_MAIL_TO": "DoPT, MHA & ED Watch",
               ADMIN_ENV: "Maintenance"}
 
 
@@ -247,7 +248,9 @@ def send(subject: str, body_html: str, recipient_env: str = RECIPIENT_ENV,
         # the sending account -- would get a copy of every email too, and
         # count against Gmail's daily limit.
         server.send_message(message, to_addrs=recipients)
-    print(f"  sent to {len(recipients)} recipient(s): {', '.join(recipients)}")
+    # GitHub's logs are public: there, only how many (2026-12-15)
+    print(f"  sent to {len(recipients)} recipient(s)"
+          + ("" if os.environ.get("GITHUB_ACTIONS") == "true" else f": {', '.join(recipients)}"))
     _record(recipient_env, len(recipients))
 
 

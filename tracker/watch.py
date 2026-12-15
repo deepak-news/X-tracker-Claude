@@ -43,7 +43,7 @@ import urllib3
 import yaml
 from bs4 import BeautifulSoup
 
-from . import email_out, sansad, source_health, tls, website
+from . import email_out, relay, sansad, source_health, tls, website
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 WATCHLIST = ROOT / "watchlist.yml"
@@ -169,6 +169,8 @@ def _verify(url: str) -> bool:
 
 
 def _fetch(url: str, session=None, referer: str = "") -> BeautifulSoup:
+    if relay.routed(url):             # GitHub, standing in for the Mac (relay.py)
+        return BeautifulSoup(relay.fetch(url), "html.parser")
     getter = session or requests
     headers = dict(BROWSER)
     if referer:
@@ -227,7 +229,12 @@ def _dopt(entry: dict) -> list:
     "choose" picks one of the report's own buttons first ("rb_ExtensionBoth": the Extensions
     report opens on CSS officers only, and "Both" lists everyone). It is the page's own form,
     the one a reader's click sends; the captcha box beside it is only for the search."""
-    if entry.get("choose"):
+    if entry.get("choose") and relay.routed(entry["url"]):
+        soup = BeautifulSoup(relay.dopt(entry["url"], entry["choose"]), "html.parser")
+        button = soup.find("input", id=entry["choose"])
+        if not button or not button.has_attr("checked"):
+            raise RuntimeError(f"could not pick {entry['choose']} on the report")
+    elif entry.get("choose"):
         session = requests.Session()
         first = _fetch(entry["url"], session)
         form = {i["name"]: i.get("value", "") for i in first.find_all("input")
@@ -290,9 +297,12 @@ def _lokpal_orders(entry: dict) -> list:
     """One of the Lokpal's lists of orders ("lokpal: final-orders"), from the data its own page
     reads, newest upload first. Old orders are often put up years later, so what is new goes by
     the site's own number for each order, never by the order's date, which the title gives."""
-    response = requests.get(LOKPAL_API + entry["lokpal"], headers=BROWSER, timeout=TIMEOUT, verify=tls.bundle())
-    response.raise_for_status()
-    rows = response.json().get("data") or []
+    if relay.routed(LOKPAL_API):
+        rows = json.loads(relay.fetch(LOKPAL_API + entry["lokpal"])).get("data") or []
+    else:
+        response = requests.get(LOKPAL_API + entry["lokpal"], headers=BROWSER, timeout=TIMEOUT, verify=tls.bundle())
+        response.raise_for_status()
+        rows = response.json().get("data") or []
     if not rows:
         raise RuntimeError("no orders in the Lokpal's list (the site may have changed)")
     items, titles = [], set()
@@ -834,8 +844,21 @@ def run(dry_run: bool) -> int:
 
     at_home = os.environ.get(HOME_ENV, "").strip() == "1"
     via_proxy = bool(os.environ.get(PROXY_ENV, "").strip())
+    # GitHub stands in for the Mac when the Mac has gone quiet (relay.py): it then reads the Mac's
+    # sources through the relay in Mumbai, and the relay's shared record decides what is new.
+    standing_in = False
+    if not at_home and not via_proxy and relay.configured():
+        try:
+            standing_in, why = relay.mac_is_quiet()
+            print(f"Mac's sources: {'read here through the relay' if standing_in else 'left to the Mac'} ({why}).")
+        except Exception as exc:                                  # noqa: BLE001
+            print(f"Mac's sources: left to the Mac (relay not reachable: {str(exc)[:80]})")
+    if dry_run and not at_home and os.environ.get("RELAY_STAND_IN_TEST") == "1":
+        standing_in = True        # a trial of the stand-in, whatever the Mac is doing
+        print("Mac's sources: read here through the relay (trial)")
+    relay.ACTIVE = standing_in
     # Whether THIS run can see the sites that refuse hosting networks.
-    direct = at_home or via_proxy
+    direct = at_home or via_proxy or standing_in
     scope = "home" if at_home else "server"
     print("Reading the sources that need a consumer connection"
           + (" (through the proxy)." if via_proxy and not at_home else ".")
@@ -867,6 +890,7 @@ def run(dry_run: bool) -> int:
         pass
 
     found, failed, worked = [], [], []
+    mac_items = []          # rows from the sources only the Mac can read (relay.py)
 
     # Watches that have run before. One added later is introduced quietly:
     # its first run notes what is already listed rather than emailing a new
@@ -902,7 +926,8 @@ def run(dry_run: bool) -> int:
         if recipient != RECIPIENT_ENV and not email_out.recipient_setting(recipient):
             print(f"  {entry['name']}: no addresses for {recipient} yet, skipping")
             continue
-        if entry["name"] not in introduced and not first_ever:
+        # standing in, the relay's record is the memory for these (below), not "introduced"
+        if entry["name"] not in introduced and not first_ever and not (standing_in and entry.get("home_only")):
             quiet.add(entry["name"])
         try:
             items = _try(entry["name"],
@@ -913,6 +938,8 @@ def run(dry_run: bool) -> int:
                          else _nia_cases(entry) if entry.get("nia")
                          else _dopt(entry))
             print(f"  {entry['name']}: {len(items)} row(s) on the page")
+            if entry.get("home_only"):
+                mac_items.extend(items)
             found.extend(items)
             worked.append(entry["name"])
             # "also_to": the same rows to a second list, each remembered apart (so one list's
@@ -923,7 +950,9 @@ def run(dry_run: bool) -> int:
                     continue
                 again = [replace(i, key=f"{i.key}|{extra}", mail_to=extra) for i in items]
                 tag = f"{entry['name']}|{extra}"
-                if tag not in introduced:
+                if entry.get("home_only"):
+                    mac_items.extend(again)
+                if tag not in introduced and not standing_in:
                     quiet_keys |= {i.key for i in again}
                 met.add(tag)
                 copies |= {i.key for i in again}
@@ -932,6 +961,7 @@ def run(dry_run: bool) -> int:
             print(f"  ! {entry['name']} failed: {exc}")
             failed.append(entry["name"])
 
+    mac_names = {e["name"] for e in uploads if e.get("home_only")}
     page_cfg = cfg.get("pages") or {}
     every = int(page_cfg.get("every_minutes", 120))
     for entry in page_cfg.get("urls") or []:
@@ -960,7 +990,9 @@ def run(dry_run: bool) -> int:
     # only one actually read counts as recovered. The Mac and GitHub each
     # keep their own record, since each reads different sources.
     source_health.check(
-        memory.setdefault(f"health_{scope}", {}), "Government watch", failed, worked,
+        memory.setdefault(f"health_{scope}", {}), "Government watch",
+        *([[n for n in failed if n not in mac_names], [n for n in worked if n not in mac_names]]
+          if standing_in else [failed, worked]),
         where=("The reason is in the Mac's log: Library/Logs/gov-watch.log in your "
                "home folder." if scope == "home" else
                "The reason is in the log of any recent run on GitHub (Actions tab, "
@@ -1007,6 +1039,47 @@ def run(dry_run: bool) -> int:
         print(f"New list for a watch: noting {noted - len(fresh)} item(s) already listed, sending nothing.")
     # a watch that could not be read on its first run is still new next time
     quiet -= set(failed)
+
+    # The shared record (relay.py). The Mac records every row new to it -- every row, the first
+    # time a source is recorded -- and sends only what the record had never seen, which is what
+    # GitHub did not already send while it was off. GitHub, standing in, records every row and
+    # sends only the never-seen, and nothing at all from a source the Mac never recorded.
+    mac_keys = {i.key for i in mac_items}
+    # Standing in, the DoPT orders go to the Mac's own list for them (MAC_WATCH_MAIL_TO, a copy
+    # of the Mac's WATCH_MAIL_TO), whatever GitHub's WATCH_MAIL_TO holds for its gazettes.
+    if standing_in and os.environ.get("MAC_WATCH_MAIL_TO", "").strip():
+        for item in mac_items:
+            if item.mail_to == RECIPIENT_ENV:
+                item.mail_to = "MAC_WATCH_MAIL_TO"
+    claimed = set()
+    if mac_items and relay.configured() and (at_home or standing_in):
+        recorded = set(memory.get("relay_recorded") or [])
+        pending = [i for i in mac_items if i.key in set(memory.get("relay_pending") or [])]
+        if at_home:
+            ask = [i for i in mac_items if i.key not in already or i.source not in recorded] + pending
+        else:
+            ask = mac_items
+        try:
+            new, before = relay.claim(ask, dry_run=dry_run)
+            claimed = set() if dry_run else new
+            if at_home and not dry_run:
+                memory["relay_recorded"] = sorted(recorded | ({i.source for i in mac_items} - set(failed)))
+                memory["relay_pending"] = []
+            if at_home:
+                fresh = [i for i in fresh if i.key not in mac_keys or i.key in new]
+            else:
+                fresh = [i for i in fresh if i.key not in mac_keys or (i.key in new and before.get(i.source, 0) > 0)]
+                held = {i.source for i in mac_items if not before.get(i.source)}
+                if held:
+                    print(f"  never recorded by the Mac, so noted and not sent: {', '.join(sorted(held))}")
+        except Exception as exc:                                  # noqa: BLE001
+            print(f"  ! the relay's record could not be reached ({str(exc)[:80]})")
+            if at_home and not dry_run:
+                # sent from the Mac's own memory as before; recorded next time
+                memory["relay_pending"] = sorted({i.key for i in mac_items if i.key not in already}
+                                                 | set(memory.get("relay_pending") or []))[-3000:]
+            else:
+                fresh = [i for i in fresh if i.key not in mac_keys]
 
     # The website gets every new row too, whoever its email goes to (website.py)
     # pages read every two hours or so, so the website does not count them late in between
@@ -1057,10 +1130,24 @@ def run(dry_run: bool) -> int:
     if not fresh:
         print("\nNothing new on the watched pages.")
 
+    if claimed & unsent:
+        try:
+            relay.release(claimed & unsent)
+        except Exception as exc:                                  # noqa: BLE001
+            print(f"  ! could not hand unsent rows back to the relay's record ({str(exc)[:80]})")
+    if at_home and not dry_run and relay.configured():
+        try:
+            relay.beat()
+        except Exception as exc:                                  # noqa: BLE001
+            print(f"  ! could not tell the relay the Mac ran ({str(exc)[:80]})")
+
     if not dry_run:
         # Remember every identifier seen this run, not just the new ones, so
         # a row that scrolls off a page and comes back is not re-reported.
+        # Standing in, the Mac's rows live in the relay's record, not in GitHub's memory.
         for item in found:
+            if standing_in and item.key in mac_keys:
+                continue
             if item.key not in already and item.key not in unsent:
                 already.add(item.key)
                 seen.append(item.key)
