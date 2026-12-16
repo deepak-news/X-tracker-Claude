@@ -1,22 +1,7 @@
 {
   "ai_last_fail": "2026-12-15T22:31:43.968886+00:00",
-  "ai_last_ok": "2026-12-16T00:18:11.922278+00:00",
+  "ai_last_ok": "2026-12-16T00:35:20.717281+00:00",
   "alerted": [
-    {
-      "at": "2026-12-08T16:31:19.481111+00:00",
-      "handle": "News: India AI deeptech",
-      "headline": "Xometry acquires Indian deeptech startup CBCatalyst",
-      "tier": 0,
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQRVJfckIxUVRpWENUQ19qZ0E5ZXg2YWNWMk4tWDdpWG81TGE0TVQ0MEVfemo4UENVZDVPTHZwcEpYb1ZUWmNxWDR2VlFJMllHc2dsOVVENkg1a0thOFJCNXk4WXhkakY0LTgxNE9FZHg2TUtEV1BrR2lRRHpSMGpwTzBFbGxVSnlZVGVkNA?oc=5",
-      "words": [
-        "acquired",
-        "cbcatalyst",
-        "executive",
-        "startup",
-        "xometry",
-        "zetwerk"
-      ]
-    },
     {
       "at": "2026-12-08T16:31:19.481111+00:00",
       "handle": "News: Consumer internet India",
@@ -7466,56 +7451,27 @@
         "tech",
         "variable"
       ]
+    },
+    {
+      "at": "2026-12-16T00:31:46.733595+00:00",
+      "handle": "News: Global AI",
+      "headline": "Goodfire raises $200 million at $2.1 billion valuation",
+      "tier": 0,
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOZmI5Vkh5NjdXaUtKazAtN3RBbzRYcmhtWkZLcHU5S0ZjdmpUNDdkSnprR1pIN3g2NVFnMFdKN0lmVzk1ZlFpeUNaSEN5VlBtd0hVVl9VNFZJZXpvZ2lOWG1wMUpxaENSb2dOQ1VCUnpvY2phYldhUWZLZzNFd2VZUnFCQlRhQ0dXYm5vd1dqbEdFY1B1ajRwRU5uN1pJUEdYNXlTR0JRaw?oc=5",
+      "words": [
+        "200m",
+        "auditors",
+        "goodfire",
+        "one",
+        "openai",
+        "raises",
+        "safety",
+        "valuation"
+      ]
     }
   ],
   "bureau": {
     "alerted": [
-      {
-        "at": "2026-11-27T06:48:46.594591+00:00",
-        "handle": "Gazette Ministry of Home Affairs",
-        "headline": "Home Ministry amends citizenship rules to issue digital certificates of registration and naturalisation",
-        "tier": 1,
-        "url": "https://egazette.gov.in/WriteReadData/2026/278194.pdf",
-        "words": [
-          "2026",
-          "affairs",
-          "amendment",
-          "citizenship",
-          "division",
-          "extraordinary",
-          "foreigners",
-          "fourth",
-          "gazette",
-          "home",
-          "issued",
-          "ministry",
-          "part",
-          "rules"
-        ]
-      },
-      {
-        "at": "2026-11-27T07:47:21.099069+00:00",
-        "handle": "MEA statements",
-        "headline": "External Affairs Minister S. Jaishankar addresses 25th IORA Council of Ministers meeting in New Delhi",
-        "tier": 1,
-        "url": "https://www.mea.gov.in/speeches-statements?dtl/42008/Opening_remarks_by_EAM_Dr_S_Jaishankar_at_the_25th_IORA_Council_of_Ministers_meeting_2026",
-        "words": [
-          "2026",
-          "25th",
-          "council",
-          "eam",
-          "iora",
-          "jaishankar",
-          "mea",
-          "meeting",
-          "ministers",
-          "november",
-          "opening",
-          "remarks",
-          "statements",
-          "text"
-        ]
-      },
       {
         "at": "2026-11-27T08:18:04.583847+00:00",
         "handle": "PIB Competition Commission of India",
@@ -16285,6 +16241,45 @@
           "text",
           "transcript"
         ]
+      },
+      {
+        "at": "2026-12-16T00:33:41.005591+00:00",
+        "handle": "PIB Prime Minister's Office",
+        "headline": "Prime Minister participates in plenary sessions on day two of G20 summit",
+        "tier": 1,
+        "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2350136",
+        "words": [
+          "day",
+          "g20",
+          "leaders",
+          "miami",
+          "minister",
+          "office",
+          "participates",
+          "plenary",
+          "prime",
+          "sessions",
+          "summit"
+        ]
+      },
+      {
+        "at": "2026-12-16T00:33:41.005591+00:00",
+        "handle": "PMO",
+        "headline": "Prime Minister highlights energy security and non-fossil capacity growth at G20 summit",
+        "tier": 1,
+        "url": "https://www.pmindia.gov.in/en/news_updates/pms-remarks-at-the-g20-summit-session-2-energy-abundance",
+        "words": [
+          "abundance",
+          "article",
+          "energy",
+          "g20",
+          "innovation",
+          "pmo",
+          "published",
+          "remarks",
+          "session",
+          "summit"
+        ]
       }
     ],
     "gazette_mark": 278832,
@@ -18203,11 +18198,9 @@
         "IRDAI": "2026-12-15T15:19:42.563993+00:00"
       }
     },
-    "last_run": "2026-12-16T00:18:12.726277+00:00",
-    "pib_mark": 2350134,
+    "last_run": "2026-12-16T00:33:41.067522+00:00",
+    "pib_mark": 2350136,
     "seen": [
-      "pib:2342997",
-      "pib:2342996",
       "pib:2342998",
       "pib:2343016",
       "pib:2343015",
@@ -21205,7 +21198,9 @@
       "site:ai:UN News|https://news.un.org/feed/view/en/story/2026/12/1169008",
       "site:ai:UN News|https://news.un.org/feed/view/en/story/2026/12/1169010",
       "site:ai:UN News|https://news.un.org/feed/view/en/story/2026/12/1169009",
-      "mea:42072"
+      "mea:42072",
+      "pib:2350136",
+      "page:https://www.pmindia.gov.in/en/news_updates/pms-remarks-at-the-g20-summit-session-2-energy-abundance"
     ],
     "source_failures": {
       "IRDAI": {
@@ -21305,13 +21300,6 @@
     "nano-banana-pro-preview": "2026-12-08T05:20:02.404319+00:00"
   },
   "handled": [
-    "1796783608481",
-    "1796787058046",
-    "1796790664235",
-    "1796791877462",
-    "1796707097210",
-    "1796709865521",
-    "1796710578584",
     "1796770248743",
     "1796708261762",
     "1796708280755",
@@ -25710,7 +25698,6 @@
     "1797334046404",
     "1797344770394",
     "1797365410294",
-    "1797308657137",
     "1797334165941",
     "1797343740853",
     "1797349664314",
@@ -25728,13 +25715,11 @@
     "1797283787028",
     "1797302392720",
     "1797315814434",
-    "1797324859010",
     "1797357660585",
     "1791313289692",
     "1797286860383",
     "1797305445228",
     "1797324306807",
-    "1797329040468",
     "1797333631941",
     "1797346420712",
     "1797347414600",
@@ -25776,7 +25761,6 @@
     "1797355204179",
     "1797355642516",
     "1797359812520",
-    "1797373102715",
     "1797375431941",
     "1797302392473",
     "1797310817981",
@@ -25785,7 +25769,6 @@
     "1797348265456",
     "1797358261485",
     "1797374801209",
-    "1797330780068",
     "1797333251481",
     "1797334811941",
     "1797342583303",
@@ -25795,27 +25778,35 @@
     "1797361879835",
     "1797373200783",
     "1796472188611",
-    "1797299174893",
-    "1797305206569",
-    "1797307862178",
-    "1797316200155",
     "1797321717322",
-    "1797321888841",
-    "1797326548294",
     "1797335700776",
     "1797335894941",
-    "1797339567108",
     "1797343140182",
-    "1797346107382",
     "1797346750219",
-    "1797350856379",
-    "1797353922265",
-    "1797353974143",
     "1797354800144",
-    "1797361785775",
-    "1797361833393",
     "1797368269877",
     "1797376575318",
+    "1797240235079",
+    "1797243550532",
+    "1797294600248",
+    "1797294600517",
+    "1797294600763",
+    "1797299174211",
+    "1797301940961",
+    "1797315258074",
+    "1797316151705",
+    "1797323986607",
+    "1797324859984",
+    "1797331003910",
+    "1797332429468",
+    "1797333312941",
+    "1797338534066",
+    "1797341051436",
+    "1797343136075",
+    "1797374280267",
+    "1797378911728",
+    "1797379064564",
+    "1797379169555",
     "1749641400490",
     "1750840795868",
     "1751544000582",
@@ -26950,8 +26941,6 @@
     "1797235200585",
     "1797238236146",
     "1797239226170",
-    "1797240235079",
-    "1797243550532",
     "1797243666547",
     "1797245602946",
     "1797246261756",
@@ -26986,22 +26975,18 @@
     "1797292800078",
     "1797292800116",
     "1797292800712",
-    "1797294600248",
-    "1797294600517",
-    "1797294600763",
     "1797297441687",
     "1797297947460",
     "1797298253562",
     "1797298260649",
     "1797298676528",
     "1797299158967",
-    "1797299174211",
+    "1797299174893",
     "1797299260607",
     "1797299640529",
     "1797299820900",
     "1797300026155",
     "1797300747816",
-    "1797301940961",
     "1797302187978",
     "1797302746610",
     "1797302809076",
@@ -27010,8 +26995,11 @@
     "1797303600873",
     "1797303909291",
     "1797304777073",
+    "1797305206569",
     "1797305972726",
     "1797306733445",
+    "1797307862178",
+    "1797308657137",
     "1797310547722",
     "1797311561480",
     "1797311635649",
@@ -27022,9 +27010,8 @@
     "1797314326153",
     "1797314400972",
     "1797314845733",
-    "1797315258074",
     "1797315351412",
-    "1797316151705",
+    "1797316200155",
     "1797316302171",
     "1797316402262",
     "1797316560606",
@@ -27045,20 +27032,22 @@
     "1797321600923",
     "1797321771779",
     "1797321780747",
+    "1797321888841",
     "1797322192350",
     "1797322482676",
     "1797323628015",
     "1797323727569",
-    "1797323986607",
     "1797324293635",
     "1797324686949",
-    "1797324859984",
+    "1797324859010",
     "1797325039667",
     "1797325054142",
     "1797325200085",
     "1797325226759",
+    "1797325570905",
     "1797325670547",
     "1797325766491",
+    "1797326548294",
     "1797326885541",
     "1797326887751",
     "1797327008745",
@@ -27074,6 +27063,7 @@
     "1797327929860",
     "1797328526768",
     "1797329040401",
+    "1797329040468",
     "1797329762251",
     "1797329908458",
     "1797329913985",
@@ -27081,21 +27071,21 @@
     "1797330600527",
     "1797330688216",
     "1797330720800",
+    "1797330780068",
     "1797330780486",
     "1797330780905",
-    "1797331003910",
     "1797331202210",
     "1797331721172",
     "1797331811990",
-    "1797332429468",
+    "1797331902432",
     "1797332516351",
     "1797332577204",
     "1797332722576",
     "1797332811504",
     "1797333041448",
     "1797333180113",
-    "1797333312941",
     "1797333660608",
+    "1797333683941",
     "1797334200101",
     "1797334206074",
     "1797334208125",
@@ -27115,10 +27105,10 @@
     "1797337545314",
     "1797337693035",
     "1797337777088",
-    "1797338534066",
     "1797338760222",
     "1797338895664",
     "1797339360239",
+    "1797339567108",
     "1797339600202",
     "1797339691760",
     "1797339705764",
@@ -27128,7 +27118,6 @@
     "1797340757420",
     "1797340808664",
     "1797340999456",
-    "1797341051436",
     "1797341279333",
     "1797341345253",
     "1797341430901",
@@ -27138,7 +27127,6 @@
     "1797342634002",
     "1797342960646",
     "1797343049779",
-    "1797343136075",
     "1797343200584",
     "1797343200880",
     "1797343216072",
@@ -27151,6 +27139,7 @@
     "1797345460659",
     "1797345820904",
     "1797345840862",
+    "1797346107382",
     "1797346747294",
     "1797346800229",
     "1797346988331",
@@ -27169,6 +27158,7 @@
     "1797349604100",
     "1797350400988",
     "1797350403588",
+    "1797350856379",
     "1797350867931",
     "1797350953388",
     "1797351522347",
@@ -27179,6 +27169,8 @@
     "1797352642547",
     "1797353150401",
     "1797353760910",
+    "1797353922265",
+    "1797353974143",
     "1797354000079",
     "1797354020023",
     "1797354089962",
@@ -27214,6 +27206,8 @@
     "1797360828471",
     "1797360900671",
     "1797361061823",
+    "1797361785775",
+    "1797361833393",
     "1797362092852",
     "1797362442095",
     "1797362998952",
@@ -27228,6 +27222,7 @@
     "1797368400478",
     "1797369720270",
     "1797370020585",
+    "1797370182527",
     "1797370200261",
     "1797370440598",
     "1797370450319",
@@ -27235,7 +27230,7 @@
     "1797370595951",
     "1797371152801",
     "1797372121535",
-    "1797374280267",
+    "1797373102715",
     "1797374398135",
     "1797374812149",
     "1797375189950",
@@ -27250,10 +27245,10 @@
     "1797377859848",
     "1797378031417",
     "1797378618338",
-    "1797378911728",
-    "1797379064564",
-    "1797379169555",
+    "1797379064378",
     "1797379253233",
+    "1797379620037",
+    "1797379943329",
     "2344201",
     "2344284",
     "2344307",
@@ -27306,8 +27301,8 @@
     "2349934",
     "2349960"
   ],
-  "last_digest_hour": "2026-12-16T05",
-  "last_success": "2026-12-16T00:16:32.712079+00:00",
+  "last_digest_hour": "2026-12-16T06",
+  "last_success": "2026-12-16T00:31:46.827536+00:00",
   "national": {
     "alerted": [
       {
@@ -38075,10 +38070,9 @@
         "IRDAI": "2026-12-15T15:18:01.610324+00:00"
       }
     },
-    "last_run": "2026-12-16T00:17:57.284997+00:00",
-    "pib_mark": 2350134,
+    "last_run": "2026-12-16T00:33:25.869775+00:00",
+    "pib_mark": 2350136,
     "seen": [
-      "quake:usgs:attpaz4b",
       "page:https://internal.imd.gov.in/press_release/20261023_pr_5427.pdf",
       "site:ai:UN News|https://news.un.org/feed/view/en/story/2026/11/1168896",
       "site:ai:UN News|https://news.un.org/feed/view/en/story/2026/11/1168892",
@@ -41077,7 +41071,8 @@
       "site:ai:UN News|https://news.un.org/feed/view/en/story/2026/12/1169009",
       "site:ai:UN News|https://news.un.org/feed/view/en/story/2026/12/1169010",
       "mea:42072",
-      "page:https://www.pmindia.gov.in/en/news_updates/pms-remarks-at-the-g20-summit-session-2-energy-abundance"
+      "page:https://www.pmindia.gov.in/en/news_updates/pms-remarks-at-the-g20-summit-session-2-energy-abundance",
+      "pib:2350136"
     ],
     "source_failures": {
       "IRDAI": {
@@ -41141,26 +41136,7 @@
       "site: WTO"
     ]
   },
-  "news_queue": [
-    {
-      "headline": "Goodfire raises $200 million at $2.1 billion valuation",
-      "post": {
-        "created_at": "2026-12-15T23:35:00+00:00",
-        "handle": "News: Global AI",
-        "id": "1797377700154",
-        "is_reply": false,
-        "is_repost": false,
-        "likes": 0,
-        "origin": "TechCrunch",
-        "reposts": 0,
-        "text": "Goodfire, one of OpenAI\u2019s safety auditors, raises $200M at $2.1B valuation",
-        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOZmI5Vkh5NjdXaUtKazAtN3RBbzRYcmhtWkZLcHU5S0ZjdmpUNDdkSnprR1pIN3g2NVFnMFdKN0lmVzk1ZlFpeUNaSEN5VlBtd0hVVl9VNFZJZXpvZ2lOWG1wMUpxaENSb2dOQ1VCUnpvY2phYldhUWZLZzNFd2VZUnFCQlRhQ0dXYm5vd1dqbEdFY1B1ajRwRU5uN1pJUEdYNXlTR0JRaw?oc=5"
-      },
-      "queued_at": "2026-12-15T23:46:33.591182+00:00",
-      "score": 8.0,
-      "why": "A major AI safety auditor raising a significant funding round is a key industry story."
-    }
-  ],
+  "news_queue": [],
   "page_links": {
     "Airtel": {
       "https://www.airtel.in/press-release/01-2016/airtel-expands-its-4g-footprint-across-15-towns-in-punjab-for-mobile-customers": "2026-09-17T07:46:50.716356+00:00",
@@ -42452,7 +42428,7 @@
     "google cloud": 1797339600202,
     "google deepmind": 1797357690672,
     "google india": 1797228000983,
-    "hcltech": 1797325226759,
+    "hcltech": 1797331902432,
     "ibm": 1796916600537,
     "intel": 1795469400465,
     "lenovo": 1797000210854,
@@ -42466,7 +42442,7 @@
     "news: big tech platforms": 1797378031417,
     "news: consumer internet india": 1797379253233,
     "news: global ai": 1797378618338,
-    "news: global chips": 1797378911728,
+    "news: global chips": 1797379943329,
     "news: global it services": 1797361785775,
     "news: india ai deeptech": 1797379169555,
     "news: india edtech gaming": 1797377401431,
@@ -42477,7 +42453,7 @@
     "news: indian it majors": 1797375600685,
     "news: indian it midcaps": 1797348060246,
     "news: pib releases": 1790159940641,
-    "news: tech leaders": 1797379064564,
+    "news: tech leaders": 1797379943329,
     "nvidia": 1797267657467,
     "nvidia blog": 1797267657467,
     "openai": 1797357600317,
@@ -56529,7 +56505,7 @@
         ]
       }
     },
-    "at": "2026-12-16T05:49:14.523162+05:30",
+    "at": "2026-12-16T06:04:40.814437+05:30",
     "missing": {},
     "pending": [
       {
@@ -56673,17 +56649,17 @@
       "e-Gazette - MHA extraordinary",
       "e-Gazette - MeitY"
     ],
-    "last_server_run": "2026-12-16T00:16:33.911559+00:00",
+    "last_server_run": "2026-12-16T00:31:47.895613+00:00",
     "pages": {
       "https://www.enforcementdirectorate.gov.in/performance/performance-summary/": {
-        "checked": "2026-12-15T22:17:58.066460+00:00",
+        "checked": "2026-12-16T00:33:03.507189+00:00",
         "hash": "eac6b26a5cd6e9ac7f267bd88ce76f760e742c7852c6a223196cc04a575ff6ef",
         "lines": [
           "Sr.No | Title | Download"
         ]
       },
       "https://www.enforcementdirectorate.gov.in/performance/restitution-of-properties-assets/": {
-        "checked": "2026-12-15T22:17:49.513382+00:00",
+        "checked": "2026-12-16T00:32:56.064806+00:00",
         "hash": "88793739bdcf07239f85ad34eee8d947949c2cfb6c21d6adfb508d886f688b07",
         "lines": [
           "Sr. No. | Case Details | Quantum of Assets Restored (Rs. in Crore)",
@@ -56759,7 +56735,7 @@
         ]
       },
       "https://www.enforcementdirectorate.gov.in/performance/statistics/": {
-        "checked": "2026-12-15T22:17:53.469084+00:00",
+        "checked": "2026-12-16T00:32:59.911688+00:00",
         "hash": "7b3e28ce1fe3d4144d3c2ac8b8d392784ab8ea0889dd610a2bcd2c4902c1f6fe",
         "lines": [
           "Key details of PMLA cases up to 31.03.2026",
@@ -56814,10 +56790,10 @@
       "last": {
         "calendar": "2026-12-15T22:17:05.314501+00:00",
         "ls_reports": "2026-12-16T00:17:34.528093+00:00",
-        "rs_committee_press": "2026-12-15T22:17:43.773820+00:00",
-        "rs_press": "2026-12-15T22:17:38.905943+00:00",
+        "rs_committee_press": "2026-12-16T00:32:50.541890+00:00",
+        "rs_press": "2026-12-16T00:32:45.092546+00:00",
         "rs_reports": "2026-12-16T00:17:37.881040+00:00",
-        "rs_updates": "2026-12-15T22:17:45.590639+00:00"
+        "rs_updates": "2026-12-16T00:32:51.810346+00:00"
       }
     },
     "scanned": [
@@ -71693,7 +71669,7 @@
     ],
     "gazette_scanned": [],
     "health": {},
-    "last_run": "2026-12-16T00:18:00.797715+00:00",
+    "last_run": "2026-12-16T00:33:29.432591+00:00",
     "seen": [
       "x:2131772095751438744",
       "x:2131772139678400604",
