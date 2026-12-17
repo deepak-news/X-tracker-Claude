@@ -1,115 +1,7 @@
 {
   "ai_last_fail": "2026-12-15T22:31:43.968886+00:00",
-  "ai_last_ok": "2026-12-17T11:21:20.086535+00:00",
+  "ai_last_ok": "2026-12-17T11:35:55.033328+00:00",
   "alerted": [
-    {
-      "at": "2026-12-09T18:32:34.197765+00:00",
-      "handle": "News: Big tech platforms",
-      "headline": "Google launches AI agent minis as Meta brings Muse to Messenger",
-      "tier": 0,
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNOS1BQ0pBbFFJb04zckdMMk9TeWxjbkJpUUhGbkFCQlhsYUFUVUk1R3hLY2gySGhJSkdKR2FiczRTQjBnTE0xaFM2NUlkSDNMQ3NOZWNVWkdXVGtZY0wzWHBPNXEtTnVnM2ljam9YYWtYYnBUNTJ2Z0pTaURoRWcyd0NtbGtiMkdQaGpObWhnYkhXUVExN3RZd3NuLThNam9OcGkwdw?oc=5",
-      "words": [
-        "agent",
-        "comes",
-        "google",
-        "launches",
-        "messenger",
-        "meta",
-        "minis",
-        "muse"
-      ]
-    },
-    {
-      "at": "2026-12-09T18:32:34.197765+00:00",
-      "handle": "News: Global chips",
-      "headline": "Nvidia prioritized growth over governance. Now it's paying the price",
-      "tier": 0,
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQaFFOMXdJUjM2S19TOVZpSEx1c1R2SjdJUDFDYjlpdFQzcWkyNE1qUVp5dW1rU05UeEdvQUwyd2htc0hONmc2SjhEY2hyOGxZWldvX05mNGdDWXdXQTI4dHh4bFRaY3V3WVpmdEFhRVEycFZUQ1psb1dOUGI5dGhMdExB0gGHAUFVX3lxTE9IMjJ2TFdSc1NVNWtvZV8yLWNuOWZMTEgyM3k2RDVhMS1tM3dUa3ZmNUExdlZzcGFHTUoyUWlnU1lDSlZyWXpWc1NRS0gzZDBKQ3lIUDFFRVVPVy1kb3FBc1lrLXh1elpaaXgzYmNwZF9VUmVvV1Qya19IZV9URThHR0UtSzJKSQ?oc=5",
-      "words": [
-        "governance",
-        "growth",
-        "now",
-        "nvidia",
-        "paying",
-        "price",
-        "prioritized"
-      ]
-    },
-    {
-      "at": "2026-12-09T18:32:34.197765+00:00",
-      "handle": "News: Consumer internet India",
-      "headline": "Spotify, Swiggy, Audi, Volkswagen Cut Jobs Amid Retail America's Job Crisis | Vantage on Firstpost",
-      "tier": 0,
-      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPOUVvRTgyMG5KZ3ItcUdYQ3Vwa1RDcDVQNGJCZmlKaGZXTmcyZHBUb25wRjBTSENKOVdHbElWRmZxZzN4aEJzTXFLbUtsQmZIbW02SFZaWVJsRWRzUkR4NXVMT1dyME9WbzlvNmdtOWxlVUpyU0Z5Rk1BbWtVMFpPYjhRNklKWVpIUEdmdGRXZ0M2cG9JYWR2ZUppQ2RUSzBSX0xCbGxuZHRwZ2pnd1B4QzhmaWVuSWo0YUpQQjc2eFVia2hmcWtvMzZkWXhfVXFOVldNZGdpeWtfZEdjOF9EbDhRMDluck1YbzhSSQ?oc=5",
-      "words": [
-        "america",
-        "audi",
-        "crisis",
-        "cut",
-        "firstpost",
-        "job",
-        "jobs",
-        "retail",
-        "spotify",
-        "swiggy",
-        "vantage",
-        "volkswagen"
-      ]
-    },
-    {
-      "at": "2026-12-09T19:31:28.595185+00:00",
-      "handle": "News: Big tech platforms",
-      "headline": "Businesses told to patch systems over vulnerability in Microsoft software",
-      "tier": 0,
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1jRk9VYXQydXZjVHRsNWxlaFhwSGdrSlVwWGxrazZCZFpycFk0ZmFSM2ZkNG1KSUFWak5xdUF0S29oaDlhUnFGZ3FhVUFyc25xZHRlb2htc19halk?oc=5",
-      "words": [
-        "businesses",
-        "microsoft",
-        "patch",
-        "software",
-        "systems",
-        "told",
-        "vulnerability"
-      ]
-    },
-    {
-      "at": "2026-12-09T20:31:33.609525+00:00",
-      "handle": "News: India telecom",
-      "headline": "Jio Platforms fixes IPO price band at Rs 1,065-1,119 per share",
-      "tier": 0,
-      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQMzVMaHNkZC1JOFhTcnBhM05KT0hISVhoVFM5aU5ndjlTSVZrMVlpd3N3UDlKZWY0aGl0dzdoVXlCQWt1ekFIcjJpMnB6Q2wtZXEtVFEteTRfZjNOa19zVmhBY1Jmcnc0Z3FvdE0wTGVoY2FEaFc2X19SWWZWaE9ITy0xdmVydFhVZ2VVN2dpdFN3SXg5TUxfUkQwYVJLcUlKdE5HR2ZoSF9GZEZISHJFcGxFSmJnblRTZWl4aXFhcFVFd0tJYl9OWHN6YlJrd1hveDhzU2ZDQjVSNjB1Q2930gHfAUFVX3lxTFAzNUxoc2RkLUk4WFNycGEzTkpPSEhJWGhUUzlpTmd2OVNJVmsxWWl3c3dQOUplZjRoaXR3N2hVeUJBa3V6QUhyMmkycHpDbC1lcS1UUS15NF9mM05rX3NWaEFjUmZydzRncW90TTBMZWhjYURoVzZfX1JZZlZoT0hPLTF2ZXJ0WFVnZVU3Z2l0U3dJeDlNTF9SRDBhUktxSUp0TkdHZmhIX0ZkRkhIckVwbEVKYmduVFNlaXhpcWFwVUV3S0liX05Yc3piUmt3WG94OHNTZkNCNVI2MHVDb3c?oc=5",
-      "words": [
-        "065",
-        "119",
-        "band",
-        "fixes",
-        "ipo",
-        "issue",
-        "jio",
-        "october",
-        "open",
-        "per",
-        "platforms",
-        "price"
-      ]
-    },
-    {
-      "at": "2026-12-09T20:31:33.609525+00:00",
-      "handle": "News: Global AI",
-      "headline": "OpenAI announces ChatGPT interventions for potentially harmful situations",
-      "tier": 0,
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBWX2RrRWE3bFBzN2V5ZVVZOVRWMmlubFhrVVNOb3Y0Z245V2hJX1A4QXBWTzVyeUh2UDhodG5QTGlMTUpKRjNiR1FMemJycW0zRjZ6WU1wOWJheTFodXZGVlF6SDBUUHNiMXlQTXFIQXpLVEFpSWgwSmluNNIBgAFBVV95cUxPZ3VpckFIdGlOeV9aclZaVDlWdkpQNDNkV1VjaFRkM25HeGRHdUxqZFI5STcwb0dNQ3hJZFAyVlNSR1NENEdYYk1qbThqLUJDZXlSVEc3Vm1PdzdVc2VaUkFxZmpydXBmeFBMRE4xTGZIVmlGV3B5YzVjTXNlei15TQ?oc=5",
-      "words": [
-        "announces",
-        "chatgpt",
-        "harmful",
-        "interventions",
-        "limit",
-        "openai",
-        "potentially",
-        "situations"
-      ]
-    },
     {
       "at": "2026-12-09T20:31:33.609525+00:00",
       "handle": "News: India telecom",
@@ -7484,33 +7376,111 @@
         "tool",
         "twin"
       ]
+    },
+    {
+      "at": "2026-12-17T11:31:40.625162+00:00",
+      "handle": "News: India semiconductors",
+      "headline": "Unimech breaks ground on \u20b9320 crore semiconductor centre in Bengaluru",
+      "tier": 0,
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNR2syenYtTlU2RWlpRTZNUm9wei1yeUdWbk5WVHg2Wk5MYVdsNXFKX2RaZE9xSjRGZ0lVV2t4SURHUExkZFQ2THhlMmRmLVI4TjhaVVVyWXkwR2xKVDJQUlZGdmNOd3ZkMF82VzdaRFc2ZWhZUl9hQm9oMGt5b2hPWXZySk4xeU1vdjZnOF9XNlg1STg1UExkMElTWkpXaXlQOUN2LTFKTDdQX0pUYUdqaHlTTklwTF9Tb2ZXYUxCOWVUaTVPV19pZzJMVjZ4SWNfTnkzMTRESmZRZ0w4Yk5fc3pueXd0QdIB6wFBVV95cUxORmpiemREY3hCRjNYVy1faS1sS3huRlRKaWpJOEFSUTZacEdlRkJhZzF6MXV1TEZRUzFtRm5aUW91Y3BfMXZwZy13TWtueXVBWEdkek5yWEdzeEF5R2djU1BKOFRhTmVfN2d6U1VvXzYwNUhqTXR1MUhpY1hiaFRmQ3pISFcxbGVDZ0R4dWhVT2dyNmhBeTA0eGVudWtreFppWThjMkJIWjV3Z1lDLTYzNG1TQzQ3Qk9FTTlyLWliZDZKcHh0NWlkbXEtREZwQlV4ZUFZem9CRExBZjZIbmFQREJDcXRoVzdqN1pJ?oc=5",
+      "words": [
+        "320",
+        "bengaluru",
+        "breaks",
+        "centre",
+        "ground",
+        "semiconductor",
+        "unimech"
+      ]
+    },
+    {
+      "at": "2026-12-17T11:31:40.625162+00:00",
+      "handle": "News: Global AI",
+      "headline": "OpenAI demonstrates new hacking attack technique using AI",
+      "tier": 0,
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQVmtNaGFwVm40QmgyLUk0R250Nko3S3JvS3p5aTNZcjYwQ0JYQVl0dEk3Yll0a2lhQzR3enVBQ2ZUNTdnRTR6emJLdWdzYlZqaTVRT0toVVZnX1haMVpOeGg5bkVkT1dvbE1xZ24wQTFjaFpMcWtrajRMb3hTUnZUTV95S1ZZeG80X1ltdjhnVmlEMnEzVkR5aHZFRFJETUM0djV4cXlkNUdpSnB0b0dqZXVsTDFDcXA1SG9aRdIBxAFBVV95cUxQeFNXU3pTdVc1bXVBX21mREpKOEJkbTdEbGZRenVicGM5WWx3TjFfN1dFcTczclVkUEdaRXBlZmI4bmZ2ZWxYM0FVa3ByNzZYUl8tR1JWb1BVb3piTXU1S3hDN2MtNExUckFZd1kyTlBOejVPNGtFVVdlTVI0dDltYnUzYWlwTW51Z25zX1Y4MThJVlRpR1luZG1ZTjJUUkJ4X1JhN25taTUyT0luRXI3eTVFckxUYk56eTBhOUFLMTUzUVJo?oc=5",
+      "words": [
+        "attack",
+        "hacks",
+        "kind",
+        "openai",
+        "shows",
+        "thinks",
+        "while"
+      ]
+    },
+    {
+      "at": "2026-12-17T11:31:40.625162+00:00",
+      "handle": "News: Global chips",
+      "headline": "E2E Networks adds over 1,000 NVIDIA GPUs to expand cloud capacity",
+      "tier": 0,
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOS3ludExXNFJUZW5tdGxEdnZsaW1fTFRnVWIyTVVLWUhjVnFBdXJnNmxTOW1FZHZHV1lZV1FPeE96czREQ2RESXRuSFdWNWhLbUxrQTlzMWVoR3ZyMXgxS0xDbEFSUGlQZ1NYV3RhVDJjZDlTUGJzSjZBSTJlU01sc2oyWmJMRDdsdEtSMFpIa0tiUTVkdl9Ma2w5VFB6WHo1aEJiVzVyRVVfZUZHSkVkbGN1NS1oR3Bib0hpVWxCd3MyajRxaFHSAcsBQVVfeXFMTUhPdGMzX2Vqcmo4bTRMU1FYRUU0M3BaSkJJMzR3NmxveUNNVFVWcGd1dUUxYUFPSTNSUmlpVFBEaG5NWmpZZXBfWnctODNTMmRVaFVhN2VHYWQwN1VIeExtemNmS1c3eWdham9tZ3dsd0xLakJERWpYMGtXZ1doUEllZmpIT0tVUk1LbjZHQmxnOTF6RHczWlpFaGdxNGlwVVJFelFQN3dadDM1NGh2Z2JxVGFYX1dBb0tWdmdoYUd0Z1c2QmEzLU1YcTg?oc=5",
+      "words": [
+        "000",
+        "adds",
+        "capacity",
+        "computing",
+        "e2e",
+        "expand",
+        "gpus",
+        "networks",
+        "nvidia",
+        "plus"
+      ]
+    },
+    {
+      "at": "2026-12-17T11:31:40.625162+00:00",
+      "handle": "News: Global AI",
+      "headline": "Google, Nvidia, OpenAI join Trump's AI job impact initiative",
+      "tier": 0,
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQM2RXMmxUUFZzQnJHdm1FZjVPQWdqY3dGY0ZUdldxZ3JNdm9mQ1U3YUpLNHdmQk82LUFBaGRZV2txb09XRmppanRYTzliTXFKMUVQS3dDY2cwcktSejN1Rk01MXE4MktfeXdkdDVkanJoMHRsbENOZ2kwdTFUY2xHelZyUW9wdzJScDUzeUdtTENLU1BUYm1MOExMVXRfMFRMTF85ZkhDMkxYbkQtM0IyQzBTQi1jM214c2Y40gHAAUFVX3lxTFBsVlVicVFIc3BXa0JsMnJLQzJFWEN3dmh2Tnkxa2hRN3A5RHBhMHpqTzZFNU5lSmhsVG9pYXFBdzBKOXVVbklVaDd5S25DYUhxZ0tWQW95VWl3WWFUVW5UWGFvakJXWFZfa3AySVBkSElzSlJuWkxTTnFKU1FMT3VvbnhUQ3MwYlZxcnZodnMxeThheGdTOFkybnJBTEZ4TC1HZTFnRUJ1b19JTVg4ZUhtZG4xbVY1N2tnbXpJb1luQg?oc=5",
+      "words": [
+        "google",
+        "impact",
+        "initiative",
+        "jobs",
+        "join",
+        "nvidia",
+        "openai",
+        "track",
+        "trump"
+      ]
+    },
+    {
+      "at": "2026-12-17T11:31:40.625162+00:00",
+      "handle": "News: India telecom",
+      "headline": "Kaya reports annual financial results",
+      "tier": 0,
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1Ib3cybW40NHpoU3ZTVGR6Q3hobTE3eDlKUDhrNXZhZmo0ZjZEcldoNjhxeGlVZlh3MGR5Um5hVjYtOEM0NW1RTWtsOW15Wm9mcDNfRTNrbGlfS0k3SVUtT1VwaXc1XzBvbXg0RmpmX0VORUR0MEJpWnNsZTBEXzQ?oc=5",
+      "words": [
+        "earnings",
+        "financial",
+        "kaya",
+        "results",
+        "summary",
+        "yearly"
+      ]
+    },
+    {
+      "at": "2026-12-17T11:31:40.625162+00:00",
+      "handle": "News: India fintech",
+      "headline": "PhonePe leads UPI transactions with 11.1 billion in November",
+      "tier": 0,
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNNTl5R2dmeGRuczdSbVgwUFpfcHFyLVlrcG5LNElZRjdlSDVTLTlNQ21senNBdExpSVc4cnFGam40X1F3WXBfa2VVeXB4TTd4TGQ1eUZKZkxYb0pMUnNOTEpLWUVHTVpJQ0s4MUdONU1rUUpqUTc2QUxDT21RQm9oUXFkUU5zbkdQWEg0TXBkQ0lyeEc1SUk4WXNKZGxvSnA1Ym9Gc1ZwN281UmE0b09fQmFB0gGyAUFVX3lxTE01OXlHZ2Z4ZG5zN1JtWDBQWl9wcXItWWtwbks0SVlGN2VINVMtOU1DbWx6c0F0TGlJVzhycUZqbjRfUXdZcF9rZVV5cHhNN3hMZDV5RkpmTFhvSkxSc05MSktZRUdNWklDSzgxR041TWtRSmpRNzZBTENPbVFCb2hRcWRRTnNuR1BYSDRNcGRDSXJ4RzVJSThZc0pkbG9KcDVib0ZzVnA3bzVSYTRvT19CYUE?oc=5",
+      "words": [
+        "lead",
+        "nov",
+        "pay",
+        "phonepe",
+        "records",
+        "retains",
+        "transactions",
+        "upi"
+      ]
     }
   ],
   "bureau": {
     "alerted": [
-      {
-        "at": "2026-12-01T10:05:29.478183+00:00",
-        "handle": "PIB Ministry of Health and Family Welfare",
-        "headline": "India records 60.6% decline in new HIV infections since 2010",
-        "tier": 1,
-        "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2344250",
-        "words": [
-          "2010",
-          "advances",
-          "aids",
-          "deaths",
-          "decline",
-          "drop",
-          "family",
-          "health",
-          "hiv",
-          "infections",
-          "ministry",
-          "records",
-          "related",
-          "since"
-        ]
-      },
       {
         "at": "2026-12-01T10:47:45.319463+00:00",
         "handle": "Delhi Police press releases",
@@ -16197,6 +16167,29 @@
           "mustafabad",
           "police"
         ]
+      },
+      {
+        "at": "2026-12-17T11:33:51.170745+00:00",
+        "handle": "MEA media briefings",
+        "headline": "Commerce Minister briefs media on India-EU Free Trade Agreement in Brussels",
+        "tier": 1,
+        "url": "https://www.mea.gov.in/media-briefings?dtl/42086/Transcript_of_Special_Briefing_by_Minister_of_Commerce_and_Industries_in_Brussels_December_16_2026",
+        "words": [
+          "2026",
+          "briefing",
+          "briefings",
+          "brussels",
+          "commerc",
+          "commerce",
+          "december",
+          "industries",
+          "mea",
+          "media",
+          "minister",
+          "special",
+          "text",
+          "transcript"
+        ]
       }
     ],
     "gazette_mark": 278884,
@@ -18161,7 +18154,8 @@
       "CG-RJ-E-17122026-278877",
       "CG-RJ-E-17122026-278879",
       "CG-DL-E-17122026-278874",
-      "CG-RJ-E-17122026-278871"
+      "CG-RJ-E-17122026-278871",
+      "CG-DL-E-17122026-278873"
     ],
     "health": {
       "down": {
@@ -18169,12 +18163,9 @@
       },
       "warned": "2026-12-17T09:48:19.112552+00:00"
     },
-    "last_run": "2026-12-17T11:19:54.360248+00:00",
+    "last_run": "2026-12-17T11:33:51.186502+00:00",
     "pib_mark": 2350972,
     "seen": [
-      "site:NHRC|https://nhrc.nic.in/media/press-release/nhrc,-india-takes-suo-motu-cognizance-of-the-reported-hospitalisation-of-an-mba-student-to-a-hospital-icu-for-four-days-following-ragging-and-torture-by-fellow-students-in-ghaziabad,-uttar-pradesh",
-      "watch:meeting:LS|22707",
-      "watch:meeting:LS|22706",
       "watch:meeting:LS|22705",
       "watch:meeting:LS|22704",
       "watch:meeting:LS|22708",
@@ -20630,14 +20621,7 @@
       "site:ai:UN News|https://news.un.org/feed/view/en/story/2026/12/1169012",
       "site:ai:UN News|https://news.un.org/feed/view/en/story/2026/12/1169013",
       "feed:https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64198",
-      "gazette:CG-TL-E-15122026-278781",
       "page:https://www.pmindia.gov.in/en/news_updates/india-belgium-joint-statement-on-the-visit-of-the-prime-minister-of-india-to-belgium",
-      "gazette:CG-DL-E-15122026-278782",
-      "gazette:CG-DL-E-15122026-278783",
-      "gazette:CG-DL-E-15122026-278784",
-      "gazette:CG-DL-E-15122026-278786",
-      "gazette:CG-DL-E-15122026-278785",
-      "gazette:CG-DL-E-15122026-278787",
       "feed:https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64199",
       "page:https://www.pmindia.gov.in/en/news_updates/pms-press-statement-during-a-joint-press-statement-with-the-prime-minister-of-the-czech-republic",
       "feed:https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64200",
@@ -20652,6 +20636,16 @@
       "feed:http://www.presidentofindia.gov.in/speeches/address-honble-president-india-smt-droupadi-murmu-national-scientific-convention",
       "feed:http://www.niti.gov.in/node/2487",
       "page:https://internal.imd.gov.in/press_release/20261110_pr_5479.pdf",
+      "site:ai:UN News|https://news.un.org/feed/view/en/story/2026/12/1169018",
+      "mea:41908",
+      "feed:https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64202",
+      "gazette:CG-TL-E-15122026-278781",
+      "gazette:CG-DL-E-15122026-278782",
+      "gazette:CG-DL-E-15122026-278783",
+      "gazette:CG-DL-E-15122026-278784",
+      "gazette:CG-DL-E-15122026-278786",
+      "gazette:CG-DL-E-15122026-278785",
+      "gazette:CG-DL-E-15122026-278787",
       "gazette:CG-DL-E-15122026-278788",
       "gazette:CG-DL-E-15122026-278790",
       "gazette:CG-MH-E-15122026-278791",
@@ -20676,7 +20670,6 @@
       "gazette:SG-DL-E-15122026-278817",
       "gazette:SG-DL-E-15122026-278813",
       "gazette:CG-AP-E-16122026-278793",
-      "site:ai:UN News|https://news.un.org/feed/view/en/story/2026/12/1169018",
       "gazette:CG-OR-E-16122026-278794",
       "gazette:CG-TL-E-16122026-278795",
       "gazette:SG-DL-E-16122026-278814",
@@ -20885,7 +20878,6 @@
       "page:https://www.pmindia.gov.in/en/news_updates/portfolios-of-the-union-council-of-ministers-2",
       "page:https://www.pmindia.gov.in/en/news_updates/pm-congratulates-all-the-padma-awardees-of-2025",
       "page:https://www.mha.gov.in/files/whats_new_documents/Police2_22092026.pdf",
-      "mea:41908",
       "mea:41916",
       "mea:41917",
       "page:https://www.mha.gov.in/files/whats_new_documents/KGDPawrads_31102026.pdf",
@@ -21051,7 +21043,6 @@
       "gazette:CG-DL-E-16122026-278830",
       "mea:42069",
       "mea:42072",
-      "feed:https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64202",
       "page:https://www.pmindia.gov.in/en/news_updates/pm-participates-in-plenary-sessions-on-day-2-of-the-g20-leaders-summit-in-miami",
       "feed:https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64203",
       "gazette:CG-DL-E-16122026-278833",
@@ -21171,7 +21162,10 @@
       "gazette:CG-RJ-E-17122026-278877",
       "gazette:CG-DL-E-17122026-278874",
       "site:Delhi Police press releases|dp-press:12/17/2026 12:00:00 AM|TWO NOTORIOUS SNATCHERS ARRESTED DURING PICKET CHECKING BY PS SHASTRI PARK",
-      "gazette:CG-RJ-E-17122026-278871"
+      "gazette:CG-RJ-E-17122026-278871",
+      "feed:https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64212",
+      "mea:42086",
+      "gazette:CG-DL-E-17122026-278873"
     ],
     "source_failures": {
       "State: Uttar Pradesh": {
@@ -21271,18 +21265,6 @@
     "nano-banana-pro-preview": "2026-12-08T05:20:02.404319+00:00"
   },
   "handled": [
-    "1796858414135",
-    "1796861704820",
-    "1796881388354",
-    "1796898600795",
-    "1796902744336",
-    "1796918512724",
-    "1796921626565",
-    "1796921626955",
-    "1796924807483",
-    "1796864627740",
-    "1796897011576",
-    "1796904426535",
     "1796916608654",
     "1796918084772",
     "1796923135655",
@@ -25545,7 +25527,6 @@
     "1797403458583",
     "1797410061688",
     "1797450919409",
-    "1797476686158",
     "1797403674324",
     "1797403893547",
     "1797404340491",
@@ -25628,7 +25609,6 @@
     "1797411960949",
     "1797412440540",
     "1797466544635",
-    "1797468676772",
     "1797492748228",
     "1797497132758",
     "1794996000028",
@@ -25715,7 +25695,6 @@
     "1797460440225",
     "1797472984480",
     "1797480289193",
-    "1797485040393",
     "1797488225858",
     "1797490860737",
     "1797495063323",
@@ -25729,21 +25708,36 @@
     "1797430660155",
     "1797438831932",
     "1797441300393",
-    "1797449702082",
     "1797452634934",
     "1797475687533",
     "1797482846374",
     "1797489000488",
-    "1797489182762",
     "1797490567404",
     "1797491925789",
     "1797492772612",
     "1797495417145",
     "1797498375472",
-    "1797499449116",
     "1797502300882",
     "1797502340529",
     "1797502806351",
+    "1797033600223",
+    "1797033600260",
+    "1797420614624",
+    "1797420657938",
+    "1797430005393",
+    "1797432933432",
+    "1797454685184",
+    "1797466739836",
+    "1797466918468",
+    "1797479565193",
+    "1797483195515",
+    "1797490531471",
+    "1797490796517",
+    "1797493104228",
+    "1797500152178",
+    "1797500817145",
+    "1797502765433",
+    "1797502871706",
     "1749641400490",
     "1750840795868",
     "1751544000582",
@@ -26816,8 +26810,6 @@
     "1797015600570",
     "1797019669699",
     "1797028939619",
-    "1797033600223",
-    "1797033600260",
     "1797206400371",
     "1797206400388",
     "1797206400722",
@@ -26913,8 +26905,6 @@
     "1797417197613",
     "1797417646500",
     "1797418812226",
-    "1797420614624",
-    "1797420657938",
     "1797420945861",
     "1797421110277",
     "1797421718226",
@@ -26946,14 +26936,12 @@
     "1797429545657",
     "1797429600821",
     "1797429600965",
-    "1797430005393",
     "1797430400629",
     "1797430470756",
     "1797430502645",
     "1797431037945",
     "1797432301780",
     "1797432614179",
-    "1797432933432",
     "1797433019792",
     "1797433248850",
     "1797434555208",
@@ -26991,6 +26979,7 @@
     "1797448980971",
     "1797449030646",
     "1797449579695",
+    "1797449702082",
     "1797450480184",
     "1797451022213",
     "1797451200021",
@@ -27001,7 +26990,6 @@
     "1797453757705",
     "1797454306501",
     "1797454684641",
-    "1797454685184",
     "1797458220224",
     "1797458460762",
     "1797458642733",
@@ -27013,13 +27001,12 @@
     "1797465025941",
     "1797465600100",
     "1797466693720",
-    "1797466739836",
     "1797466848612",
-    "1797466918468",
     "1797467220907",
     "1797467400052",
     "1797467400798",
     "1797468653369",
+    "1797468676772",
     "1797470372883",
     "1797470520604",
     "1797470624389",
@@ -27041,6 +27028,7 @@
     "1797476098462",
     "1797476163498",
     "1797476431280",
+    "1797476686158",
     "1797476756816",
     "1797476801667",
     "1797476890428",
@@ -27057,7 +27045,6 @@
     "1797478898811",
     "1797479310513",
     "1797479340830",
-    "1797479565193",
     "1797479727898",
     "1797479962382",
     "1797480170966",
@@ -27073,7 +27060,6 @@
     "1797481598523",
     "1797482476336",
     "1797482584438",
-    "1797483195515",
     "1797483231342",
     "1797483287378",
     "1797484503912",
@@ -27083,6 +27069,7 @@
     "1797484862964",
     "1797484864449",
     "1797484926777",
+    "1797485040393",
     "1797485040759",
     "1797485100307",
     "1797486131946",
@@ -27101,6 +27088,7 @@
     "1797488279419",
     "1797488350803",
     "1797488621508",
+    "1797489182762",
     "1797489326044",
     "1797489425036",
     "1797489470790",
@@ -27112,18 +27100,16 @@
     "1797490266344",
     "1797490282421",
     "1797490307064",
-    "1797490531471",
     "1797490691552",
     "1797490778003",
-    "1797490796517",
     "1797491107270",
+    "1797491571268",
     "1797491589705",
     "1797492009073",
     "1797492060558",
     "1797492772500",
     "1797492980789",
     "1797493093024",
-    "1797493104228",
     "1797493187497",
     "1797493189230",
     "1797493364311",
@@ -27170,17 +27156,16 @@
     "1797498040284",
     "1797498291682",
     "1797499104463",
+    "1797499449116",
     "1797499560547",
     "1797499667327",
     "1797499676743",
     "1797499733081",
     "1797499749082",
-    "1797500152178",
     "1797500418838",
     "1797500527756",
     "1797500700336",
     "1797500758079",
-    "1797500817145",
     "1797500912710",
     "1797500921638",
     "1797501239150",
@@ -27193,23 +27178,32 @@
     "1797502517397",
     "1797502553619",
     "1797502679791",
-    "1797502765433",
-    "1797502871706",
     "1797503070991",
     "1797503174434",
     "1797503401210",
     "1797503460806",
     "1797503652180",
     "1797503788172",
+    "1797504095195",
+    "1797504220844",
     "1797504284402",
     "1797504300036",
     "1797504551181",
     "1797504651142",
+    "1797504750433",
     "1797504772509",
     "1797505076382",
     "1797505200077",
+    "1797505594797",
+    "1797505601166",
     "1797505757395",
     "1797505758663",
+    "1797505902161",
+    "1797505947838",
+    "1797506038713",
+    "1797506100873",
+    "1797506112050",
+    "1797506658653",
     "2344201",
     "2344284",
     "2344307",
@@ -27272,8 +27266,8 @@
     "2350948",
     "2350972"
   ],
-  "last_digest_hour": "2026-12-17T16",
-  "last_success": "2026-12-17T11:16:38.940512+00:00",
+  "last_digest_hour": "2026-12-17T17",
+  "last_success": "2026-12-17T11:31:40.743518+00:00",
   "national": {
     "alerted": [
       {
@@ -36004,7 +35998,6 @@
     ],
     "gazette_mark": 278884,
     "gazette_scanned": [
-      "CG-MH-E-05102026-276805",
       "CG-DL-E-05102026-276800",
       "CG-MH-E-05102026-276799",
       "CG-MH-E-05102026-276803",
@@ -38003,7 +37996,8 @@
       "CG-RJ-E-17122026-278877",
       "CG-RJ-E-17122026-278879",
       "CG-DL-E-17122026-278874",
-      "CG-RJ-E-17122026-278871"
+      "CG-RJ-E-17122026-278871",
+      "CG-DL-E-17122026-278873"
     ],
     "health": {
       "down": {
@@ -38011,12 +38005,9 @@
       },
       "warned": "2026-12-17T09:47:44.250037+00:00"
     },
-    "last_run": "2026-12-17T11:18:53.830305+00:00",
+    "last_run": "2026-12-17T11:33:03.760718+00:00",
     "pib_mark": 2350972,
     "seen": [
-      "pib:2344502",
-      "pib:2344517",
-      "pib:2344557",
       "pib:2344574",
       "site:Delhi Police press releases|dp-press:12/1/2026 12:00:00 AM|PP JANGPURA TEAM STRIKES AGAINST STREET CRIME PICKPOCKET ARRESTED, STOLEN MOBILE PHONE TRADE EXPOSED",
       "site:Delhi Police press releases|dp-press:12/1/2026 12:00:00 AM|COMPREHENSIVE \u2018WOMEN AND CHILD SAFETY DRIVE\u2019 IN NORTH EAST DISTRICT",
@@ -40410,14 +40401,7 @@
       "site:ai:UN News|https://news.un.org/feed/view/en/story/2026/12/1169012",
       "site:ai:UN News|https://news.un.org/feed/view/en/story/2026/12/1169013",
       "feed:https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64198",
-      "gazette:CG-TL-E-15122026-278781",
       "page:https://www.pmindia.gov.in/en/news_updates/india-belgium-joint-statement-on-the-visit-of-the-prime-minister-of-india-to-belgium",
-      "gazette:CG-DL-E-15122026-278782",
-      "gazette:CG-DL-E-15122026-278783",
-      "gazette:CG-DL-E-15122026-278784",
-      "gazette:CG-DL-E-15122026-278786",
-      "gazette:CG-DL-E-15122026-278785",
-      "gazette:CG-DL-E-15122026-278787",
       "feed:https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64199",
       "page:https://www.pmindia.gov.in/en/news_updates/pms-press-statement-during-a-joint-press-statement-with-the-prime-minister-of-the-czech-republic",
       "feed:https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64200",
@@ -40433,6 +40417,16 @@
       "feed:http://www.presidentofindia.gov.in/speeches/address-honble-president-india-smt-droupadi-murmu-national-scientific-convention",
       "feed:http://www.niti.gov.in/node/2487",
       "page:https://internal.imd.gov.in/press_release/20261110_pr_5479.pdf",
+      "site:ai:UN News|https://news.un.org/feed/view/en/story/2026/12/1169018",
+      "feed:https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64202",
+      "mea:41908",
+      "gazette:CG-TL-E-15122026-278781",
+      "gazette:CG-DL-E-15122026-278782",
+      "gazette:CG-DL-E-15122026-278783",
+      "gazette:CG-DL-E-15122026-278784",
+      "gazette:CG-DL-E-15122026-278786",
+      "gazette:CG-DL-E-15122026-278785",
+      "gazette:CG-DL-E-15122026-278787",
       "gazette:CG-DL-E-15122026-278788",
       "gazette:CG-DL-E-15122026-278790",
       "gazette:CG-MH-E-15122026-278791",
@@ -40457,7 +40451,6 @@
       "gazette:SG-DL-E-15122026-278817",
       "gazette:SG-DL-E-15122026-278813",
       "gazette:CG-AP-E-16122026-278793",
-      "site:ai:UN News|https://news.un.org/feed/view/en/story/2026/12/1169018",
       "gazette:CG-OR-E-16122026-278794",
       "gazette:CG-TL-E-16122026-278795",
       "gazette:SG-DL-E-16122026-278814",
@@ -40486,7 +40479,6 @@
       "page:https://irdai.gov.in/documents/37343/366347/Press+Release+-+IRDAI+hosts+the+21st+Annual+Meeting+and+Conference+of+the+Asian+Forum+of+Insurance+Regulators+%28AFIR%29+in+Hyderabad.pdf/4a5a995c-2c56-04e5-f451-c22e13e1967e",
       "page:https://irdai.gov.in/documents/37343/366347/Press+Release+-+Second+day+-+21st+Annual+Meeting+and+Conference+of+the+Asian+Forum+of+Insurance+Regulators+%28AFIR%29.pdf/9819dbbd-8720-267f-2edc-3295699e5f86",
       "page:https://irdai.gov.in/documents/37343/366347/%E0%A4%A8%E0%A4%88+%E0%A4%A8%E0%A4%BF%E0%A4%9C%E0%A5%80+%E0%A4%95%E0%A4%BE%E0%A4%B0%E0%A5%8B%E0%A4%82+%E0%A4%94%E0%A4%B0+%E0%A4%A6%E0%A5%81%E0%A4%AA%E0%A4%B9%E0%A4%BF%E0%A4%AF%E0%A4%BE+%E0%A4%B5%E0%A4%BE%E0%A4%B9%E0%A4%A8%E0%A5%8B%E0%A4%82+%E0%A4%95%E0%A5%87+%E0%A4%B2%E0%A4%BF%E0%A4%8F+%E0%A4%AC%E0%A5%80%E0%A4%AE%E0%A4%BE+%E0%A4%B5%E0%A4%BE%E0%A4%B9%E0%A4%A8+%E0%A4%95%E0%A5%87+%E0%A4%AC%E0%A5%80%E0%A4%9F%E0%A4%BE+%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%BE%E0%A4%B0%E0%A4%82%E0%A4%AD+%E0%A4%95%E0%A5%87+%E0%A4%B8%E0%A4%BE%E0%A4%A5++%E0%A4%AC%E0%A5%80%E0%A4%AE%E0%A4%BE+%E0%A4%B8%E0%A5%81%E0%A4%97%E0%A4%AE+%E0%A4%AC%E0%A5%80%E0%A4%AE%E0%A4%BE+%E0%A4%B2%E0%A5%87%E0%A4%A8%E0%A4%A6%E0%A5%87%E0%A4%A8+%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%BE%E0%A4%B0%E0%A4%82%E0%A4%AD+%E0%A4%95%E0%A4%B0%E0%A4%A4%E0%A4%BE+%E0%A4%B9%E0%A5%88+_+Bima+Sugam+Commences+Insurance+Transactions+with+the+Beta+Launch+of+Bima+Vahan+for+New+Private+Cars+and+Two-Wheelers.pdf/0093fac3-958f-388f-b487-87db74d82146",
-      "feed:https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64202",
       "feed:https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64203",
       "feed:https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64204",
       "feed:https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64205",
@@ -40636,7 +40628,6 @@
       "mea:41989",
       "mea:42009",
       "mea:41947",
-      "mea:41908",
       "mea:41916",
       "mea:41917",
       "mea:41928",
@@ -41013,7 +41004,10 @@
       "gazette:CG-DL-E-17122026-278880",
       "site:Delhi Police press releases|dp-press:12/17/2026 12:00:00 AM|TWO NOTORIOUS SNATCHERS ARRESTED DURING PICKET CHECKING BY PS SHASTRI PARK",
       "gazette:CG-DL-E-17122026-278874",
-      "gazette:CG-RJ-E-17122026-278871"
+      "gazette:CG-RJ-E-17122026-278871",
+      "feed:https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64212",
+      "mea:42086",
+      "gazette:CG-DL-E-17122026-278873"
     ],
     "source_failures": {
       "State: Uttar Pradesh": {
@@ -41077,62 +41071,7 @@
       "site: WTO"
     ]
   },
-  "news_queue": [
-    {
-      "headline": "Unimech breaks ground on \u20b9320 crore semiconductor centre in Bengaluru",
-      "post": {
-        "created_at": "2026-12-17T08:44:54+00:00",
-        "handle": "News: India semiconductors",
-        "id": "1797497094984",
-        "is_reply": false,
-        "is_repost": false,
-        "likes": 0,
-        "origin": "Electronics",
-        "reposts": 0,
-        "text": "Unimech breaks ground on \u20b9320 crore semiconductor centre in Bengaluru",
-        "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNR2syenYtTlU2RWlpRTZNUm9wei1yeUdWbk5WVHg2Wk5MYVdsNXFKX2RaZE9xSjRGZ0lVV2t4SURHUExkZFQ2THhlMmRmLVI4TjhaVVVyWXkwR2xKVDJQUlZGdmNOd3ZkMF82VzdaRFc2ZWhZUl9hQm9oMGt5b2hPWXZySk4xeU1vdjZnOF9XNlg1STg1UExkMElTWkpXaXlQOUN2LTFKTDdQX0pUYUdqaHlTTklwTF9Tb2ZXYUxCOWVUaTVPV19pZzJMVjZ4SWNfTnkzMTRESmZRZ0w4Yk5fc3pueXd0QdIB6wFBVV95cUxORmpiemREY3hCRjNYVy1faS1sS3huRlRKaWpJOEFSUTZacEdlRkJhZzF6MXV1TEZRUzFtRm5aUW91Y3BfMXZwZy13TWtueXVBWEdkek5yWEdzeEF5R2djU1BKOFRhTmVfN2d6U1VvXzYwNUhqTXR1MUhpY1hiaFRmQ3pISFcxbGVDZ0R4dWhVT2dyNmhBeTA0eGVudWtreFppWThjMkJIWjV3Z1lDLTYzNG1TQzQ3Qk9FTTlyLWliZDZKcHh0NWlkbXEtREZwQlV4ZUFZem9CRExBZjZIbmFQREJDcXRoVzdqN1pJ?oc=5"
-      },
-      "queued_at": "2026-12-17T11:02:00.595100+00:00",
-      "score": 8.0,
-      "why": "A significant semiconductor capex investment and groundbreaking in India."
-    },
-    {
-      "headline": "OpenAI demonstrates new hacking attack technique using AI",
-      "post": {
-        "created_at": "2026-12-17T10:44:44+00:00",
-        "handle": "News: Global AI",
-        "id": "1797504284402",
-        "is_reply": false,
-        "is_repost": false,
-        "likes": 0,
-        "origin": "NDTV",
-        "reposts": 0,
-        "text": "An AI That Thinks While It Hacks: OpenAI Shows A New Kind Of Attack",
-        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQVmtNaGFwVm40QmgyLUk0R250Nko3S3JvS3p5aTNZcjYwQ0JYQVl0dEk3Yll0a2lhQzR3enVBQ2ZUNTdnRTR6emJLdWdzYlZqaTVRT0toVVZnX1haMVpOeGg5bkVkT1dvbE1xZ24wQTFjaFpMcWtrajRMb3hTUnZUTV95S1ZZeG80X1ltdjhnVmlEMnEzVkR5aHZFRFJETUM0djV4cXlkNUdpSnB0b0dqZXVsTDFDcXA1SG9aRdIBxAFBVV95cUxQeFNXU3pTdVc1bXVBX21mREpKOEJkbTdEbGZRenVicGM5WWx3TjFfN1dFcTczclVkUEdaRXBlZmI4bmZ2ZWxYM0FVa3ByNzZYUl8tR1JWb1BVb3piTXU1S3hDN2MtNExUckFZd1kyTlBOejVPNGtFVVdlTVI0dDltYnUzYWlwTW51Z25zX1Y4MThJVlRpR1luZG1ZTjJUUkJ4X1JhN25taTUyT0luRXI3eTVFckxUYk56eTBhOUFLMTUzUVJo?oc=5"
-      },
-      "queued_at": "2026-12-17T11:02:00.595100+00:00",
-      "score": 7.0,
-      "why": "Major AI lab security disclosure about cyberattack vulnerabilities scored as a wire priority."
-    },
-    {
-      "headline": "E2E Networks adds over 1,000 NVIDIA GPUs to expand cloud capacity",
-      "post": {
-        "created_at": "2026-12-17T10:49:11+00:00",
-        "handle": "News: Global chips",
-        "id": "1797504551181",
-        "is_reply": false,
-        "is_repost": false,
-        "likes": 0,
-        "origin": "CNBC TV18",
-        "reposts": 0,
-        "text": "E2E Networks adds 1,000-plus NVIDIA GPUs to expand its AI computing capacity",
-        "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOS3ludExXNFJUZW5tdGxEdnZsaW1fTFRnVWIyTVVLWUhjVnFBdXJnNmxTOW1FZHZHV1lZV1FPeE96czREQ2RESXRuSFdWNWhLbUxrQTlzMWVoR3ZyMXgxS0xDbEFSUGlQZ1NYV3RhVDJjZDlTUGJzSjZBSTJlU01sc2oyWmJMRDdsdEtSMFpIa0tiUTVkdl9Ma2w5VFB6WHo1aEJiVzVyRVVfZUZHSkVkbGN1NS1oR3Bib0hpVWxCd3MyajRxaFHSAcsBQVVfeXFMTUhPdGMzX2Vqcmo4bTRMU1FYRUU0M3BaSkJJMzR3NmxveUNNVFVWcGd1dUUxYUFPSTNSUmlpVFBEaG5NWmpZZXBfWnctODNTMmRVaFVhN2VHYWQwN1VIeExtemNmS1c3eWdham9tZ3dsd0xLakJERWpYMGtXZ1doUEllZmpIT0tVUk1LbjZHQmxnOTF6RHczWlpFaGdxNGlwVVJFelFQN3dadDM1NGh2Z2JxVGFYX1dBb0tWdmdoYUd0Z1c2QmEzLU1YcTg?oc=5"
-      },
-      "queued_at": "2026-12-17T11:02:00.595100+00:00",
-      "score": 7.0,
-      "why": "A significant infrastructure capacity expansion by an Indian cloud and AI compute provider."
-    }
-  ],
+  "news_queue": [],
   "page_links": {
     "Airtel": {
       "https://www.airtel.in/press-release/01-2016/airtel-expands-its-4g-footprint-across-15-towns-in-punjab-for-mobile-customers": "2026-09-17T07:46:50.716356+00:00",
@@ -42438,17 +42377,17 @@
     "microsoft service status": 1797260489873,
     "mistral ai": 1796299209792,
     "naukri": 1797417646500,
-    "news: big tech platforms": 1797505076382,
+    "news: big tech platforms": 1797505601166,
     "news: consumer internet india": 1797502871706,
-    "news: global ai": 1797504284402,
-    "news: global chips": 1797505758663,
+    "news: global ai": 1797505947838,
+    "news: global chips": 1797506112050,
     "news: global it services": 1797505757395,
     "news: india ai deeptech": 1797491107270,
     "news: india edtech gaming": 1797419992885,
-    "news: india fintech": 1797504772509,
+    "news: india fintech": 1797506658653,
     "news: india semiconductors": 1797497094984,
-    "news: india tech policy": 1797496140722,
-    "news: india telecom": 1797500912710,
+    "news: india tech policy": 1797506038713,
+    "news: india telecom": 1797504220844,
     "news: indian it majors": 1797500527756,
     "news: indian it midcaps": 1797496081792,
     "news: pib releases": 1790159940641,
@@ -42479,7 +42418,9 @@
     "zoho": 1797367908284
   },
   "source_health": {
-    "down": {}
+    "down": {
+      "REG DGFT": "2026-12-17T11:31:34.974156+00:00"
+    }
   },
   "starlink_faq": {
     "articles": {
@@ -56494,7 +56435,7 @@
         ]
       }
     },
-    "at": "2026-12-17T16:50:42.403021+05:30",
+    "at": "2026-12-17T17:04:45.333948+05:30",
     "missing": {},
     "pending": [
       {
@@ -56590,7 +56531,7 @@
       "e-Gazette - MHA extraordinary",
       "e-Gazette - MeitY"
     ],
-    "last_server_run": "2026-12-17T11:16:40.156498+00:00",
+    "last_server_run": "2026-12-17T11:31:41.927140+00:00",
     "pages": {
       "https://www.enforcementdirectorate.gov.in/performance/performance-summary/": {
         "checked": "2026-12-17T11:18:08.303587+00:00",
@@ -56738,7 +56679,6 @@
       }
     },
     "scanned": [
-      "CG-DL-E-08102026-276930",
       "CG-DL-E-08102026-276931",
       "CG-DL-E-08102026-276932",
       "CG-DL-E-08102026-276933",
@@ -57387,6 +57327,7 @@
       "CG-DL-E-17122026-278867",
       "CG-DL-E-17122026-278868",
       "CG-DL-E-17122026-278869",
+      "CG-DL-E-17122026-278873",
       "CG-DL-E-17122026-278874",
       "CG-DL-E-17122026-278875",
       "CG-DL-E-17122026-278876",
@@ -59867,7 +59808,8 @@
       "pr:LS|3326",
       "gazette:CG-DL-E-17122026-278881|GAZETTE_MAIL_TO",
       "gazette:CG-DL-E-17122026-278881|GAZETTE_DESKS:law",
-      "gazette:CG-DL-E-17122026-278881|MHA_FINANCE_MAIL_TO"
+      "gazette:CG-DL-E-17122026-278881|MHA_FINANCE_MAIL_TO",
+      "gazette:CG-DL-E-17122026-278873|MAIL_TO"
     ]
   },
   "x_test": {
@@ -71895,24 +71837,8 @@
     ],
     "gazette_scanned": [],
     "health": {},
-    "last_run": "2026-12-17T11:19:14.047018+00:00",
+    "last_run": "2026-12-17T11:33:19.462087+00:00",
     "seen": [
-      "x:2132549278795227373",
-      "x:2132549554658504884",
-      "x:2132551397791154234",
-      "x:2132552484178801073",
-      "x:2132553228269297983",
-      "x:2132555955464478964",
-      "x:2132556404405989705",
-      "x:2132559033810976880",
-      "x:2132559469121081680",
-      "x:2132559614315294846",
-      "x:2132560249223876634",
-      "x:2132560506858979676",
-      "x:2132563064029610234",
-      "x:2132564105878024497",
-      "x:2132567078465155208",
-      "x:2132568524627579048",
       "x:2132570612304613788",
       "x:2132577977926127740",
       "x:2132578986748444709",
@@ -74896,7 +74822,23 @@
       "x:2133521969996059105",
       "x:2133522005068788096",
       "x:2133522048672743634",
-      "x:2133522075881275773"
+      "x:2133522075881275773",
+      "x:2133522414378365214",
+      "x:2133522451871174929",
+      "x:2133522712094265645",
+      "x:2133522862031999325",
+      "x:2133522921486430445",
+      "x:2133523115020095893",
+      "x:2133523160293318948",
+      "x:2133523198142754937",
+      "x:2133523304426446983",
+      "x:2133523661600813470",
+      "x:2133523762100445478",
+      "x:2133523768622686506",
+      "x:2133523810326385005",
+      "x:2133523834653540768",
+      "x:2133524222555398400",
+      "x:2133524465166500112"
     ],
     "source_failures": {},
     "sources": []
