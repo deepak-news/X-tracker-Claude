@@ -1,6 +1,6 @@
 {
   "ai_last_fail": "2026-12-15T22:31:43.968886+00:00",
-  "ai_last_ok": "2026-12-17T23:34:19.071651+00:00",
+  "ai_last_ok": "2026-12-17T23:46:32.161743+00:00",
   "alerted": [
     {
       "at": "2026-12-10T08:31:26.534469+00:00",
@@ -18200,7 +18200,7 @@
       },
       "warned": "2026-12-17T09:48:19.112552+00:00"
     },
-    "last_run": "2026-12-17T23:33:10.075880+00:00",
+    "last_run": "2026-12-17T23:48:04.463030+00:00",
     "pib_mark": 2351198,
     "seen": [
       "pib:2344291",
@@ -21302,11 +21302,6 @@
     "nano-banana-pro-preview": "2026-12-08T05:20:02.404319+00:00"
   },
   "handled": [
-    "1796902170070",
-    "1796956633979",
-    "1796957515100",
-    "1796959859568",
-    "1796967122543",
     "1796985083252",
     "1796900712988",
     "1796902222089",
@@ -25292,7 +25287,6 @@
     "1797499667327",
     "1797506693050",
     "1797507716110",
-    "1797509181592",
     "1797424391366",
     "1797424504334",
     "1797424608877",
@@ -25732,7 +25726,6 @@
     "1797511890884",
     "1797516089136",
     "1797522318218",
-    "1797534690632",
     "1797535757504",
     "1797544574579",
     "1797546584687",
@@ -25747,9 +25740,7 @@
     "1797476890428",
     "1797503400125",
     "1797529397561",
-    "1797531713651",
     "1797533035617",
-    "1797534658687",
     "1797537087932",
     "1797541980873",
     "1797542206711",
@@ -25757,6 +25748,18 @@
     "1797547852775",
     "1797548514910",
     "1797548946687",
+    "1797464100656",
+    "1797471000317",
+    "1797487337271",
+    "1797509194782",
+    "1797519799058",
+    "1797522815186",
+    "1797526980531",
+    "1797531840392",
+    "1797543860434",
+    "1797544759453",
+    "1797546389715",
+    "1797546550863",
     "1750840795868",
     "1751544000582",
     "1752163200631",
@@ -26934,7 +26937,6 @@
     "1797451200021",
     "1797451200079",
     "1797451418863",
-    "1797464100656",
     "1797465025941",
     "1797465600032",
     "1797465600100",
@@ -26943,7 +26945,6 @@
     "1797467400798",
     "1797468653369",
     "1797468676772",
-    "1797471000317",
     "1797472148901",
     "1797472476198",
     "1797472549298",
@@ -26981,7 +26982,6 @@
     "1797487019764",
     "1797487200033",
     "1797487251385",
-    "1797487337271",
     "1797487567887",
     "1797488102341",
     "1797488242489",
@@ -27002,6 +27002,7 @@
     "1797493093024",
     "1797493187497",
     "1797493189230",
+    "1797493339271",
     "1797493364311",
     "1797493493391",
     "1797493591935",
@@ -27056,7 +27057,7 @@
     "1797508806910",
     "1797508849820",
     "1797508884885",
-    "1797509194782",
+    "1797509181592",
     "1797509651984",
     "1797509693619",
     "1797510365136",
@@ -27091,7 +27092,6 @@
     "1797519131631",
     "1797519553589",
     "1797519609569",
-    "1797519799058",
     "1797519840952",
     "1797520019763",
     "1797520101662",
@@ -27106,11 +27106,11 @@
     "1797522120224",
     "1797522385418",
     "1797522650522",
-    "1797522815186",
     "1797522895071",
     "1797523200995",
     "1797523681697",
     "1797523836309",
+    "1797524040392",
     "1797524191835",
     "1797524460328",
     "1797525100964",
@@ -27135,7 +27135,6 @@
     "1797526800840",
     "1797526807168",
     "1797526835953",
-    "1797526980531",
     "1797527155164",
     "1797527237507",
     "1797527306440",
@@ -27157,6 +27156,7 @@
     "1797529607686",
     "1797529650957",
     "1797530401488",
+    "1797530408420",
     "1797530431580",
     "1797530510424",
     "1797530730532",
@@ -27164,8 +27164,8 @@
     "1797530994853",
     "1797531198314",
     "1797531414677",
+    "1797531713651",
     "1797531804498",
-    "1797531840392",
     "1797531866453",
     "1797531867332",
     "1797532127293",
@@ -27184,6 +27184,8 @@
     "1797534308270",
     "1797534436394",
     "1797534473372",
+    "1797534658687",
+    "1797534690632",
     "1797534780210",
     "1797534892560",
     "1797535062500",
@@ -27201,6 +27203,7 @@
     "1797540559458",
     "1797540749981",
     "1797540764480",
+    "1797541020297",
     "1797541200084",
     "1797541259660",
     "1797541346513",
@@ -27215,12 +27218,10 @@
     "1797543240884",
     "1797543269020",
     "1797543840965",
-    "1797543860434",
     "1797543945166",
     "1797544000360",
     "1797544583821",
     "1797544727313",
-    "1797544759453",
     "1797545011623",
     "1797545298597",
     "1797545340006",
@@ -27229,8 +27230,6 @@
     "1797545820885",
     "1797545859098",
     "1797546068615",
-    "1797546389715",
-    "1797546550863",
     "1797546780873",
     "1797547307925",
     "1797547929775",
@@ -27239,6 +27238,7 @@
     "1797549203687",
     "1797549480236",
     "1797549872910",
+    "1797550201553",
     "2344201",
     "2344284",
     "2344307",
@@ -27304,7 +27304,7 @@
     "2351116"
   ],
   "last_digest_hour": "2026-12-18T05",
-  "last_success": "2026-12-17T23:31:38.643206+00:00",
+  "last_success": "2026-12-17T23:46:33.146240+00:00",
   "national": {
     "alerted": [
       {
@@ -38030,7 +38030,7 @@
       },
       "warned": "2026-12-17T09:47:44.250037+00:00"
     },
-    "last_run": "2026-12-17T23:32:59.623032+00:00",
+    "last_run": "2026-12-17T23:47:51.686266+00:00",
     "pib_mark": 2351198,
     "seen": [
       "feed:http://www.niti.gov.in/node/2456",
@@ -42417,7 +42417,7 @@
     "news: india tech policy": 1797516794314,
     "news: india telecom": 1797540559458,
     "news: indian it majors": 1797546389715,
-    "news: indian it midcaps": 1797519131631,
+    "news: indian it midcaps": 1797550201553,
     "news: pib releases": 1790159940641,
     "news: tech leaders": 1797549480236,
     "nvidia": 1797267657467,
@@ -56485,49 +56485,9 @@
         ]
       }
     },
-    "at": "2026-12-18T05:04:04.737559+05:30",
+    "at": "2026-12-18T05:19:02.289637+05:30",
     "missing": {},
     "pending": [
-      {
-        "date": "2026-12-17",
-        "detail": "In Troubleshooting > Slow Speeds. Now says: \u201cYour Starlink router combines 2.4 GHz and 5 GHz into a single Wi-Fi network by default so it can automatically steer devices to the faster 5 GHz band when signal strength allows.\u201d \u201cOpen the Starlink app, go to Network > Devices , tap the affected device, and check Connection type (2.4 GHz, 5 GHz, or Wired) and Signal strength .\u201d \u201cGo to Network > Networks and check whether your Wi-Fi network shows a Split badge (or tap the network to check the Split 2.4 / 5 GHz networks toggle).\u201d \u201cIf Split 2.4 / 5 GHz networks is on: Automatic band steering is disabled, which can leave high-traffic devices (such as Smart TVs, streaming boxes, and laptops) stuck on the slower 2.4 GHz band.\u201d \u201cMove those devices to your 5 GHz network, connect stationary devices with an Ethernet cable, or turn Split 2.4 / 5 GHz networks off and tap Save to restore automatic band steering.\u201d \u201cIf Split 2.4 / 5 GHz networks is off: Keep it off.\u201d \u201cMove the device closer to the router, place the router in a central open spot, connect stationary high-bandwidth devices with an Ethernet cable, or add a Starlink Mesh node.\u201d \u201cNote: Use Split 2.4 / 5 GHz networks only as an opt-in fallback when a 2.4 GHz-only legacy or smart-home device fails to connect on a combined network.\u201d | No longer says: \u201cThe 2.4 GHz band works at longer range and is slower.\u201d \u201cThe 5 GHz band is faster and works best close to the router.\u201d \u201cTo split the network into separate 2.4 GHz and 5 GHz bands:\u201d \u201cOpen the",
-        "key": "starlink-faq:3b9cc738126151ac",
-        "title": "Starlink changed a Help Centre answer: Slow Speeds - Troubleshooting",
-        "until": "2026-12-18T05:04:07.032233+05:30",
-        "url": "https://starlink.com/support/article/7cf0a30d-d72e-5228-84e7-83fa58821bb8"
-      },
-      {
-        "date": "2026-12-17",
-        "detail": "In Troubleshooting > Frequent Interruptions. Now says: \u201cUnder Network > Networks , keep Split 2.4 / 5 GHz networks turned off unless you have 2.4 GHz-only smart-home devices (such as smart plugs, cameras, or older appliances) that require a separate network.\u201d \u201cA single combined network lets your Starlink router automatically steer devices to the best band.\u201d \u201cIf your Wi-Fi network shows a Split badge under Network > Networks , open Network > Devices , tap each high-traffic device (such as Smart TVs, streaming boxes, gaming consoles, and computers), and check Connection type to verify it is on 5 GHz or Wired (Ethernet).\u201d \u201cIf you have no 2.4 GHz-only devices that require separate networks, open Network > Networks , select your Wi-Fi network, turn Split 2.4 / 5 GHz networks off, and tap Save so automatic band steering resumes.\u201d | No longer says: \u201cSplit the Wi-Fi bands, 2.4 GHz and 5 GHz, if they are not already split.\u201d \u201cConnect high-bandwidth devices to the 5 GHz band, such as 4K smart TVs, gaming consoles, and computers.\u201d \u201cConnect other devices to the 2.4 GHz band.\u201d \u201cDo not put every device on the 5 GHz band.\u201d \u201cSpread the devices across both bands, or limit how many devices connect.\u201d",
-        "key": "starlink-faq:894247d3647fc7cd",
-        "title": "Starlink changed a Help Centre answer: Intermittent Internet - Troubleshooting",
-        "until": "2026-12-18T05:04:07.032233+05:30",
-        "url": "https://starlink.com/support/article/615d298c-24a7-7e3c-3fd7-9aa96476eac7"
-      },
-      {
-        "date": "2026-12-17",
-        "detail": "In Troubleshooting > Frequent Interruptions. Now says: \u201cWired connections for heavy devices.\u201d \u201cConnect stationary high-bandwidth devices\u2014such as Smart TVs, streaming boxes, gaming consoles, and desktop computers\u2014to your Starlink router or a nearby mesh node with an Ethernet cable for the fastest, most reliable speeds.\u201d \u201cIn the Starlink app, Network > Devices lists every connected device; tap a device to view its Connection type (2.4 GHz, 5 GHz, or Wired) and Signal strength .\u201d \u201cKeep your Wi-Fi bands combined by default so your Starlink router can automatically steer devices between the longer-range 2.4 GHz band and the faster 5 GHz band.\u201d \u201cIf you have an older or smart-home device that supports 2.4 GHz only and fails to connect on a combined network, you can turn on Split 2.4 / 5 GHz networks under Network > Networks (select your Wi-Fi network, toggle it on, and tap Save ).\u201d \u201cSplitting bands disables automatic band steering, so verify under Network > Devices that Smart TVs, laptops, and other high-traffic devices stay on 5 GHz or Wired (Ethernet).\u201d | No longer says: \u201cOlder devices.\u201d \u201cA Wi-Fi 6 router coordinates with other Wi-Fi 6 devices to reduce congestion and latency.\u201d \u201cWi-Fi 4 devices and older devices can slow the network.\u201d \u201cMove those devices to the 2.4 GHz band.\u201d \u201cIf a mesh node is nearby, connect an Ethernet cable to it for the highest speeds.\u201d \u201cThe Network tab shows the signal strength of each device on your Wi-Fi.\u201d \u201cIn Settings, you can split the Wi-Fi bands.\u201d \u201cThe",
-        "key": "starlink-faq:0663d39436faeebc",
-        "title": "Starlink changed a Help Centre answer: How can I improve my WiFi connectivity?",
-        "until": "2026-12-18T05:04:07.032233+05:30",
-        "url": "https://starlink.com/support/article/f28de520-ef3f-138d-9f69-7f1b37433f1e"
-      },
-      {
-        "date": "2026-12-17",
-        "detail": "In Setup & Install. Now says: \u201cKeep your 2.4 GHz and 5 GHz bands combined so automatic band steering stays active.\u201d \u201cEnable Split 2.4 / 5 GHz networks ( Starlink app > Network > Networks , select your Wi-Fi network, toggle on, and tap Save ) only as a fallback for 2.4 GHz-only smart-home or legacy devices, and keep Smart TVs and other high-traffic devices on 5 GHz or wired Ethernet.\u201d | No longer says: \u201cTo split 2.4 GHz and 5 GHz: Starlink app \u2192 Settings \u2192 Router \u2192 Networks \u2192 toggle split bands.\u201d",
-        "key": "starlink-faq:86b1e57d3bd36e17",
-        "title": "Starlink changed a Help Centre answer: How do I connect Starlink Mini to Router Mini?",
-        "until": "2026-12-18T05:18:35.018308+05:30",
-        "url": "https://starlink.com/support/article/1f4fdda9-ac60-823f-4515-d1737f89ef30"
-      },
-      {
-        "date": "2026-12-17",
-        "detail": "In Troubleshooting > Offline. Now says: \u201cKeep Split 2.4 / 5 GHz networks turned off for normal use so Starlink Mini can automatically steer devices between the faster 5 GHz band (best close to the Mini) and the longer-range 2.4 GHz band.\u201d \u201cUnder Network > Networks , if your Wi-Fi network shows a Split badge, check Network > Devices to confirm streaming and high-traffic devices are on 5 GHz , or select your network under Network > Networks , turn Split 2.4 / 5 GHz networks off, and tap Save to restore automatic band steering.\u201d \u201cTurn Split 2.4 / 5 GHz networks on only as a fallback when a 2.4 GHz-only device cannot connect to a combined network.\u201d | No longer says: \u201cSplit the bands in the Starlink app.\u201d \u201cGo to Network > Networks , then turn on Split 2.4/5 GHz networks .\u201d \u201cUse this when a device does not support 5 GHz.\u201d \u201c5 GHz is faster when you are close to the Mini.\u201d \u201c2.4 GHz is the better band when you are farther from the Mini and that band is not congested.\u201d",
-        "key": "starlink-faq:2b565885ff9413c5",
-        "title": "Starlink changed a Help Centre answer: Starlink Mini - WiFi Troubleshooting",
-        "until": "2026-12-18T05:18:35.018308+05:30",
-        "url": "https://starlink.com/support/article/acb3bee4-53d9-2f4f-ca45-c21db163543c"
-      },
       {
         "date": "2026-12-18",
         "detail": "In Setup & Install > Installers. Now says: \u201cPhone: +54 11 3584 9181\u201d | No longer says: \u201cPhone: +54 9 11 3584 9181\u201d",
@@ -56605,7 +56565,7 @@
       "e-Gazette - MHA extraordinary",
       "e-Gazette - MeitY"
     ],
-    "last_server_run": "2026-12-17T23:31:39.844722+00:00",
+    "last_server_run": "2026-12-17T23:46:34.309381+00:00",
     "pages": {
       "https://www.enforcementdirectorate.gov.in/performance/performance-summary/": {
         "checked": "2026-12-17T22:18:02.510430+00:00",
@@ -56745,10 +56705,10 @@
       },
       "last": {
         "calendar": "2026-12-17T23:32:18.185254+00:00",
-        "ls_reports": "2026-12-17T21:33:03.617438+00:00",
+        "ls_reports": "2026-12-17T23:47:30.081864+00:00",
         "rs_committee_press": "2026-12-17T22:17:48.550686+00:00",
         "rs_press": "2026-12-17T22:17:43.378531+00:00",
-        "rs_reports": "2026-12-17T21:33:07.562275+00:00",
+        "rs_reports": "2026-12-17T23:47:33.593593+00:00",
         "rs_updates": "2026-12-17T22:17:50.593995+00:00"
       }
     },
@@ -71828,7 +71788,7 @@
     ],
     "gazette_scanned": [],
     "health": {},
-    "last_run": "2026-12-17T23:33:02.993254+00:00",
+    "last_run": "2026-12-17T23:47:55.948751+00:00",
     "seen": [
       "x:2132728078912893291",
       "x:2132728083891491046",
