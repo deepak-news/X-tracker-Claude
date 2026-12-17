@@ -1,6 +1,6 @@
 {
   "ai_last_fail": "2026-12-15T22:31:43.968886+00:00",
-  "ai_last_ok": "2026-12-17T05:35:33.662982+00:00",
+  "ai_last_ok": "2026-12-17T05:52:52.896785+00:00",
   "alerted": [
     {
       "at": "2026-12-09T14:31:33.597143+00:00",
@@ -7491,75 +7491,6 @@
   ],
   "bureau": {
     "alerted": [
-      {
-        "at": "2026-11-30T11:17:24.014264+00:00",
-        "handle": "PIB Ministry of Road Transport & Highways",
-        "headline": "NHAI tightens bid evaluation framework to address abnormally low highway construction bids.",
-        "tier": 1,
-        "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2343802",
-        "words": [
-          "abnormally",
-          "bid",
-          "bids",
-          "evaluation",
-          "framework",
-          "highway",
-          "highways",
-          "low",
-          "ministry",
-          "national",
-          "nhai",
-          "projects",
-          "quality",
-          "road"
-        ]
-      },
-      {
-        "at": "2026-11-30T11:54:08.920102+00:00",
-        "handle": "PIB Prime Minister's Office",
-        "headline": "Prime Minister hails 7.9% GDP growth in Q2 as testimony to reform momentum",
-        "tier": 1,
-        "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2343834",
-        "words": [
-          "2026",
-          "assures",
-          "continued",
-          "development",
-          "gdp",
-          "growth",
-          "hails",
-          "minister",
-          "momentum",
-          "office",
-          "prime",
-          "reform",
-          "soaring",
-          "testament"
-        ]
-      },
-      {
-        "at": "2026-11-30T11:54:08.920102+00:00",
-        "handle": "PIB Ministry of Defence",
-        "headline": "India and Philippines explore expanded defence co-production during JDCC meeting",
-        "tier": 1,
-        "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2343832",
-        "words": [
-          "6th",
-          "avenues",
-          "defence",
-          "development",
-          "during",
-          "equipment",
-          "expanded",
-          "explore",
-          "jdcc",
-          "joint",
-          "meeting",
-          "ministry",
-          "philippines",
-          "production"
-        ]
-      },
       {
         "at": "2026-11-30T12:34:19.015578+00:00",
         "handle": "PIB Ministry of Defence",
@@ -16223,9 +16154,78 @@
           "notification",
           "number"
         ]
+      },
+      {
+        "at": "2026-12-17T05:51:31.277775+00:00",
+        "handle": "Gazette Ministry of Health and Family Welfare",
+        "headline": "Government extends National Medical Commission Secretary Raghav Langer's tenure by one year",
+        "tier": 1,
+        "url": "https://egazette.gov.in/WriteReadData/2026/278866.pdf",
+        "words": [
+          "commission",
+          "departm",
+          "extension",
+          "extraordinary",
+          "family",
+          "gazette",
+          "health",
+          "medical",
+          "ministry",
+          "national",
+          "notification",
+          "secretary",
+          "tenure",
+          "welfare"
+        ]
+      },
+      {
+        "at": "2026-12-17T05:51:31.277775+00:00",
+        "handle": "Gazette Ministry of Skill Development and Entrepreneurship",
+        "headline": "Skill development ministry notifies amendments to Apprenticeship Rules",
+        "tier": 1,
+        "url": "https://egazette.gov.in/WriteReadData/2026/278864.pdf",
+        "words": [
+          "1961",
+          "1992",
+          "act",
+          "amendments",
+          "apprentices",
+          "apprenticeship",
+          "development",
+          "entrepreneurship",
+          "extraordinary",
+          "gazette",
+          "ministry",
+          "rules",
+          "schedule",
+          "skill"
+        ]
+      },
+      {
+        "at": "2026-12-17T05:51:31.277775+00:00",
+        "handle": "Parliament",
+        "headline": "Parliamentary panel to grill Civil Aviation Secretary over recent airline flight disruptions",
+        "tier": 1,
+        "url": "https://sansad.in/rs/committees/committee-meetings",
+        "words": [
+          "2026",
+          "block",
+          "building",
+          "committee",
+          "culture",
+          "dec",
+          "delhi",
+          "ext",
+          "hear",
+          "meetings",
+          "meets",
+          "parliament",
+          "pha",
+          "rajya"
+        ]
       }
     ],
-    "gazette_mark": 278867,
+    "gazette_mark": 278872,
     "gazette_scanned": [
       "CG-BR-E-06102026-276862",
       "CG-BR-E-06102026-276876",
@@ -18169,22 +18169,21 @@
       "CG-RJ-E-17122026-278835",
       "CG-RJ-E-17122026-278843",
       "CG-TL-E-17122026-278846",
-      "CG-DL-E-17122026-278867"
+      "CG-DL-E-17122026-278867",
+      "CG-DL-E-17122026-278864",
+      "CG-DL-E-17122026-278866",
+      "CG-DL-E-17122026-278869",
+      "CG-MH-E-17122026-278872",
+      "CG-RJ-E-17122026-278865"
     ],
     "health": {
       "down": {
         "State: Uttar Pradesh": "2026-12-16T09:36:13.855768+00:00"
       }
     },
-    "last_run": "2026-12-17T05:33:47.302271+00:00",
+    "last_run": "2026-12-17T05:51:31.309561+00:00",
     "pib_mark": 2350753,
     "seen": [
-      "pib:2343627",
-      "pib:2343628",
-      "pib:2343633",
-      "pib:2343647",
-      "pib:2343685",
-      "site:Delhi Police press releases|dp-press:11/30/2026 12:00:00 AM|ONE DRUG TRAFFICKER DETAINED UNDER THE PREVENTION OF ILLICIT TRAFFIC IN NARCOTIC DRUGS AND PSYCHOTROPIC SUBSTANCES ACT, 1988.",
       "pib:2343700",
       "pib:2343702",
       "pib:2343709",
@@ -21178,7 +21177,13 @@
       "gazette:CG-MH-E-17122026-278834",
       "gazette:CG-RJ-E-17122026-278835",
       "gazette:CG-DL-E-17122026-278867",
-      "page:https://www.pmindia.gov.in/en/news_updates/pm-shares-a-sanskrit-subhashitam-highlighting-the-virtues-of-generosity-valour-compassion-and-forgiveness"
+      "page:https://www.pmindia.gov.in/en/news_updates/pm-shares-a-sanskrit-subhashitam-highlighting-the-virtues-of-generosity-valour-compassion-and-forgiveness",
+      "watch:meeting:RS|2433",
+      "gazette:CG-DL-E-17122026-278869",
+      "gazette:CG-DL-E-17122026-278864",
+      "gazette:CG-RJ-E-17122026-278865",
+      "gazette:CG-DL-E-17122026-278866",
+      "gazette:CG-MH-E-17122026-278872"
     ],
     "source_failures": {
       "State: Uttar Pradesh": {
@@ -21278,11 +21283,6 @@
     "nano-banana-pro-preview": "2026-12-08T05:20:02.404319+00:00"
   },
   "handled": [
-    "1796889240358",
-    "1796896431803",
-    "1796900760216",
-    "1796904783803",
-    "1796821034812",
     "1796821156963",
     "1796821199189",
     "1796821370284",
@@ -25480,7 +25480,6 @@
     "1797432300847",
     "1797432869448",
     "1797434230601",
-    "1797435061543",
     "1797437561661",
     "1797447501065",
     "1797447518660",
@@ -25709,7 +25708,6 @@
     "1797469818815",
     "1797473585533",
     "1797476580060",
-    "1797476686158",
     "1797478969845",
     "1790235301900",
     "1790678789619",
@@ -25775,12 +25773,25 @@
     "1797453487332",
     "1797456600030",
     "1797456646002",
-    "1797471472508",
     "1797476890630",
-    "1797478898811",
     "1797478970964",
     "1797481488550",
-    "1797483287378",
+    "1797407355032",
+    "1797411572343",
+    "1797416940207",
+    "1797420657938",
+    "1797453757705",
+    "1797454684641",
+    "1797454685184",
+    "1797464100656",
+    "1797469398739",
+    "1797472148946",
+    "1797473680820",
+    "1797475907944",
+    "1797477285053",
+    "1797480290060",
+    "1797480291399",
+    "1797482846374",
     "1749641400490",
     "1750840795868",
     "1751544000582",
@@ -26968,15 +26979,14 @@
     "1797406426021",
     "1797406589458",
     "1797407057186",
-    "1797407355032",
     "1797408000120",
     "1797408000427",
     "1797408132393",
+    "1797408282267",
     "1797408529764",
     "1797408813979",
     "1797409706122",
     "1797410082078",
-    "1797411572343",
     "1797411600414",
     "1797411960949",
     "1797412440540",
@@ -26996,7 +27006,6 @@
     "1797415238941",
     "1797416589528",
     "1797416636947",
-    "1797416940207",
     "1797417000681",
     "1797417120056",
     "1797417180292",
@@ -27007,7 +27016,6 @@
     "1797420456973",
     "1797420614624",
     "1797420642161",
-    "1797420657938",
     "1797420945861",
     "1797421718226",
     "1797422201896",
@@ -27052,6 +27060,7 @@
     "1797433019792",
     "1797433248850",
     "1797434959680",
+    "1797435061543",
     "1797435417048",
     "1797435465030",
     "1797436080661",
@@ -27092,17 +27101,15 @@
     "1797449702082",
     "1797450120404",
     "1797450480184",
+    "1797450919409",
     "1797451022213",
     "1797451200021",
     "1797451200079",
     "1797451418863",
     "1797452700319",
     "1797453600185",
-    "1797453757705",
     "1797453960771",
     "1797454306501",
-    "1797454684641",
-    "1797454685184",
     "1797455599208",
     "1797456036421",
     "1797456957732",
@@ -27118,7 +27125,6 @@
     "1797461924589",
     "1797462045913",
     "1797462647432",
-    "1797464100656",
     "1797465025941",
     "1797465600641",
     "1797465960612",
@@ -27133,7 +27139,6 @@
     "1797468653369",
     "1797469120660",
     "1797469200759",
-    "1797469398739",
     "1797469762429",
     "1797470372883",
     "1797470520604",
@@ -27142,7 +27147,7 @@
     "1797471000317",
     "1797471223141",
     "1797471393099",
-    "1797472148946",
+    "1797471472508",
     "1797472476198",
     "1797472505262",
     "1797472549298",
@@ -27152,7 +27157,6 @@
     "1797473479269",
     "1797473503077",
     "1797473641533",
-    "1797473680820",
     "1797474011302",
     "1797474189936",
     "1797474301503",
@@ -27162,7 +27166,6 @@
     "1797475035265",
     "1797475520381",
     "1797475645473",
-    "1797475907944",
     "1797475994186",
     "1797476040358",
     "1797476098462",
@@ -27171,6 +27174,7 @@
     "1797476431280",
     "1797476460759",
     "1797476523487",
+    "1797476686158",
     "1797476756816",
     "1797476801667",
     "1797476890428",
@@ -27180,21 +27184,19 @@
     "1797477095869",
     "1797477157077",
     "1797477166647",
-    "1797477285053",
     "1797477857106",
     "1797478045697",
     "1797478081760",
     "1797478213016",
     "1797478425519",
     "1797478500390",
+    "1797478898811",
     "1797479073028",
     "1797479238334",
     "1797479727898",
     "1797479791068",
     "1797479962382",
     "1797480170966",
-    "1797480290060",
-    "1797480291399",
     "1797480322609",
     "1797480491666",
     "1797480540385",
@@ -27208,11 +27210,13 @@
     "1797482107985",
     "1797482476336",
     "1797482584438",
+    "1797482752690",
     "1797482833449",
-    "1797482846374",
     "1797483180945",
     "1797483195515",
     "1797483231342",
+    "1797483287378",
+    "1797483826391",
     "1797483856693",
     "1797484500247",
     "1797484500449",
@@ -27220,6 +27224,7 @@
     "1797484500964",
     "1797484812182",
     "1797485100307",
+    "1797485882464",
     "1797494400527",
     "2344201",
     "2344284",
@@ -27280,51 +27285,9 @@
     "2350707"
   ],
   "last_digest_hour": "2026-12-17T11",
-  "last_success": "2026-12-17T05:31:50.516969+00:00",
+  "last_success": "2026-12-17T05:46:36.962839+00:00",
   "national": {
     "alerted": [
-      {
-        "at": "2026-11-20T15:33:19.044848+00:00",
-        "handle": "Gazette Ministry of Finance",
-        "headline": "New motorable bridge between India and Nepal declared authorized customs post",
-        "tier": 1,
-        "url": "https://egazette.gov.in/WriteReadData/2026/278085.pdf",
-        "words": [
-          "act",
-          "ashigadama",
-          "bridge",
-          "chharchhum",
-          "customs",
-          "darchula",
-          "dharchula",
-          "extraordinary",
-          "finance",
-          "gazette",
-          "ministry",
-          "motorable",
-          "nepal",
-          "notification"
-        ]
-      },
-      {
-        "at": "2026-11-20T17:48:12.433709+00:00",
-        "handle": "MEA media briefings",
-        "headline": "Transcript of Bi-weekly Media Briefing by the Official Spokesperson (November 20, 2026)",
-        "tier": 1,
-        "url": "https://www.mea.gov.in/media-briefings?dtl/41984/Transcript_of_Biweekly_Media_Briefing_by_the_Official_Spokesperson_November_20_2026",
-        "words": [
-          "2026",
-          "briefing",
-          "briefings",
-          "mea",
-          "media",
-          "november",
-          "official",
-          "spokesperson",
-          "transcript",
-          "weekly"
-        ]
-      },
       {
         "at": "2026-11-21T00:16:54.321611+00:00",
         "handle": "Quake USGS",
@@ -36001,15 +35964,56 @@
           "trade",
           "visit"
         ]
+      },
+      {
+        "at": "2026-12-17T05:49:50.909521+00:00",
+        "handle": "Gazette Ministry of Health and Family Welfare",
+        "headline": "Government extends tenure of Raghav Langer as National Medical Commission Secretary",
+        "tier": 1,
+        "url": "https://egazette.gov.in/WriteReadData/2026/278866.pdf",
+        "words": [
+          "commission",
+          "departm",
+          "extension",
+          "extraordinary",
+          "family",
+          "gazette",
+          "health",
+          "medical",
+          "ministry",
+          "national",
+          "notification",
+          "secretary",
+          "tenure",
+          "welfare"
+        ]
+      },
+      {
+        "at": "2026-12-17T05:49:50.909521+00:00",
+        "handle": "Parliament",
+        "headline": "Parliamentary committee to review airline financial viability and passenger rights following disruptions",
+        "tier": 1,
+        "url": "https://sansad.in/rs/committees/committee-meetings",
+        "words": [
+          "2026",
+          "block",
+          "building",
+          "committee",
+          "culture",
+          "dec",
+          "delhi",
+          "ext",
+          "hear",
+          "meetings",
+          "meets",
+          "parliament",
+          "pha",
+          "rajya"
+        ]
       }
     ],
-    "gazette_mark": 278867,
+    "gazette_mark": 278872,
     "gazette_scanned": [
-      "CG-MH-E-05102026-276789",
-      "CG-DL-E-05102026-276786",
-      "SG-DL-E-05102026-276787",
-      "CG-UP-E-05102026-276790",
-      "CG-DL-E-05102026-276785",
       "CG-DL-E-05102026-276794",
       "CG-DL-E-05102026-276795",
       "CG-DL-E-05102026-276791",
@@ -38004,22 +38008,21 @@
       "CG-RJ-E-17122026-278835",
       "CG-RJ-E-17122026-278843",
       "CG-TL-E-17122026-278846",
-      "CG-DL-E-17122026-278867"
+      "CG-DL-E-17122026-278867",
+      "CG-DL-E-17122026-278864",
+      "CG-DL-E-17122026-278866",
+      "CG-DL-E-17122026-278869",
+      "CG-MH-E-17122026-278872",
+      "CG-RJ-E-17122026-278865"
     ],
     "health": {
       "down": {
         "State: Uttar Pradesh": "2026-12-16T09:34:13.861191+00:00"
       }
     },
-    "last_run": "2026-12-17T05:33:00.172514+00:00",
+    "last_run": "2026-12-17T05:49:50.940616+00:00",
     "pib_mark": 2350753,
     "seen": [
-      "site:ai:UN News|https://news.un.org/feed/view/en/story/2026/11/1168900",
-      "site:ai:UN News|https://news.un.org/feed/view/en/story/2026/11/1168905",
-      "site:ai:UN News|https://news.un.org/feed/view/en/story/2026/11/1168904",
-      "site:ai:UN News|https://news.un.org/feed/view/en/story/2026/11/1168903",
-      "watch:meeting:LS|22711",
-      "watch:meeting:LS|22710",
       "page:https://www.pmindia.gov.in/en/news_updates/prm-interacts-with-women-mps-at-the-parliament-canteen-highlights-shared-enthusiasm-for-greater-womens-representation",
       "site:Delhi Police press releases|dp-press:12/1/2026 12:00:00 AM|SPECIAL STAFF, OUTER NORTH DISTRICT, BUSTS INTER STATE ILLICIT LIQUOR SUPPLY RACKET.",
       "site:Delhi Police press releases|dp-press:12/1/2026 12:00:00 AM|ONE ACCUSED ARRESTED BY AATS, ROHINI. 01 PISTOL AND 01 LIVE CARTRIDGE RECOVERED.",
@@ -41013,7 +41016,13 @@
       "gazette:CG-TL-E-17122026-278846",
       "gazette:CG-RJ-E-17122026-278843",
       "page:https://www.pmindia.gov.in/en/news_updates/pm-shares-a-sanskrit-subhashitam-highlighting-the-virtues-of-generosity-valour-compassion-and-forgiveness",
-      "gazette:CG-DL-E-17122026-278867"
+      "gazette:CG-DL-E-17122026-278867",
+      "gazette:CG-RJ-E-17122026-278865",
+      "watch:meeting:RS|2433",
+      "gazette:CG-MH-E-17122026-278872",
+      "gazette:CG-DL-E-17122026-278866",
+      "gazette:CG-DL-E-17122026-278864",
+      "gazette:CG-DL-E-17122026-278869"
     ],
     "source_failures": {
       "State: Uttar Pradesh": {
@@ -41077,7 +41086,44 @@
       "site: WTO"
     ]
   },
-  "news_queue": [],
+  "news_queue": [
+    {
+      "headline": "Tata Electronics to hire 25,000 workers for Tamil Nadu plants",
+      "post": {
+        "created_at": "2026-12-17T05:03:46+00:00",
+        "handle": "News: Big tech platforms",
+        "id": "1797483826391",
+        "is_reply": false,
+        "is_repost": false,
+        "likes": 0,
+        "origin": "Deccan Herald",
+        "reposts": 0,
+        "text": "Tata Electronics to add 25,000 more employees in two Tamil Nadu plants",
+        "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQbGVtek9CMjBfV3FWNXlRTXQ4LVU3ZWlackZhUWI2c1Q2RDhTcDZDT2p3dUhjSjJaSl9YcXFIYTU5Y0stazNPS1FQQkRfdE4xUXpfbGtIYlpGZWpTNzdvWEUxdWVxMGJESm1NLWlLSkpVbkJWd28zbDU3Zzl4d014cjlhMEhkNEM1b1hSMF9FRl9WajRWVmtYZmtYYldWVElVTVFlblBDQlpCVzVpeHJ5VGtJTGh4SmE2Vko2bGQwSk1DNTA?oc=5"
+      },
+      "queued_at": "2026-12-17T05:46:36.867333+00:00",
+      "score": 8.0,
+      "why": "Significant expansion of manufacturing headcount by a major Indian conglomerate."
+    },
+    {
+      "headline": "Arm and Anthropic partner to enable AI agents to control robots",
+      "post": {
+        "created_at": "2026-12-17T05:38:02+00:00",
+        "handle": "News: Global AI",
+        "id": "1797485882464",
+        "is_reply": false,
+        "is_repost": false,
+        "likes": 0,
+        "origin": "India Today",
+        "reposts": 0,
+        "text": "AI is stepping out of your screen as Arm and Anthropic join hands to let agents control real robots",
+        "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPLXVUOHd5eThzWHlpU1BPNzdZeFIxSEdaZm4tNExreXRhOGVoVV9oUDZNeEQwMzg5VHR3NFNzVnhCemczWkxhYi1OUWRZcTB4Um14ZzNQM3ZKWnBSSDhIZmw3Z0I2eWRiVHFWbWxlSGNGTEJPV21OMDRRVDFlOENrSi04aEJ6emZ2ZFI1OU9zRTBkM0hWam01RjVTdW1FLW1uWGxiMktNTUp6QllBQjgyQXR2RHl5TW1abHRvX3JoOUJ3N2dYYjRRZ3lITFhyOTlhY05PaWczcUQweTQ0OXdRNXhDanhORk0ydlZLV1hNV3B6Zm1ZTXRPNWRB0gH_AUFVX3lxTFBDZGtkX0UyZWQxd0Rsb0JUc0ZscjdyczJuTDdDeGlPMVE5bkVjRnV6MC1nY3JTblVUODEtZGhGMVJEbEhOOFhxUDl6R3pqU3YzSWVrSGFOd2IxMlRUWFY2eTdsb0ZsQ2hkQWVGWThKQ2xwMHBjR3UtMXpMN0tCYmJrQWt2VG0wckJQVm9vTklpZkFvVnRnNkxKOHhWNktwRnhnbGJlT3VjYUZKUndRTmFydnJfN1lRbTk2TVFxUm1wVVdfOTJjREpTamFLUUFtNG5GQlE2SHl4Z25ReFozUGpMSEtFUmNoa0RXdHptTFY3QVd3LXJUcjNJQjdoaWdoRQ?oc=5"
+      },
+      "queued_at": "2026-12-17T05:46:36.867333+00:00",
+      "score": 7.0,
+      "why": "Strategic partnership between major AI and semiconductor firms regarding physical AI."
+    }
+  ],
   "page_links": {
     "Airtel": {
       "https://www.airtel.in/press-release/01-2016/airtel-expands-its-4g-footprint-across-15-towns-in-punjab-for-mobile-customers": "2026-09-17T07:46:50.716356+00:00",
@@ -42384,7 +42430,7 @@
     "naukri": 1797417646500,
     "news: big tech platforms": 1797484812182,
     "news: consumer internet india": 1797481598675,
-    "news: global ai": 1797485100307,
+    "news: global ai": 1797485882464,
     "news: global chips": 1797482476336,
     "news: global it services": 1797470869691,
     "news: india ai deeptech": 1797483231342,
@@ -42392,7 +42438,7 @@
     "news: india fintech": 1797480290060,
     "news: india semiconductors": 1797473585533,
     "news: india tech policy": 1797480597729,
-    "news: india telecom": 1797481125289,
+    "news: india telecom": 1797482752690,
     "news: indian it majors": 1797483287378,
     "news: indian it midcaps": 1797480721501,
     "news: pib releases": 1790159940641,
@@ -42423,7 +42469,9 @@
     "zoho": 1797353271170
   },
   "source_health": {
-    "down": {}
+    "down": {
+      "News: India semiconductors": "2026-12-17T05:46:29.602532+00:00"
+    }
   },
   "starlink_faq": {
     "articles": {
@@ -56438,7 +56486,7 @@
         ]
       }
     },
-    "at": "2026-12-17T11:04:34.962031+05:30",
+    "at": "2026-12-17T11:22:13.565099+05:30",
     "missing": {},
     "pending": [
       {
@@ -56534,7 +56582,7 @@
       "e-Gazette - MHA extraordinary",
       "e-Gazette - MeitY"
     ],
-    "last_server_run": "2026-12-17T05:31:51.565817+00:00",
+    "last_server_run": "2026-12-17T05:46:37.993109+00:00",
     "pages": {
       "https://www.enforcementdirectorate.gov.in/performance/performance-summary/": {
         "checked": "2026-12-17T04:47:38.669760+00:00",
@@ -56682,11 +56730,6 @@
       }
     },
     "scanned": [
-      "CG-DL-E-07112026-277785",
-      "CG-DL-E-07112026-277786",
-      "CG-DL-E-07112026-277787",
-      "CG-DL-E-07112026-277789",
-      "CG-DL-E-07112026-277790",
       "CG-DL-E-07112026-277791",
       "CG-DL-E-07112026-277792",
       "CG-DL-E-07112026-277794",
@@ -57344,7 +57387,10 @@
       "CG-DL-E-17112026-277990",
       "CG-DL-E-17112026-277991",
       "CG-DL-E-17122026-278849",
+      "CG-DL-E-17122026-278864",
+      "CG-DL-E-17122026-278866",
       "CG-DL-E-17122026-278867",
+      "CG-DL-E-17122026-278869",
       "CG-DL-E-18092026-276306",
       "CG-DL-E-18092026-276311",
       "CG-DL-E-18092026-276316",
@@ -58176,6 +58222,7 @@
       "CG-MH-E-17112026-277979",
       "CG-MH-E-17112026-277981",
       "CG-MH-E-17122026-278834",
+      "CG-MH-E-17122026-278872",
       "CG-MH-E-18092026-276318",
       "CG-MH-E-18092026-276320",
       "CG-MH-E-18112026-277998",
@@ -58337,6 +58384,7 @@
       "CG-RJ-E-16122026-278837",
       "CG-RJ-E-17122026-278835",
       "CG-RJ-E-17122026-278843",
+      "CG-RJ-E-17122026-278865",
       "CG-RJ-E-18112026-278033",
       "CG-RJ-E-19092026-276315",
       "CG-RJ-E-19102026-277273",
@@ -59805,7 +59853,8 @@
       "meeting:LS|22779",
       "gazette:CG-DL-E-16122026-278852|GAZETTE_MAIL_TO",
       "gazette:CG-DL-E-16122026-278852|GAZETTE_DESKS:law",
-      "gazette:CG-DL-E-16122026-278852|MHA_FINANCE_MAIL_TO"
+      "gazette:CG-DL-E-16122026-278852|MHA_FINANCE_MAIL_TO",
+      "meeting:RS|2433"
     ]
   },
   "x_test": {
@@ -71597,28 +71646,8 @@
     ],
     "gazette_scanned": [],
     "health": {},
-    "last_run": "2026-12-17T05:33:16.625307+00:00",
+    "last_run": "2026-12-17T05:50:00.578918+00:00",
     "seen": [
-      "x:2132417261139021941",
-      "x:2132417535744381312",
-      "x:2132417567780483250",
-      "x:2132417674424803475",
-      "x:2132418088671084578",
-      "x:2132418437184213299",
-      "x:2132418709117440096",
-      "x:2132418824540750283",
-      "x:2132418899341963735",
-      "x:2132419008179872054",
-      "x:2132419012877599186",
-      "x:2132419065138544728",
-      "x:2132419073858298164",
-      "x:2132419823124812215",
-      "x:2132419828233449964",
-      "x:2132420082856759555",
-      "x:2132420248364253507",
-      "x:2132420555370635631",
-      "x:2132421006719631802",
-      "x:2132421093768270195",
       "x:2132421259443245341",
       "x:2132421733789655182",
       "x:2132422642821190052",
@@ -74598,7 +74627,27 @@
       "x:2133433200898974170",
       "x:2133433218892534248",
       "x:2133433735966273611",
-      "x:2133433895358267730"
+      "x:2133433895358267730",
+      "x:2133435425205498222",
+      "x:2133435623004639350",
+      "x:2133435804223680647",
+      "x:2133435845814153577",
+      "x:2133436639326453895",
+      "x:2133436762404114799",
+      "x:2133437210133450956",
+      "x:2133437230983352641",
+      "x:2133437652984877226",
+      "x:2133437960330842207",
+      "x:2133438176249491667",
+      "x:2133438220469964895",
+      "x:2133438476704215460",
+      "x:2133438562620313846",
+      "x:2133438713632018480",
+      "x:2133438824319775125",
+      "x:2133438861258973362",
+      "x:2133438936378946023",
+      "x:2133439047347630491",
+      "x:2133439153652343132"
     ],
     "source_failures": {},
     "sources": []
