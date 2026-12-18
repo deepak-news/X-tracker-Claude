@@ -1,6 +1,6 @@
 {
   "ai_last_fail": "2026-12-15T22:31:43.968886+00:00",
-  "ai_last_ok": "2026-12-18T23:37:02.634661+00:00",
+  "ai_last_ok": "2026-12-18T23:46:21.632303+00:00",
   "alerted": [
     {
       "at": "2026-12-11T05:31:25.731491+00:00",
@@ -18172,7 +18172,7 @@
       },
       "warned": "2026-12-18T09:48:28.635529+00:00"
     },
-    "last_run": "2026-12-18T23:35:19.850926+00:00",
+    "last_run": "2026-12-18T23:47:49.661066+00:00",
     "pib_mark": 2351746,
     "seen": [
       "page:https://www.pmindia.gov.in/en/news_updates/pm-hails-passage-of-landmark-bills-in-lok-sabha-calls-it-fulfillment-of-aspirations-pending-for-30-40-years",
@@ -21274,8 +21274,6 @@
     "nano-banana-pro-preview": "2026-12-08T05:20:02.404319+00:00"
   },
   "handled": [
-    "1797127259165",
-    "1797054179708",
     "1797065986621",
     "1797046500585",
     "1797068722312",
@@ -25420,7 +25418,6 @@
     "1797595634551",
     "1797596864032",
     "1797597720791",
-    "1797598620324",
     "1797519609569",
     "1797574334538",
     "1797578186050",
@@ -25700,7 +25697,6 @@
     "1797560221884",
     "1797562185876",
     "1797595500946",
-    "1797614160828",
     "1797616359477",
     "1789631218001",
     "1789631218188",
@@ -25785,7 +25781,6 @@
     "1797606909506",
     "1797607020873",
     "1797608868445",
-    "1797617280035",
     "1797618248958",
     "1797627812318",
     "1797629579707",
@@ -25793,11 +25788,18 @@
     "1797550201553",
     "1797560580633",
     "1797589980351",
-    "1797600101030",
     "1797607972082",
     "1797609445035",
     "1797619693130",
     "1797619966561",
+    "1797559800937",
+    "1797580461763",
+    "1797588009668",
+    "1797598620099",
+    "1797600101765",
+    "1797601320366",
+    "1797609382080",
+    "1797610628757",
     "1751544000582",
     "1752163200631",
     "1752580800211",
@@ -26996,7 +26998,6 @@
     "1797557092953",
     "1797557439341",
     "1797559594732",
-    "1797559800937",
     "1797559893728",
     "1797560839637",
     "1797561358891",
@@ -27034,7 +27035,6 @@
     "1797579240283",
     "1797580219341",
     "1797580452657",
-    "1797580461763",
     "1797580800026",
     "1797580800044",
     "1797580800180",
@@ -27058,7 +27058,6 @@
     "1797587858214",
     "1797587858609",
     "1797587874159",
-    "1797588009668",
     "1797588033777",
     "1797588080401",
     "1797588724602",
@@ -27084,16 +27083,15 @@
     "1797597107077",
     "1797598350182",
     "1797598378098",
-    "1797598620099",
+    "1797598620324",
     "1797599621240",
     "1797599634759",
     "1797599808232",
     "1797600019203",
-    "1797600101765",
+    "1797600101030",
     "1797600231690",
     "1797600341801",
     "1797600945102",
-    "1797601320366",
     "1797601500341",
     "1797601800024",
     "1797602409644",
@@ -27117,7 +27115,6 @@
     "1797608321266",
     "1797608351491",
     "1797609360265",
-    "1797609382080",
     "1797609389516",
     "1797609600326",
     "1797609600455",
@@ -27128,7 +27125,6 @@
     "1797610140720",
     "1797610203822",
     "1797610560934",
-    "1797610628757",
     "1797610720977",
     "1797610789363",
     "1797611176219",
@@ -27137,6 +27133,7 @@
     "1797612559201",
     "1797613068465",
     "1797613819910",
+    "1797614160828",
     "1797614433716",
     "1797614678739",
     "1797614800183",
@@ -27148,6 +27145,7 @@
     "1797616260477",
     "1797616884157",
     "1797617210344",
+    "1797617280035",
     "1797617291237",
     "1797617293476",
     "1797617297215",
@@ -27202,7 +27200,9 @@
     "1797633180541",
     "1797633240538",
     "1797635153495",
+    "1797636222648",
     "1797636460919",
+    "1797636688299",
     "2344201",
     "2344284",
     "2344307",
@@ -27276,7 +27276,7 @@
     "2351746"
   ],
   "last_digest_hour": "2026-12-19T05",
-  "last_success": "2026-12-18T23:31:44.012522+00:00",
+  "last_success": "2026-12-18T23:46:22.462312+00:00",
   "national": {
     "alerted": [
       {
@@ -37993,10 +37993,9 @@
       },
       "warned": "2026-12-18T09:47:51.687295+00:00"
     },
-    "last_run": "2026-12-18T23:33:48.402918+00:00",
+    "last_run": "2026-12-18T23:47:39.891589+00:00",
     "pib_mark": 2351746,
     "seen": [
-      "site:Delhi Police press releases|dp-press:12/3/2026 12:00:00 AM|EIGHT DESPERATE CRIMINALS ARRESTED BY NEW DELHI DISTRICT POLICE IN Rs 30 LAKH CASH HEIST, Rs 29.29 LAKH CASH AND FOUR MOTORCYCLES RECOVERED",
       "watch:bulletin:RS|2026-12-03|Bulletin Part-II",
       "site:ai:UN News|https://news.un.org/feed/view/en/story/2026/12/1168921",
       "watch:bulletin:RS|2026-12-03|Bulletin Part-I",
@@ -40493,6 +40492,7 @@
       "site:Delhi Police press releases|dp-press:12/18/2026 12:00:00 AM|MAJOR CRACKDOWN ON INTERSTATE LIQUOR SMUGGLING. BOOTLEGGER ARRESTED, 3,500 QUARTERS OF ILLICIT LIQUOR SEIZED",
       "site:Delhi Police press releases|dp-press:12/18/2026 12:00:00 AM|DELHI POLICE PUBLIC SCHOOL, NEW POLICE LINES, KINGSWAY CAMP. Felicitation Ceremony Celebrates Excellence and Achievements of Students",
       "site:Delhi Police press releases|dp-press:12/18/2026 12:00:00 AM|DWARKA DISTRICT POLICE ORGANISES \u201cNASHA NOT COOL\u201d AWARENESS RALLY WITH STUDENTS OF GOVT CO ED SR SEC SCHOOL, SECTOR 22, DWARKA.",
+      "watch:pr:LS|3328",
       "feed:https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64215",
       "feed:https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64216",
       "feed:https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64217",
@@ -40925,7 +40925,6 @@
       "feed:https://www.telangana.gov.in/videos/2026/12/honble-cm-sri-a-revanth-reddy-participates-in-the-valedictory-session-of-invest-telangana-global-summit-2026-at-bharat-future-city-hyd-2/",
       "feed:http://www.niti.gov.in/node/2500",
       "feed:http://www.niti.gov.in/node/2501",
-      "watch:pr:LS|3328",
       "feed:http://www.presidentofindia.gov.in/speeches/address-honble-president-india-smt-droupadi-murmu-3-rd-edition-auroville-literature",
       "site:Delhi Police press releases|dp-press:12/18/2026 12:00:00 AM|3 snatcher caught red handed one snatched mobile phone and 2 other mobile phones recovered by staff of PS HNRS, Railways",
       "site:Delhi Police press releases|dp-press:12/18/2026 12:00:00 AM|Hon\u2019ble Lieutenant Governor Inaugurated \u201cKaushalVikas Kendra\u201d in South West District",
@@ -40995,7 +40994,8 @@
       "page:https://internal.imd.gov.in/press_release/20261218_pr_5639.pdf",
       "page:https://internal.imd.gov.in/press_release/20261218_pr_5638.pdf",
       "site:ai:UN News|https://news.un.org/feed/view/en/story/2026/12/1169031",
-      "site:ai:UN News|https://news.un.org/feed/view/en/story/2026/12/1169032"
+      "site:ai:UN News|https://news.un.org/feed/view/en/story/2026/12/1169032",
+      "quake:ncs:S1lzYlc3cXI4blVvcW1Ra29IekFBUT09"
     ],
     "source_failures": {
       "State: Uttar Pradesh": {
@@ -42373,7 +42373,7 @@
     "news: big tech platforms": 1797633240538,
     "news: consumer internet india": 1797622511240,
     "news: global ai": 1797635153495,
-    "news: global chips": 1797633180541,
+    "news: global chips": 1797636222648,
     "news: global it services": 1797598620324,
     "news: india ai deeptech": 1797625140718,
     "news: india edtech gaming": 1797622566883,
@@ -42384,7 +42384,7 @@
     "news: indian it majors": 1797625999458,
     "news: indian it midcaps": 1797589380829,
     "news: pib releases": 1790159940641,
-    "news: tech leaders": 1797636460919,
+    "news: tech leaders": 1797636688299,
     "nvidia": 1797267657467,
     "nvidia blog": 1797526835953,
     "openai": 1797593400149,
@@ -56452,7 +56452,7 @@
         ]
       }
     },
-    "at": "2026-12-19T05:06:10.741888+05:30",
+    "at": "2026-12-19T05:18:35.611954+05:30",
     "missing": {},
     "pending": [
       {
@@ -56548,17 +56548,17 @@
       "e-Gazette - MHA extraordinary",
       "e-Gazette - MeitY"
     ],
-    "last_server_run": "2026-12-18T23:31:45.145893+00:00",
+    "last_server_run": "2026-12-18T23:46:23.535618+00:00",
     "pages": {
       "https://www.enforcementdirectorate.gov.in/performance/performance-summary/": {
-        "checked": "2026-12-18T21:33:09.873763+00:00",
+        "checked": "2026-12-18T23:47:26.284060+00:00",
         "hash": "eac6b26a5cd6e9ac7f267bd88ce76f760e742c7852c6a223196cc04a575ff6ef",
         "lines": [
           "Sr.No | Title | Download"
         ]
       },
       "https://www.enforcementdirectorate.gov.in/performance/restitution-of-properties-assets/": {
-        "checked": "2026-12-18T21:33:01.234316+00:00",
+        "checked": "2026-12-18T23:47:18.849108+00:00",
         "hash": "88793739bdcf07239f85ad34eee8d947949c2cfb6c21d6adfb508d886f688b07",
         "lines": [
           "Sr. No. | Case Details | Quantum of Assets Restored (Rs. in Crore)",
@@ -56634,7 +56634,7 @@
         ]
       },
       "https://www.enforcementdirectorate.gov.in/performance/statistics/": {
-        "checked": "2026-12-18T21:33:05.842299+00:00",
+        "checked": "2026-12-18T23:47:22.588540+00:00",
         "hash": "7b3e28ce1fe3d4144d3c2ac8b8d392784ab8ea0889dd610a2bcd2c4902c1f6fe",
         "lines": [
           "Key details of PMLA cases up to 31.03.2026",
@@ -56689,10 +56689,10 @@
       "last": {
         "calendar": "2026-12-18T18:02:23.728729+00:00",
         "ls_reports": "2026-12-18T23:17:08.212180+00:00",
-        "rs_committee_press": "2026-12-18T21:32:55.275062+00:00",
-        "rs_press": "2026-12-18T21:32:50.344413+00:00",
-        "rs_reports": "2026-12-18T21:32:45.727026+00:00",
-        "rs_updates": "2026-12-18T21:32:57.012117+00:00"
+        "rs_committee_press": "2026-12-18T23:47:13.344797+00:00",
+        "rs_press": "2026-12-18T23:47:08.743853+00:00",
+        "rs_reports": "2026-12-18T23:47:03.970973+00:00",
+        "rs_updates": "2026-12-18T23:47:14.879972+00:00"
       }
     },
     "scanned": [
@@ -71679,7 +71679,7 @@
     ],
     "gazette_scanned": [],
     "health": {},
-    "last_run": "2026-12-18T23:33:51.235270+00:00",
+    "last_run": "2026-12-18T23:47:42.434082+00:00",
     "seen": [
       "x:2133074574673932732",
       "x:2133074728268996629",
