@@ -1,6 +1,6 @@
 {
   "ai_last_fail": "2026-12-15T22:31:43.968886+00:00",
-  "ai_last_ok": "2026-12-18T04:34:25.449776+00:00",
+  "ai_last_ok": "2026-12-18T04:49:48.885300+00:00",
   "alerted": [
     {
       "at": "2026-12-10T10:31:37.382159+00:00",
@@ -18193,12 +18193,9 @@
       },
       "warned": "2026-12-17T09:48:19.112552+00:00"
     },
-    "last_run": "2026-12-18T04:33:20.727082+00:00",
+    "last_run": "2026-12-18T04:48:17.054687+00:00",
     "pib_mark": 2351248,
     "seen": [
-      "pib:2344443",
-      "pib:2344460",
-      "pib:2344472",
       "pib:2344468",
       "pib:2344476",
       "pib:2344487",
@@ -21195,7 +21192,10 @@
       "site:Delhi Police press releases|dp-press:12/17/2026 12:00:00 AM|SOUTH DISTRICT ORGANISES MASSIVE ANTI DRUG AWARENESS MARCH UNDER \u201cNASHA NOT COOL 2 0\u201d CAMPAIGN",
       "pib:2351247",
       "pib:2351246",
-      "pib:2351248"
+      "pib:2351248",
+      "site:ICC|release|icc-announces-three-east-asia-pacific-pathway-events-for-2027",
+      "site:Delhi Police press releases|dp-press:12/17/2026 12:00:00 AM|PROCLAIMED OFFENDER WANTED IN A 21 YEAR OLD THEFT CASE APPREHENDED BY PS JANAKPURI AFTER EVADING ARREST FOR OVER 15 YEARS",
+      "site:Delhi Police press releases|dp-press:12/17/2026 12:00:00 AM|NORTHERN RANGE TRAFFIC TEAM RECORDS 5 75 persantage RISE IN PROSECUTIONS 59,985 CHALLANS ISSUED IN SEPTEMBER 2026"
     ],
     "source_failures": {
       "State: Uttar Pradesh": {
@@ -21295,15 +21295,6 @@
     "nano-banana-pro-preview": "2026-12-08T05:20:02.404319+00:00"
   },
   "handled": [
-    "1796998608617",
-    "1796302800168",
-    "1796941575086",
-    "1796962009603",
-    "1796967838704",
-    "1796973136874",
-    "1796973712033",
-    "1796996825310",
-    "1796982248183",
     "1796986434352",
     "1796996700069",
     "1796998903082",
@@ -25668,7 +25659,6 @@
     "1797489844286",
     "1797495866212",
     "1797510946297",
-    "1797531198314",
     "1797538680137",
     "1797540764480",
     "1797561519685",
@@ -25700,7 +25690,6 @@
     "1797479340830",
     "1797479470009",
     "1797486950985",
-    "1797503400685",
     "1797527940538",
     "1797536580937",
     "1797546610775",
@@ -25743,11 +25732,20 @@
     "1797545459604",
     "1797547320781",
     "1797551395687",
-    "1797560202435",
     "1797561547404",
     "1797561708386",
     "1797562973655",
     "1797564790560",
+    "1797482584438",
+    "1797503400125",
+    "1797507732053",
+    "1797520768517",
+    "1797522815186",
+    "1797534436394",
+    "1797539302269",
+    "1797555724898",
+    "1797566943533",
+    "1797567645655",
     "1751544000582",
     "1752163200631",
     "1752580800211",
@@ -26924,7 +26922,6 @@
     "1797465600032",
     "1797465600100",
     "1797477068360",
-    "1797482584438",
     "1797483231342",
     "1797483287378",
     "1797484503912",
@@ -26978,7 +26975,7 @@
     "1797503038110",
     "1797503340207",
     "1797503340540",
-    "1797503400125",
+    "1797503400685",
     "1797503520274",
     "1797503580049",
     "1797503580576",
@@ -26994,7 +26991,6 @@
     "1797507148929",
     "1797507218671",
     "1797507233920",
-    "1797507732053",
     "1797508232162",
     "1797508483175",
     "1797508498539",
@@ -27041,13 +27037,11 @@
     "1797520380680",
     "1797520550655",
     "1797520639247",
-    "1797520768517",
     "1797520874186",
     "1797521275435",
     "1797521520531",
     "1797522120224",
     "1797522385418",
-    "1797522815186",
     "1797522895071",
     "1797523200995",
     "1797523681697",
@@ -27093,6 +27087,7 @@
     "1797530510424",
     "1797530730532",
     "1797530994853",
+    "1797531198314",
     "1797531414677",
     "1797531628231",
     "1797531713651",
@@ -27111,7 +27106,6 @@
     "1797533098116",
     "1797534069257",
     "1797534308270",
-    "1797534436394",
     "1797534473372",
     "1797534690632",
     "1797535062500",
@@ -27120,7 +27114,6 @@
     "1797536013110",
     "1797536459082",
     "1797536628574",
-    "1797539302269",
     "1797540749981",
     "1797541020297",
     "1797541200084",
@@ -27164,7 +27157,6 @@
     "1797555600345",
     "1797555600910",
     "1797555720672",
-    "1797555724898",
     "1797556050784",
     "1797556366050",
     "1797556627499",
@@ -27174,6 +27166,7 @@
     "1797558120382",
     "1797558235133",
     "1797558357071",
+    "1797558420673",
     "1797558485150",
     "1797559020156",
     "1797559200003",
@@ -27186,6 +27179,7 @@
     "1797559839279",
     "1797559893728",
     "1797559980767",
+    "1797560202435",
     "1797560221884",
     "1797560275657",
     "1797560502450",
@@ -27223,13 +27217,19 @@
     "1797566318792",
     "1797566559389",
     "1797566603855",
-    "1797566943533",
+    "1797566943037",
     "1797567231216",
     "1797567327209",
     "1797567397074",
     "1797567409402",
-    "1797567645655",
+    "1797567731053",
     "1797567766526",
+    "1797568200116",
+    "1797568371985",
+    "1797568373655",
+    "1797568380330",
+    "1797568591598",
+    "1797568596481",
     "1797580800044",
     "1797580800180",
     "2344201",
@@ -27297,7 +27297,7 @@
     "2351116"
   ],
   "last_digest_hour": "2026-12-18T10",
-  "last_success": "2026-12-18T04:31:34.286788+00:00",
+  "last_success": "2026-12-18T04:46:30.971907+00:00",
   "national": {
     "alerted": [
       {
@@ -38024,12 +38024,9 @@
       },
       "warned": "2026-12-17T09:47:44.250037+00:00"
     },
-    "last_run": "2026-12-18T04:32:54.035964+00:00",
+    "last_run": "2026-12-18T04:47:38.390516+00:00",
     "pib_mark": 2351248,
     "seen": [
-      "site:ai:UN News|https://news.un.org/feed/view/en/story/2026/12/1168913",
-      "site:ai:UN News|https://news.un.org/feed/view/en/story/2026/12/1168914",
-      "feed:https://www.sebi.gov.in/enforcement/recovery-proceedings/nov-2026/release-order-dated-november-27-2026-issued-under-rc-no-9320-of-2026-drawn-against-satyen-bhupendra-dalal-pan-aacpd0426f-in-the-matter-of-veerkrupa-jewellers-limited-_105976.html",
       "page:https://www.pmindia.gov.in/en/news_updates/pm-condoles-the-demise-of-shri-abhijit-gangopadhyay",
       "watch:bill:158|2026|THE CONSTITUTION (ONE HUNDRED AND THIRTY-SECOND AMENDMENT) B|passed-ls",
       "watch:bill:160|2026|THE UNION TERRITORIES LAWS (AMENDMENT) SECOND BILL, 2026|passed-ls",
@@ -41026,7 +41023,10 @@
       "site:Delhi Police press releases|dp-press:12/17/2026 12:00:00 AM|SOUTH DISTRICT ORGANISES MASSIVE ANTI DRUG AWARENESS MARCH UNDER \u201cNASHA NOT COOL 2 0\u201d CAMPAIGN",
       "pib:2351246",
       "pib:2351247",
-      "pib:2351248"
+      "pib:2351248",
+      "site:ICC|release|icc-announces-three-east-asia-pacific-pathway-events-for-2027",
+      "site:Delhi Police press releases|dp-press:12/17/2026 12:00:00 AM|PROCLAIMED OFFENDER WANTED IN A 21 YEAR OLD THEFT CASE APPREHENDED BY PS JANAKPURI AFTER EVADING ARREST FOR OVER 15 YEARS",
+      "site:Delhi Police press releases|dp-press:12/17/2026 12:00:00 AM|NORTHERN RANGE TRAFFIC TEAM RECORDS 5 75 persantage RISE IN PROSECUTIONS 59,985 CHALLANS ISSUED IN SEPTEMBER 2026"
     ],
     "source_failures": {
       "State: Uttar Pradesh": {
@@ -41090,7 +41090,26 @@
       "site: WTO"
     ]
   },
-  "news_queue": [],
+  "news_queue": [
+    {
+      "headline": "Anthropic brings new voice features to Claude",
+      "post": {
+        "created_at": "2026-12-18T04:33:00+00:00",
+        "handle": "News: Global AI",
+        "id": "1797568380330",
+        "is_reply": false,
+        "is_repost": false,
+        "likes": 0,
+        "origin": "The Times of India",
+        "reposts": 0,
+        "text": "Anthropic brings new voice features to Claude: Users can now dictate emails, translate conversations and",
+        "url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxNVlBvRlVaRlZMT052SW9wcjluTElxNEtLeTNxNU5BdWxIUkc2VGw4U1RNaW8zVTR6Q1ZCcEtHS1kyWk9tdjlPYS1TMWlqamZZMzZpTTJ1V01vZnNCLXdUWHdseEtZZG1PNXk1X3VnZi1uMER5NE9oZTdkOU81WWxPUm8wN3RGXzdDZzdEY1Z5Mk5CTGdlMmU3aTB2MTJMU2N1bUN0RTUwTUtSSHNBRXQ0RlE4R1FmV09kdGMtcFBaMW9rcS1BQmpZbGZWNWZZOHE3WDV4YkFQaENyTXh4SXNxZTYyV0pwZ3c4eWU0WjUwVU53cHgxRlpzSm9tUDdMY2RYSlhGMnlZVzJ1dmpFQXFJY3g0NDJkaTBJOGfSAZ8CQVVfeXFMTjRuVFVOWWtYdXpLODBRVmFTdEJiemx2RmJuLTV5eXlUUVlnZVN3cTdScUVWbjRwTkx1SlhHZk1EdHJTZUF5WXhmN1Ztb1MyVWE1SktqNzh6TUQ3SEZ3dkxTREJ6Z2FxaEZhSHprcW5MSFdXNEQwXzJhQVFSNlJSMm90RjVLUkVzZ09RdmlzU196d0dUS2dtNlNkRWphRUZGWi1iVTlLTmR6X0RJMzRuRjAzdFdTS21lUzc1eXdJY0JDZVdUMFVGcE5lVkVQRG9KcDhaVkpnODZ1Q3ZsVDR0SHNlZ0xOZjY5SklzM1RaMUlST2lKdmZET3ZLMml1WnQxQlY4dkxDdDdwaTZrR1V6YmxKODJJcDdsX0xzZ0x1dWM?oc=5"
+      },
+      "queued_at": "2026-12-18T04:46:30.834832+00:00",
+      "score": 7.0,
+      "why": "Major AI company product update with real specifics from Anthropic, scoring 7+ as a wire story disclosure."
+    }
+  ],
   "page_links": {
     "Airtel": {
       "https://www.airtel.in/press-release/01-2016/airtel-expands-its-4g-footprint-across-15-towns-in-punjab-for-mobile-customers": "2026-09-17T07:46:50.716356+00:00",
@@ -42399,9 +42418,9 @@
     "microsoft service status": 1797260489873,
     "mistral ai": 1797508806910,
     "naukri": 1797417646500,
-    "news: big tech platforms": 1797565500468,
+    "news: big tech platforms": 1797568200116,
     "news: consumer internet india": 1797566559389,
-    "news: global ai": 1797567645655,
+    "news: global ai": 1797568591598,
     "news: global chips": 1797567397074,
     "news: global it services": 1797567409402,
     "news: india ai deeptech": 1797555600345,
@@ -42413,7 +42432,7 @@
     "news: indian it majors": 1797564790560,
     "news: indian it midcaps": 1797563836534,
     "news: pib releases": 1790159940641,
-    "news: tech leaders": 1797567327209,
+    "news: tech leaders": 1797568596481,
     "nvidia": 1797267657467,
     "nvidia blog": 1797526835953,
     "openai": 1797526800637,
@@ -56478,7 +56497,7 @@
         ]
       }
     },
-    "at": "2026-12-18T10:04:11.510599+05:30",
+    "at": "2026-12-18T10:19:15.220215+05:30",
     "missing": {},
     "pending": [
       {
@@ -56590,7 +56609,7 @@
       "e-Gazette - MHA extraordinary",
       "e-Gazette - MeitY"
     ],
-    "last_server_run": "2026-12-18T04:31:35.227916+00:00",
+    "last_server_run": "2026-12-18T04:46:32.167266+00:00",
     "pages": {
       "https://www.enforcementdirectorate.gov.in/performance/performance-summary/": {
         "checked": "2026-12-18T04:32:36.437541+00:00",
@@ -59891,15 +59910,6 @@
   },
   "x_test": {
     "alerted": [
-      {
-        "at": "2026-12-13T12:16:49.471012+00:00",
-        "headline": "Uttar Pradesh distributes tablets and launches development projects worth Rs 2,940 crore.",
-        "url": "https://x.com/myogiadityanath/status/2132080812447203404",
-        "words": [
-          "digitally",
-          "empowered"
-        ]
-      },
       {
         "at": "2026-12-13T13:18:04.319090+00:00",
         "headline": "CJI Surya Kant urges state governments to avoid filing routine litigation against citizens.",
@@ -71832,24 +71842,44 @@
           "underlying",
           "verdict"
         ]
+      },
+      {
+        "at": "2026-12-18T04:47:54.878561+00:00",
+        "headline": "India signs trade agreements with US, EU, and Canada",
+        "url": "https://x.com/PIB_India/status/2133782133873520938",
+        "words": [
+          "acce",
+          "across",
+          "agreements",
+          "aim",
+          "avenues",
+          "bilateral",
+          "boost",
+          "businesses",
+          "canada",
+          "economies",
+          "enterprise",
+          "expand",
+          "largest",
+          "leadership",
+          "market",
+          "narendramodi",
+          "opening",
+          "reflects",
+          "some",
+          "talent",
+          "three",
+          "trade",
+          "tradedealhattrick",
+          "vision",
+          "world"
+        ]
       }
     ],
     "gazette_scanned": [],
     "health": {},
-    "last_run": "2026-12-18T04:33:09.059706+00:00",
+    "last_run": "2026-12-18T04:47:54.878828+00:00",
     "seen": [
-      "x:2132743374780469502",
-      "x:2132743665751928920",
-      "x:2132743713248203260",
-      "x:2132743813903044957",
-      "x:2132744439546442217",
-      "x:2132744936978264116",
-      "x:2132744986118799702",
-      "x:2132745680955592789",
-      "x:2132745756218171564",
-      "x:2132745836610400431",
-      "x:2132746044467466405",
-      "x:2132746191553331201",
       "x:2132746427352653948",
       "x:2132746803464605877",
       "x:2132746921957560498",
@@ -74837,7 +74867,19 @@
       "x:2133780127851196843",
       "x:2133780256507252996",
       "x:2133780432370196845",
-      "x:2133781198950498679"
+      "x:2133781198950498679",
+      "x:2133781804167410144",
+      "x:2133782037081591936",
+      "x:2133782055461011603",
+      "x:2133782082203906176",
+      "x:2133782133873520938",
+      "x:2133782540251197655",
+      "x:2133783061464842696",
+      "x:2133783085598785815",
+      "x:2133783354155954450",
+      "x:2133783703260434545",
+      "x:2133784384390242329",
+      "x:2133784651072512422"
     ],
     "source_failures": {},
     "sources": []
