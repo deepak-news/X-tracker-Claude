@@ -1,6 +1,6 @@
 {
   "ai_last_fail": "2026-12-15T22:31:43.968886+00:00",
-  "ai_last_ok": "2026-12-18T22:33:56.422143+00:00",
+  "ai_last_ok": "2026-12-18T22:48:24.104943+00:00",
   "alerted": [
     {
       "at": "2026-12-11T05:31:25.731491+00:00",
@@ -18172,11 +18172,9 @@
       },
       "warned": "2026-12-18T09:48:28.635529+00:00"
     },
-    "last_run": "2026-12-18T22:32:53.760415+00:00",
+    "last_run": "2026-12-18T22:48:25.096678+00:00",
     "pib_mark": 2351746,
     "seen": [
-      "feed:http://www.presidentofindia.gov.in/speeches/bhaarata-kai-raasatarapatai-saraimatai-daraaupadai-mauramau-kaa-ekalavaya-maodala",
-      "watch:bulletin:RS|2026-12-02|Bulletin Part-I",
       "page:https://www.pmindia.gov.in/en/news_updates/pm-hails-passage-of-landmark-bills-in-lok-sabha-calls-it-fulfillment-of-aspirations-pending-for-30-40-years",
       "mea:41977",
       "page:https://internal.imd.gov.in/press_release/20261027_pr_5437.pdf",
@@ -21174,7 +21172,9 @@
       "gazette:CG-DL-E-18122026-278936",
       "gazette:CG-DL-E-18122026-278935",
       "page:https://internal.imd.gov.in/press_release/20261218_pr_5639.pdf",
-      "page:https://internal.imd.gov.in/press_release/20261218_pr_5638.pdf"
+      "page:https://internal.imd.gov.in/press_release/20261218_pr_5638.pdf",
+      "site:ai:UN News|https://news.un.org/feed/view/en/story/2026/12/1169032",
+      "site:ai:UN News|https://news.un.org/feed/view/en/story/2026/12/1169031"
     ],
     "source_failures": {
       "State: Uttar Pradesh": {
@@ -21274,10 +21274,6 @@
     "nano-banana-pro-preview": "2026-12-08T05:20:02.404319+00:00"
   },
   "handled": [
-    "1797040920793",
-    "1797041160232",
-    "1797041640156",
-    "1797063701815",
     "1797042548466",
     "1797042600583",
     "1797096228346",
@@ -25692,7 +25688,6 @@
     "1797603780524",
     "1797609724898",
     "1797612060314",
-    "1797613831710",
     "1795075200479",
     "1796817659871",
     "1797357600063",
@@ -25774,7 +25769,6 @@
     "1797612235627",
     "1797623580675",
     "1797625140788",
-    "1797625999458",
     "1797629400707",
     "1797567327209",
     "1797598803734",
@@ -25785,14 +25779,20 @@
     "1797617297215",
     "1797575995445",
     "1797589800810",
-    "1797589980351",
     "1797591379975",
     "1797607020873",
     "1797617916480",
-    "1797625140718",
-    "1797625292788",
     "1797626100108",
-    "1797626236900",
+    "1795132800580",
+    "1797609382453",
+    "1797612749916",
+    "1797617280035",
+    "1797620836900",
+    "1797621324494",
+    "1797622094013",
+    "1797623040351",
+    "1797624180436",
+    "1797625260788",
     "1751544000582",
     "1752163200631",
     "1752580800211",
@@ -26610,7 +26610,6 @@
     "1795083187400",
     "1795103947594",
     "1795115096324",
-    "1795132800580",
     "1795132800645",
     "1795132800698",
     "1795165260241",
@@ -26981,6 +26980,7 @@
     "1797551395687",
     "1797552000258",
     "1797552000533",
+    "1797552000724",
     "1797552900317",
     "1797553359758",
     "1797553800632",
@@ -27063,6 +27063,7 @@
     "1797589737050",
     "1797589920506",
     "1797589980149",
+    "1797589980351",
     "1797591730470",
     "1797592192851",
     "1797592487301",
@@ -27118,7 +27119,6 @@
     "1797608868445",
     "1797609360265",
     "1797609382080",
-    "1797609382453",
     "1797609389516",
     "1797609600326",
     "1797609600455",
@@ -27136,9 +27136,9 @@
     "1797612240226",
     "1797612559201",
     "1797612744453",
-    "1797612749916",
     "1797613068465",
     "1797613819910",
+    "1797613831710",
     "1797614433716",
     "1797614678739",
     "1797614800183",
@@ -27150,7 +27150,6 @@
     "1797616260477",
     "1797616884157",
     "1797617210344",
-    "1797617280035",
     "1797617291237",
     "1797617293476",
     "1797617400168",
@@ -27166,31 +27165,30 @@
     "1797620121855",
     "1797620400885",
     "1797620404035",
-    "1797620836900",
-    "1797621324494",
+    "1797620671982",
     "1797621420143",
-    "1797622094013",
     "1797622250045",
     "1797622281734",
     "1797622456177",
     "1797622478281",
     "1797622520657",
     "1797622566655",
-    "1797623040351",
     "1797623041661",
     "1797623736916",
     "1797623740145",
     "1797623938797",
     "1797624001405",
     "1797624047389",
-    "1797624180436",
     "1797624590425",
     "1797624663916",
-    "1797625260788",
+    "1797625140718",
+    "1797625292788",
     "1797625762393",
     "1797625806032",
     "1797625815796",
+    "1797625999458",
     "1797626100347",
+    "1797626236900",
     "1797626693643",
     "1797626906910",
     "1797627812318",
@@ -27202,6 +27200,8 @@
     "1797630094405",
     "1797630420916",
     "1797630444673",
+    "1797632040996",
+    "1797632520436",
     "1797633040810",
     "2344201",
     "2344284",
@@ -27276,7 +27276,7 @@
     "2351746"
   ],
   "last_digest_hour": "2026-12-19T04",
-  "last_success": "2026-12-18T22:31:50.772331+00:00",
+  "last_success": "2026-12-18T22:46:39.819962+00:00",
   "national": {
     "alerted": [
       {
@@ -37993,11 +37993,9 @@
       },
       "warned": "2026-12-18T09:47:51.687295+00:00"
     },
-    "last_run": "2026-12-18T22:32:39.894824+00:00",
+    "last_run": "2026-12-18T22:47:51.039756+00:00",
     "pib_mark": 2351746,
     "seen": [
-      "watch:bulletin:LS|2026-12-03|Bulletin-II",
-      "watch:pr:LS|3302",
       "site:Delhi Police press releases|dp-press:12/3/2026 12:00:00 AM|EIGHT DESPERATE CRIMINALS ARRESTED BY NEW DELHI DISTRICT POLICE IN Rs 30 LAKH CASH HEIST, Rs 29.29 LAKH CASH AND FOUR MOTORCYCLES RECOVERED",
       "watch:bulletin:RS|2026-12-03|Bulletin Part-II",
       "site:ai:UN News|https://news.un.org/feed/view/en/story/2026/12/1168921",
@@ -40995,7 +40993,9 @@
       "site:ai:UN News|https://news.un.org/feed/view/en/story/2026/12/1169027",
       "gazette:CG-DL-E-18122026-278935",
       "page:https://internal.imd.gov.in/press_release/20261218_pr_5639.pdf",
-      "page:https://internal.imd.gov.in/press_release/20261218_pr_5638.pdf"
+      "page:https://internal.imd.gov.in/press_release/20261218_pr_5638.pdf",
+      "site:ai:UN News|https://news.un.org/feed/view/en/story/2026/12/1169031",
+      "site:ai:UN News|https://news.un.org/feed/view/en/story/2026/12/1169032"
     ],
     "source_failures": {
       "State: Uttar Pradesh": {
@@ -42372,7 +42372,7 @@
     "naukri": 1797417646500,
     "news: big tech platforms": 1797623938797,
     "news: consumer internet india": 1797622094013,
-    "news: global ai": 1797630444673,
+    "news: global ai": 1797632520436,
     "news: global chips": 1797633040810,
     "news: global it services": 1797598620324,
     "news: india ai deeptech": 1797625140718,
@@ -56452,17 +56452,9 @@
         ]
       }
     },
-    "at": "2026-12-19T04:03:44.844567+05:30",
+    "at": "2026-12-19T04:19:14.875627+05:30",
     "missing": {},
     "pending": [
-      {
-        "date": "2026-12-18",
-        "detail": "In Service Plans > Business > Global Business (Maritime/Mobility). Now says: \u201cRegional Limitations - In-motion use on land is currently restricted in most markets, with the exception of approved markets (including South Korea).\u201d \u201cMaritime in-motion use is only approved in: Colombia, Costa Rica, Indonesia, Iraq, Japan, Jordan, Kuwait, Malaysia, Mexico, Oman, Spain, United Arab Emirates, and Vietnam.\u201d | No longer says: \u201cRegional Limitations - In-motion use is currently restricted on land, and only approved for Maritime use in: Colombia, Costa Rica, Indonesia, Iraq, Japan, Jordan, Kuwait, Malaysia, Mexico, Oman, Spain, United Arab Emirates, and Vietnam.\u201d",
-        "key": "starlink-faq:42b2f68918a4ce97",
-        "title": "Starlink changed a Help Centre answer: Where can I use Starlink in-motion?",
-        "until": "2026-12-19T04:04:32.576562+05:30",
-        "url": "https://starlink.com/support/article/4497c64e-d214-803a-bd8d-1f0c957b894d"
-      },
       {
         "date": "2026-12-18",
         "detail": "In Billing > Credits & Promotions. Now says: \u201cOnce someone has been referred, the reward type for that specific referral cannot be changed.\u201d | No longer says: \u201cYour cash or credit choice is locked when the amount is paid out, based on the selection in that person\u2019s account at that time.\u201d",
@@ -56556,7 +56548,7 @@
       "e-Gazette - MHA extraordinary",
       "e-Gazette - MeitY"
     ],
-    "last_server_run": "2026-12-18T22:31:52.038890+00:00",
+    "last_server_run": "2026-12-18T22:46:40.960221+00:00",
     "pages": {
       "https://www.enforcementdirectorate.gov.in/performance/performance-summary/": {
         "checked": "2026-12-18T21:33:09.873763+00:00",
@@ -71687,7 +71679,7 @@
     ],
     "gazette_scanned": [],
     "health": {},
-    "last_run": "2026-12-18T22:32:43.067316+00:00",
+    "last_run": "2026-12-18T22:47:54.463200+00:00",
     "seen": [
       "x:2133074574673932732",
       "x:2133074728268996629",
