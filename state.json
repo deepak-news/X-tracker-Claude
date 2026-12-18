@@ -1,24 +1,7 @@
 {
   "ai_last_fail": "2026-12-15T22:31:43.968886+00:00",
-  "ai_last_ok": "2026-12-18T12:36:48.456462+00:00",
+  "ai_last_ok": "2026-12-18T12:51:49.436763+00:00",
   "alerted": [
-    {
-      "at": "2026-12-10T16:33:56.380410+00:00",
-      "handle": "News: Global AI",
-      "headline": "Nscale halts work on Anthropic datacentre amid financing pressures",
-      "tier": 0,
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPTGYycGtYdUxuNUNnR2FHYlpuV1VZSmV5YkYyZVV3VDdKaE96T0JIT3pXc21kQWFHMEJxdF9ZQmxHMU9LYWgtVmh5X3VPVnlqYllVQ2VYMndPWnVUX3MtQ0hZZmV3V1RYYldFUWN0eS1seE9BT0RSdjBCbUpYS1BPMUVtWWJ6aWd0ejNvaEo2STBPaUZsYWVOWWx4UlZXa0dRNmc?oc=5",
-      "words": [
-        "anthropic",
-        "datacentre",
-        "financing",
-        "firm",
-        "halts",
-        "nscale",
-        "pressures",
-        "work"
-      ]
-    },
     {
       "at": "2026-12-10T16:33:56.380410+00:00",
       "handle": "News: Global chips",
@@ -7489,55 +7472,25 @@
         "status",
         "token"
       ]
+    },
+    {
+      "at": "2026-12-18T12:46:33.538751+00:00",
+      "handle": "PIB MeitY",
+      "headline": "UIDAI deactivates over three crore Aadhaar numbers of deceased individuals",
+      "tier": 1,
+      "url": "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2351537",
+      "words": [
+        "aadhaar",
+        "deactivates",
+        "deceased",
+        "individuals",
+        "numbers",
+        "uidai"
+      ]
     }
   ],
   "bureau": {
     "alerted": [
-      {
-        "at": "2026-12-02T17:33:33.747594+00:00",
-        "handle": "Gazette Ministry of Commerce and Industry",
-        "headline": "Government extends deadline for converting imported raw sugar to refined sugar till September 2027",
-        "tier": 1,
-        "url": "https://egazette.gov.in/WriteReadData/2026/278387.pdf",
-        "words": [
-          "commerce",
-          "conversion",
-          "domestic",
-          "extension",
-          "extraordinary",
-          "gazette",
-          "imported",
-          "industry",
-          "into",
-          "market",
-          "ministry",
-          "raw",
-          "refined",
-          "sale"
-        ]
-      },
-      {
-        "at": "2026-12-02T17:48:36.791322+00:00",
-        "handle": "PIB Prime Minister's Office",
-        "headline": "Prime Minister Narendra Modi addresses Rajya Sabha during special session of Parliament",
-        "tier": 1,
-        "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2345001",
-        "words": [
-          "addresses",
-          "during",
-          "minister",
-          "modi",
-          "narendra",
-          "office",
-          "parliament",
-          "prime",
-          "rajya",
-          "sabha",
-          "shri",
-          "sitting",
-          "special"
-        ]
-      },
       {
         "at": "2026-12-02T17:48:36.791322+00:00",
         "handle": "Gazette Ministry of Commerce and Industry",
@@ -16201,6 +16154,41 @@
           "noida",
           "two"
         ]
+      },
+      {
+        "at": "2026-12-18T12:49:33.137779+00:00",
+        "handle": "PIB Ministry of Electronics & IT",
+        "headline": "UIDAI deactivates over three crore Aadhaar numbers belonging to deceased individuals across India.",
+        "tier": 1,
+        "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2351537",
+        "words": [
+          "aadhaar",
+          "deactivates",
+          "deceased",
+          "electronics",
+          "individuals",
+          "ministry",
+          "numbers",
+          "uidai"
+        ]
+      },
+      {
+        "at": "2026-12-18T12:49:33.137779+00:00",
+        "handle": "PIB Ministry of Tourism",
+        "headline": "Ministry of Tourism signs an MoU with Amazon to promote India as a global tourist destination.",
+        "tier": 1,
+        "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2351540",
+        "words": [
+          "amazon",
+          "cinematic",
+          "destination",
+          "global",
+          "ministry",
+          "mou",
+          "promote",
+          "signs",
+          "tourism"
+        ]
       }
     ],
     "gazette_mark": 278917,
@@ -18206,13 +18194,9 @@
       },
       "warned": "2026-12-18T09:48:28.635529+00:00"
     },
-    "last_run": "2026-12-18T12:34:58.920366+00:00",
-    "pib_mark": 2351535,
+    "last_run": "2026-12-18T12:49:33.139636+00:00",
+    "pib_mark": 2351546,
     "seen": [
-      "pib:2344585",
-      "pib:2344593",
-      "pib:2344595",
-      "pib:2344596",
       "pib:2344602",
       "pib:2344618",
       "pib:2344625",
@@ -20634,6 +20618,9 @@
       "page:https://irdai.gov.in/documents/37343/366347/Press+Release+-+Second+day+-+21st+Annual+Meeting+and+Conference+of+the+Asian+Forum+of+Insurance+Regulators+%28AFIR%29.pdf/9819dbbd-8720-267f-2edc-3295699e5f86",
       "page:https://irdai.gov.in/documents/37343/366347/Press+Release+-+Orders+in+the+matter+of+Ms+India+First+Life+Insurance+Company+Ltd.+and+Ms+HDFC+Sales+Private+Limited.pdf/9fefb510-0276-65f2-8e8a-c7c056bb70e9",
       "feed:https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64212",
+      "feed:https://www.sebi.gov.in/enforcement/orders/dec-2026/appeal-no-7183-of-2026-filed-by-sristi-nimodia_106228.html",
+      "feed:https://www.sebi.gov.in/enforcement/orders/dec-2026/appeal-no-7182-of-2026-filed-by-surajit-rout_106227.html",
+      "feed:https://www.sebi.gov.in/enforcement/orders/dec-2026/appeal-no-7184-of-2026-filed-by-sahundala_106229.html",
       "gazette:CG-TL-E-16122026-278795",
       "gazette:SG-DL-E-16122026-278814",
       "gazette:SG-DL-E-16122026-278816",
@@ -20714,9 +20701,6 @@
       "gazette:CG-UP-E-17122026-278891",
       "gazette:CG-DL-E-17122026-278890",
       "gazette:CG-DL-E-17122026-278894",
-      "feed:https://www.sebi.gov.in/enforcement/orders/dec-2026/appeal-no-7183-of-2026-filed-by-sristi-nimodia_106228.html",
-      "feed:https://www.sebi.gov.in/enforcement/orders/dec-2026/appeal-no-7182-of-2026-filed-by-surajit-rout_106227.html",
-      "feed:https://www.sebi.gov.in/enforcement/orders/dec-2026/appeal-no-7184-of-2026-filed-by-sahundala_106229.html",
       "gazette:CG-TL-E-17122026-278899",
       "gazette:CG-DL-E-17122026-278901",
       "gazette:CG-TL-E-17122026-278898",
@@ -21208,7 +21192,11 @@
       "pib:2351532",
       "feed:https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/order-in-respect-of-vijay-chemical-industries-india-p-ltd-issued-under-rc-3747-of-2021-drawn-against-chromatic-india-ltd_106357.html",
       "feed:https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/order-in-respect-of-gharda-chemicals-ltd-issued-under-rc-3747-of-2021-drawn-against-chromatic-india-ltd_106356.html",
-      "watch:meeting:LS|22783"
+      "watch:meeting:LS|22783",
+      "watch:meeting:RS|2439",
+      "pib:2351546",
+      "pib:2351540",
+      "pib:2351537"
     ],
     "source_failures": {
       "State: Uttar Pradesh": {
@@ -21308,18 +21296,6 @@
     "nano-banana-pro-preview": "2026-12-08T05:20:02.404319+00:00"
   },
   "handled": [
-    "1796970619115",
-    "1796973708143",
-    "1796973721123",
-    "1796973751678",
-    "1796978451227",
-    "1796978770910",
-    "1796980270738",
-    "1796981400686",
-    "1797051224017",
-    "1796970996207",
-    "1796971038070",
-    "1796971170020",
     "1797001200694",
     "1797055140067",
     "1796972192723",
@@ -25593,7 +25569,6 @@
     "1797505601166",
     "1797514536022",
     "1797524040392",
-    "1797531623453",
     "1797545156855",
     "1797562800192",
     "1797572951600",
@@ -25733,7 +25708,6 @@
     "1797550569838",
     "1797564926904",
     "1797571268947",
-    "1797572321084",
     "1797572612885",
     "1797584551303",
     "1797584722504",
@@ -25764,7 +25738,6 @@
     "1797534892560",
     "1797564693946",
     "1797565336997",
-    "1797584573655",
     "1797587145786",
     "1797589260730",
     "1797589839810",
@@ -25778,7 +25751,6 @@
     "1797548354255",
     "1797551278034",
     "1797554191083",
-    "1797562998601",
     "1797568371734",
     "1797568380330",
     "1797570004302",
@@ -25791,10 +25763,26 @@
     "1797584463615",
     "1797585228010",
     "1797587848529",
-    "1797588240393",
     "1797588663257",
     "1797591785913",
     "1797593709133",
+    "1797510695381",
+    "1797518183913",
+    "1797526012393",
+    "1797535158012",
+    "1797537943241",
+    "1797547320781",
+    "1797551395687",
+    "1797553993745",
+    "1797561969862",
+    "1797569723562",
+    "1797572181304",
+    "1797582436759",
+    "1797582674936",
+    "1797582724898",
+    "1797587103256",
+    "1797589973655",
+    "1797595605022",
     "1751544000582",
     "1752163200631",
     "1752580800211",
@@ -26962,7 +26950,6 @@
     "1797505170660",
     "1797508030033",
     "1797508806910",
-    "1797510695381",
     "1797511979944",
     "1797513480171",
     "1797513960649",
@@ -26974,7 +26961,6 @@
     "1797516794314",
     "1797516913948",
     "1797517645474",
-    "1797518183913",
     "1797518520455",
     "1797518580192",
     "1797519091183",
@@ -27003,7 +26989,6 @@
     "1797525165033",
     "1797525365640",
     "1797525587231",
-    "1797526012393",
     "1797526293893",
     "1797526549987",
     "1797526800060",
@@ -27029,6 +27014,7 @@
     "1797529906268",
     "1797530510424",
     "1797531414677",
+    "1797531623453",
     "1797531713651",
     "1797532201008",
     "1797532269060",
@@ -27040,9 +27026,7 @@
     "1797534308270",
     "1797534473372",
     "1797535062500",
-    "1797535158012",
     "1797536628574",
-    "1797537943241",
     "1797540749981",
     "1797541200084",
     "1797541688615",
@@ -27053,7 +27037,6 @@
     "1797546000454",
     "1797546389715",
     "1797547041285",
-    "1797547320781",
     "1797547689650",
     "1797547860775",
     "1797548754508",
@@ -27061,13 +27044,11 @@
     "1797549753504",
     "1797550201553",
     "1797550745579",
-    "1797551395687",
     "1797552355751",
     "1797552900317",
     "1797553359758",
     "1797553800632",
     "1797553800833",
-    "1797553993745",
     "1797554186800",
     "1797555600169",
     "1797555600345",
@@ -27090,8 +27071,8 @@
     "1797561519012",
     "1797561537818",
     "1797561677267",
-    "1797561969862",
     "1797562185876",
+    "1797562998601",
     "1797563836534",
     "1797564108851",
     "1797564142726",
@@ -27105,7 +27086,6 @@
     "1797569052731",
     "1797569070931",
     "1797569692309",
-    "1797569723562",
     "1797570028798",
     "1797570300307",
     "1797570660402",
@@ -27113,7 +27093,7 @@
     "1797571417406",
     "1797571680366",
     "1797571874440",
-    "1797572181304",
+    "1797572321084",
     "1797573401845",
     "1797573433602",
     "1797573671038",
@@ -27146,6 +27126,7 @@
     "1797579180540",
     "1797579240283",
     "1797579240854",
+    "1797579440804",
     "1797580080536",
     "1797580219341",
     "1797580452657",
@@ -27158,12 +27139,9 @@
     "1797580940611",
     "1797581078794",
     "1797581433690",
-    "1797582436759",
     "1797582502697",
     "1797582535615",
     "1797582640206",
-    "1797582674936",
-    "1797582724898",
     "1797583188172",
     "1797583403945",
     "1797583436528",
@@ -27171,6 +27149,7 @@
     "1797583763875",
     "1797584195122",
     "1797584361483",
+    "1797584573655",
     "1797584951120",
     "1797585129967",
     "1797585758345",
@@ -27180,7 +27159,6 @@
     "1797586451203",
     "1797586860413",
     "1797587100786",
-    "1797587103256",
     "1797587280145",
     "1797587436587",
     "1797587657593",
@@ -27193,6 +27171,7 @@
     "1797588033777",
     "1797588080401",
     "1797588124898",
+    "1797588240393",
     "1797588450413",
     "1797588480904",
     "1797588640355",
@@ -27207,7 +27186,7 @@
     "1797589635060",
     "1797589800810",
     "1797589800901",
-    "1797589973655",
+    "1797589809629",
     "1797589980509",
     "1797590172485",
     "1797590646875",
@@ -27224,8 +27203,10 @@
     "1797592599318",
     "1797592809561",
     "1797592846449",
+    "1797593177278",
     "1797593400508",
     "1797593460459",
+    "1797593524898",
     "1797593620372",
     "1797593691977",
     "1797594110133",
@@ -27235,12 +27216,18 @@
     "1797595201299",
     "1797595234664",
     "1797595260954",
+    "1797595500911",
     "1797595500946",
-    "1797595605022",
     "1797595634551",
     "1797595685704",
     "1797595847733",
     "1797596154864",
+    "1797596168036",
+    "1797596864032",
+    "1797597107077",
+    "1797597302805",
+    "1797597565984",
+    "1797597720791",
     "2344201",
     "2344284",
     "2344307",
@@ -27307,35 +27294,13 @@
     "2351326",
     "2351418",
     "2351478",
-    "2351482"
+    "2351482",
+    "2351537"
   ],
   "last_digest_hour": "2026-12-18T18",
-  "last_success": "2026-12-18T12:31:52.251982+00:00",
+  "last_success": "2026-12-18T12:46:33.690837+00:00",
   "national": {
     "alerted": [
-      {
-        "at": "2026-11-23T11:04:29.867090+00:00",
-        "handle": "Gazette Ministry of Commerce and Industry",
-        "headline": "Government expands authorized entry ports for cut flower imports to include Amritsar and Kandla",
-        "tier": 1,
-        "url": "https://egazette.gov.in/WriteReadData/2026/278137.pdf",
-        "words": [
-          "0603",
-          "2022",
-          "amendment",
-          "chapter",
-          "code",
-          "commerce",
-          "condition",
-          "cut",
-          "extraordinary",
-          "flowers",
-          "gazette",
-          "import",
-          "industry",
-          "itc"
-        ]
-      },
       {
         "at": "2026-11-23T11:04:29.867090+00:00",
         "handle": "RBI",
@@ -36028,6 +35993,23 @@
           "noida",
           "two"
         ]
+      },
+      {
+        "at": "2026-12-18T12:49:04.710821+00:00",
+        "handle": "PIB Ministry of Electronics & IT",
+        "headline": "UIDAI deactivates over 3 crore Aadhaar numbers of deceased individuals",
+        "tier": 1,
+        "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2351537",
+        "words": [
+          "aadhaar",
+          "deactivates",
+          "deceased",
+          "electronics",
+          "individuals",
+          "ministry",
+          "numbers",
+          "uidai"
+        ]
       }
     ],
     "gazette_mark": 278917,
@@ -38039,13 +38021,9 @@
       },
       "warned": "2026-12-18T09:47:51.687295+00:00"
     },
-    "last_run": "2026-12-18T12:34:19.800458+00:00",
-    "pib_mark": 2351535,
+    "last_run": "2026-12-18T12:49:04.712231+00:00",
+    "pib_mark": 2351546,
     "seen": [
-      "feed:https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64104",
-      "page:https://www.pmindia.gov.in/en/news_updates/pm-congratulates-h-e-alberto-nunez-feijoo-on-the-victory-of-partido-popular-in-the-general-elections-in-spain",
-      "page:https://www.pmindia.gov.in/en/news_updates/pm-congratulates-h-e-ulf-kristersson-on-his-re-election-as-prime-minister-of-sweden",
-      "gazette:CG-DL-E-30112026-278323",
       "gazette:CG-MH-E-01122026-278244",
       "gazette:CG-TL-E-01122026-278285",
       "site:Delhi Police press releases|dp-press:12/2/2026 12:00:00 AM|SOUTH EAST DISTRICT POLICE STRENGTHENS WOMEN\u2019S SAFETY THROUGH NIRBHEEK, NAZUK, SELF DEFENCE TRAINING, SHISHTACHAR SQUAD OUTREACH AND PINK FORCE PATROLLING EMPOWERING GIRLS AND PROMOTING SAFETY",
@@ -40406,6 +40384,9 @@
       "page:https://irdai.gov.in/documents/37343/366347/Press+Release+-+Second+day+-+21st+Annual+Meeting+and+Conference+of+the+Asian+Forum+of+Insurance+Regulators+%28AFIR%29.pdf/9819dbbd-8720-267f-2edc-3295699e5f86",
       "page:https://irdai.gov.in/documents/37343/366347/Press+Release+-+Orders+in+the+matter+of+Ms+India+First+Life+Insurance+Company+Ltd.+and+Ms+HDFC+Sales+Private+Limited.pdf/9fefb510-0276-65f2-8e8a-c7c056bb70e9",
       "feed:https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64212",
+      "feed:https://www.sebi.gov.in/enforcement/orders/dec-2026/appeal-no-7182-of-2026-filed-by-surajit-rout_106227.html",
+      "feed:https://www.sebi.gov.in/enforcement/orders/dec-2026/appeal-no-7183-of-2026-filed-by-sristi-nimodia_106228.html",
+      "feed:https://www.sebi.gov.in/enforcement/orders/dec-2026/appeal-no-7184-of-2026-filed-by-sahundala_106229.html",
       "gazette:CG-TL-E-16122026-278795",
       "gazette:SG-DL-E-16122026-278814",
       "gazette:SG-DL-E-16122026-278816",
@@ -40486,9 +40467,6 @@
       "gazette:CG-UP-E-17122026-278891",
       "gazette:CG-DL-E-17122026-278890",
       "gazette:CG-DL-E-17122026-278894",
-      "feed:https://www.sebi.gov.in/enforcement/orders/dec-2026/appeal-no-7182-of-2026-filed-by-surajit-rout_106227.html",
-      "feed:https://www.sebi.gov.in/enforcement/orders/dec-2026/appeal-no-7183-of-2026-filed-by-sristi-nimodia_106228.html",
-      "feed:https://www.sebi.gov.in/enforcement/orders/dec-2026/appeal-no-7184-of-2026-filed-by-sahundala_106229.html",
       "gazette:CG-TL-E-17122026-278899",
       "gazette:CG-DL-E-17122026-278902",
       "gazette:CG-DL-E-17122026-278901",
@@ -41041,7 +41019,11 @@
       "feed:https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/order-in-respect-of-vijay-chemical-industries-india-p-ltd-issued-under-rc-3747-of-2021-drawn-against-chromatic-india-ltd_106357.html",
       "pib:2351532",
       "feed:https://www.sebi.gov.in/legal/circulars/dec-2026/common-advertisement-code-for-specified-sebi-regulated-entities_106360.html",
-      "pib:2351535"
+      "pib:2351535",
+      "pib:2351540",
+      "pib:2351546",
+      "watch:meeting:RS|2439",
+      "pib:2351537"
     ],
     "source_failures": {
       "State: Uttar Pradesh": {
@@ -41105,7 +41087,26 @@
       "site: WTO"
     ]
   },
-  "news_queue": [],
+  "news_queue": [
+    {
+      "headline": "BookMyShow integrates with Meta's AI agent Muse for ticketing",
+      "post": {
+        "created_at": "2026-12-18T10:30:09+00:00",
+        "handle": "News: Big tech platforms",
+        "id": "1797589809629",
+        "is_reply": false,
+        "is_repost": false,
+        "likes": 0,
+        "origin": "ET BrandEquity",
+        "reposts": 0,
+        "text": "BookMyShow integrates with Meta\u2019s AI agent Muse for ticket discovery and booking",
+        "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQME5JdnhMc0tSZDlndTVCT1FuOW9pYWJTOUE1a1RNZEpydFpmZUlnR0tIc0VVVW1FQlIyZklhVVctTzZ3cFo3cF96NU05bDd0LTNFSVVNNkh2ak5MM2stZkF0b1R4dVVweFN4M3A4anhTNXpCYTZpNEN4eUgxWUppNXBlZ0JVZkNTQ3FDN3pWNVRDYWpKaGpXY3k2ZFBTUHI4ZHdKeE9Bdm5kODE1X2M3ZTd6SHhsVnFRTHVxaGRaN1ZzYmdjc25uMVJCRDJNVkVVdG55RGxLeGROTHR1eFdyNWZwYzRHZl9IdEh30gHrAUFVX3lxTFAwTkl2eExzS1JkOWd1NUJPUW45b2lhYlM5QTVrVE1kSnJ0WmZlSWdHS0hzRVVVbUVCUjJmSWFVVy1PNndwWjdwX3o1TTlsN3QtM0VJVU02SHZqTkwzay1mQXRvVHh1VXB4U3gzcDhqeFM1ekJhNmk0Q3h5SDFZSmk1cGVnQlVmQ1NDcUM3elY1VENhakpoaldjeTZkUFNQcjhkd0p4T0F2bmQ4MTVfYzdlN3pIeGxWcVFMdXFoZFo3VnNiZ2Nzbm4xUkJEMk1WRVV0bnlEbEt4ZE5MdHV4V3I1ZnBjNEdmX0h0SHc?oc=5"
+      },
+      "queued_at": "2026-12-18T12:46:33.539287+00:00",
+      "score": 8.0,
+      "why": "Major commercial partnership involving an Indian consumer platform and Meta's AI agent."
+    }
+  ],
   "page_links": {
     "Airtel": {
       "https://www.airtel.in/press-release/01-2016/airtel-expands-its-4g-footprint-across-15-towns-in-punjab-for-mobile-customers": "2026-09-17T07:46:50.716356+00:00",
@@ -42414,15 +42415,15 @@
     "microsoft service status": 1797260489873,
     "mistral ai": 1797508806910,
     "naukri": 1797417646500,
-    "news: big tech platforms": 1797595685704,
+    "news: big tech platforms": 1797597720791,
     "news: consumer internet india": 1797592846449,
     "news: global ai": 1797595140318,
-    "news: global chips": 1797596154864,
+    "news: global chips": 1797597302805,
     "news: global it services": 1797587858214,
     "news: india ai deeptech": 1797580849226,
     "news: india edtech gaming": 1797561969862,
-    "news: india fintech": 1797588847160,
-    "news: india semiconductors": 1797593460459,
+    "news: india fintech": 1797597107077,
+    "news: india semiconductors": 1797596864032,
     "news: india tech policy": 1797595847733,
     "news: india telecom": 1797588240393,
     "news: indian it majors": 1797589980509,
@@ -42435,7 +42436,7 @@
     "oracle": 1797329762251,
     "phonepe": 1797225350422,
     "pib communications": 2351418,
-    "pib meity": 2351326,
+    "pib meity": 2351537,
     "pib science and technology": 2351482,
     "razorpay": 1797422940845,
     "redseer": 1797495367653,
@@ -42455,7 +42456,9 @@
     "zoho": 1797508030033
   },
   "source_health": {
-    "down": {}
+    "down": {
+      "News: India edtech gaming": "2026-12-18T12:46:26.640689+00:00"
+    }
   },
   "starlink_faq": {
     "articles": {
@@ -56493,7 +56496,7 @@
         ]
       }
     },
-    "at": "2026-12-18T18:05:58.835590+05:30",
+    "at": "2026-12-18T18:20:34.588586+05:30",
     "missing": {},
     "pending": [
       {
@@ -56605,17 +56608,17 @@
       "e-Gazette - MHA extraordinary",
       "e-Gazette - MeitY"
     ],
-    "last_server_run": "2026-12-18T12:31:53.328504+00:00",
+    "last_server_run": "2026-12-18T12:46:34.896566+00:00",
     "pages": {
       "https://www.enforcementdirectorate.gov.in/performance/performance-summary/": {
-        "checked": "2026-12-18T10:34:41.580016+00:00",
+        "checked": "2026-12-18T12:48:37.034401+00:00",
         "hash": "eac6b26a5cd6e9ac7f267bd88ce76f760e742c7852c6a223196cc04a575ff6ef",
         "lines": [
           "Sr.No | Title | Download"
         ]
       },
       "https://www.enforcementdirectorate.gov.in/performance/restitution-of-properties-assets/": {
-        "checked": "2026-12-18T10:34:32.416711+00:00",
+        "checked": "2026-12-18T12:48:27.746614+00:00",
         "hash": "88793739bdcf07239f85ad34eee8d947949c2cfb6c21d6adfb508d886f688b07",
         "lines": [
           "Sr. No. | Case Details | Quantum of Assets Restored (Rs. in Crore)",
@@ -56691,7 +56694,7 @@
         ]
       },
       "https://www.enforcementdirectorate.gov.in/performance/statistics/": {
-        "checked": "2026-12-18T10:34:36.826515+00:00",
+        "checked": "2026-12-18T12:48:32.707949+00:00",
         "hash": "7b3e28ce1fe3d4144d3c2ac8b8d392784ab8ea0889dd610a2bcd2c4902c1f6fe",
         "lines": [
           "Key details of PMLA cases up to 31.03.2026",
@@ -56746,10 +56749,10 @@
       "last": {
         "calendar": "2026-12-18T11:47:25.589623+00:00",
         "ls_reports": "2026-12-18T12:21:17.823791+00:00",
-        "rs_committee_press": "2026-12-18T10:34:25.778097+00:00",
-        "rs_press": "2026-12-18T10:34:21.103644+00:00",
-        "rs_reports": "2026-12-18T10:34:17.228939+00:00",
-        "rs_updates": "2026-12-18T10:34:27.643575+00:00"
+        "rs_committee_press": "2026-12-18T12:48:20.154535+00:00",
+        "rs_press": "2026-12-18T12:48:14.886671+00:00",
+        "rs_reports": "2026-12-18T12:48:10.464636+00:00",
+        "rs_updates": "2026-12-18T12:48:22.637568+00:00"
       }
     },
     "scanned": [
@@ -59904,44 +59907,12 @@
       "gazette:CG-DL-E-17122026-278901|MHA_FINANCE_MAIL_TO",
       "pr:LS|3328",
       "meeting:LS|22784",
-      "meeting:LS|22783"
+      "meeting:LS|22783",
+      "meeting:RS|2439"
     ]
   },
   "x_test": {
     "alerted": [
-      {
-        "at": "2026-12-14T14:48:01.917136+00:00",
-        "headline": "Supreme Court to order takedown of websites instigating student suicides",
-        "url": "https://x.com/LiveLawIndia/status/2132486213777203324",
-        "words": [
-          "action",
-          "against",
-          "commit",
-          "court",
-          "directions",
-          "fvyjwyxnmo",
-          "going",
-          "https",
-          "icycc",
-          "instigating",
-          "more",
-          "orally",
-          "pass",
-          "read",
-          "remarked",
-          "serious",
-          "students",
-          "such",
-          "suicide",
-          "supreme",
-          "supremecourt",
-          "take",
-          "today",
-          "very",
-          "websites",
-          "zurl"
-        ]
-      },
       {
         "at": "2026-12-14T15:03:36.828852+00:00",
         "headline": "Supreme Court questions judicial officer for defying bail order for arrested man",
@@ -71848,25 +71819,18 @@
           "sustainable",
           "union"
         ]
+      },
+      {
+        "at": "2026-12-18T12:49:16.142443+00:00",
+        "headline": "Congress criticizes government move to raise foreign investment limit in public sector banks",
+        "url": "https://x.com/Jairam_Ramesh/status/2133906726869254357",
+        "words": []
       }
     ],
     "gazette_scanned": [],
     "health": {},
-    "last_run": "2026-12-18T12:34:38.726074+00:00",
+    "last_run": "2026-12-18T12:49:16.142700+00:00",
     "seen": [
-      "x:2132879608643297684",
-      "x:2132880042468548965",
-      "x:2132883383051256010",
-      "x:2132883631555383649",
-      "x:2132884131659100425",
-      "x:2132884257509130255",
-      "x:2132886001261613487",
-      "x:2132886543652307330",
-      "x:2132886976345047157",
-      "x:2132887065746628802",
-      "x:2132887705885593837",
-      "x:2132888613990150542",
-      "x:2132889348383379557",
       "x:2132889786323288210",
       "x:2132890336599187581",
       "x:2132890934358733296",
@@ -74853,7 +74817,20 @@
       "x:2133902765604929581",
       "x:2133902771506266561",
       "x:2133902964628889994",
-      "x:2133903135303430287"
+      "x:2133903135303430287",
+      "x:2133903793289064598",
+      "x:2133903908951241192",
+      "x:2133905229964099894",
+      "x:2133905272498504088",
+      "x:2133905322536542442",
+      "x:2133905884309004625",
+      "x:2133906129348592056",
+      "x:2133906257534914922",
+      "x:2133906349402755437",
+      "x:2133906374501486687",
+      "x:2133906657545794019",
+      "x:2133906726869254357",
+      "x:2133906908725772430"
     ],
     "source_failures": {},
     "sources": []
