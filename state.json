@@ -1,6 +1,6 @@
 {
   "ai_last_fail": "2026-12-15T22:31:43.968886+00:00",
-  "ai_last_ok": "2026-12-19T23:01:56.792900+00:00",
+  "ai_last_ok": "2026-12-19T23:31:37.111141+00:00",
   "alerted": [
     {
       "at": "2026-12-11T10:35:06.001964+00:00",
@@ -18191,7 +18191,7 @@
       },
       "warned": "2026-12-19T10:14:13.122022+00:00"
     },
-    "last_run": "2026-12-19T23:17:16.062089+00:00",
+    "last_run": "2026-12-19T23:32:37.535647+00:00",
     "pib_mark": 2351999,
     "seen": [
       "watch:bulletin:LS|2026-12-03|Bulletin-I",
@@ -20734,8 +20734,6 @@
       "site:Delhi Police press releases|dp-press:12/19/2026 12:00:00 AM|MAJOR CRACKDOWN ON SUSPECTED DRUG TRAFFICKING NETWORK BY STF AND ANC, NORTH DISTRICT, 02 FOREIGN NATIONALS ARRESTED, APPROX 65.45 GRAMS OF SUSPECTED MDMA RECOVERED, 03 FOREIGN NATIONALS DEPORTED",
       "site:Delhi Police press releases|dp-press:12/19/2026 12:00:00 AM|MISSION WOMEN AND CHILD SAFETY, CENTRAL DISTRICT POLICE GOES ALL OUT FROM CLASSROOMS TO STREETS, FROM AWARENESS TO ACTION",
       "site:Delhi Police press releases|dp-press:12/19/2026 12:00:00 AM|ALERT PATROLLING TEAM OF PS PATEL NAGAR APPREHENDED GANJA PEDDLER NEAR SHADIPUR FLYOVER, RECOVERS 1.132 KG GANJA",
-      "page:https://www.pmindia.gov.in/en/news_updates/pms-interaction-with-beneficiaries-and-speech-while-distribution-of-property-cards-under-svamitva-scheme",
-      "page:https://www.pmindia.gov.in/en/news_updates/pm-remembers-the-legendary-singer-mohammed-rafi-on-his-100th-birth-anniversary",
       "site:Delhi Police press releases|dp-press:12/19/2026 12:00:00 AM|DUPLICATE REGISTRATION PLATE, KEY MAKING SCANNER, DUPLICATE KEYS AND MANY INSTRUMENTS RECOVERED",
       "site:Delhi Police press releases|dp-press:12/19/2026 12:00:00 AM|TWO DRUG PEDDLERS ARRESTED BY NARCOTICS SQUAD, ROHINI DISTRICT, 1.136 KGS OF HEROIN RECOVERED.",
       "site:Delhi Police press releases|dp-press:12/19/2026 12:00:00 AM|HEROIN SUPPLY NETWORK BUSTED BY SPECIAL STAFF, ROHINI, TOTAL FOUR ACCUSED ARRESTED",
@@ -20743,6 +20741,9 @@
       "site:Delhi Police press releases|dp-press:12/19/2026 12:00:00 AM|48 HOUR SPECIAL DRIVE AGAINST DRUG TRAFFICKING",
       "page:https://www.pmindia.gov.in/en/news_updates/pm-leads-the-national-observance-of-the-12th-international-day-of-yoga-from-red-road-in-kolkata-west-bengal",
       "page:https://www.pmindia.gov.in/en/news_updates/pms-address-to-the-indian-community-in-new-zealand",
+      "site:who-don:2026-DON634",
+      "page:https://www.pmindia.gov.in/en/news_updates/pms-interaction-with-beneficiaries-and-speech-while-distribution-of-property-cards-under-svamitva-scheme",
+      "page:https://www.pmindia.gov.in/en/news_updates/pm-remembers-the-legendary-singer-mohammed-rafi-on-his-100th-birth-anniversary",
       "page:https://internal.imd.gov.in/press_release/20261112_pr_5483.pdf",
       "page:https://internal.imd.gov.in/press_release/20261112_pr_5485.pdf",
       "page:https://internal.imd.gov.in/press_release/20261113_pr_5488.pdf",
@@ -21173,7 +21174,6 @@
       "gazette:CG-DL-E-19122026-278955",
       "gazette:CG-TL-E-19122026-278948",
       "gazette:CG-AP-E-19122026-278958",
-      "site:who-don:2026-DON634",
       "gazette:CG-DL-E-19122026-278961",
       "site:Delhi Police press releases|dp-press:12/19/2026 12:00:00 AM|EXTORTION CASE WORKED OUT BY THE JOINT TEAM OF P.S. VIJAY VIHAR AND PS AMAN VIHAR",
       "gazette:CG-DL-E-19122026-278962",
@@ -21293,8 +21293,6 @@
     "nano-banana-pro-preview": "2026-12-08T05:20:02.404319+00:00"
   },
   "handled": [
-    "1797189317325",
-    "1797209460066",
     "1797213300835",
     "1797205088634",
     "1797205369270",
@@ -25878,12 +25876,13 @@
     "1797638300133",
     "1797707914402",
     "1797634495559",
-    "1797640285162",
     "1797655095725",
     "1797670678872",
     "1797671340280",
     "1797674044937",
     "1797685141593",
+    "1797638394593",
+    "1797656510947",
     "1751544000582",
     "1752163200631",
     "1752580800211",
@@ -27087,10 +27086,10 @@
     "1797609600455",
     "1797620404035",
     "1797624047389",
-    "1797638394593",
     "1797639360910",
     "1797640200212",
     "1797640209463",
+    "1797640285162",
     "1797641936848",
     "1797642450034",
     "1797642850410",
@@ -27118,7 +27117,6 @@
     "1797655630775",
     "1797655680360",
     "1797655722054",
-    "1797656510947",
     "1797657244097",
     "1797657549994",
     "1797657636696",
@@ -27170,6 +27168,7 @@
     "1797683452732",
     "1797683490109",
     "1797683700534",
+    "1797683906236",
     "1797684039198",
     "1797684167172",
     "1797684312135",
@@ -27218,6 +27217,7 @@
     "1797708840194",
     "1797710757601",
     "1797711690077",
+    "1797714678378",
     "1797715337282",
     "2344201",
     "2344284",
@@ -27294,8 +27294,8 @@
     "2351830",
     "2351924"
   ],
-  "last_digest_hour": "2026-12-20T04",
-  "last_success": "2026-12-19T23:16:15.792802+00:00",
+  "last_digest_hour": "2026-12-20T05",
+  "last_success": "2026-12-19T23:31:38.616589+00:00",
   "national": {
     "alerted": [
       {
@@ -38009,7 +38009,7 @@
       },
       "warned": "2026-12-19T10:12:12.238352+00:00"
     },
-    "last_run": "2026-12-19T23:17:04.135666+00:00",
+    "last_run": "2026-12-19T23:32:27.626369+00:00",
     "pib_mark": 2351999,
     "seen": [
       "gazette:CG-DL-E-01122026-278347",
@@ -40489,8 +40489,6 @@
       "site:Delhi Police press releases|dp-press:12/19/2026 12:00:00 AM|MAJOR CRACKDOWN ON SUSPECTED DRUG TRAFFICKING NETWORK BY STF AND ANC, NORTH DISTRICT, 02 FOREIGN NATIONALS ARRESTED, APPROX 65.45 GRAMS OF SUSPECTED MDMA RECOVERED, 03 FOREIGN NATIONALS DEPORTED",
       "site:Delhi Police press releases|dp-press:12/19/2026 12:00:00 AM|MISSION WOMEN AND CHILD SAFETY, CENTRAL DISTRICT POLICE GOES ALL OUT FROM CLASSROOMS TO STREETS, FROM AWARENESS TO ACTION",
       "site:Delhi Police press releases|dp-press:12/19/2026 12:00:00 AM|ALERT PATROLLING TEAM OF PS PATEL NAGAR APPREHENDED GANJA PEDDLER NEAR SHADIPUR FLYOVER, RECOVERS 1.132 KG GANJA",
-      "page:https://www.pmindia.gov.in/en/news_updates/pm-remembers-the-legendary-singer-mohammed-rafi-on-his-100th-birth-anniversary",
-      "page:https://www.pmindia.gov.in/en/news_updates/pms-interaction-with-beneficiaries-and-speech-while-distribution-of-property-cards-under-svamitva-scheme",
       "site:Delhi Police press releases|dp-press:12/19/2026 12:00:00 AM|TWO DRUG PEDDLERS ARRESTED BY NARCOTICS SQUAD, ROHINI DISTRICT, 1.136 KGS OF HEROIN RECOVERED.",
       "site:Delhi Police press releases|dp-press:12/19/2026 12:00:00 AM|48 HOUR SPECIAL DRIVE AGAINST DRUG TRAFFICKING",
       "site:Delhi Police press releases|dp-press:12/19/2026 12:00:00 AM|HEROIN SUPPLY NETWORK BUSTED BY SPECIAL STAFF, ROHINI, TOTAL FOUR ACCUSED ARRESTED",
@@ -40498,6 +40496,9 @@
       "site:Delhi Police press releases|dp-press:12/19/2026 12:00:00 AM|DUPLICATE REGISTRATION PLATE, KEY MAKING SCANNER, DUPLICATE KEYS AND MANY INSTRUMENTS RECOVERED",
       "page:https://www.pmindia.gov.in/en/news_updates/pms-address-to-the-indian-community-in-new-zealand",
       "page:https://www.pmindia.gov.in/en/news_updates/pm-leads-the-national-observance-of-the-12th-international-day-of-yoga-from-red-road-in-kolkata-west-bengal",
+      "site:who-don:2026-DON634",
+      "page:https://www.pmindia.gov.in/en/news_updates/pm-remembers-the-legendary-singer-mohammed-rafi-on-his-100th-birth-anniversary",
+      "page:https://www.pmindia.gov.in/en/news_updates/pms-interaction-with-beneficiaries-and-speech-while-distribution-of-property-cards-under-svamitva-scheme",
       "page:https://internal.imd.gov.in/press_release/20261112_pr_5483.pdf",
       "page:https://internal.imd.gov.in/press_release/20261112_pr_5485.pdf",
       "page:https://internal.imd.gov.in/press_release/20261113_pr_5488.pdf",
@@ -40988,7 +40989,6 @@
       "gazette:CG-AP-E-19122026-278959",
       "gazette:CG-TL-E-19122026-278948",
       "gazette:CG-AP-E-19122026-278958",
-      "site:who-don:2026-DON634",
       "gazette:CG-DL-E-19122026-278961",
       "gazette:CG-UP-E-19122026-278960",
       "site:Delhi Police press releases|dp-press:12/19/2026 12:00:00 AM|MAJOR ACTION AGAINST DRUG TRAFFICKING, PROPERTIES WORTH \u20b963.98 LAKH FROZEN UNDER SECTION 68.F.2 OF NDPS ACT",
@@ -42398,7 +42398,7 @@
     "news: india semiconductors": 1797646944147,
     "news: india tech policy": 1797701451889,
     "news: india telecom": 1797711690077,
-    "news: indian it majors": 1797702365385,
+    "news: indian it majors": 1797714678378,
     "news: indian it midcaps": 1797668939242,
     "news: pib releases": 1790159940641,
     "news: tech leaders": 1797704689287,
@@ -56601,7 +56601,7 @@
         ]
       }
     },
-    "at": "2026-12-20T04:47:59.302697+05:30",
+    "at": "2026-12-20T05:03:31.236018+05:30",
     "missing": {},
     "pending": [
       {
@@ -56641,7 +56641,7 @@
       "e-Gazette - MHA extraordinary",
       "e-Gazette - MeitY"
     ],
-    "last_server_run": "2026-12-19T23:16:16.974247+00:00",
+    "last_server_run": "2026-12-19T23:31:39.621975+00:00",
     "pages": {
       "https://www.enforcementdirectorate.gov.in/performance/performance-summary/": {
         "checked": "2026-12-19T21:33:09.801999+00:00",
@@ -71583,7 +71583,7 @@
     ],
     "gazette_scanned": [],
     "health": {},
-    "last_run": "2026-12-19T23:17:06.924122+00:00",
+    "last_run": "2026-12-19T23:32:30.515126+00:00",
     "seen": [
       "x:2133234186802843972",
       "x:2133234645529706780",
