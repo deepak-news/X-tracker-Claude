@@ -1,6 +1,6 @@
 {
   "ai_last_fail": "2026-12-15T22:31:43.968886+00:00",
-  "ai_last_ok": "2026-12-19T20:16:33.101207+00:00",
+  "ai_last_ok": "2026-12-19T20:33:49.857854+00:00",
   "alerted": [
     {
       "at": "2026-12-11T09:32:01.588378+00:00",
@@ -18193,7 +18193,7 @@
       },
       "warned": "2026-12-19T10:14:13.122022+00:00"
     },
-    "last_run": "2026-12-19T20:17:33.868383+00:00",
+    "last_run": "2026-12-19T20:32:51.127616+00:00",
     "pib_mark": 2351999,
     "seen": [
       "watch:bulletin:RS|2026-12-03|Bulletin Part-I",
@@ -25875,7 +25875,6 @@
     "1797682997886",
     "1797624590425",
     "1797636688299",
-    "1797676706802",
     "1751544000582",
     "1752163200631",
     "1752580800211",
@@ -27157,6 +27156,7 @@
     "1797676408186",
     "1797676504801",
     "1797676706267",
+    "1797676706802",
     "1797676843141",
     "1797677460678",
     "1797677918194",
@@ -27296,8 +27296,8 @@
     "2351830",
     "2351924"
   ],
-  "last_digest_hour": "2026-12-20T01",
-  "last_success": "2026-12-19T20:16:33.990958+00:00",
+  "last_digest_hour": "2026-12-20T02",
+  "last_success": "2026-12-19T20:31:42.562394+00:00",
   "national": {
     "alerted": [
       {
@@ -38015,7 +38015,7 @@
       },
       "warned": "2026-12-19T10:12:12.238352+00:00"
     },
-    "last_run": "2026-12-19T20:17:22.248900+00:00",
+    "last_run": "2026-12-19T20:32:29.190582+00:00",
     "pib_mark": 2351999,
     "seen": [
       "gazette:CG-DL-E-01122026-278351",
@@ -56607,17 +56607,9 @@
         ]
       }
     },
-    "at": "2026-12-20T01:48:22.582530+05:30",
+    "at": "2026-12-20T02:03:34.170247+05:30",
     "missing": {},
     "pending": [
-      {
-        "date": "2026-12-19",
-        "detail": "In Setup & Install > Installers. No longer says: \u201cInstaller: SBPM\u201d \u201cCovered areas: Pomeranian, Kuyavian-Pomeranian, Warmian-Masurian\u201d \u201cAll other regions\u201d",
-        "key": "starlink-faq:c53e51f5e8094cd4",
-        "title": "Starlink changed a Help Centre answer: Does Starlink provide installers?",
-        "until": "2026-12-20T01:48:26.770761+05:30",
-        "url": "https://starlink.com/support/article/8900d5b8-8c20-3731-8406-a43af529d6e0"
-      },
       {
         "date": "2026-12-19",
         "detail": "In Billing > How Billing Works. Now says: \u201cX Money \u2014 United States\u201d \u201cSome customers in the United States can pay with X Money, the wallet linked to an X account.\u201d \u201cIt can be used for hardware and for service where it is shown at checkout or when you update your payment method.\u201d \u201cIf you do not see X Money, choose another method on the page.\u201d \u201cFor help with the X Money wallet, use the FAQ in the X app or open a ticket there.\u201d \u201cTo dispute an X Money payment, use the X app (disputes in the app start January 1, 2027).\u201d",
@@ -56663,7 +56655,7 @@
       "e-Gazette - MHA extraordinary",
       "e-Gazette - MeitY"
     ],
-    "last_server_run": "2026-12-19T20:16:35.136516+00:00",
+    "last_server_run": "2026-12-19T20:31:43.571806+00:00",
     "pages": {
       "https://www.enforcementdirectorate.gov.in/performance/performance-summary/": {
         "checked": "2026-12-19T19:17:35.406919+00:00",
@@ -71605,7 +71597,7 @@
     ],
     "gazette_scanned": [],
     "health": {},
-    "last_run": "2026-12-19T20:17:25.129720+00:00",
+    "last_run": "2026-12-19T20:32:32.590967+00:00",
     "seen": [
       "x:2133233971219825018",
       "x:2133234186802843972",
