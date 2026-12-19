@@ -1,6 +1,6 @@
 {
   "ai_last_fail": "2026-12-15T22:31:43.968886+00:00",
-  "ai_last_ok": "2026-12-19T07:07:52.975613+00:00",
+  "ai_last_ok": "2026-12-19T07:19:35.453994+00:00",
   "alerted": [
     {
       "at": "2026-12-11T07:31:28.906338+00:00",
@@ -7477,52 +7477,6 @@
   ],
   "bureau": {
     "alerted": [
-      {
-        "at": "2026-12-03T11:19:56.903765+00:00",
-        "handle": "Delhi Police press releases",
-        "headline": "Delhi Police busts counterfeit currency manufacturing unit, arrests five with 17.46 lakh rupees",
-        "tier": 1,
-        "url": "https://delhipolice.gov.in/Images/newpressrelease/30357_03%2012%2026%20OND%20NIA%20FICN.pdf",
-        "words": [
-          "accused",
-          "area",
-          "arrested",
-          "busted",
-          "counterfeit",
-          "currency",
-          "delhi",
-          "five",
-          "industrial",
-          "lakh",
-          "major",
-          "manufacturing",
-          "narela",
-          "network"
-        ]
-      },
-      {
-        "at": "2026-12-03T12:08:59.019437+00:00",
-        "handle": "PIB Ministry of Home Affairs",
-        "headline": "Amit Shah addresses Rajya Sabha on women's reservation and delimitation bills",
-        "tier": 1,
-        "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2345241",
-        "words": [
-          "132nd",
-          "2026",
-          "affairs",
-          "amendment",
-          "amit",
-          "bill",
-          "constitution",
-          "cooperation",
-          "delimitation",
-          "discussion",
-          "home",
-          "minister",
-          "ministry",
-          "rajya"
-        ]
-      },
       {
         "at": "2026-12-03T12:08:59.019437+00:00",
         "handle": "PIB Ministry of Science & Technology",
@@ -16170,11 +16124,54 @@
           "pradesh",
           "reserve"
         ]
+      },
+      {
+        "at": "2026-12-19T07:18:22.748214+00:00",
+        "handle": "PIB Ministry of Defence",
+        "headline": "Indian Navy assists Mauritius National Coast Guard in anti-narcotics operation",
+        "tier": 1,
+        "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2351793",
+        "words": [
+          "anti",
+          "assists",
+          "coast",
+          "defence",
+          "guard",
+          "mauritius",
+          "ministry",
+          "narcotics",
+          "national",
+          "navy",
+          "off",
+          "operation"
+        ]
+      },
+      {
+        "at": "2026-12-19T07:18:22.748214+00:00",
+        "handle": "Gazette Ministry of Commerce and Industry",
+        "headline": "Government amends credit guarantee scheme for startups to ease financing",
+        "tier": 1,
+        "url": "https://egazette.gov.in/WriteReadData/2026/278944.pdf",
+        "words": [
+          "amendment",
+          "commerce",
+          "credit",
+          "department",
+          "extraordinary",
+          "gazette",
+          "guarantee",
+          "industry",
+          "ministry",
+          "notificaiton",
+          "promot",
+          "regarding",
+          "scheme",
+          "startsup"
+        ]
       }
     ],
     "gazette_mark": 278945,
     "gazette_scanned": [
-      "CG-DL-E-06102026-276874",
       "CG-DL-E-06102026-276877",
       "CG-DL-E-06102026-276878",
       "CG-DL-E-06102026-276879",
@@ -18173,7 +18170,8 @@
       "CG-DL-E-18122026-278934",
       "CG-DL-E-18122026-278936",
       "CG-DL-E-18122026-278935",
-      "CG-DL-E-19122026-278945"
+      "CG-DL-E-19122026-278945",
+      "CG-DL-E-19122026-278944"
     ],
     "health": {
       "down": {
@@ -18181,11 +18179,9 @@
       },
       "warned": "2026-12-18T09:48:28.635529+00:00"
     },
-    "last_run": "2026-12-19T07:03:53.453346+00:00",
-    "pib_mark": 2351788,
+    "last_run": "2026-12-19T07:18:22.769199+00:00",
+    "pib_mark": 2351793,
     "seen": [
-      "pib:2345174",
-      "pib:2345183",
       "pib:2345199",
       "pib:2345205",
       "pib:2345197",
@@ -20667,9 +20663,9 @@
       "page:https://internal.imd.gov.in/press_release/20261211_pr_5569.pdf",
       "page:https://internal.imd.gov.in/press_release/20261211_pr_5572.pdf",
       "page:https://internal.imd.gov.in/press_release/20261212_pr_5575.pdf",
+      "gazette:CG-KA-E-16122026-278839",
       "gazette:CG-DL-E-16122026-278854",
       "gazette:CG-DL-E-16122026-278841",
-      "gazette:CG-KA-E-16122026-278839",
       "gazette:CG-MH-E-16122026-278840",
       "gazette:CG-DL-E-16122026-278845",
       "gazette:CG-DL-E-16122026-278844",
@@ -21183,7 +21179,9 @@
       "site:Delhi Police press releases|dp-press:12/19/2026 12:00:00 AM|NOTORIOUS CRIMINAL WITH 18 PREVIOUS INVOLVEMENTS ARRESTED BY ALERT PATROLLING STAFF OF PS JYOTI NAGAR",
       "site:Delhi Police press releases|dp-press:12/19/2026 12:00:00 AM|TWO NOTORIOUS SNATCHERS ARRESTED BY PS KARAWAL NAGAR, FIVE STOLEN/SNATCHED MOBILE PHONES, INCLUDING THE PRESENT CASE AND FOUR OTHER RECOVERED",
       "site:Delhi Police press releases|dp-press:12/19/2026 12:00:00 AM|CHEATING CASE OF RS. 8,20,000 SOLVED BY CYBER POLICE STATION/NORTH EAST DISTRICT",
-      "gazette:CG-DL-E-19122026-278945"
+      "gazette:CG-DL-E-19122026-278945",
+      "gazette:CG-DL-E-19122026-278944",
+      "pib:2351793"
     ],
     "source_failures": {
       "State: Uttar Pradesh": {
@@ -21283,13 +21281,6 @@
     "nano-banana-pro-preview": "2026-12-08T05:20:02.404319+00:00"
   },
   "handled": [
-    "1797075181651",
-    "1797075360605",
-    "1797090267157",
-    "1797119593267",
-    "1797135809784",
-    "1797156930141",
-    "1797076368588",
     "1797127575412",
     "1797141848811",
     "1797077398510",
@@ -25819,7 +25810,6 @@
     "1797623736916",
     "1797659700439",
     "1797600945102",
-    "1797609500322",
     "1797611541718",
     "1797615301435",
     "1797622511240",
@@ -25827,13 +25817,18 @@
     "1797642450034",
     "1797576471456",
     "1797576765992",
-    "1797587657593",
-    "1797622094013",
-    "1797627832688",
-    "1797638394593",
     "1797639980257",
     "1797641607866",
     "1797655800591",
+    "1797577415629",
+    "1797578045653",
+    "1797586451203",
+    "1797588033777",
+    "1797600231690",
+    "1797606660110",
+    "1797655620519",
+    "1797656430884",
+    "1797659124114",
     "1751544000582",
     "1752163200631",
     "1752580800211",
@@ -27016,8 +27011,6 @@
     "1797552000973",
     "1797567231216",
     "1797570300307",
-    "1797577415629",
-    "1797578045653",
     "1797578063461",
     "1797578243802",
     "1797578700324",
@@ -27039,11 +27032,10 @@
     "1797585758345",
     "1797586223657",
     "1797586446265",
-    "1797586451203",
     "1797587436587",
+    "1797587657593",
     "1797587858214",
     "1797587874159",
-    "1797588033777",
     "1797588080401",
     "1797588724602",
     "1797588787222",
@@ -27077,7 +27069,6 @@
     "1797599808232",
     "1797600019203",
     "1797600101030",
-    "1797600231690",
     "1797601018354",
     "1797601800024",
     "1797602397729",
@@ -27091,11 +27082,11 @@
     "1797605601153",
     "1797605735278",
     "1797606273317",
-    "1797606660110",
     "1797607254385",
     "1797608321707",
     "1797608351491",
     "1797609389516",
+    "1797609500322",
     "1797609600326",
     "1797609600455",
     "1797609600770",
@@ -27120,6 +27111,7 @@
     "1797619448160",
     "1797620404035",
     "1797621420143",
+    "1797622094013",
     "1797622566655",
     "1797623938797",
     "1797624047389",
@@ -27129,16 +27121,19 @@
     "1797626100347",
     "1797626693643",
     "1797626906910",
+    "1797627832688",
     "1797629044798",
     "1797629460707",
     "1797630420916",
     "1797631200223",
     "1797632520436",
     "1797634143474",
+    "1797634495559",
     "1797635153495",
     "1797636688299",
     "1797637570624",
     "1797638300133",
+    "1797638394593",
     "1797639360910",
     "1797639722784",
     "1797639976318",
@@ -27188,21 +27183,20 @@
     "1797654842235",
     "1797655339029",
     "1797655425332",
-    "1797655620519",
     "1797655630170",
     "1797655680360",
-    "1797656430884",
     "1797656455683",
     "1797656510947",
+    "1797656525884",
     "1797657049898",
     "1797657244803",
     "1797657356063",
     "1797657373933",
+    "1797657549994",
     "1797657636696",
     "1797657800034",
     "1797658210145",
     "1797658327509",
-    "1797659124114",
     "1797659600003",
     "1797659701439",
     "1797659864955",
@@ -27212,6 +27206,10 @@
     "1797661980041",
     "1797662555499",
     "1797662630312",
+    "1797663666808",
+    "1797663668378",
+    "1797663675709",
+    "1797664059140",
     "2344201",
     "2344284",
     "2344307",
@@ -27285,7 +27283,7 @@
     "2351749"
   ],
   "last_digest_hour": "2026-12-19T12",
-  "last_success": "2026-12-19T07:02:06.212934+00:00",
+  "last_success": "2026-12-19T07:16:30.492252+00:00",
   "national": {
     "alerted": [
       {
@@ -35987,7 +35985,6 @@
     ],
     "gazette_mark": 278945,
     "gazette_scanned": [
-      "CG-DL-E-06102026-276861",
       "CG-AS-E-06102026-276843",
       "CG-DL-E-06102026-276857",
       "CG-DL-E-06102026-276863",
@@ -37986,7 +37983,8 @@
       "CG-DL-E-18122026-278934",
       "CG-DL-E-18122026-278936",
       "CG-DL-E-18122026-278935",
-      "CG-DL-E-19122026-278945"
+      "CG-DL-E-19122026-278945",
+      "CG-DL-E-19122026-278944"
     ],
     "health": {
       "down": {
@@ -37994,11 +37992,9 @@
       },
       "warned": "2026-12-18T09:47:51.687295+00:00"
     },
-    "last_run": "2026-12-19T07:03:14.237148+00:00",
-    "pib_mark": 2351788,
+    "last_run": "2026-12-19T07:17:46.749582+00:00",
+    "pib_mark": 2351793,
     "seen": [
-      "page:https://www.cbse.gov.in/cbsenew/documents/Most_Urgent_Public_Notice_21022023_Updated.pdf",
-      "page:https://www.cbse.gov.in/cbsenew/documents/Public Advisory.pdf",
       "page:https://www.cbse.gov.in/cbsenew/documents/Public_Advisory_13022024.pdf",
       "page:https://www.cbse.gov.in/cbsenew/documents/Press_Release_revl_21062026.pdf",
       "page:https://www.cbse.gov.in/cbsenew/documents/GUIDANCE_STUDENTS_PARENTS_21062026.pdf",
@@ -40417,9 +40413,9 @@
       "page:https://internal.imd.gov.in/press_release/20261211_pr_5569.pdf",
       "page:https://internal.imd.gov.in/press_release/20261211_pr_5572.pdf",
       "page:https://internal.imd.gov.in/press_release/20261212_pr_5575.pdf",
+      "gazette:CG-KA-E-16122026-278839",
       "gazette:CG-DL-E-16122026-278854",
       "gazette:CG-DL-E-16122026-278841",
-      "gazette:CG-KA-E-16122026-278839",
       "gazette:CG-MH-E-16122026-278840",
       "gazette:CG-DL-E-16122026-278845",
       "gazette:CG-DL-E-16122026-278844",
@@ -40996,7 +40992,9 @@
       "pib:2351788",
       "site:Delhi Police press releases|dp-press:12/19/2026 12:00:00 AM|WR I, CRIME BRANCH, DELHI POLICE APPREHENDS A PROCLAIMED OFFENDER WANTED IN A 2018 ROBBERY CASE, ACCUSED HAD ALLEGEDLY ROBBED A HYUNDAI XCENT CAR, MOBILE PHONE AND IMPORTANT DOCUMENTS AT GUNPOINT",
       "site:Delhi Police press releases|dp-press:12/19/2026 12:00:00 AM|NOTORIOUS CRIMINAL WITH 18 PREVIOUS INVOLVEMENTS ARRESTED BY ALERT PATROLLING STAFF OF PS JYOTI NAGAR",
-      "gazette:CG-DL-E-19122026-278945"
+      "gazette:CG-DL-E-19122026-278945",
+      "pib:2351793",
+      "gazette:CG-DL-E-19122026-278944"
     ],
     "source_failures": {
       "State: Uttar Pradesh": {
@@ -42372,13 +42370,13 @@
     "microsoft service status": 1797260489873,
     "mistral ai": 1797508806910,
     "naukri": 1797417646500,
-    "news: big tech platforms": 1797658210145,
+    "news: big tech platforms": 1797664059140,
     "news: consumer internet india": 1797655680360,
-    "news: global ai": 1797662630312,
+    "news: global ai": 1797663675709,
     "news: global chips": 1797658327509,
     "news: global it services": 1797631200223,
     "news: india ai deeptech": 1797641936848,
-    "news: india edtech gaming": 1797650295959,
+    "news: india edtech gaming": 1797663668378,
     "news: india fintech": 1797661978423,
     "news: india semiconductors": 1797646944147,
     "news: india tech policy": 1797659600003,
@@ -56558,7 +56556,7 @@
         ]
       }
     },
-    "at": "2026-12-19T12:34:39.860132+05:30",
+    "at": "2026-12-19T12:49:11.635906+05:30",
     "missing": {},
     "pending": [
       {
@@ -56630,7 +56628,7 @@
       "e-Gazette - MHA extraordinary",
       "e-Gazette - MeitY"
     ],
-    "last_server_run": "2026-12-19T07:02:07.315394+00:00",
+    "last_server_run": "2026-12-19T07:16:31.514572+00:00",
     "pages": {
       "https://www.enforcementdirectorate.gov.in/performance/performance-summary/": {
         "checked": "2026-12-19T06:03:34.592794+00:00",
@@ -56778,7 +56776,6 @@
       }
     },
     "scanned": [
-      "CG-DL-E-08122026-278537",
       "CG-DL-E-08122026-278538",
       "CG-DL-E-08122026-278539",
       "CG-DL-E-08122026-278542",
@@ -57493,6 +57490,7 @@
       "CG-DL-E-19112026-278067",
       "CG-DL-E-19112026-278068",
       "CG-DL-E-19112026-278069",
+      "CG-DL-E-19122026-278944",
       "CG-DL-E-19122026-278945",
       "CG-DL-E-20112026-278070",
       "CG-DL-E-20112026-278071",
@@ -71756,18 +71754,8 @@
     ],
     "gazette_scanned": [],
     "health": {},
-    "last_run": "2026-12-19T07:03:29.423752+00:00",
+    "last_run": "2026-12-19T07:18:02.625820+00:00",
     "seen": [
-      "x:2133120324019593277",
-      "x:2133120380793655791",
-      "x:2133120620288172273",
-      "x:2133120689599095051",
-      "x:2133120737712202188",
-      "x:2133120775637155921",
-      "x:2133121203774910621",
-      "x:2133121251317330020",
-      "x:2133121354543325686",
-      "x:2133121446339572009",
       "x:2133121949165629616",
       "x:2133121982539726926",
       "x:2133122075581927440",
@@ -74757,7 +74745,17 @@
       "x:2134180093463585142",
       "x:2134181097202503832",
       "x:2134181377088376908",
-      "x:2134181549205836219"
+      "x:2134181549205836219",
+      "x:2134181753271332904",
+      "x:2134181840017895672",
+      "x:2134182333930512737",
+      "x:2134182434333933894",
+      "x:2134183243758911551",
+      "x:2134183642964668836",
+      "x:2134184275838726631",
+      "x:2134184443598479664",
+      "x:2134184569134043146",
+      "x:2134185235986444364"
     ],
     "source_failures": {},
     "sources": []
