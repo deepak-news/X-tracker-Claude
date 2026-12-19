@@ -1,6 +1,6 @@
 {
   "ai_last_fail": "2026-12-15T22:31:43.968886+00:00",
-  "ai_last_ok": "2026-12-19T20:46:19.187486+00:00",
+  "ai_last_ok": "2026-12-19T21:01:54.505603+00:00",
   "alerted": [
     {
       "at": "2026-12-11T09:32:01.588378+00:00",
@@ -18193,7 +18193,7 @@
       },
       "warned": "2026-12-19T10:14:13.122022+00:00"
     },
-    "last_run": "2026-12-19T20:47:26.901049+00:00",
+    "last_run": "2026-12-19T21:03:00.276389+00:00",
     "pib_mark": 2351999,
     "seen": [
       "watch:bulletin:RS|2026-12-03|Bulletin Part-I",
@@ -21295,8 +21295,6 @@
     "nano-banana-pro-preview": "2026-12-08T05:20:02.404319+00:00"
   },
   "handled": [
-    "1797147169601",
-    "1797171086208",
     "1797177420731",
     "1797201465192",
     "1797211570155",
@@ -25835,7 +25833,6 @@
     "1797686251989",
     "1797652192468",
     "1797691050373",
-    "1797674044937",
     "1797699282495",
     "1797616058299",
     "1797616071113",
@@ -25867,7 +25864,6 @@
     "1797623938797",
     "1797663222639",
     "1797623736916",
-    "1797638394593",
     "1797654836629",
     "1797662630312",
     "1797663522630",
@@ -25876,6 +25872,18 @@
     "1797625999458",
     "1797626100347",
     "1797640285162",
+    "1797626906910",
+    "1797650295959",
+    "1797659864955",
+    "1797661877915",
+    "1797663666999",
+    "1797663668378",
+    "1797665603787",
+    "1797667395709",
+    "1797682021519",
+    "1797683153439",
+    "1797684167775",
+    "1797686865489",
     "1751544000582",
     "1752163200631",
     "1752580800211",
@@ -27079,13 +27087,13 @@
     "1797609600455",
     "1797620404035",
     "1797624047389",
-    "1797626906910",
     "1797627832688",
     "1797631200223",
     "1797632520436",
     "1797634495559",
     "1797636688299",
     "1797638300133",
+    "1797638394593",
     "1797639360910",
     "1797640200212",
     "1797640209463",
@@ -27103,7 +27111,6 @@
     "1797649021342",
     "1797649589074",
     "1797650210023",
-    "1797650295959",
     "1797650453697",
     "1797650769542",
     "1797651296210",
@@ -27123,20 +27130,14 @@
     "1797657800034",
     "1797658327509",
     "1797659600003",
-    "1797659864955",
     "1797660623794",
-    "1797661877915",
     "1797661978423",
     "1797662621288",
     "1797663660086",
-    "1797663666999",
-    "1797663668378",
     "1797664410612",
     "1797664858251",
-    "1797665603787",
     "1797666135384",
     "1797666690506",
-    "1797667395709",
     "1797667835340",
     "1797667942752",
     "1797668100491",
@@ -27151,6 +27152,7 @@
     "1797671679280",
     "1797671737274",
     "1797673736777",
+    "1797674044937",
     "1797675690449",
     "1797676408186",
     "1797676504801",
@@ -27164,23 +27166,20 @@
     "1797678307024",
     "1797678960088",
     "1797679740947",
+    "1797679948095",
     "1797680220716",
     "1797680701453",
     "1797681702048",
-    "1797682021519",
-    "1797683153439",
     "1797683452732",
     "1797683490109",
     "1797683700534",
     "1797684039198",
     "1797684167172",
-    "1797684167775",
     "1797684312135",
     "1797685141593",
     "1797685230347",
     "1797685525131",
     "1797685871059",
-    "1797686865489",
     "1797687060535",
     "1797687429165",
     "1797687590380",
@@ -27221,6 +27220,7 @@
     "1797707709806",
     "1797708840194",
     "1797710757601",
+    "1797711690077",
     "2344201",
     "2344284",
     "2344307",
@@ -27297,7 +27297,7 @@
     "2351924"
   ],
   "last_digest_hour": "2026-12-20T02",
-  "last_success": "2026-12-19T20:46:20.982970+00:00",
+  "last_success": "2026-12-19T21:01:56.309862+00:00",
   "national": {
     "alerted": [
       {
@@ -38015,7 +38015,7 @@
       },
       "warned": "2026-12-19T10:12:12.238352+00:00"
     },
-    "last_run": "2026-12-19T20:47:13.955619+00:00",
+    "last_run": "2026-12-19T21:02:47.378893+00:00",
     "pib_mark": 2351999,
     "seen": [
       "gazette:CG-DL-E-01122026-278351",
@@ -42422,7 +42422,7 @@
     "news: india fintech": 1797701867166,
     "news: india semiconductors": 1797646944147,
     "news: india tech policy": 1797701451889,
-    "news: india telecom": 1797704576601,
+    "news: india telecom": 1797711690077,
     "news: indian it majors": 1797702365385,
     "news: indian it midcaps": 1797668939242,
     "news: pib releases": 1790159940641,
@@ -42453,7 +42453,9 @@
     "zoho": 1797602397729
   },
   "source_health": {
-    "down": {}
+    "down": {
+      "News: India edtech gaming": "2026-12-19T21:01:52.276486+00:00"
+    }
   },
   "starlink_faq": {
     "articles": {
@@ -56626,17 +56628,9 @@
         ]
       }
     },
-    "at": "2026-12-20T02:18:17.989394+05:30",
+    "at": "2026-12-20T02:33:47.939084+05:30",
     "missing": {},
     "pending": [
-      {
-        "date": "2026-12-19",
-        "detail": "In Billing > How Billing Works. Now says: \u201cX Money \u2014 United States\u201d \u201cSome customers in the United States can pay with X Money, the wallet linked to an X account.\u201d \u201cIt can be used for hardware and for service where it is shown at checkout or when you update your payment method.\u201d \u201cIf you do not see X Money, choose another method on the page.\u201d \u201cFor help with the X Money wallet, use the FAQ in the X app or open a ticket there.\u201d \u201cTo dispute an X Money payment, use the X app (disputes in the app start January 1, 2027).\u201d",
-        "key": "starlink-faq:f469b0e9d2e2c756",
-        "title": "Starlink changed a Help Centre answer: Starlink Payment Methods",
-        "until": "2026-12-20T02:18:24.454061+05:30",
-        "url": "https://starlink.com/support/article/aa96adbe-6b47-4d59-d76f-65f140525c5d"
-      },
       {
         "date": "2026-12-19",
         "detail": "In Specifications & Configuration > Hardware Specifications. Mini 2 preorders are open to all Residential Max customers in the United States. To preorder, log in to your account and visit this page. For all other customers, sign up to be notified when Mini 2 is more widely available. Mini 2 is the next generation of Mini. It has a quick-swap battery built in, so you can get online with or without a power outlet. With tougher materials, a redesigned enclosure, and an IP67 rating, Mini 2 is built to keep you connected through rain on the trail, wind on the water, and sand at the beach. Getting started How do I set up Mini 2? Press the power button, fold out the kickstand, and join the STARLINK WiFi network. The quick start guide and the Starlink app walk you through the rest. What does the button do? Press once to turn Mini 2 on. Hold for 1 second to turn it off. Hold for 10 seconds to reset the WiFi name and password. Power and battery Does Mini 2 have a battery? Yes. The 71.28 Wh snap-in battery lasts up to 4.5 hours and reaches 80% in about 1 hour with the included 60 W adapter. Can I swap batteries on the go? With USB-C power connected, you can swap in a spare battery without losing your connection. Spare batteries will be available as accessories in the Starlink Shop. What happens if I unplug the power cable? Mini 2 switches to the battery without dropping your connection. In the Starlink app, choose how long it stays on after USB-C power is lost. You'll be notified by the",
@@ -56674,7 +56668,7 @@
       "e-Gazette - MHA extraordinary",
       "e-Gazette - MeitY"
     ],
-    "last_server_run": "2026-12-19T20:46:22.132870+00:00",
+    "last_server_run": "2026-12-19T21:01:57.456025+00:00",
     "pages": {
       "https://www.enforcementdirectorate.gov.in/performance/performance-summary/": {
         "checked": "2026-12-19T19:17:35.406919+00:00",
@@ -71616,7 +71610,7 @@
     ],
     "gazette_scanned": [],
     "health": {},
-    "last_run": "2026-12-19T20:47:17.540886+00:00",
+    "last_run": "2026-12-19T21:02:50.988595+00:00",
     "seen": [
       "x:2133233971219825018",
       "x:2133234186802843972",
