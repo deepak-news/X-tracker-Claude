@@ -1,6 +1,6 @@
 {
   "ai_last_fail": "2026-12-15T22:31:43.968886+00:00",
-  "ai_last_ok": "2026-12-19T17:50:44.304885+00:00",
+  "ai_last_ok": "2026-12-19T18:04:21.280903+00:00",
   "alerted": [
     {
       "at": "2026-12-11T09:32:01.588378+00:00",
@@ -18195,7 +18195,7 @@
       },
       "warned": "2026-12-19T10:14:13.122022+00:00"
     },
-    "last_run": "2026-12-19T17:48:58.350773+00:00",
+    "last_run": "2026-12-19T18:05:50.553336+00:00",
     "pib_mark": 2351999,
     "seen": [
       "watch:bulletin:RS|2026-12-03|Bulletin Part-I",
@@ -21201,8 +21201,8 @@
     ],
     "source_failures": {
       "State: Uttar Pradesh": {
-        "count": 15,
-        "until": "2026-12-19T17:50:07.883981+00:00"
+        "count": 16,
+        "until": "2026-12-20T00:04:22.786334+00:00"
       }
     },
     "sources": [
@@ -21297,9 +21297,6 @@
     "nano-banana-pro-preview": "2026-12-08T05:20:02.404319+00:00"
   },
   "handled": [
-    "1797204454217",
-    "1797131273450",
-    "1797180279985",
     "1797157946563",
     "1797204240478",
     "1797208380826",
@@ -25859,6 +25856,13 @@
     "1797691050373",
     "1797674044937",
     "1797699282495",
+    "1797616058299",
+    "1797616071113",
+    "1797642850410",
+    "1797646869207",
+    "1797650180453",
+    "1797663675709",
+    "1797669467335",
     "1751544000582",
     "1752163200631",
     "1752580800211",
@@ -27062,8 +27066,6 @@
     "1797602397729",
     "1797609600326",
     "1797609600455",
-    "1797616058299",
-    "1797616071113",
     "1797617028243",
     "1797617291237",
     "1797617485388",
@@ -27092,24 +27094,22 @@
     "1797640209463",
     "1797640285162",
     "1797642450034",
-    "1797642850410",
     "1797643860692",
     "1797643862901",
     "1797644160612",
     "1797644764351",
     "1797646390790",
     "1797646450965",
-    "1797646869207",
     "1797647591197",
     "1797648405650",
     "1797648971100",
     "1797649021342",
     "1797649589074",
-    "1797650180453",
     "1797650210023",
     "1797650295959",
     "1797650453697",
     "1797650769542",
+    "1797651164824",
     "1797651296210",
     "1797651321284",
     "1797651587236",
@@ -27139,7 +27139,6 @@
     "1797663660086",
     "1797663666999",
     "1797663668378",
-    "1797663675709",
     "1797664410612",
     "1797664858251",
     "1797665603787",
@@ -27152,7 +27151,6 @@
     "1797668939242",
     "1797669271147",
     "1797669284287",
-    "1797669467335",
     "1797670452378",
     "1797670678872",
     "1797671034272",
@@ -27223,6 +27221,8 @@
     "1797701179005",
     "1797701451889",
     "1797701632495",
+    "1797702360603",
+    "1797702438922",
     "2344201",
     "2344284",
     "2344307",
@@ -27299,7 +27299,7 @@
     "2351924"
   ],
   "last_digest_hour": "2026-12-19T23",
-  "last_success": "2026-12-19T17:46:25.724425+00:00",
+  "last_success": "2026-12-19T18:02:01.959491+00:00",
   "national": {
     "alerted": [
       {
@@ -38017,7 +38017,7 @@
       },
       "warned": "2026-12-19T10:12:12.238352+00:00"
     },
-    "last_run": "2026-12-19T17:48:00.970871+00:00",
+    "last_run": "2026-12-19T18:04:15.257419+00:00",
     "pib_mark": 2351999,
     "seen": [
       "gazette:CG-DL-E-01122026-278351",
@@ -41023,8 +41023,8 @@
     ],
     "source_failures": {
       "State: Uttar Pradesh": {
-        "count": 15,
-        "until": "2026-12-19T17:47:46.657379+00:00"
+        "count": 16,
+        "until": "2026-12-20T00:02:45.645364+00:00"
       }
     },
     "sources": [
@@ -41083,7 +41083,26 @@
       "site: WTO"
     ]
   },
-  "news_queue": [],
+  "news_queue": [
+    {
+      "headline": "Tech Mahindra increases stake in design arm Pininfarina to 98.05%",
+      "post": {
+        "created_at": "2026-12-19T17:46:00+00:00",
+        "handle": "News: Indian IT majors",
+        "id": "1797702360603",
+        "is_reply": false,
+        "is_repost": false,
+        "likes": 0,
+        "origin": "The Economic Times",
+        "reposts": 0,
+        "text": "Tech Mahindra raises stake in Pininfarina to 98.05% via arm",
+        "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNbjFPeFZKUEFoYUF5V1B1endNcmt2V2h0cFVtaVR0aEN1YmhVbkxWMVRyYlJfSzVXX1duOEt2N2VuS1VOMVRKQTBxZ1c5dmtOeDhwVFk2NWdWM3FTZWstSm5zMGJfNTc2M0tCWGJHa2hnamt2Mlg1Z1JfeXE3NnVKc2dYOXdtQ3lvTkxNMFRuTXJzeVFtUG5kLXJKWEVLdjFtUnRiaklZU240QUNUNmVwc0JZSmhzQW8wVFh3eXVvdVFIRzAyZWFKVFV1NU9iX3hEQVRsaDVSYnIwMUpoUklr0gHfAUFVX3lxTE1uMU94VkpQQWhhQXlXUHV6d01ya3ZXaHRwVW1pVHRoQ3ViaFVuTFYxVHJiUl9LNVdfV244S3Y3ZW5LVU4xVEpBMHFnVzl2a054OHBUWTY1Z1YzcVNlay1KbnMwYl81NzYzS0JYYkdraGdqa3YyWDVnUl95cTc2dUpzZ1g5d21DeW9OTE0wVG5NcnN5UW1QbmQtckpYRUt2MW1SdGJqSVlTbjRBQ1Q2ZXBzQllKaHNBbzBUWHd5dW91UUhHMDJlYUpUVXU1T2JfeERBVGxoNVJicjAxSmhSSWs?oc=5"
+      },
+      "queued_at": "2026-12-19T18:02:01.814983+00:00",
+      "score": 7.0,
+      "why": "Stake purchase by a watched company counts as a wire story."
+    }
+  ],
   "page_links": {
     "Airtel": {
       "https://www.airtel.in/press-release/01-2016/airtel-expands-its-4g-footprint-across-15-towns-in-punjab-for-mobile-customers": "2026-09-17T07:46:50.716356+00:00",
@@ -42395,7 +42414,7 @@
     "microsoft service status": 1797260489873,
     "mistral ai": 1797508806910,
     "naukri": 1797417646500,
-    "news: big tech platforms": 1797701179005,
+    "news: big tech platforms": 1797702438922,
     "news: consumer internet india": 1797693017580,
     "news: global ai": 1797695464965,
     "news: global chips": 1797698833196,
@@ -42406,7 +42425,7 @@
     "news: india semiconductors": 1797646944147,
     "news: india tech policy": 1797701451889,
     "news: india telecom": 1797691183065,
-    "news: indian it majors": 1797691302835,
+    "news: indian it majors": 1797702360603,
     "news: indian it midcaps": 1797668939242,
     "news: pib releases": 1790159940641,
     "news: tech leaders": 1797701632495,
@@ -56609,25 +56628,9 @@
         ]
       }
     },
-    "at": "2026-12-19T23:19:54.826274+05:30",
+    "at": "2026-12-19T23:36:49.829125+05:30",
     "missing": {},
     "pending": [
-      {
-        "date": "2026-12-18",
-        "detail": "In Service Plans > Business > Priority (Business) > Enterprise Dashboard. Now says: \u201cTo view Starlinks that are not associated with a service line, go to the Starlink Enterprise Dashboard, and select \"Service Lines\".\u201d | No longer says: \u201cTo view Starlinks that are not associated with a service line, go to the Starlink Enterprise Dashboard, and select \"Manage Starlinks\" on the left side bar.\u201d",
-        "key": "starlink-faq:093ad099a675822c",
-        "title": "Starlink changed a Help Centre answer: Why can't I see my Starlink(s) on the Enterprise Dashboard?",
-        "until": "2026-12-19T23:20:04.388556+05:30",
-        "url": "https://starlink.com/support/article/4e0b8675-5885-8b6c-f25f-9d03e5fc5249"
-      },
-      {
-        "date": "2026-12-18",
-        "detail": "In Service Plans > Business > Priority (Business) > Enterprise Dashboard. Now says: \u201cThe Subscriptions page will show Starlinks Not on Service Lines and Empty Service Lines, or service lines that do not have hardware associated.\u201d | No longer says: \u201cThe \"Manage Starlinks\" page will show Starlinks Not on Service Lines and Empty Service Lines, or service lines that do not have hardware associated.\u201d",
-        "key": "starlink-faq:0f47bec6942290a0",
-        "title": "Starlink changed a Help Centre answer: What do the statuses on the Enterprise Dashboard mean?",
-        "until": "2026-12-19T23:35:08.536015+05:30",
-        "url": "https://starlink.com/support/article/8ac17b7f-a86b-560c-07fd-fa4c1e08a339"
-      },
       {
         "date": "2026-12-19",
         "detail": "In Service Plans > Business > Priority (Business) > Enterprise Dashboard. Now says: \u201cThe proactive alert functionality is located on the the Dashboard page on starlink.com and can be accessed by users with the following roles: Admin, Technical, Technical Read-only.\u201d | No longer says: \u201cThe proactive alert functionality is located on the dashboard tab of starlink.com and can be accessed by users with the following roles: Admin, Technical, Technical Read-only.\u201d",
@@ -56689,7 +56692,7 @@
       "e-Gazette - MHA extraordinary",
       "e-Gazette - MeitY"
     ],
-    "last_server_run": "2026-12-19T17:46:26.804635+00:00",
+    "last_server_run": "2026-12-19T18:02:03.165788+00:00",
     "pages": {
       "https://www.enforcementdirectorate.gov.in/performance/performance-summary/": {
         "checked": "2026-12-19T17:03:16.858859+00:00",
@@ -71631,11 +71634,8 @@
     ],
     "gazette_scanned": [],
     "health": {},
-    "last_run": "2026-12-19T17:48:12.378110+00:00",
+    "last_run": "2026-12-19T18:04:22.220010+00:00",
     "seen": [
-      "x:2133230682943946843",
-      "x:2133230684940746880",
-      "x:2133230818432823415",
       "x:2133230996388827377",
       "x:2133231239134126339",
       "x:2133231240077865139",
@@ -74632,7 +74632,10 @@
       "x:2134341653012046204",
       "x:2134341978976550952",
       "x:2134342466967072889",
-      "x:2134342655257747599"
+      "x:2134342655257747599",
+      "x:2134347020622245953",
+      "x:2134347911521874057",
+      "x:2134348769332506892"
     ],
     "source_failures": {},
     "sources": []
