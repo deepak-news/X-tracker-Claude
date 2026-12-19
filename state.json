@@ -1,25 +1,7 @@
 {
   "ai_last_fail": "2026-12-15T22:31:43.968886+00:00",
-  "ai_last_ok": "2026-12-19T18:17:22.638029+00:00",
+  "ai_last_ok": "2026-12-19T18:34:58.713530+00:00",
   "alerted": [
-    {
-      "at": "2026-12-11T09:32:01.588378+00:00",
-      "handle": "News: India semiconductors",
-      "headline": "India to get new silicon carbide wafer facility",
-      "tier": 0,
-      "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQUkNVT1lpTFVocmd2Rkd0djhOVGNoelV4YlhhUUN1bUdVOURoNVZPdE5vSm1vaDQtWC0ySVViNklHQWhNOHdjakVodHRNYTVRdExhcVdBNGlYYjVtWUFhMXpmMXlxX3RrOG50ZjBpLUVIQ0hPc1FuaTE1anVYZjFxQXgtLTZoZXZmcmlINWs5ampuVTBUSmw4NVZWQzBrWTFZOWRVZmRaVGJyTkFYWmJyNzBsek9rT19yMUEyekE3TUc1THB2emJxdjh6TnE1elhmd0IzUVhRckkyZ2hUamtlczg2Q2kyMURsSTNFcVllaWtxd0xXM1hPMNIB-AFBVV95cUxQUkNVT1lpTFVocmd2Rkd0djhOVGNoelV4YlhhUUN1bUdVOURoNVZPdE5vSm1vaDQtWC0ySVViNklHQWhNOHdjakVodHRNYTVRdExhcVdBNGlYYjVtWUFhMXpmMXlxX3RrOG50ZjBpLUVIQ0hPc1FuaTE1anVYZjFxQXgtLTZoZXZmcmlINWs5ampuVTBUSmw4NVZWQzBrWTFZOWRVZmRaVGJyTkFYWmJyNzBsek9rT19yMUEyekE3TUc1THB2emJxdjh6TnE1elhmd0IzUVhRckkyZ2hUamtlczg2Q2kyMURsSTNFcVllaWtxd0xXM1hPMA?oc=5",
-      "words": [
-        "carbide",
-        "facility",
-        "get",
-        "high",
-        "manufacturing",
-        "quality",
-        "semiconductors",
-        "silicon",
-        "wafer"
-      ]
-    },
     {
       "at": "2026-12-11T09:32:01.588378+00:00",
       "handle": "News: India tech policy",
@@ -7484,6 +7466,22 @@
         "speak",
         "time",
         "voices"
+      ]
+    },
+    {
+      "at": "2026-12-19T18:31:50.315998+00:00",
+      "handle": "News: Indian IT majors",
+      "headline": "Tech Mahindra increases stake in design arm Pininfarina to 98.05%",
+      "tier": 0,
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNbjFPeFZKUEFoYUF5V1B1endNcmt2V2h0cFVtaVR0aEN1YmhVbkxWMVRyYlJfSzVXX1duOEt2N2VuS1VOMVRKQTBxZ1c5dmtOeDhwVFk2NWdWM3FTZWstSm5zMGJfNTc2M0tCWGJHa2hnamt2Mlg1Z1JfeXE3NnVKc2dYOXdtQ3lvTkxNMFRuTXJzeVFtUG5kLXJKWEVLdjFtUnRiaklZU240QUNUNmVwc0JZSmhzQW8wVFh3eXVvdVFIRzAyZWFKVFV1NU9iX3hEQVRsaDVSYnIwMUpoUklr0gHfAUFVX3lxTE1uMU94VkpQQWhhQXlXUHV6d01ya3ZXaHRwVW1pVHRoQ3ViaFVuTFYxVHJiUl9LNVdfV244S3Y3ZW5LVU4xVEpBMHFnVzl2a054OHBUWTY1Z1YzcVNlay1KbnMwYl81NzYzS0JYYkdraGdqa3YyWDVnUl95cTc2dUpzZ1g5d21DeW9OTE0wVG5NcnN5UW1QbmQtckpYRUt2MW1SdGJqSVlTbjRBQ1Q2ZXBzQllKaHNBbzBUWHd5dW91UUhHMDJlYUpUVXU1T2JfeERBVGxoNVJicjAxSmhSSWs?oc=5",
+      "words": [
+        "arm",
+        "mahindra",
+        "pininfarina",
+        "raises",
+        "stake",
+        "tech",
+        "via"
       ]
     }
   ],
@@ -18195,7 +18193,7 @@
       },
       "warned": "2026-12-19T10:14:13.122022+00:00"
     },
-    "last_run": "2026-12-19T18:17:30.684507+00:00",
+    "last_run": "2026-12-19T18:33:43.426624+00:00",
     "pib_mark": 2351999,
     "seen": [
       "watch:bulletin:RS|2026-12-03|Bulletin Part-I",
@@ -20708,6 +20706,8 @@
       "site:who-don:2026-DON633",
       "site:who-don:2026-DON637",
       "mea:42051",
+      "dgft-notification:f134410a-4c01-4324-aace-fc0503d1b733",
+      "dgft-public-notice:a648e4de-2f0c-4465-b1d7-28d503665321",
       "page:https://internal.imd.gov.in/press_release/20261112_pr_5483.pdf",
       "page:https://internal.imd.gov.in/press_release/20261112_pr_5485.pdf",
       "page:https://internal.imd.gov.in/press_release/20261113_pr_5488.pdf",
@@ -20830,8 +20830,6 @@
       "feed:https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13789&Mode=0",
       "feed:https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13790&Mode=0",
       "feed:https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13787&Mode=0",
-      "dgft-notification:f134410a-4c01-4324-aace-fc0503d1b733",
-      "dgft-public-notice:a648e4de-2f0c-4465-b1d7-28d503665321",
       "feed:https://www.telangana.gov.in/news/press-releases/2026/12/honble-cm-sri-a-revanth-reddy-participated-in-the-virtual-groundbreaking-ceremony-of-meil-groups-proposed-%e2%82%b910000-crore-integrated-electric-vehicle-manufacturing-ecosystem-i/",
       "feed:https://www.telangana.gov.in/news/press-releases/2026/12/honble-cm-sri-a-revanth-reddy-participates-in-the-valedictory-session-of-invest-telangana-global-summit-2026-at-bharat-future-city-hyd/",
       "feed:https://www.telangana.gov.in/news/press-releases/2026/12/%e0%b0%ae%e0%b1%81%e0%b0%96%e0%b1%8d%e0%b0%af%e0%b0%ae%e0%b0%82%e0%b0%a4%e0%b1%8d%e0%b0%b0%e0%b0%bf-%e0%b0%97%e0%b0%be%e0%b0%b0%e0%b1%81-%e0%b0%9c%e0%b1%82%e0%b0%ac%e0%b1%8d%e0%b0%b2%e0%b1%80%e0%b0%b9/",
@@ -21297,9 +21295,6 @@
     "nano-banana-pro-preview": "2026-12-08T05:20:02.404319+00:00"
   },
   "handled": [
-    "1797208380826",
-    "1797125520206",
-    "1797165420670",
     "1797165860683",
     "1797195684831",
     "1797206170155",
@@ -25835,7 +25830,6 @@
     "1797661980041",
     "1797612559201",
     "1797612749916",
-    "1797634495559",
     "1797638394593",
     "1797641340557",
     "1797657049898",
@@ -25862,11 +25856,27 @@
     "1797617028243",
     "1797617291237",
     "1797617485388",
-    "1797627832688",
-    "1797642450034",
-    "1797651164824",
-    "1797676706802",
     "1797702438922",
+    "1797033600223",
+    "1797033600260",
+    "1797624664916",
+    "1797626100347",
+    "1797639360910",
+    "1797640209463",
+    "1797640285162",
+    "1797646390790",
+    "1797653694633",
+    "1797654842235",
+    "1797659600003",
+    "1797664410612",
+    "1797666690506",
+    "1797667835340",
+    "1797668100491",
+    "1797687590380",
+    "1797692846389",
+    "1797693523936",
+    "1797695220654",
+    "1797701451889",
     "1751544000582",
     "1752163200631",
     "1752580800211",
@@ -26901,8 +26911,6 @@
     "1797015600570",
     "1797019669699",
     "1797028939619",
-    "1797033600223",
-    "1797033600260",
     "1797206400371",
     "1797206400388",
     "1797206400722",
@@ -27080,26 +27088,23 @@
     "1797623938797",
     "1797624047389",
     "1797624590425",
-    "1797624664916",
     "1797625999458",
-    "1797626100347",
     "1797626906910",
+    "1797627832688",
     "1797629044798",
     "1797631200223",
     "1797632520436",
+    "1797634495559",
     "1797636688299",
     "1797638300133",
-    "1797639360910",
     "1797639976318",
     "1797640200212",
-    "1797640209463",
-    "1797640285162",
+    "1797642450034",
     "1797642850410",
     "1797643860692",
     "1797643862901",
     "1797644160612",
     "1797644764351",
-    "1797646390790",
     "1797646450965",
     "1797647591197",
     "1797648405650",
@@ -27110,12 +27115,11 @@
     "1797650295959",
     "1797650453697",
     "1797650769542",
+    "1797651164824",
     "1797651296210",
     "1797651321284",
     "1797651587236",
-    "1797653694633",
     "1797654836629",
-    "1797654842235",
     "1797655339029",
     "1797655425332",
     "1797655630775",
@@ -27127,7 +27131,6 @@
     "1797657636696",
     "1797657800034",
     "1797658327509",
-    "1797659600003",
     "1797659864955",
     "1797660623794",
     "1797661877915",
@@ -27139,15 +27142,11 @@
     "1797663660086",
     "1797663666999",
     "1797663668378",
-    "1797664410612",
     "1797664858251",
     "1797665603787",
     "1797666135384",
-    "1797666690506",
     "1797667395709",
-    "1797667835340",
     "1797667942752",
-    "1797668100491",
     "1797668939242",
     "1797669271147",
     "1797669284287",
@@ -27162,6 +27161,7 @@
     "1797676408186",
     "1797676504801",
     "1797676706267",
+    "1797676706802",
     "1797676843141",
     "1797677460678",
     "1797677918194",
@@ -27190,7 +27190,6 @@
     "1797686865489",
     "1797687060535",
     "1797687429165",
-    "1797687590380",
     "1797688713974",
     "1797690720453",
     "1797690862597",
@@ -27199,14 +27198,12 @@
     "1797691302835",
     "1797692290815",
     "1797692400695",
-    "1797692846389",
     "1797692848795",
     "1797693017580",
     "1797693248859",
-    "1797693523936",
     "1797693705735",
+    "1797693897389",
     "1797693956207",
-    "1797695220654",
     "1797695464965",
     "1797695907919",
     "1797696195372",
@@ -27219,10 +27216,11 @@
     "1797698820004",
     "1797698833196",
     "1797701179005",
-    "1797701451889",
     "1797701632495",
     "1797702360603",
     "1797702438657",
+    "1797704576601",
+    "1797704689287",
     "2344201",
     "2344284",
     "2344307",
@@ -27298,8 +27296,8 @@
     "2351830",
     "2351924"
   ],
-  "last_digest_hour": "2026-12-19T23",
-  "last_success": "2026-12-19T18:16:24.461750+00:00",
+  "last_digest_hour": "2026-12-20T00",
+  "last_success": "2026-12-19T18:31:50.454378+00:00",
   "national": {
     "alerted": [
       {
@@ -38017,7 +38015,7 @@
       },
       "warned": "2026-12-19T10:12:12.238352+00:00"
     },
-    "last_run": "2026-12-19T18:17:18.503888+00:00",
+    "last_run": "2026-12-19T18:33:27.672567+00:00",
     "pib_mark": 2351999,
     "seen": [
       "gazette:CG-DL-E-01122026-278351",
@@ -40468,6 +40466,8 @@
       "mea:42051",
       "quake:ncs:d3BUc25icy9CL1ZyUytZYnZGY1ZMUT09",
       "quake:usgs:us7000u78j",
+      "dgft-public-notice:a648e4de-2f0c-4465-b1d7-28d503665321",
+      "dgft-notification:f134410a-4c01-4324-aace-fc0503d1b733",
       "page:https://internal.imd.gov.in/press_release/20261112_pr_5483.pdf",
       "page:https://internal.imd.gov.in/press_release/20261112_pr_5485.pdf",
       "page:https://internal.imd.gov.in/press_release/20261113_pr_5488.pdf",
@@ -40853,8 +40853,6 @@
       "mea:42044",
       "mea:42043",
       "mea:42048",
-      "dgft-public-notice:a648e4de-2f0c-4465-b1d7-28d503665321",
-      "dgft-notification:f134410a-4c01-4324-aace-fc0503d1b733",
       "mea:42049",
       "mea:42055",
       "mea:42053",
@@ -41083,26 +41081,7 @@
       "site: WTO"
     ]
   },
-  "news_queue": [
-    {
-      "headline": "Tech Mahindra increases stake in design arm Pininfarina to 98.05%",
-      "post": {
-        "created_at": "2026-12-19T17:46:00+00:00",
-        "handle": "News: Indian IT majors",
-        "id": "1797702360603",
-        "is_reply": false,
-        "is_repost": false,
-        "likes": 0,
-        "origin": "The Economic Times",
-        "reposts": 0,
-        "text": "Tech Mahindra raises stake in Pininfarina to 98.05% via arm",
-        "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNbjFPeFZKUEFoYUF5V1B1endNcmt2V2h0cFVtaVR0aEN1YmhVbkxWMVRyYlJfSzVXX1duOEt2N2VuS1VOMVRKQTBxZ1c5dmtOeDhwVFk2NWdWM3FTZWstSm5zMGJfNTc2M0tCWGJHa2hnamt2Mlg1Z1JfeXE3NnVKc2dYOXdtQ3lvTkxNMFRuTXJzeVFtUG5kLXJKWEVLdjFtUnRiaklZU240QUNUNmVwc0JZSmhzQW8wVFh3eXVvdVFIRzAyZWFKVFV1NU9iX3hEQVRsaDVSYnIwMUpoUklr0gHfAUFVX3lxTE1uMU94VkpQQWhhQXlXUHV6d01ya3ZXaHRwVW1pVHRoQ3ViaFVuTFYxVHJiUl9LNVdfV244S3Y3ZW5LVU4xVEpBMHFnVzl2a054OHBUWTY1Z1YzcVNlay1KbnMwYl81NzYzS0JYYkdraGdqa3YyWDVnUl95cTc2dUpzZ1g5d21DeW9OTE0wVG5NcnN5UW1QbmQtckpYRUt2MW1SdGJqSVlTbjRBQ1Q2ZXBzQllKaHNBbzBUWHd5dW91UUhHMDJlYUpUVXU1T2JfeERBVGxoNVJicjAxSmhSSWs?oc=5"
-      },
-      "queued_at": "2026-12-19T18:02:01.814983+00:00",
-      "score": 7.0,
-      "why": "Stake purchase by a watched company counts as a wire story."
-    }
-  ],
+  "news_queue": [],
   "page_links": {
     "Airtel": {
       "https://www.airtel.in/press-release/01-2016/airtel-expands-its-4g-footprint-across-15-towns-in-punjab-for-mobile-customers": "2026-09-17T07:46:50.716356+00:00",
@@ -42417,18 +42396,18 @@
     "news: big tech platforms": 1797702438922,
     "news: consumer internet india": 1797693017580,
     "news: global ai": 1797695464965,
-    "news: global chips": 1797698833196,
+    "news: global chips": 1797704689287,
     "news: global it services": 1797631200223,
     "news: india ai deeptech": 1797692290815,
     "news: india edtech gaming": 1797686865489,
     "news: india fintech": 1797693705735,
     "news: india semiconductors": 1797646944147,
     "news: india tech policy": 1797701451889,
-    "news: india telecom": 1797691183065,
+    "news: india telecom": 1797704576601,
     "news: indian it majors": 1797702360603,
     "news: indian it midcaps": 1797668939242,
     "news: pib releases": 1790159940641,
-    "news: tech leaders": 1797701632495,
+    "news: tech leaders": 1797704689287,
     "nvidia": 1797267657467,
     "nvidia blog": 1797526835953,
     "openai": 1797593400149,
@@ -42455,7 +42434,9 @@
     "zoho": 1797602397729
   },
   "source_health": {
-    "down": {}
+    "down": {
+      "News: India tech policy": "2026-12-19T18:31:46.225664+00:00"
+    }
   },
   "starlink_faq": {
     "articles": {
@@ -56628,7 +56609,7 @@
         ]
       }
     },
-    "at": "2026-12-19T23:48:15.219159+05:30",
+    "at": "2026-12-20T00:04:37.870561+05:30",
     "missing": {},
     "pending": [
       {
@@ -56692,7 +56673,7 @@
       "e-Gazette - MHA extraordinary",
       "e-Gazette - MeitY"
     ],
-    "last_server_run": "2026-12-19T18:16:25.530114+00:00",
+    "last_server_run": "2026-12-19T18:31:51.645139+00:00",
     "pages": {
       "https://www.enforcementdirectorate.gov.in/performance/performance-summary/": {
         "checked": "2026-12-19T17:03:16.858859+00:00",
@@ -56821,7 +56802,7 @@
     },
     "sansad": {
       "calendar": {
-        "at": "2026-12-19T12:32:31.438338+00:00",
+        "at": "2026-12-19T18:32:41.309738+00:00",
         "ls": {
           "loksabha": 18,
           "session": 9
@@ -56831,7 +56812,7 @@
         }
       },
       "last": {
-        "calendar": "2026-12-19T12:32:34.402590+00:00",
+        "calendar": "2026-12-19T18:32:44.039505+00:00",
         "ls_reports": "2026-12-19T18:17:05.607627+00:00",
         "rs_committee_press": "2026-12-19T17:03:03.103325+00:00",
         "rs_press": "2026-12-19T17:02:57.854526+00:00",
@@ -71634,11 +71615,8 @@
     ],
     "gazette_scanned": [],
     "health": {},
-    "last_run": "2026-12-19T18:17:23.355205+00:00",
+    "last_run": "2026-12-19T18:33:34.604114+00:00",
     "seen": [
-      "x:2133231239134126339",
-      "x:2133231240077865139",
-      "x:2133231544819220520",
       "x:2133231790458552397",
       "x:2133231963364630544",
       "x:2133231972478836892",
@@ -74635,7 +74613,10 @@
       "x:2134347020622245953",
       "x:2134347911521874057",
       "x:2134348769332506892",
-      "x:2134351338163360167"
+      "x:2134351338163360167",
+      "x:2134352357035274289",
+      "x:2134353188686098518",
+      "x:2134353889445212240"
     ],
     "source_failures": {},
     "sources": []
