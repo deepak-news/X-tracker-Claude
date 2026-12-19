@@ -1,99 +1,7 @@
 {
   "ai_last_fail": "2026-12-15T22:31:43.968886+00:00",
-  "ai_last_ok": "2026-12-19T10:24:39.028045+00:00",
+  "ai_last_ok": "2026-12-19T10:34:12.638234+00:00",
   "alerted": [
-    {
-      "at": "2026-12-11T07:31:28.906338+00:00",
-      "handle": "News: Big tech platforms",
-      "headline": "Meta to block AI assistant Instinct on WhatsApp in India",
-      "tier": 0,
-      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOdTQ2MnVMVzJ5b1pRbGE3SUtLNUZZaTh2QUhCQ2QzbExwQldyS2FVcGZCcVc4ZzRLRU5WT0FON3NjY1pRSVBoY2w5emgwb2pTWGhENHRoTU5nOXpkT1Z5OUV2TGdwQkdnUUtUUXpYRG13RGtqZlI2TmhLOHZZald2amJ4cHRTS3pVd2hEMXg0MDZBcm1fRzlkNGN1a3FaZDA4cmxzODNVc1lxMEZaUWM4OURueWE4VjExdFdFcnczVUNoWGNsb3BKRmsxcTFEVThmUWZwd1AybmxkMTdW0gHiAUFVX3lxTFBrQmJ3ZGliOXJ2UHlKVWlYQ055OTRocHp3ZmNOTS1QUnJUMW5UTnpBOU9rUFhwdU1WMlJzQ09Lekg3VjR2cURybnVqWWktaEM5Ql9aWWZGaU1Sd1drXzdKMktwSWdMQXY2c3dXUTBrWEFLUGc0MnJYX3RQY3NWT09hVUF5a3R1WXh1VHJBajR3Nm93RUthLUg4YTRoZThOaHdUM1djS01nLUtSckJlN3o5S29nMXpEQkhzVURucnFRNTY4X0hyWjV0U0VRdEVCXzhvZjg5WmtRNmd6aE5DWTJOT2c?oc=5",
-      "words": [
-        "access",
-        "assistant",
-        "block",
-        "dec",
-        "here",
-        "instinct",
-        "meta",
-        "now",
-        "whatsapp"
-      ]
-    },
-    {
-      "at": "2026-12-11T07:31:28.906338+00:00",
-      "handle": "News: Consumer internet India",
-      "headline": "Anastasia Beverly Hills targets $100 million revenue in India",
-      "tier": 0,
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPTi14NmljalNSdEJwSlFmeTZjZkJvQXFQY0MxYTAtVUJzOHF0R3hXUDlWOENId3FMYXBDVlRKbE1RMTFnOHVlUnI4Yll0YTZ2Qi1pMGVRaVFlQ29uSHZUdFc0a095RnRYbVFBS1dVemVxTkNBa2hkdmRCdnh1b2ZSWFdHaFMxVlI5cWxxbGR1VngyMVpnMnVCVVhtX09LaFRsTmE3ckViNnVWaXNjWDJRMXplYm9ZdHNiUmVmejYzR3NlVVhyOV9sXzVOQWHSAdIBQVVfeXFMUEx6cU5Pd2l5eFdZWkI1RzJwQkx2LXczbk5KZVNhZlhNQVE4R0dyLTh3RU9qTmhUMEE4WHJOanZjakMyZ3VWbVlEa0l4LXZXQmlUREVzT3d4eElHY2FhVXRSMHJob2pkdGYzeENJeUxsM1dOdzVrRTRCTms3dWJjd1FhNW1HWmdubnZXeFp2Y2hXMU5FTndPOTViYmgwREVkbF93TllsNXNldURzUWRCbFh6YU5zZzhjWGd1cVhJVllaMk9mUjVxbmU1WVVfZlJDbmhB?oc=5",
-      "words": [
-        "100",
-        "anastasia",
-        "beauty",
-        "beverly",
-        "business",
-        "doubles",
-        "eyes",
-        "hills",
-        "million",
-        "nykaa"
-      ]
-    },
-    {
-      "at": "2026-12-11T07:31:28.906338+00:00",
-      "handle": "News: Tech leaders",
-      "headline": "Passports of global leaders including PM Modi compromised online",
-      "tier": 0,
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQZktMRXF6aG1TSWZIcXZCcWYtYnpINHN4QXQ5S18xelRzUktOMlRoeDFQRy1NcF9pbElPUHVlaVBIbUs0Y3pXVmdLbnZ6bnRpMVIxNzh5OFdlNTUyMEdlSkxKT2VHODFMZVEyTy1NTVU3SUd1WC1zZzRrX2ZTT0M5ano1OTNyR2FKcDB6RHBXSWJQVkdGX3k0NzUzOWF3M0dUYkVuQUVNTVUtQ2pYQUhYeEg4ambSAbgBQVVfeXFMT1VoWlVaUmM2LVVGWFppd01BQnk2RnptOXh0VVpYS3N4UWtNUTByaEdxQVc3M2NaQVNQbm56RVVoU0lxM0gxS2hXWnpTeTNYRDJKWVlxTTAxRm1ZZVhjRWpGNVVpcnVOQ2FDbndkYXJnZGJZcGxNajJySFNUWmlCMzN4Yllsal9HeXhiVWIxMW4tbW92cXh5QXI3ZFdSS0RGNVhKU0x1Mk92WEpZSUxpYmo2RE1OV0xYdg?oc=5",
-      "words": [
-        "altman",
-        "compromised",
-        "harry",
-        "modi",
-        "narendra",
-        "online",
-        "passports",
-        "prince",
-        "sam"
-      ]
-    },
-    {
-      "at": "2026-12-11T07:31:28.906338+00:00",
-      "handle": "News: Global chips",
-      "headline": "Nvidia implements stricter chip tracking to prevent illegal smuggling",
-      "tier": 0,
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNZ2xSeFE3S1pOV1dMdHE4R3NYeTd2TU5IRlFxUnIzR1JPbFVVMDlqZExycHc2WlFnUzhMeFIzOUZQNmJqSGdEVjB4TnlIREdnVlVhR2QxVmxWNkhjT2hMaWRPcHFhTVp3LXRoNlM2NHNrdGtTckpoWk1VdVozdDhGWS1IRWFST0piQjFTMzRPODgwYlYzM1RSSHlmUG5zbW5yNllwYXVQSWN2N214b3dlMFZhZW1PMnBhZ29KY3dRWklUVXJJLVZ4SHIteG5iWFRwQnJ1czBB0gHbAUFVX3lxTE1oazdibzBBTEhFa20xSzZqNUM4UGxJeTVBemJyWGpWSDJmbFg3QTJ2a24yaXJ1NWRxd2ExMjNxd3JUN2JpN1FnQ0dyS3R1bHNVQmxJOE83UjdfcDRqZHQyeWM5ZEF1MjJTb2lKUjdtNzhMVnBJbnlhSUo3QlphbDVRaWgxQ25mclVHRFV5c1Y5QUQzS2ZGM2ZackZQM0lHS3docE9CSHNpei1CX1RxekFjRG1UODY4TjA5QTBtbk95cFZDSnBMaHdPNl9qcEpuSWwwdTI4ZWo3b2pvQQ?oc=5",
-      "words": [
-        "anti",
-        "computing",
-        "could",
-        "gatekeeper",
-        "make",
-        "nvidia",
-        "push",
-        "smuggling",
-        "world"
-      ]
-    },
-    {
-      "at": "2026-12-11T07:31:28.906338+00:00",
-      "handle": "News: Global AI",
-      "headline": "Parents file lawsuit against OpenAI over ChatGPT's role in deaths",
-      "tier": 0,
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPTzhVZW5kMFZXdGl4SE8xbTJ6WnJQVi1WcnVsamVrR29IejNySXpLckdrWUtvajhqbjZEdE5sRkNIRmRQT01JVWhpVzdKVkpGQXROUi13dFAtV1pQMGlJRm81TjRpMFdjcURJR1RaZ2hYVzRiREVyY3J2aVhhQkdZRWEwcXUwR29nYlNJT2VMUTVjZDZhSktFbGd4ZFZ2eEV2OVVWQnlsRDNmNllkNlZEUFZtakZzdm5la0lhVkF4ZWxqcXPSAcgBQVVfeXFMT2E4U0lMN05aempBSml2bFNJR2Iwakk3cG9hVkJ1RG9aRTBPQ2tiZmF3V0cwWlN6ZU9ncFZlX1FhWXBFZjM4R2ZiNVcwZVE2UWs0UDFzUG5ZM1NXN0JPR2FHT05hMThKdnkxZTkzcjhjenJsUXV5aktpbzlFU2R4X2lmN3lDYldUaWJqUEl6WWJjNnZELVRkUG92OVJUOGZ6cnRBTEFMaTJoaWliN0pZN0ZBbXNDcXVSRVdwbl9vSE56Rml1QXVUaHE?oc=5",
-      "words": [
-        "chatgpt",
-        "claim",
-        "conversations",
-        "deaths",
-        "openai",
-        "parents",
-        "played",
-        "role",
-        "sons",
-        "sue"
-      ]
-    },
     {
       "at": "2026-12-11T08:31:25.350358+00:00",
       "handle": "News: Global AI",
@@ -7472,6 +7380,107 @@
         "set",
         "upi",
         "watch"
+      ]
+    },
+    {
+      "at": "2026-12-19T10:31:38.765987+00:00",
+      "handle": "News: Big tech platforms",
+      "headline": "Rahul Gandhi accuses Centre of pressuring Meta to censor content",
+      "tier": 0,
+      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQbnlDODJNdUw0c09kbF9XdHh5QXFQVkF0Y2Q4c1VQdkpDZ2x5S1V1QkRBV0pqZHpZM3d0RzVFX0lZeExTQ1dKR2NtdW8xZ2pnVUhEd1VQLW9YeXRsQlRpMDFmQ3ctNFB6NkE3UWJ5ZElPOEtCQ2hRWlE4SUhOQmNPQTF1cXBpODBGN2tyTkpNODd2QVBRUFZwRkFuQUpVVDgxWEk0RnV6OVJ5QU92Q0lQU1dMTEo4VF9GVkhaTV9ieWdteFUwbWdiOTU5SGFIR3U2a0ZJQzkzZ1JQejljNERWVWY2eHJxSkJoOUhXVdIB8gFBVV95cUxPZEx0LWxMeUlhYjE1Wi1IbTlqcnBveTdleVR4QWZ2bnQ3WFpMTVQzZzRkcm9uQlR0MkZPWm56Rk5hbmZDLUJ5akxkcUpfSjFhd250THg2MDJ3cVZ5bHRpX0NPWDlUYlg2VkxyLUhidHZNMVU2c1hQT2RpQ216amh4UGpyaU9RRnBjV01qQTdrOF9VQzdzTEZGY0tUVjZWT2VQRTZzVlRWRWM2Y29PU0tab2J2cXF6aGtpZEJ2SE5ZS09IV1RrUEFMV2JmQmxHZmxlMUFEU1hmUWVZcWJSMG5qTmJCMFZaOFBWdkdRZTl6cHZDdw?oc=5",
+      "words": [
+        "accuses",
+        "censor",
+        "centre",
+        "content",
+        "korea",
+        "like",
+        "meta",
+        "north",
+        "pressuring",
+        "rahul",
+        "rules"
+      ]
+    },
+    {
+      "at": "2026-12-19T10:31:38.765987+00:00",
+      "handle": "News: India fintech",
+      "headline": "Rishihood University appoints former Paytm COO Bhavesh Gupta",
+      "tier": 0,
+      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQUHlkdDdGVUpJVG1OUTJnY2VtcHhFMXBIUUJvWkVyU19ZZ1RQYlR5Y0Z2UXJ6d1pSamhqRy1fQ3ROVVpZbXBEX0tvSjNMWTh5UlNxUl9nU085N1lTN3FUaUdRb2sxQzZYM3pHdFU0RzZJZEFOaDl5TkpzcFFIQ1J5d3hiXzdZcWNYU2hVLXlUUFdxVVotXzRaWnY4WHZKRDhOa0ItcDk4bTRhaGN0ZHhpRXR6UXNZWXNrQkxhM3ZubkpPSHVDbHdSVjJWQ3gtRGNnR0FFUWFOUmJzQmo4aUN3WHVTSWpFdS1PaWfSAe8BQVVfeXFMTTdNSmNPSUxlTnV1cFpfbWItVWpaZndDTnBpVUcyalVudTd6dW5NR2JZR3poY3VPbVBiSmFKWFJwQ0U1bWN5RUJaWjJqSy1UckNrbjQ4ZEVscHBqSnJsd1FmNklLVFB4TnJnVm12TE1GNWZZek1QbHkwdHl5eGphNnEyOEdRZUhPQ2JDV1o3Mk1Lckd5TF9YV0ZoQlBFNF9tLTJ6d1g2STVPV3ZITFlCWVJOU21YSEVZNVFmb3h3UWowWDBXYV93US0tTWF0c09YT25qUzVSWkFkWnZUNG5MOEE4WUtpRXZlcDEyNzlFN00?oc=5",
+      "words": [
+        "appoints",
+        "bhavesh",
+        "coo",
+        "council",
+        "gupta",
+        "innovation",
+        "lead",
+        "paytm",
+        "rishihood",
+        "university"
+      ]
+    },
+    {
+      "at": "2026-12-19T10:31:38.765987+00:00",
+      "handle": "News: Consumer internet India",
+      "headline": "UAE wealth fund in talks to invest up to $400 million in Lenskart",
+      "tier": 0,
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOb1gzZWxUQVVsaDNHb1RkUU5EcDJrUGlVZFFCSk16X3B6VkJNcjFvancxX0FhcnRVN3lFdkxQOXlnWWtqVTlpTUs3UmdjMXJhQ2UtWlNnbFR5bTlOQkVOdlJiUHdRTEtKbm1JdXZQZTRjLVJCWXNScUxnV0ZoLUJ2bUVXTTItOFIzZkRNWVphWXk2b0p6M3BNbVlSVlZRSFJLRmsxV3lPTnd6dUxIQWxvSDlJNjZQYnJRWkxOSnFvZ3U?oc=5",
+      "words": [
+        "400",
+        "fund",
+        "invest",
+        "lenskart",
+        "million",
+        "report",
+        "talks",
+        "uae",
+        "upto",
+        "wealth"
+      ]
+    },
+    {
+      "at": "2026-12-19T10:31:38.765987+00:00",
+      "handle": "News: Global AI",
+      "headline": "OpenAI researchers struggle to track key decisions made by Codex",
+      "tier": 0,
+      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPc2JrRFRYNE1GSUJzN0Z3dzVEdGlPZnY0U0tDWHhCNFd0VnpIT29FcFpXRHV2R0xfaTFjNXp3UGxXblRGWjVyMEoyNFd0MDh3dUZiN2xqa3ZtV1hYNUFNcW92WEF5S21YQ2NrUFNZdW9mRHREdV9JRU5QZjdxZlpiQ2drUVRqX2pISlNqYndVczUwWXVHSnlTRm5kdkRlX0VibEFPZ3VNdlpDYWJPZkRzbDZmSE5NUjVpZGtlMXdnR3I5QkJYeHJ0czJjWmNvNlBLYWpDWktmajdsNHB5bUtZaWFzd1RCWG1MN0VUaHBlbzJ1QdIB9wFBVV95cUxNbjVBOVJHLUdBaUNFcTM5Wm1xWm1CVTlwbjBSMVc0MXhKTjZEN3RLV1BCWWZNdXZrWVhoN0JGWjVLUzAtVkZSVk9vUTlZUktuS0t4SlZIMTlmbnAyTjc4NWpoSkhjM2xRMjJOMTVodEI5ZHFrWThZcWVZSVNPaHdCb3lsaXdXWTVGNXNvQzZ2cldZMlgybUJKdVUyRDNjU0RXZzk2c0NaZmoyMnlrbXU1MUhRVFZ5T1o5ZVlzSE5DS3RzajVxYVUwc3dpNmNZX3B4ZXFtb3U4RlJWWWxDTnVPX0w1TjRoVG8zbUdJeXZXenJCNkFsSW5r?oc=5",
+      "words": [
+        "codex",
+        "decisions",
+        "finds",
+        "internal",
+        "key",
+        "made",
+        "openai",
+        "researchers",
+        "struggle",
+        "survey",
+        "track"
+      ]
+    },
+    {
+      "at": "2026-12-19T10:31:38.765987+00:00",
+      "handle": "News: Consumer internet India",
+      "headline": "Maharashtra proposes yellow plates and fees for delivery riders under bike taxi rules",
+      "tier": 0,
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOd19SZWtMR1J5aEFRSlBjeDFhdkVFQjFYX3F4UnBFNGJKT0dJeFRCaVl2d3hEbzJuMlFUZXpoV3lZYjhkZU80bUFIcTVVM3djLVRlYkp4YmIycXI1a2s5MzVCeHRCU1VGQWJ5WlhTQWZGdG4xOER3NnV4aXFLcXR0bGpXRldFdDlDdDBlTzNIekF5R1A4LWFVdkpzQXNuQV94cjhVRUU3QlNrc3Z2TVlsYlBBUFBNaksydjlDaXVRajJJQkE0a3lvbEF4VDZTNllXLVZOOA?oc=5",
+      "words": [
+        "bike",
+        "blinkit",
+        "fees",
+        "maharashtra",
+        "may",
+        "need",
+        "pay",
+        "plates",
+        "riders",
+        "rules",
+        "swiggy",
+        "taxi",
+        "under",
+        "yellow"
       ]
     }
   ],
@@ -18174,14 +18183,12 @@
     ],
     "health": {
       "down": {
-        "Gazette of India (Extraordinary)": "2026-12-19T10:14:13.122022+00:00",
         "IMD": "2026-12-19T08:33:09.605759+00:00",
-        "NITI Aayog": "2026-12-19T10:14:13.122022+00:00",
         "State: Uttar Pradesh": "2026-12-16T09:36:13.855768+00:00"
       },
       "warned": "2026-12-19T10:14:13.122022+00:00"
     },
-    "last_run": "2026-12-19T10:26:20.411394+00:00",
+    "last_run": "2026-12-19T10:33:04.960420+00:00",
     "pib_mark": 2351841,
     "seen": [
       "pib:2345307",
@@ -20796,6 +20803,7 @@
       "gazette:CG-RJ-E-18122026-278911",
       "gazette:CG-DL-E-18122026-278919",
       "gazette:CG-DL-E-18122026-278920",
+      "gazette:CG-DL-E-18122026-278921",
       "feed:http://www.niti.gov.in/node/2491",
       "feed:http://www.niti.gov.in/node/2492",
       "feed:http://www.niti.gov.in/node/2494",
@@ -20809,7 +20817,6 @@
       "gazette:CG-MH-E-18122026-278926",
       "gazette:CG-MH-E-18122026-278925",
       "gazette:CG-DL-E-18122026-278922",
-      "gazette:CG-DL-E-18122026-278921",
       "gazette:CG-MH-E-18122026-278923",
       "gazette:CG-MH-E-18122026-278924",
       "gazette:CG-DL-E-18122026-278927",
@@ -21186,15 +21193,9 @@
       "pib:2351841"
     ],
     "source_failures": {
-      "Gazette of India (Extraordinary)": {
-        "count": 2
-      },
       "IMD": {
         "count": 3,
         "until": "2026-12-19T15:02:55.639262+00:00"
-      },
-      "NITI Aayog": {
-        "count": 2
       },
       "State: Uttar Pradesh": {
         "count": 14,
@@ -21293,9 +21294,6 @@
     "nano-banana-pro-preview": "2026-12-08T05:20:02.404319+00:00"
   },
   "handled": [
-    "1797120768696",
-    "1797126395313",
-    "1797132466688",
     "1797137001057",
     "1797139727531",
     "1797156900006",
@@ -25788,10 +25786,8 @@
     "1797625140788",
     "1797626693643",
     "1797629460707",
-    "1797634495559",
     "1797645613801",
     "1797655800591",
-    "1797662555499",
     "1797581433690",
     "1797639722784",
     "1797655630170",
@@ -25817,10 +25813,7 @@
     "1797642450034",
     "1797657356063",
     "1797588787222",
-    "1797627832688",
-    "1797638394593",
     "1797666136590",
-    "1797667502810",
     "1797585758345",
     "1797605433896",
     "1797624664916",
@@ -25836,7 +25829,6 @@
     "1797588080401",
     "1797595201299",
     "1797607254385",
-    "1797609500322",
     "1797621420143",
     "1797625140718",
     "1797648145335",
@@ -25844,6 +25836,16 @@
     "1797650844659",
     "1797656455683",
     "1797667486371",
+    "1797589740207",
+    "1797589800810",
+    "1797589800901",
+    "1797602580783",
+    "1797604551615",
+    "1797640285162",
+    "1797648971100",
+    "1797656430884",
+    "1797662555765",
+    "1797670380286",
     "1751544000582",
     "1752163200631",
     "1752580800211",
@@ -27038,9 +27040,6 @@
     "1797587874159",
     "1797588724602",
     "1797589490807",
-    "1797589740207",
-    "1797589800810",
-    "1797589800901",
     "1797589920236",
     "1797589980082",
     "1797589980336",
@@ -27071,12 +27070,10 @@
     "1797601800024",
     "1797602397729",
     "1797602409644",
-    "1797602580783",
     "1797602764349",
     "1797603081202",
     "1797603387497",
     "1797604510627",
-    "1797604551615",
     "1797605601153",
     "1797605735278",
     "1797606273317",
@@ -27084,6 +27081,7 @@
     "1797608321707",
     "1797608351491",
     "1797609389516",
+    "1797609500322",
     "1797609600326",
     "1797609600455",
     "1797609600770",
@@ -27117,17 +27115,19 @@
     "1797625999458",
     "1797626100347",
     "1797626906910",
+    "1797627832688",
     "1797629044798",
     "1797631200223",
     "1797632520436",
     "1797634143474",
+    "1797634495559",
     "1797636688299",
     "1797638300133",
+    "1797638394593",
     "1797639360910",
     "1797639976318",
     "1797640200212",
     "1797640209463",
-    "1797640285162",
     "1797640453372",
     "1797641340557",
     "1797641607866",
@@ -27144,7 +27144,6 @@
     "1797646869207",
     "1797647591197",
     "1797648405650",
-    "1797648971100",
     "1797649021342",
     "1797649589074",
     "1797649755594",
@@ -27167,7 +27166,6 @@
     "1797655425332",
     "1797655630775",
     "1797655680360",
-    "1797656430884",
     "1797656510947",
     "1797657049898",
     "1797657244097",
@@ -27185,8 +27183,10 @@
     "1797661877915",
     "1797661978423",
     "1797661980041",
-    "1797662555765",
+    "1797662555499",
+    "1797662621288",
     "1797662630312",
+    "1797663222639",
     "1797663660086",
     "1797663666999",
     "1797663668378",
@@ -27198,6 +27198,7 @@
     "1797666075384",
     "1797666690506",
     "1797667395709",
+    "1797667502810",
     "1797667835340",
     "1797667942752",
     "1797668100491",
@@ -27208,7 +27209,6 @@
     "1797669284287",
     "1797669450335",
     "1797670143869",
-    "1797670380286",
     "1797670422157",
     "1797670678872",
     "1797671034272",
@@ -27220,6 +27220,7 @@
     "1797674044937",
     "1797674641974",
     "1797674723495",
+    "1797675690449",
     "2344201",
     "2344284",
     "2344307",
@@ -27294,8 +27295,8 @@
     "2351829",
     "2351830"
   ],
-  "last_digest_hour": "2026-12-19T15",
-  "last_success": "2026-12-19T10:17:23.999048+00:00",
+  "last_digest_hour": "2026-12-19T16",
+  "last_success": "2026-12-19T10:31:38.888553+00:00",
   "national": {
     "alerted": [
       {
@@ -38000,14 +38001,12 @@
     ],
     "health": {
       "down": {
-        "Gazette of India (Extraordinary)": "2026-12-19T10:12:12.238352+00:00",
         "IMD": "2026-12-19T08:32:39.771674+00:00",
-        "NITI Aayog": "2026-12-19T10:12:12.238352+00:00",
         "State: Uttar Pradesh": "2026-12-16T09:34:13.861191+00:00"
       },
       "warned": "2026-12-19T10:12:12.238352+00:00"
     },
-    "last_run": "2026-12-19T10:24:32.000701+00:00",
+    "last_run": "2026-12-19T10:32:55.235829+00:00",
     "pib_mark": 2351841,
     "seen": [
       "gazette:CG-DL-E-01122026-278322",
@@ -40559,6 +40558,7 @@
       "gazette:CG-MP-E-18122026-278910",
       "gazette:CG-DL-E-18122026-278919",
       "gazette:CG-DL-E-18122026-278920",
+      "gazette:CG-DL-E-18122026-278921",
       "feed:http://www.niti.gov.in/node/2491",
       "feed:http://www.niti.gov.in/node/2492",
       "feed:http://www.niti.gov.in/node/2494",
@@ -40574,7 +40574,6 @@
       "gazette:CG-DL-E-18122026-278922",
       "gazette:CG-MH-E-18122026-278924",
       "gazette:CG-MH-E-18122026-278923",
-      "gazette:CG-DL-E-18122026-278921",
       "gazette:CG-DL-E-18122026-278927",
       "gazette:CG-MH-E-18122026-278928",
       "gazette:CG-DL-E-18122026-278929",
@@ -41012,15 +41011,9 @@
       "pib:2351841"
     ],
     "source_failures": {
-      "Gazette of India (Extraordinary)": {
-        "count": 2
-      },
       "IMD": {
         "count": 3,
         "until": "2026-12-19T15:02:24.216369+00:00"
-      },
-      "NITI Aayog": {
-        "count": 2
       },
       "State: Uttar Pradesh": {
         "count": 14,
@@ -41083,44 +41076,7 @@
       "site: WTO"
     ]
   },
-  "news_queue": [
-    {
-      "headline": "Rahul Gandhi accuses Centre of pressuring Meta to censor content",
-      "post": {
-        "created_at": "2026-12-19T09:48:56+00:00",
-        "handle": "News: Big tech platforms",
-        "id": "1797673736777",
-        "is_reply": false,
-        "is_repost": false,
-        "likes": 0,
-        "origin": "India Today",
-        "reposts": 0,
-        "text": "North Korea-like rules: Rahul accuses Centre of pressuring Meta to censor content in India",
-        "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQbnlDODJNdUw0c09kbF9XdHh5QXFQVkF0Y2Q4c1VQdkpDZ2x5S1V1QkRBV0pqZHpZM3d0RzVFX0lZeExTQ1dKR2NtdW8xZ2pnVUhEd1VQLW9YeXRsQlRpMDFmQ3ctNFB6NkE3UWJ5ZElPOEtCQ2hRWlE4SUhOQmNPQTF1cXBpODBGN2tyTkpNODd2QVBRUFZwRkFuQUpVVDgxWEk0RnV6OVJ5QU92Q0lQU1dMTEo4VF9GVkhaTV9ieWdteFUwbWdiOTU5SGFIR3U2a0ZJQzkzZ1JQejljNERWVWY2eHJxSkJoOUhXVdIB8gFBVV95cUxPZEx0LWxMeUlhYjE1Wi1IbTlqcnBveTdleVR4QWZ2bnQ3WFpMTVQzZzRkcm9uQlR0MkZPWm56Rk5hbmZDLUJ5akxkcUpfSjFhd250THg2MDJ3cVZ5bHRpX0NPWDlUYlg2VkxyLUhidHZNMVU2c1hQT2RpQ216amh4UGpyaU9RRnBjV01qQTdrOF9VQzdzTEZGY0tUVjZWT2VQRTZzVlRWRWM2Y29PU0tab2J2cXF6aGtpZEJ2SE5ZS09IV1RrUEFMV2JmQmxHZmxlMUFEU1hmUWVZcWJSMG5qTmJCMFZaOFBWdkdRZTl6cHZDdw?oc=5"
-      },
-      "queued_at": "2026-12-19T10:17:23.879195+00:00",
-      "score": 7.0,
-      "why": "Political allegation involving a major tech platform and government censorship claims."
-    },
-    {
-      "headline": "Rishihood University appoints former Paytm COO Bhavesh Gupta",
-      "post": {
-        "created_at": "2026-12-19T10:04:01+00:00",
-        "handle": "News: India fintech",
-        "id": "1797674641974",
-        "is_reply": false,
-        "is_repost": false,
-        "likes": 0,
-        "origin": "ET Education",
-        "reposts": 0,
-        "text": "Rishihood University appoints ex-Paytm COO Bhavesh Gupta to lead Innovation Council",
-        "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQUHlkdDdGVUpJVG1OUTJnY2VtcHhFMXBIUUJvWkVyU19ZZ1RQYlR5Y0Z2UXJ6d1pSamhqRy1fQ3ROVVpZbXBEX0tvSjNMWTh5UlNxUl9nU085N1lTN3FUaUdRb2sxQzZYM3pHdFU0RzZJZEFOaDl5TkpzcFFIQ1J5d3hiXzdZcWNYU2hVLXlUUFdxVVotXzRaWnY4WHZKRDhOa0ItcDk4bTRhaGN0ZHhpRXR6UXNZWXNrQkxhM3ZubkpPSHVDbHdSVjJWQ3gtRGNnR0FFUWFOUmJzQmo4aUN3WHVTSWpFdS1PaWfSAe8BQVVfeXFMTTdNSmNPSUxlTnV1cFpfbWItVWpaZndDTnBpVUcyalVudTd6dW5NR2JZR3poY3VPbVBiSmFKWFJwQ0U1bWN5RUJaWjJqSy1UckNrbjQ4ZEVscHBqSnJsd1FmNklLVFB4TnJnVm12TE1GNWZZek1QbHkwdHl5eGphNnEyOEdRZUhPQ2JDV1o3Mk1Lckd5TF9YV0ZoQlBFNF9tLTJ6d1g2STVPV3ZITFlCWVJOU21YSEVZNVFmb3h3UWowWDBXYV93US0tTWF0c09YT25qUzVSWkFkWnZUNG5MOEE4WUtpRXZlcDEyNzlFN00?oc=5"
-      },
-      "queued_at": "2026-12-19T10:17:23.879195+00:00",
-      "score": 7.0,
-      "why": "Leadership change involving a prominent former fintech executive."
-    }
-  ],
+  "news_queue": [],
   "page_links": {
     "Airtel": {
       "https://www.airtel.in/press-release/01-2016/airtel-expands-its-4g-footprint-across-15-towns-in-punjab-for-mobile-customers": "2026-09-17T07:46:50.716356+00:00",
@@ -42433,7 +42389,7 @@
     "mistral ai": 1797508806910,
     "naukri": 1797417646500,
     "news: big tech platforms": 1797673736777,
-    "news: consumer internet india": 1797655680360,
+    "news: consumer internet india": 1797675690449,
     "news: global ai": 1797674044937,
     "news: global chips": 1797671737274,
     "news: global it services": 1797631200223,
@@ -56618,7 +56574,7 @@
         ]
       }
     },
-    "at": "2026-12-19T15:57:50.453691+05:30",
+    "at": "2026-12-19T16:03:56.420235+05:30",
     "missing": {},
     "pending": [
       {
@@ -56673,14 +56629,7 @@
   },
   "watch": {
     "health_server": {
-      "down": {
-        "e-Gazette - Home, Finance, Defence, Law, I&B": "2026-12-19T10:10:32.111385+00:00",
-        "e-Gazette - Law for MHA and Finance": "2026-12-19T10:10:32.111385+00:00",
-        "e-Gazette - Law ministry": "2026-12-19T10:10:32.111385+00:00",
-        "e-Gazette - MHA and Finance": "2026-12-19T10:10:32.111385+00:00",
-        "e-Gazette - MHA extraordinary": "2026-12-19T10:10:32.111385+00:00",
-        "e-Gazette - MeitY": "2026-12-19T10:10:32.111385+00:00"
-      }
+      "down": {}
     },
     "introduced": [
       "DoPT EO - appointments and extensions (30 days)",
@@ -56697,17 +56646,17 @@
       "e-Gazette - MHA extraordinary",
       "e-Gazette - MeitY"
     ],
-    "last_server_run": "2026-12-19T10:17:25.213809+00:00",
+    "last_server_run": "2026-12-19T10:31:40.181066+00:00",
     "pages": {
       "https://www.enforcementdirectorate.gov.in/performance/performance-summary/": {
-        "checked": "2026-12-19T08:17:31.053223+00:00",
+        "checked": "2026-12-19T10:32:45.451090+00:00",
         "hash": "eac6b26a5cd6e9ac7f267bd88ce76f760e742c7852c6a223196cc04a575ff6ef",
         "lines": [
           "Sr.No | Title | Download"
         ]
       },
       "https://www.enforcementdirectorate.gov.in/performance/restitution-of-properties-assets/": {
-        "checked": "2026-12-19T08:17:21.651237+00:00",
+        "checked": "2026-12-19T10:32:36.289231+00:00",
         "hash": "88793739bdcf07239f85ad34eee8d947949c2cfb6c21d6adfb508d886f688b07",
         "lines": [
           "Sr. No. | Case Details | Quantum of Assets Restored (Rs. in Crore)",
@@ -56783,7 +56732,7 @@
         ]
       },
       "https://www.enforcementdirectorate.gov.in/performance/statistics/": {
-        "checked": "2026-12-19T08:17:26.439992+00:00",
+        "checked": "2026-12-19T10:32:40.780828+00:00",
         "hash": "7b3e28ce1fe3d4144d3c2ac8b8d392784ab8ea0889dd610a2bcd2c4902c1f6fe",
         "lines": [
           "Key details of PMLA cases up to 31.03.2026",
@@ -56838,10 +56787,10 @@
       "last": {
         "calendar": "2026-12-19T06:16:57.327379+00:00",
         "ls_reports": "2026-12-19T09:47:12.593973+00:00",
-        "rs_committee_press": "2026-12-19T08:17:14.773932+00:00",
-        "rs_press": "2026-12-19T08:17:10.335197+00:00",
-        "rs_reports": "2026-12-19T08:17:06.134667+00:00",
-        "rs_updates": "2026-12-19T08:17:16.385280+00:00"
+        "rs_committee_press": "2026-12-19T10:32:30.144240+00:00",
+        "rs_press": "2026-12-19T10:32:24.108928+00:00",
+        "rs_reports": "2026-12-19T10:32:19.321657+00:00",
+        "rs_updates": "2026-12-19T10:32:31.695619+00:00"
       }
     },
     "scanned": [
@@ -71754,9 +71703,8 @@
     ],
     "gazette_scanned": [],
     "health": {},
-    "last_run": "2026-12-19T10:24:39.990860+00:00",
+    "last_run": "2026-12-19T10:32:59.427776+00:00",
     "seen": [
-      "x:2133161386071257219",
       "x:2133161408259051734",
       "x:2133161413086732592",
       "x:2133161414705733979",
@@ -74755,7 +74703,8 @@
       "x:2134231875514507522",
       "x:2134232258194100427",
       "x:2134232320186138781",
-      "x:2134232832050676105"
+      "x:2134232832050676105",
+      "x:2134234241219399720"
     ],
     "source_failures": {},
     "sources": []
