@@ -1,6 +1,6 @@
 {
   "ai_last_fail": "2026-12-15T22:31:43.968886+00:00",
-  "ai_last_ok": "2026-12-19T20:03:01.026741+00:00",
+  "ai_last_ok": "2026-12-19T20:16:33.101207+00:00",
   "alerted": [
     {
       "at": "2026-12-11T09:32:01.588378+00:00",
@@ -18193,7 +18193,7 @@
       },
       "warned": "2026-12-19T10:14:13.122022+00:00"
     },
-    "last_run": "2026-12-19T20:03:10.332834+00:00",
+    "last_run": "2026-12-19T20:17:33.868383+00:00",
     "pib_mark": 2351999,
     "seen": [
       "watch:bulletin:RS|2026-12-03|Bulletin Part-I",
@@ -20736,6 +20736,9 @@
       "pib:2351982",
       "pib:2351986",
       "pib:2351999",
+      "site:Delhi Police press releases|dp-press:12/19/2026 12:00:00 AM|MAJOR CRACKDOWN ON SUSPECTED DRUG TRAFFICKING NETWORK BY STF AND ANC, NORTH DISTRICT, 02 FOREIGN NATIONALS ARRESTED, APPROX 65.45 GRAMS OF SUSPECTED MDMA RECOVERED, 03 FOREIGN NATIONALS DEPORTED",
+      "site:Delhi Police press releases|dp-press:12/19/2026 12:00:00 AM|MISSION WOMEN AND CHILD SAFETY, CENTRAL DISTRICT POLICE GOES ALL OUT FROM CLASSROOMS TO STREETS, FROM AWARENESS TO ACTION",
+      "site:Delhi Police press releases|dp-press:12/19/2026 12:00:00 AM|ALERT PATROLLING TEAM OF PS PATEL NAGAR APPREHENDED GANJA PEDDLER NEAR SHADIPUR FLYOVER, RECOVERS 1.132 KG GANJA",
       "page:https://internal.imd.gov.in/press_release/20261112_pr_5483.pdf",
       "page:https://internal.imd.gov.in/press_release/20261112_pr_5485.pdf",
       "page:https://internal.imd.gov.in/press_release/20261113_pr_5488.pdf",
@@ -21156,9 +21159,6 @@
       "page:https://www.pmindia.gov.in/en/news_updates/pm-condoles-the-passing-of-senior-journalist-shri-prashant-mishra",
       "mea:42091",
       "mea:42092",
-      "site:Delhi Police press releases|dp-press:12/19/2026 12:00:00 AM|MAJOR CRACKDOWN ON SUSPECTED DRUG TRAFFICKING NETWORK BY STF AND ANC, NORTH DISTRICT, 02 FOREIGN NATIONALS ARRESTED, APPROX 65.45 GRAMS OF SUSPECTED MDMA RECOVERED, 03 FOREIGN NATIONALS DEPORTED",
-      "site:Delhi Police press releases|dp-press:12/19/2026 12:00:00 AM|MISSION WOMEN AND CHILD SAFETY, CENTRAL DISTRICT POLICE GOES ALL OUT FROM CLASSROOMS TO STREETS, FROM AWARENESS TO ACTION",
-      "site:Delhi Police press releases|dp-press:12/19/2026 12:00:00 AM|ALERT PATROLLING TEAM OF PS PATEL NAGAR APPREHENDED GANJA PEDDLER NEAR SHADIPUR FLYOVER, RECOVERS 1.132 KG GANJA",
       "gazette:CG-DL-E-19122026-278957",
       "gazette:CG-UP-E-19122026-278952",
       "gazette:CG-AS-E-19122026-278950",
@@ -21295,7 +21295,6 @@
     "nano-banana-pro-preview": "2026-12-08T05:20:02.404319+00:00"
   },
   "handled": [
-    "1797127202464",
     "1797144829127",
     "1797147169601",
     "1797171086208",
@@ -25874,6 +25873,9 @@
     "1797662630312",
     "1797663522630",
     "1797682997886",
+    "1797624590425",
+    "1797636688299",
+    "1797676706802",
     "1751544000582",
     "1752163200631",
     "1752580800211",
@@ -27077,7 +27079,6 @@
     "1797609600455",
     "1797620404035",
     "1797624047389",
-    "1797624590425",
     "1797625999458",
     "1797626100347",
     "1797626906910",
@@ -27085,7 +27086,6 @@
     "1797631200223",
     "1797632520436",
     "1797634495559",
-    "1797636688299",
     "1797638300133",
     "1797639360910",
     "1797640200212",
@@ -27157,7 +27157,6 @@
     "1797676408186",
     "1797676504801",
     "1797676706267",
-    "1797676706802",
     "1797676843141",
     "1797677460678",
     "1797677918194",
@@ -27221,6 +27220,7 @@
     "1797704576601",
     "1797704689287",
     "1797707709806",
+    "1797710757601",
     "2344201",
     "2344284",
     "2344307",
@@ -27297,7 +27297,7 @@
     "2351924"
   ],
   "last_digest_hour": "2026-12-20T01",
-  "last_success": "2026-12-19T20:02:08.620342+00:00",
+  "last_success": "2026-12-19T20:16:33.990958+00:00",
   "national": {
     "alerted": [
       {
@@ -38015,7 +38015,7 @@
       },
       "warned": "2026-12-19T10:12:12.238352+00:00"
     },
-    "last_run": "2026-12-19T20:02:57.029091+00:00",
+    "last_run": "2026-12-19T20:17:22.248900+00:00",
     "pib_mark": 2351999,
     "seen": [
       "gazette:CG-DL-E-01122026-278351",
@@ -40496,6 +40496,9 @@
       "pib:2351982",
       "pib:2351986",
       "pib:2351999",
+      "site:Delhi Police press releases|dp-press:12/19/2026 12:00:00 AM|MAJOR CRACKDOWN ON SUSPECTED DRUG TRAFFICKING NETWORK BY STF AND ANC, NORTH DISTRICT, 02 FOREIGN NATIONALS ARRESTED, APPROX 65.45 GRAMS OF SUSPECTED MDMA RECOVERED, 03 FOREIGN NATIONALS DEPORTED",
+      "site:Delhi Police press releases|dp-press:12/19/2026 12:00:00 AM|MISSION WOMEN AND CHILD SAFETY, CENTRAL DISTRICT POLICE GOES ALL OUT FROM CLASSROOMS TO STREETS, FROM AWARENESS TO ACTION",
+      "site:Delhi Police press releases|dp-press:12/19/2026 12:00:00 AM|ALERT PATROLLING TEAM OF PS PATEL NAGAR APPREHENDED GANJA PEDDLER NEAR SHADIPUR FLYOVER, RECOVERS 1.132 KG GANJA",
       "page:https://internal.imd.gov.in/press_release/20261112_pr_5483.pdf",
       "page:https://internal.imd.gov.in/press_release/20261112_pr_5485.pdf",
       "page:https://internal.imd.gov.in/press_release/20261113_pr_5488.pdf",
@@ -40976,9 +40979,6 @@
       "page:https://www.pmindia.gov.in/en/news_updates/pm-condoles-the-passing-of-senior-journalist-shri-prashant-mishra",
       "mea:42091",
       "mea:42092",
-      "site:Delhi Police press releases|dp-press:12/19/2026 12:00:00 AM|MAJOR CRACKDOWN ON SUSPECTED DRUG TRAFFICKING NETWORK BY STF AND ANC, NORTH DISTRICT, 02 FOREIGN NATIONALS ARRESTED, APPROX 65.45 GRAMS OF SUSPECTED MDMA RECOVERED, 03 FOREIGN NATIONALS DEPORTED",
-      "site:Delhi Police press releases|dp-press:12/19/2026 12:00:00 AM|MISSION WOMEN AND CHILD SAFETY, CENTRAL DISTRICT POLICE GOES ALL OUT FROM CLASSROOMS TO STREETS, FROM AWARENESS TO ACTION",
-      "site:Delhi Police press releases|dp-press:12/19/2026 12:00:00 AM|ALERT PATROLLING TEAM OF PS PATEL NAGAR APPREHENDED GANJA PEDDLER NEAR SHADIPUR FLYOVER, RECOVERS 1.132 KG GANJA",
       "gazette:CG-DL-E-19122026-278957",
       "gazette:CG-UP-E-19122026-278952",
       "gazette:CG-WB-E-19122026-278954",
@@ -42395,7 +42395,7 @@
     "naukri": 1797417646500,
     "news: big tech platforms": 1797702438922,
     "news: consumer internet india": 1797693017580,
-    "news: global ai": 1797695464965,
+    "news: global ai": 1797710757601,
     "news: global chips": 1797707709806,
     "news: global it services": 1797631200223,
     "news: india ai deeptech": 1797692290815,
@@ -56607,7 +56607,7 @@
         ]
       }
     },
-    "at": "2026-12-20T01:34:09.172731+05:30",
+    "at": "2026-12-20T01:48:22.582530+05:30",
     "missing": {},
     "pending": [
       {
@@ -56663,7 +56663,7 @@
       "e-Gazette - MHA extraordinary",
       "e-Gazette - MeitY"
     ],
-    "last_server_run": "2026-12-19T20:02:09.597891+00:00",
+    "last_server_run": "2026-12-19T20:16:35.136516+00:00",
     "pages": {
       "https://www.enforcementdirectorate.gov.in/performance/performance-summary/": {
         "checked": "2026-12-19T19:17:35.406919+00:00",
@@ -56803,7 +56803,7 @@
       },
       "last": {
         "calendar": "2026-12-19T18:32:44.039505+00:00",
-        "ls_reports": "2026-12-19T18:17:05.607627+00:00",
+        "ls_reports": "2026-12-19T20:17:08.996520+00:00",
         "rs_committee_press": "2026-12-19T19:17:19.276912+00:00",
         "rs_press": "2026-12-19T19:17:12.472728+00:00",
         "rs_reports": "2026-12-19T19:17:07.889140+00:00",
@@ -71605,7 +71605,7 @@
     ],
     "gazette_scanned": [],
     "health": {},
-    "last_run": "2026-12-19T20:03:01.927141+00:00",
+    "last_run": "2026-12-19T20:17:25.129720+00:00",
     "seen": [
       "x:2133233971219825018",
       "x:2133234186802843972",
