@@ -1,6 +1,6 @@
 {
   "ai_last_fail": "2026-12-15T22:31:43.968886+00:00",
-  "ai_last_ok": "2026-12-20T18:38:08.158883+00:00",
+  "ai_last_ok": "2026-12-20T18:46:27.587495+00:00",
   "alerted": [
     {
       "at": "2026-12-11T14:31:27.477804+00:00",
@@ -18191,7 +18191,7 @@
       },
       "warned": "2026-12-20T10:17:34.198589+00:00"
     },
-    "last_run": "2026-12-20T18:36:23.535575+00:00",
+    "last_run": "2026-12-20T18:47:52.026040+00:00",
     "pib_mark": 2352188,
     "seen": [
       "feed:https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64112",
@@ -21293,9 +21293,6 @@
     "nano-banana-pro-preview": "2026-12-08T05:20:02.404319+00:00"
   },
   "handled": [
-    "1797222926189",
-    "1797224604827",
-    "1797224627075",
     "1797232262012",
     "1797234613162",
     "1797235047920",
@@ -25879,14 +25876,18 @@
     "1797704576601",
     "1797704689287",
     "1797704696693",
-    "1797721334029",
     "1797725116113",
     "1797738785097",
     "1797741633595",
     "1797772450033",
     "1797782274532",
-    "1797785701437",
     "1797785861207",
+    "1797705686054",
+    "1797725880177",
+    "1797736955828",
+    "1797768600684",
+    "1797786233028",
+    "1797787553897",
     "1751544000582",
     "1752163200631",
     "1752580800211",
@@ -27091,14 +27092,13 @@
     "1797624047389",
     "1797644764351",
     "1797660623794",
-    "1797705686054",
     "1797710757601",
     "1797711550585",
     "1797711690077",
     "1797714678378",
     "1797719894230",
+    "1797721334029",
     "1797725358926",
-    "1797725880177",
     "1797726240430",
     "1797727504680",
     "1797731157383",
@@ -27110,7 +27110,6 @@
     "1797734591380",
     "1797735780360",
     "1797736401777",
-    "1797736955828",
     "1797736980622",
     "1797737403877",
     "1797737633610",
@@ -27158,7 +27157,6 @@
     "1797767955917",
     "1797768260788",
     "1797768562109",
-    "1797768600684",
     "1797768780416",
     "1797769609332",
     "1797769636834",
@@ -27201,10 +27199,9 @@
     "1797785111611",
     "1797785674558",
     "1797785677135",
+    "1797785701437",
     "1797785805926",
-    "1797786233028",
     "1797786867047",
-    "1797787553897",
     "1797787565532",
     "1797787710327",
     "1797787765268",
@@ -27218,6 +27215,9 @@
     "1797790496984",
     "1797790504649",
     "1797791048032",
+    "1797791115449",
+    "1797791401383",
+    "1797791649155",
     "2344201",
     "2344284",
     "2344307",
@@ -27295,7 +27295,7 @@
     "2352088"
   ],
   "last_digest_hour": "2026-12-21T00",
-  "last_success": "2026-12-20T18:31:44.038445+00:00",
+  "last_success": "2026-12-20T18:46:28.330755+00:00",
   "national": {
     "alerted": [
       {
@@ -38004,7 +38004,7 @@
       },
       "warned": "2026-12-20T10:17:08.904614+00:00"
     },
-    "last_run": "2026-12-20T18:34:14.767691+00:00",
+    "last_run": "2026-12-20T18:47:25.662901+00:00",
     "pib_mark": 2352188,
     "seen": [
       "pib:2345565",
@@ -40468,6 +40468,10 @@
       "site:BCCI|https://www.bcci.tv/news/article/india-u19-women-to-play-t20-series-against-south-africa-ahead-of-world-cup",
       "site:Delhi Police press releases|dp-press:12/19/2026 12:00:00 AM|PUBLIC HEARING JAN SUNWAI HELD AT PS VASANT VIHAR GRIEVANCES ADDRESSED",
       "certin:CIAD-2026-0062",
+      "site:Delhi Police press releases|dp-press:12/20/2026 12:00:00 AM|ROBBERY CASE WORKED OUT BY PS HARSH VIHAR TWO ACCUSED PERSONS ARRESTED",
+      "site:Delhi Police press releases|dp-press:12/20/2026 12:00:00 AM|SPECIAL CP SHRI DEVESH CHANDRA SRIVASTAVA INTERACTS WITH STUDENTS AT VIDYA BAL BHAWAN SENIOR SECONDARY SCHOOL, EMPHASISES SAFETY, RESPONSIBILITY AND SOCIAL VALUES",
+      "site:Delhi Police press releases|dp-press:12/20/2026 12:00:00 AM|SOUTH EAST DISTRICT POLICE CONDUCTS PINK FORCE SCOOTY AND FOOT PATROLLING TO REINFORCE WOMEN\u2019S SAFETY",
+      "site:Delhi Police press releases|dp-press:12/20/2026 12:00:00 AM|SNATCHING CASE WORKED OUT BY PS DAYALPUR NOTORIOUS SNATCHER, A BC OF PS DAYALPUR, ARRESTED",
       "page:https://www.pmindia.gov.in/en/news_updates/pm-remembers-the-legendary-singer-mohammed-rafi-on-his-100th-birth-anniversary",
       "page:https://www.pmindia.gov.in/en/news_updates/pms-interaction-with-beneficiaries-and-speech-while-distribution-of-property-cards-under-svamitva-scheme",
       "feed:https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13785&Mode=0",
@@ -40970,10 +40974,6 @@
       "page:https://www.pmindia.gov.in/en/news_updates/pm-condoles-the-loss-of-lives-due-to-a-mishap-in-nagaur-rajasthan",
       "page:https://www.pmindia.gov.in/en/news_updates/pm-extends-greetings-to-citizens-on-gita-jayanti",
       "pib:2352043",
-      "site:Delhi Police press releases|dp-press:12/20/2026 12:00:00 AM|ROBBERY CASE WORKED OUT BY PS HARSH VIHAR TWO ACCUSED PERSONS ARRESTED",
-      "site:Delhi Police press releases|dp-press:12/20/2026 12:00:00 AM|SPECIAL CP SHRI DEVESH CHANDRA SRIVASTAVA INTERACTS WITH STUDENTS AT VIDYA BAL BHAWAN SENIOR SECONDARY SCHOOL, EMPHASISES SAFETY, RESPONSIBILITY AND SOCIAL VALUES",
-      "site:Delhi Police press releases|dp-press:12/20/2026 12:00:00 AM|SOUTH EAST DISTRICT POLICE CONDUCTS PINK FORCE SCOOTY AND FOOT PATROLLING TO REINFORCE WOMEN\u2019S SAFETY",
-      "site:Delhi Police press releases|dp-press:12/20/2026 12:00:00 AM|SNATCHING CASE WORKED OUT BY PS DAYALPUR NOTORIOUS SNATCHER, A BC OF PS DAYALPUR, ARRESTED",
       "pib:2352047",
       "site:Delhi Police press releases|dp-press:12/20/2026 12:00:00 AM|OUTER NORTH DISTRICT POLICE ORGANISES CYBER AWARENESS PROGRAMME FOR MORE THAN 400 NCC CADETS AT NCC BHAWAN, SAMAYPUR BADLI",
       "site:Delhi Police press releases|dp-press:12/20/2026 12:00:00 AM|OPERATION VISHWAAS OUTER NORTH DISTRICT POLICE RETURNS MORE THAN 100 LOST STOLEN MOBILE PHONES TO THEIR RIGHTFUL OWNERS BRINGS SMILES BACK TO FACES.",
@@ -42383,9 +42383,9 @@
     "mistral ai": 1797508806910,
     "naukri": 1797417646500,
     "news: big tech platforms": 1797788976122,
-    "news: consumer internet india": 1797786233028,
+    "news: consumer internet india": 1797791115449,
     "news: global ai": 1797790496984,
-    "news: global chips": 1797791048032,
+    "news: global chips": 1797791649155,
     "news: global it services": 1797790080747,
     "news: india ai deeptech": 1797777480537,
     "news: india edtech gaming": 1797779072563,
@@ -42393,7 +42393,7 @@
     "news: india semiconductors": 1797711960965,
     "news: india tech policy": 1797787931819,
     "news: india telecom": 1797785111611,
-    "news: indian it majors": 1797782611825,
+    "news: indian it majors": 1797791401383,
     "news: indian it midcaps": 1797772020789,
     "news: pib releases": 1790159940641,
     "news: tech leaders": 1797790504649,
@@ -56596,7 +56596,7 @@
         ]
       }
     },
-    "at": "2026-12-21T00:07:13.259405+05:30",
+    "at": "2026-12-21T00:18:39.443667+05:30",
     "missing": {},
     "pending": []
   },
@@ -56619,7 +56619,7 @@
       "e-Gazette - MHA extraordinary",
       "e-Gazette - MeitY"
     ],
-    "last_server_run": "2026-12-20T18:31:45.225509+00:00",
+    "last_server_run": "2026-12-20T18:46:29.290620+00:00",
     "pages": {
       "https://www.enforcementdirectorate.gov.in/performance/performance-summary/": {
         "checked": "2026-12-20T17:17:27.623429+00:00",
@@ -71445,7 +71445,7 @@
     ],
     "gazette_scanned": [],
     "health": {},
-    "last_run": "2026-12-20T18:34:41.656734+00:00",
+    "last_run": "2026-12-20T18:47:28.383563+00:00",
     "seen": [
       "x:2133523198142754937",
       "x:2133523304426446983",
