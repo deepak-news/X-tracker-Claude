@@ -1,6 +1,6 @@
 {
   "ai_last_fail": "2026-12-15T22:31:43.968886+00:00",
-  "ai_last_ok": "2026-12-20T04:18:12.644192+00:00",
+  "ai_last_ok": "2026-12-20T04:34:07.242036+00:00",
   "alerted": [
     {
       "at": "2026-12-11T10:35:06.001964+00:00",
@@ -18189,7 +18189,7 @@
       },
       "warned": "2026-12-19T10:14:13.122022+00:00"
     },
-    "last_run": "2026-12-20T04:18:15.471291+00:00",
+    "last_run": "2026-12-20T04:32:52.406571+00:00",
     "pib_mark": 2352019,
     "seen": [
       "site:Delhi Police press releases|dp-press:12/3/2026 12:00:00 AM|SOUTH DISTRICT POLICE INTENSIFIES ANTI DRUG AWARENESS CAMPAIGN UNDER \u201cNASHA NOT COOL 2.0\u201d EDUCATIONAL INSTITUTIONS AND COMMUNITY JOIN HANDS FOR A DRUG FREE INDIA",
@@ -20742,9 +20742,11 @@
       "site:Delhi Police press releases|dp-press:12/19/2026 12:00:00 AM|CYBER POLICE STATION BUSTS INTERSTATE DIGITAL LOAN FRAUD RACKET, THREE ACCUSED ARRESTED",
       "site:Delhi Police press releases|dp-press:12/19/2026 12:00:00 AM|DWARKA DISTRICT POLICE ORGANISES \u201cNASHA NOT COOL 2.0\u201d DRUG AWARENESS RALLY WITH STUDENTS OF SARVODAYA BAL VIDYALAYA, DEENDARPUR, MARCHING TOGETHER FOR A DRUG FREE TOMORROW",
       "site:Delhi Police press releases|dp-press:12/19/2026 12:00:00 AM|JAN SUNWAI CUM JAN SAMVAD PROGRAMME HELD AT VILLAGE PANDWALA KALAN BY DWARKA DISTRICT POLICE TO ADDRESS PUBLIC GRIEVANCES AND PROMOTE AWARENESS ABOUT DRUG ABUSE, WOMEN'S SAFETY AND CYBER SECURITY.",
+      "watch:bulletin:LS|2026-12-19|Bulletin-II",
+      "page:https://www.pmindia.gov.in/en/news_updates/pms-interaction-with-beneficiaries-and-speech-while-distribution-of-property-cards-under-svamitva-scheme",
+      "page:https://www.pmindia.gov.in/en/news_updates/pm-remembers-the-legendary-singer-mohammed-rafi-on-his-100th-birth-anniversary",
       "page:https://www.pmindia.gov.in/en/news_updates/pm-leads-the-national-observance-of-the-12th-international-day-of-yoga-from-red-road-in-kolkata-west-bengal",
       "page:https://www.pmindia.gov.in/en/news_updates/pms-address-to-the-indian-community-in-new-zealand",
-      "watch:bulletin:LS|2026-12-19|Bulletin-II",
       "feed:https://www.telangana.gov.in/news/press-releases/2026/12/honble-cm-sri-a-revanth-reddy-participated-in-the-virtual-groundbreaking-ceremony-of-meil-groups-proposed-%e2%82%b910000-crore-integrated-electric-vehicle-manufacturing-ecosystem-i/",
       "feed:https://www.telangana.gov.in/news/press-releases/2026/12/honble-cm-sri-a-revanth-reddy-participates-in-the-valedictory-session-of-invest-telangana-global-summit-2026-at-bharat-future-city-hyd/",
       "feed:https://www.telangana.gov.in/news/press-releases/2026/12/%e0%b0%ae%e0%b1%81%e0%b0%96%e0%b1%8d%e0%b0%af%e0%b0%ae%e0%b0%82%e0%b0%a4%e0%b1%8d%e0%b0%b0%e0%b0%bf-%e0%b0%97%e0%b0%be%e0%b0%b0%e0%b1%81-%e0%b0%9c%e0%b1%82%e0%b0%ac%e0%b1%8d%e0%b0%b2%e0%b1%80%e0%b0%b9/",
@@ -20755,8 +20757,6 @@
       "feed:https://www.telangana.gov.in/news/press-releases/2026/12/%e0%b0%ae%e0%b1%81%e0%b0%96%e0%b1%8d%e0%b0%af%e0%b0%ae%e0%b0%82%e0%b0%a4%e0%b1%8d%e0%b0%b0%e0%b0%bf-%e0%b0%b6%e0%b1%8d%e0%b0%b0%e0%b1%80-%e0%b0%8e-%e0%b0%b0%e0%b1%87%e0%b0%b5%e0%b0%82%e0%b0%a4-7/",
       "feed:https://www.telangana.gov.in/videos/2026/12/honble-cm-sri-a-revanth-reddy-with-honble-union-sports-minister-dr-mansukh-mandaviya-participates-in-the-inaugural-ceremony-of-the-8th-edition-of-khelo-india-youth-games-telangan-2/",
       "feed:https://www.telangana.gov.in/videos/2026/12/honble-cm-sri-a-revanth-reddy-participates-in-the-valedictory-session-of-invest-telangana-global-summit-2026-at-bharat-future-city-hyd-2/",
-      "page:https://www.pmindia.gov.in/en/news_updates/pms-interaction-with-beneficiaries-and-speech-while-distribution-of-property-cards-under-svamitva-scheme",
-      "page:https://www.pmindia.gov.in/en/news_updates/pm-remembers-the-legendary-singer-mohammed-rafi-on-his-100th-birth-anniversary",
       "page:https://internal.imd.gov.in/press_release/20261112_pr_5483.pdf",
       "page:https://internal.imd.gov.in/press_release/20261112_pr_5485.pdf",
       "page:https://internal.imd.gov.in/press_release/20261113_pr_5488.pdf",
@@ -21291,8 +21291,6 @@
     "nano-banana-pro-preview": "2026-12-08T05:20:02.404319+00:00"
   },
   "handled": [
-    "1797216872392",
-    "1797217560082",
     "1797132968000",
     "1797199200741",
     "1797206940010",
@@ -25885,7 +25883,9 @@
     "1797683865691",
     "1797690720453",
     "1797721334029",
-    "1797684167775",
+    "1797666726851",
+    "1797684039198",
+    "1797685650411",
     "1751544000582",
     "1752163200631",
     "1752580800211",
@@ -27115,7 +27115,6 @@
     "1797664858925",
     "1797666135384",
     "1797666690506",
-    "1797666726851",
     "1797667516397",
     "1797667835340",
     "1797667942752",
@@ -27148,12 +27147,11 @@
     "1797683452732",
     "1797683490109",
     "1797683700534",
-    "1797684039198",
     "1797684167172",
+    "1797684167775",
     "1797684312135",
     "1797685230347",
     "1797685525131",
-    "1797685650411",
     "1797685871059",
     "1797686865489",
     "1797687060535",
@@ -27194,6 +27192,7 @@
     "1797711690077",
     "1797714678378",
     "1797715337282",
+    "1797719894230",
     "1797720190713",
     "1797722614416",
     "1797724189595",
@@ -27217,6 +27216,7 @@
     "1797739093132",
     "1797739538244",
     "1797739788110",
+    "1797740160803",
     "2344201",
     "2344284",
     "2344307",
@@ -27292,8 +27292,8 @@
     "2351830",
     "2351924"
   ],
-  "last_digest_hour": "2026-12-20T09",
-  "last_success": "2026-12-20T04:16:38.858075+00:00",
+  "last_digest_hour": "2026-12-20T10",
+  "last_success": "2026-12-20T04:31:40.895582+00:00",
   "national": {
     "alerted": [
       {
@@ -38002,7 +38002,7 @@
       },
       "warned": "2026-12-19T10:12:12.238352+00:00"
     },
-    "last_run": "2026-12-20T04:17:59.915030+00:00",
+    "last_run": "2026-12-20T04:32:29.860092+00:00",
     "pib_mark": 2352019,
     "seen": [
       "gazette:CG-RJ-E-01122026-278354",
@@ -40493,11 +40493,11 @@
       "site:Delhi Police press releases|dp-press:12/19/2026 12:00:00 AM|JAN SUNWAI CUM JAN SAMVAD PROGRAMME HELD AT VILLAGE PANDWALA KALAN BY DWARKA DISTRICT POLICE TO ADDRESS PUBLIC GRIEVANCES AND PROMOTE AWARENESS ABOUT DRUG ABUSE, WOMEN'S SAFETY AND CYBER SECURITY.",
       "quake:ncs:UkZIbHVkb3BZekxJWTBrVElWcEpiUT09",
       "watch:bulletin:LS|2026-12-19|Bulletin-II",
-      "page:https://www.pmindia.gov.in/en/news_updates/pms-address-to-the-indian-community-in-new-zealand",
-      "page:https://www.pmindia.gov.in/en/news_updates/pm-leads-the-national-observance-of-the-12th-international-day-of-yoga-from-red-road-in-kolkata-west-bengal",
       "quake:ncs:ZEliSnNnb2MzeVhXWmJZZjhVRHZBUT09",
       "page:https://www.pmindia.gov.in/en/news_updates/pm-remembers-the-legendary-singer-mohammed-rafi-on-his-100th-birth-anniversary",
       "page:https://www.pmindia.gov.in/en/news_updates/pms-interaction-with-beneficiaries-and-speech-while-distribution-of-property-cards-under-svamitva-scheme",
+      "page:https://www.pmindia.gov.in/en/news_updates/pms-address-to-the-indian-community-in-new-zealand",
+      "page:https://www.pmindia.gov.in/en/news_updates/pm-leads-the-national-observance-of-the-12th-international-day-of-yoga-from-red-road-in-kolkata-west-bengal",
       "feed:https://www.telangana.gov.in/news/press-releases/2026/12/honble-cm-sri-a-revanth-reddy-participated-in-the-virtual-groundbreaking-ceremony-of-meil-groups-proposed-%e2%82%b910000-crore-integrated-electric-vehicle-manufacturing-ecosystem-i/",
       "feed:https://www.telangana.gov.in/news/press-releases/2026/12/honble-cm-sri-a-revanth-reddy-participates-in-the-valedictory-session-of-invest-telangana-global-summit-2026-at-bharat-future-city-hyd/",
       "feed:https://www.telangana.gov.in/news/press-releases/2026/12/honble-cm-sri-a-revanth-reddy-with-honble-union-sports-minister-dr-mansukh-mandaviya-participates-in-the-inaugural-ceremony-of-the-8th-edition-of-khelo-india-youth-games-telangan/",
@@ -42390,8 +42390,8 @@
     "news: india fintech": 1797721334029,
     "news: india semiconductors": 1797667516397,
     "news: india tech policy": 1797734591380,
-    "news: india telecom": 1797711690077,
-    "news: indian it majors": 1797734030493,
+    "news: india telecom": 1797719894230,
+    "news: indian it majors": 1797740160803,
     "news: indian it midcaps": 1797731157383,
     "news: pib releases": 1790159940641,
     "news: tech leaders": 1797738600785,
@@ -56594,7 +56594,7 @@
         ]
       }
     },
-    "at": "2026-12-20T09:49:06.773034+05:30",
+    "at": "2026-12-20T10:03:45.444516+05:30",
     "missing": {},
     "pending": [
       {
@@ -56634,7 +56634,7 @@
       "e-Gazette - MHA extraordinary",
       "e-Gazette - MeitY"
     ],
-    "last_server_run": "2026-12-20T04:16:39.921207+00:00",
+    "last_server_run": "2026-12-20T04:31:42.066641+00:00",
     "pages": {
       "https://www.enforcementdirectorate.gov.in/performance/performance-summary/": {
         "checked": "2026-12-20T04:03:12.483567+00:00",
@@ -59948,41 +59948,6 @@
   },
   "x_test": {
     "alerted": [
-      {
-        "at": "2026-12-15T07:48:13.099139+00:00",
-        "headline": "TRAI issues India's first Digital Connectivity Rating certificates",
-        "url": "https://x.com/TRAI/status/2132741262004678880",
-        "words": [
-          "center",
-          "certificates",
-          "connectivity",
-          "dcr",
-          "digital",
-          "essential",
-          "first",
-          "headquarters",
-          "home",
-          "https",
-          "hyderabad",
-          "international",
-          "j4v2l0it7q",
-          "jaipur",
-          "living",
-          "making",
-          "our",
-          "part",
-          "presented",
-          "rajasthan",
-          "raka",
-          "rating",
-          "spaces",
-          "star",
-          "step",
-          "today",
-          "towards",
-          "trai"
-        ]
-      },
       {
         "at": "2026-12-15T08:17:31.756518+00:00",
         "headline": "Delhi Chief Minister Rekha Gupta launches SAANS Campaign and healthcare initiatives for mothers",
@@ -71566,28 +71531,40 @@
           "wrong",
           "www"
         ]
+      },
+      {
+        "at": "2026-12-20T04:32:42.905299+00:00",
+        "headline": "Prime Minister expresses condolences for lives lost in Nagaur accident",
+        "url": "https://x.com/PMOIndia/status/2134502525357474164",
+        "words": [
+          "about",
+          "bereaved",
+          "condolences",
+          "deeply",
+          "due",
+          "families",
+          "grief",
+          "hour",
+          "injured",
+          "learn",
+          "lives",
+          "loss",
+          "mishap",
+          "nagaur",
+          "narendramodi",
+          "praying",
+          "rajasthan",
+          "recovery",
+          "saddened",
+          "speedy",
+          "those"
+        ]
       }
     ],
     "gazette_scanned": [],
     "health": {},
-    "last_run": "2026-12-20T04:18:05.736803+00:00",
+    "last_run": "2026-12-20T04:32:42.905536+00:00",
     "seen": [
-      "x:2133251232886395205",
-      "x:2133251258190578069",
-      "x:2133251712026906904",
-      "x:2133251931233816789",
-      "x:2133252435674271916",
-      "x:2133252530205540729",
-      "x:2133252758904205460",
-      "x:2133253055122637063",
-      "x:2133253114836680943",
-      "x:2133253260731666882",
-      "x:2133253570267087149",
-      "x:2133254029543358945",
-      "x:2133254190764028096",
-      "x:2133254318765781243",
-      "x:2133254467961466911",
-      "x:2133254691995947385",
       "x:2133254707527479440",
       "x:2133254978215264277",
       "x:2133255186865078300",
@@ -74571,7 +74548,23 @@
       "x:2134499036690354489",
       "x:2134499098825007412",
       "x:2134501545492582417",
-      "x:2134501885432541332"
+      "x:2134501885432541332",
+      "x:2134502523113488438",
+      "x:2134502525357474164",
+      "x:2134502525541949442",
+      "x:2134502745852055934",
+      "x:2134502864211075341",
+      "x:2134502900990878171",
+      "x:2134504145986236579",
+      "x:2134504334436315482",
+      "x:2134504734698688825",
+      "x:2134504858099372270",
+      "x:2134504935958183952",
+      "x:2134505171334160890",
+      "x:2134505189591970148",
+      "x:2134505672700301390",
+      "x:2134506075143745642",
+      "x:2134506109109157928"
     ],
     "source_failures": {},
     "sources": []
