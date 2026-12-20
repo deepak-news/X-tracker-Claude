@@ -1,6 +1,6 @@
 {
   "ai_last_fail": "2026-12-15T22:31:43.968886+00:00",
-  "ai_last_ok": "2026-12-20T10:18:36.466051+00:00",
+  "ai_last_ok": "2026-12-20T10:34:23.877898+00:00",
   "alerted": [
     {
       "at": "2026-12-11T11:46:08.422323+00:00",
@@ -18190,7 +18190,7 @@
       },
       "warned": "2026-12-20T10:17:34.198589+00:00"
     },
-    "last_run": "2026-12-20T10:17:36.909201+00:00",
+    "last_run": "2026-12-20T10:33:22.756600+00:00",
     "pib_mark": 2352088,
     "seen": [
       "page:https://irdai.gov.in/documents/37343/366347/%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A5%87%E0%A4%B8+%E0%A4%B5%E0%A4%BF%E0%A4%9C%E0%A5%8D%E0%A4%9E%E0%A4%AA%E0%A5%8D%E0%A4%A4%E0%A4%BF+-+%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%AC%E0%A4%82%E0%A4%A7%E0%A4%A8+%E0%A4%B5%E0%A5%8D%E0%A4%AF%E0%A4%AF%E0%A5%8B%E0%A4%82+%E0%A4%95%E0%A5%80+%E0%A4%B8%E0%A5%80%E0%A4%AE%E0%A4%BE%E0%A4%93%E0%A4%82+%E0%A4%95%E0%A4%BE+%E0%A4%85%E0%A4%A8%E0%A4%A8%E0%A5%81%E0%A4%AA%E0%A4%BE%E0%A4%B2%E0%A4%A8+%E0%A4%B8%E0%A4%AE%E0%A5%8D%E0%A4%AC%E0%A4%82%E0%A4%A7%E0%A5%80+_+Press+Release-+Non+Compliance+with+Expenses+of+Management+limits.pdf/6300d74c-666e-e82a-1eeb-3998b8128fb7",
@@ -20731,6 +20731,7 @@
       "mea:42053",
       "page:https://www.pmindia.gov.in/en/news_updates/pm-leads-the-national-observance-of-the-12th-international-day-of-yoga-from-red-road-in-kolkata-west-bengal",
       "page:https://www.pmindia.gov.in/en/news_updates/pms-address-to-the-indian-community-in-new-zealand",
+      "site:GDACS disaster alerts|http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1583419",
       "page:https://www.pmindia.gov.in/en/news_updates/pms-interaction-with-beneficiaries-and-speech-while-distribution-of-property-cards-under-svamitva-scheme",
       "page:https://www.pmindia.gov.in/en/news_updates/pm-remembers-the-legendary-singer-mohammed-rafi-on-his-100th-birth-anniversary",
       "feed:https://www.telangana.gov.in/news/press-releases/2026/12/honble-cm-sri-a-revanth-reddy-participated-in-the-virtual-groundbreaking-ceremony-of-meil-groups-proposed-%e2%82%b910000-crore-integrated-electric-vehicle-manufacturing-ecosystem-i/",
@@ -21168,7 +21169,6 @@
       "gazette:CG-TL-E-19122026-278964",
       "gazette:CG-DL-E-19122026-278963",
       "mea:42093",
-      "site:GDACS disaster alerts|http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1583419",
       "pib:2352018",
       "pib:2352019",
       "site:BCCI|https://www.bcci.tv/news/article/india-u19-women-to-play-t20-series-against-south-africa-ahead-of-world-cup",
@@ -21292,10 +21292,6 @@
     "nano-banana-pro-preview": "2026-12-08T05:20:02.404319+00:00"
   },
   "handled": [
-    "1797223400760",
-    "1797223644721",
-    "1797171261208",
-    "1797188340801",
     "1797208800361",
     "1797209602193",
     "1797210958181",
@@ -25880,12 +25876,9 @@
     "1797685525131",
     "1797673286180",
     "1797679740947",
-    "1797721334029",
     "1797730467182",
     "1797742242101",
     "1797685140415",
-    "1797696195372",
-    "1797725116113",
     "1797752885905",
     "1797694074347",
     "1797698363521",
@@ -25895,6 +25888,20 @@
     "1797719894230",
     "1797756423886",
     "1797758550846",
+    "1797675690449",
+    "1797676138247",
+    "1797676920173",
+    "1797691183065",
+    "1797692661806",
+    "1797692904389",
+    "1797697398504",
+    "1797703200495",
+    "1797704576601",
+    "1797708840194",
+    "1797711690077",
+    "1797720190713",
+    "1797723230632",
+    "1797739156403",
     "1751544000582",
     "1752163200631",
     "1752580800211",
@@ -27100,15 +27107,12 @@
     "1797624047389",
     "1797644764351",
     "1797660623794",
-    "1797675690449",
-    "1797676138247",
     "1797676408080",
     "1797676408186",
     "1797676504801",
     "1797676706267",
     "1797676706802",
     "1797676843141",
-    "1797676920173",
     "1797677460678",
     "1797678000275",
     "1797678260919",
@@ -27129,37 +27133,31 @@
     "1797687429165",
     "1797687590380",
     "1797688713974",
-    "1797691183065",
     "1797691302081",
     "1797691302835",
     "1797692290815",
-    "1797692661806",
-    "1797692904389",
     "1797693017580",
     "1797693523936",
     "1797693705735",
     "1797693956207",
+    "1797694165389",
     "1797695220654",
-    "1797697398504",
+    "1797696195372",
     "1797697795651",
     "1797698833196",
     "1797700438860",
     "1797701451654",
     "1797701867166",
     "1797702365385",
-    "1797703200495",
-    "1797704576601",
     "1797704689287",
     "1797707709806",
-    "1797708840194",
     "1797710757601",
     "1797711550585",
-    "1797711690077",
     "1797714678378",
     "1797715337282",
-    "1797720190713",
+    "1797721334029",
     "1797722614416",
-    "1797723230632",
+    "1797725116113",
     "1797725358926",
     "1797725880177",
     "1797726240430",
@@ -27181,7 +27179,6 @@
     "1797738600785",
     "1797738785097",
     "1797739093132",
-    "1797739156403",
     "1797739320539",
     "1797739538244",
     "1797739788110",
@@ -27192,6 +27189,7 @@
     "1797741660455",
     "1797743784054",
     "1797745555184",
+    "1797745920549",
     "1797745948165",
     "1797746823994",
     "1797748312600",
@@ -27217,6 +27215,8 @@
     "1797759360326",
     "1797760826326",
     "1797760843047",
+    "1797761138630",
+    "1797762071140",
     "2344201",
     "2344284",
     "2344307",
@@ -27293,8 +27293,8 @@
     "2351924",
     "2352088"
   ],
-  "last_digest_hour": "2026-12-20T15",
-  "last_success": "2026-12-20T10:16:22.324094+00:00",
+  "last_digest_hour": "2026-12-20T16",
+  "last_success": "2026-12-20T10:31:43.702746+00:00",
   "national": {
     "alerted": [
       {
@@ -37999,11 +37999,12 @@
     ],
     "health": {
       "down": {
+        "RBI notifications": "2026-12-20T10:33:04.516127+00:00",
         "State: Uttar Pradesh": "2026-12-16T09:34:13.861191+00:00"
       },
       "warned": "2026-12-20T10:17:08.904614+00:00"
     },
-    "last_run": "2026-12-20T10:17:12.347399+00:00",
+    "last_run": "2026-12-20T10:33:05.584639+00:00",
     "pib_mark": 2352088,
     "seen": [
       "pib:2345493",
@@ -40483,6 +40484,17 @@
       "page:https://www.pmindia.gov.in/en/news_updates/pms-address-to-the-indian-community-in-new-zealand",
       "page:https://www.pmindia.gov.in/en/news_updates/pm-leads-the-national-observance-of-the-12th-international-day-of-yoga-from-red-road-in-kolkata-west-bengal",
       "quake:usgs:us7000u7bn",
+      "feed:https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13785&Mode=0",
+      "feed:https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13784&Mode=0",
+      "feed:https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13786&Mode=0",
+      "feed:https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13788&Mode=0",
+      "feed:https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13791&Mode=0",
+      "feed:https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13793&Mode=0",
+      "feed:https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13787&Mode=0",
+      "feed:https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13790&Mode=0",
+      "feed:https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13792&Mode=0",
+      "feed:https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13789&Mode=0",
+      "site:GDACS disaster alerts|http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1583419",
       "page:https://www.pmindia.gov.in/en/news_updates/pm-remembers-the-legendary-singer-mohammed-rafi-on-his-100th-birth-anniversary",
       "page:https://www.pmindia.gov.in/en/news_updates/pms-interaction-with-beneficiaries-and-speech-while-distribution-of-property-cards-under-svamitva-scheme",
       "feed:https://www.telangana.gov.in/news/press-releases/2026/12/honble-cm-sri-a-revanth-reddy-participated-in-the-virtual-groundbreaking-ceremony-of-meil-groups-proposed-%e2%82%b910000-crore-integrated-electric-vehicle-manufacturing-ecosystem-i/",
@@ -40616,16 +40628,6 @@
       "page:https://irdai.gov.in/documents/37343/366347/%E0%A4%86%E0%A4%88%E0%A4%86%E0%A4%B0%E0%A4%A1%E0%A5%80%E0%A4%8F%E0%A4%86%E0%A4%88+%E0%A4%B9%E0%A5%88%E0%A4%A6%E0%A4%B0%E0%A4%BE%E0%A4%AC%E0%A4%BE%E0%A4%A6+%E0%A4%AE%E0%A5%87%E0%A4%82+%E0%A4%AC%E0%A5%80%E0%A4%AE%E0%A4%BE+%E0%A4%B5%E0%A4%BF%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%AE%E0%A4%A8%E0%A4%95%E0%A4%B0%E0%A5%8D%E0%A4%A4%E0%A4%BE%E0%A4%93%E0%A4%82+%E0%A4%95%E0%A5%87+%E0%A4%8F%E0%A4%B6%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%88+%E0%A4%AB%E0%A5%8B%E0%A4%B0%E0%A4%AE+%28%E0%A4%8F%E0%A4%8F%E0%A4%AB%E0%A4%86%E0%A4%88%E0%A4%86%E0%A4%B0%29+%E0%A4%95%E0%A5%80+21%E0%A4%B5%E0%A5%80%E0%A4%82+%E0%A4%B5%E0%A4%BE%E0%A4%B0%E0%A5%8D%E0%A4%B7%E0%A4%BF%E0%A4%95+%E0%A4%AC%E0%A5%88%E0%A4%A0%E0%A4%95+%E0%A4%94%E0%A4%B0+%E0%A4%B8%E0%A4%AE%E0%A5%8D%E0%A4%AE%E0%A5%87%E0%A4%B2%E0%A4%A8+%E0%A4%95%E0%A5%80+%E0%A4%AE%E0%A5%87%E0%A4%9C%E0%A4%AC%E0%A4%BE%E0%A4%A8%E0%A5%80+%E0%A4%95%E0%A4%B0%E0%A4%A4%E0%A4%BE+%E0%A4%B9%E0%A5%88+_+IRDAI+hosts+the+21st+Annual+Meeting+and+Conference+of+the+Asian+Forum+of+Insurance+Regulators+%28AFIR%29+in+Hyderabad.pdf/4a5a995c-2c56-04e5-f451-c22e13e1967e",
       "page:https://irdai.gov.in/documents/37343/366347/%E0%A4%A6%E0%A5%82%E0%A4%B8%E0%A4%B0%E0%A4%BE+%E0%A4%A6%E0%A4%BF%E0%A4%A8+-+%E0%A4%AC%E0%A5%80%E0%A4%AE%E0%A4%BE+%E0%A4%B5%E0%A4%BF%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%AE%E0%A4%A8%E0%A4%95%E0%A4%B0%E0%A5%8D%E0%A4%A4%E0%A4%BE%E0%A4%93%E0%A4%82+%E0%A4%95%E0%A5%87+%E0%A4%8F%E0%A4%B6%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%88+%E0%A4%AB%E0%A5%8B%E0%A4%B0%E0%A4%AE+%28%E0%A4%8F%E0%A4%8F%E0%A4%AB%E0%A4%86%E0%A4%88%E0%A4%86%E0%A4%B0%29+%E0%A4%95%E0%A5%80+21%E0%A4%B5%E0%A5%80%E0%A4%82+%E0%A4%B5%E0%A4%BE%E0%A4%B0%E0%A5%8D%E0%A4%B7%E0%A4%BF%E0%A4%95+%E0%A4%AC%E0%A5%88%E0%A4%A0%E0%A4%95+%E0%A4%94%E0%A4%B0+%E0%A4%B8%E0%A4%AE%E0%A5%8D%E0%A4%AE%E0%A5%87%E0%A4%B2%E0%A4%A8++_+Second+day+-+21st+Annual+Meeting+and+Conference+of+the+Asian+Forum+of+Insurance+Regulators+%28AFIR%29.pdf/9819dbbd-8720-267f-2edc-3295699e5f86",
       "page:https://irdai.gov.in/documents/37343/366347/%E0%A4%AE%E0%A5%87%E0%A4%B8%E0%A4%B0%E0%A5%8D%E0%A4%B8+%E0%A4%87%E0%A4%82%E0%A4%A1%E0%A4%BF%E0%A4%AF%E0%A4%BE+%E0%A4%AB%E0%A4%B8%E0%A5%8D%E0%A4%9F+%E0%A4%B2%E0%A4%BE%E0%A4%87%E0%A4%AB+%E0%A4%87%E0%A4%82%E0%A4%B6%E0%A5%8D%E0%A4%AF%E0%A5%8B%E0%A4%B0%E0%A5%87%E0%A4%82%E0%A4%B8+%E0%A4%95%E0%A4%82%E0%A4%AA%E0%A4%A8%E0%A5%80+%E0%A4%B2%E0%A4%BF%E0%A4%AE%E0%A4%BF%E0%A4%9F%E0%A5%87%E0%A4%A1+%E0%A4%94%E0%A4%B0+%E0%A4%AE%E0%A5%87%E0%A4%B8%E0%A4%B0%E0%A5%8D%E0%A4%B8+%E0%A4%8F%E0%A4%9A%E0%A4%A1%E0%A5%80%E0%A4%8F%E0%A4%AB%E0%A4%B8%E0%A5%80+%E0%A4%B8%E0%A5%87%E0%A4%B2%E0%A5%8D%E0%A4%B8+%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%BE%E0%A4%87%E0%A4%B5%E0%A5%87%E0%A4%9F+%E0%A4%B2%E0%A4%BF%E0%A4%AE%E0%A4%BF%E0%A4%9F%E0%A5%87%E0%A4%A1+%E0%A4%95%E0%A5%87+%E0%A4%AE%E0%A4%BE%E0%A4%AE%E0%A4%B2%E0%A5%8B%E0%A4%82+%E0%A4%AE%E0%A5%87%E0%A4%82+%E0%A4%86%E0%A4%A6%E0%A5%87%E0%A4%B6+_+Orders+in+the+matter+of+Ms+India+First+Life+Insurance+Company+Ltd.+and+Ms+HDFC+Sales+Private+Limited.pdf/9fefb510-0276-65f2-8e8a-c7c056bb70e9",
-      "feed:https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13785&Mode=0",
-      "feed:https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13784&Mode=0",
-      "feed:https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13786&Mode=0",
-      "feed:https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13788&Mode=0",
-      "feed:https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13791&Mode=0",
-      "feed:https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13793&Mode=0",
-      "feed:https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13787&Mode=0",
-      "feed:https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13790&Mode=0",
-      "feed:https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13792&Mode=0",
-      "feed:https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13789&Mode=0",
       "mea:42077",
       "cci-merger:C-2026/09/1471|Approved",
       "cci-pr:media-gallery|720",
@@ -40980,7 +40982,6 @@
       "page:https://www.pmindia.gov.in/en/news_updates/pm-congratulates-roosevelt-skerrit-on-his-re-election-as-prime-minister-of-dominica",
       "gazette:CG-DL-E-19122026-278963",
       "mea:42093",
-      "site:GDACS disaster alerts|http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1583419",
       "quake:usgs:us7000u7ci",
       "pib:2352018",
       "pib:2352019",
@@ -41008,6 +41009,9 @@
       "pib:2352088"
     ],
     "source_failures": {
+      "RBI notifications": {
+        "count": 1
+      },
       "State: Uttar Pradesh": {
         "count": 18,
         "until": "2026-12-20T12:17:13.812602+00:00"
@@ -42381,9 +42385,9 @@
     "microsoft service status": 1797260489873,
     "mistral ai": 1797508806910,
     "naukri": 1797417646500,
-    "news: big tech platforms": 1797760843047,
+    "news: big tech platforms": 1797762071140,
     "news: consumer internet india": 1797758888846,
-    "news: global ai": 1797760843047,
+    "news: global ai": 1797761138630,
     "news: global chips": 1797759052550,
     "news: global it services": 1797631200223,
     "news: india ai deeptech": 1797758888846,
@@ -42422,7 +42426,9 @@
     "zoho": 1797602397729
   },
   "source_health": {
-    "down": {}
+    "down": {
+      "News: India telecom": "2026-12-20T10:31:36.918225+00:00"
+    }
   },
   "starlink_faq": {
     "articles": {
@@ -56595,7 +56601,7 @@
         ]
       }
     },
-    "at": "2026-12-20T15:48:22.367238+05:30",
+    "at": "2026-12-20T16:04:05.822331+05:30",
     "missing": {},
     "pending": [
       {
@@ -56627,17 +56633,17 @@
       "e-Gazette - MHA extraordinary",
       "e-Gazette - MeitY"
     ],
-    "last_server_run": "2026-12-20T10:16:23.299867+00:00",
+    "last_server_run": "2026-12-20T10:31:44.701056+00:00",
     "pages": {
       "https://www.enforcementdirectorate.gov.in/performance/performance-summary/": {
-        "checked": "2026-12-20T08:17:38.691203+00:00",
+        "checked": "2026-12-20T10:32:50.169132+00:00",
         "hash": "eac6b26a5cd6e9ac7f267bd88ce76f760e742c7852c6a223196cc04a575ff6ef",
         "lines": [
           "Sr.No | Title | Download"
         ]
       },
       "https://www.enforcementdirectorate.gov.in/performance/restitution-of-properties-assets/": {
-        "checked": "2026-12-20T08:17:29.846649+00:00",
+        "checked": "2026-12-20T10:32:41.709478+00:00",
         "hash": "88793739bdcf07239f85ad34eee8d947949c2cfb6c21d6adfb508d886f688b07",
         "lines": [
           "Sr. No. | Case Details | Quantum of Assets Restored (Rs. in Crore)",
@@ -56713,7 +56719,7 @@
         ]
       },
       "https://www.enforcementdirectorate.gov.in/performance/statistics/": {
-        "checked": "2026-12-20T08:17:34.329665+00:00",
+        "checked": "2026-12-20T10:32:46.014206+00:00",
         "hash": "7b3e28ce1fe3d4144d3c2ac8b8d392784ab8ea0889dd610a2bcd2c4902c1f6fe",
         "lines": [
           "Key details of PMLA cases up to 31.03.2026",
@@ -56768,10 +56774,10 @@
       "last": {
         "calendar": "2026-12-20T06:47:17.966093+00:00",
         "ls_reports": "2026-12-20T09:32:32.759111+00:00",
-        "rs_committee_press": "2026-12-20T08:17:23.870946+00:00",
-        "rs_press": "2026-12-20T08:17:18.142472+00:00",
-        "rs_reports": "2026-12-20T08:17:13.814508+00:00",
-        "rs_updates": "2026-12-20T08:17:25.715290+00:00"
+        "rs_committee_press": "2026-12-20T10:32:35.798531+00:00",
+        "rs_press": "2026-12-20T10:32:30.989237+00:00",
+        "rs_reports": "2026-12-20T10:32:25.940364+00:00",
+        "rs_updates": "2026-12-20T10:32:37.469775+00:00"
       }
     },
     "scanned": [
@@ -71569,15 +71575,8 @@
     ],
     "gazette_scanned": [],
     "health": {},
-    "last_run": "2026-12-20T10:17:26.827532+00:00",
+    "last_run": "2026-12-20T10:33:14.792659+00:00",
     "seen": [
-      "x:2133453615297871873",
-      "x:2133453765219176699",
-      "x:2133453913550733557",
-      "x:2133454459082875148",
-      "x:2133454726087979391",
-      "x:2133455146193764492",
-      "x:2133455237797298651",
       "x:2133455421138727347",
       "x:2133455776127811882",
       "x:2133455826287497726",
@@ -74570,7 +74569,14 @@
       "x:2134591957771149438",
       "x:2134591980323926501",
       "x:2134592118232682899",
-      "x:2134592140403724739"
+      "x:2134592140403724739",
+      "x:2134593569424121985",
+      "x:2134594136951140465",
+      "x:2134594245613035999",
+      "x:2134594838008156327",
+      "x:2134595426141741432",
+      "x:2134595913293398105",
+      "x:2134596770034565410"
     ],
     "source_failures": {},
     "sources": []
