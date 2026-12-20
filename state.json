@@ -1,6 +1,6 @@
 {
   "ai_last_fail": "2026-12-15T22:31:43.968886+00:00",
-  "ai_last_ok": "2026-12-20T02:47:39.559007+00:00",
+  "ai_last_ok": "2026-12-20T03:03:21.937918+00:00",
   "alerted": [
     {
       "at": "2026-12-11T10:35:06.001964+00:00",
@@ -18189,7 +18189,7 @@
       },
       "warned": "2026-12-19T10:14:13.122022+00:00"
     },
-    "last_run": "2026-12-20T02:47:48.435974+00:00",
+    "last_run": "2026-12-20T03:03:29.999330+00:00",
     "pib_mark": 2351999,
     "seen": [
       "watch:bulletin:LS|2026-12-03|Bulletin-I",
@@ -20746,6 +20746,7 @@
       "site:Delhi Police press releases|dp-press:12/19/2026 12:00:00 AM|JAN SUNWAI CUM JAN SAMVAD PROGRAMME HELD AT VILLAGE PANDWALA KALAN BY DWARKA DISTRICT POLICE TO ADDRESS PUBLIC GRIEVANCES AND PROMOTE AWARENESS ABOUT DRUG ABUSE, WOMEN'S SAFETY AND CYBER SECURITY.",
       "page:https://www.pmindia.gov.in/en/news_updates/pm-leads-the-national-observance-of-the-12th-international-day-of-yoga-from-red-road-in-kolkata-west-bengal",
       "page:https://www.pmindia.gov.in/en/news_updates/pms-address-to-the-indian-community-in-new-zealand",
+      "watch:bulletin:LS|2026-12-19|Bulletin-II",
       "feed:https://www.telangana.gov.in/news/press-releases/2026/12/honble-cm-sri-a-revanth-reddy-participated-in-the-virtual-groundbreaking-ceremony-of-meil-groups-proposed-%e2%82%b910000-crore-integrated-electric-vehicle-manufacturing-ecosystem-i/",
       "feed:https://www.telangana.gov.in/news/press-releases/2026/12/honble-cm-sri-a-revanth-reddy-participates-in-the-valedictory-session-of-invest-telangana-global-summit-2026-at-bharat-future-city-hyd/",
       "feed:https://www.telangana.gov.in/news/press-releases/2026/12/%e0%b0%ae%e0%b1%81%e0%b0%96%e0%b1%8d%e0%b0%af%e0%b0%ae%e0%b0%82%e0%b0%a4%e0%b1%8d%e0%b0%b0%e0%b0%bf-%e0%b0%97%e0%b0%be%e0%b0%b0%e0%b1%81-%e0%b0%9c%e0%b1%82%e0%b0%ac%e0%b1%8d%e0%b0%b2%e0%b1%80%e0%b0%b9/",
@@ -21187,7 +21188,6 @@
       "gazette:CG-TL-E-19122026-278964",
       "gazette:CG-DL-E-19122026-278963",
       "mea:42093",
-      "watch:bulletin:LS|2026-12-19|Bulletin-II",
       "site:ai:UN News|https://news.un.org/feed/view/en/story/2026/12/1169034",
       "site:ai:UN News|https://news.un.org/feed/view/en/story/2026/12/1169035",
       "site:ai:UN News|https://news.un.org/feed/view/en/story/2026/12/1169022",
@@ -21291,8 +21291,6 @@
     "nano-banana-pro-preview": "2026-12-08T05:20:02.404319+00:00"
   },
   "handled": [
-    "1797204073082",
-    "1797211930192",
     "1797213426590",
     "1797186335723",
     "1797194551763",
@@ -25876,17 +25874,19 @@
     "1797643862901",
     "1797653694633",
     "1797644160612",
-    "1797655284810",
     "1797683906236",
     "1797646390790",
     "1797646450965",
     "1797646492944",
-    "1797666726851",
-    "1797692400695",
     "1797669271147",
     "1797671737274",
     "1797695907919",
     "1797726240813",
+    "1797648971100",
+    "1797649021342",
+    "1797679948095",
+    "1797696290564",
+    "1797733960493",
     "1751544000582",
     "1752163200631",
     "1752580800211",
@@ -27091,8 +27091,6 @@
     "1797620404035",
     "1797624047389",
     "1797644764351",
-    "1797648971100",
-    "1797649021342",
     "1797649589074",
     "1797650210023",
     "1797650295959",
@@ -27103,6 +27101,7 @@
     "1797651587236",
     "1797654842235",
     "1797655095725",
+    "1797655284810",
     "1797655339029",
     "1797655425332",
     "1797655630775",
@@ -27124,6 +27123,7 @@
     "1797664858251",
     "1797666135384",
     "1797666690506",
+    "1797666726851",
     "1797667835340",
     "1797667942752",
     "1797668100491",
@@ -27147,7 +27147,6 @@
     "1797678307024",
     "1797678960088",
     "1797679740947",
-    "1797679948095",
     "1797680220716",
     "1797680701453",
     "1797681702048",
@@ -27156,6 +27155,7 @@
     "1797683452732",
     "1797683490109",
     "1797683700534",
+    "1797683865691",
     "1797684039198",
     "1797684167172",
     "1797684312135",
@@ -27174,6 +27174,7 @@
     "1797691302081",
     "1797691302835",
     "1797692290815",
+    "1797692400695",
     "1797693017580",
     "1797693248859",
     "1797693523936",
@@ -27183,7 +27184,6 @@
     "1797695220654",
     "1797695464965",
     "1797696195372",
-    "1797696290564",
     "1797696353278",
     "1797696600948",
     "1797697795651",
@@ -27215,8 +27215,8 @@
     "1797731157383",
     "1797731327211",
     "1797732160702",
-    "1797733960493",
     "1797733995778",
+    "1797734030493",
     "2344201",
     "2344284",
     "2344307",
@@ -27293,7 +27293,7 @@
     "2351924"
   ],
   "last_digest_hour": "2026-12-20T08",
-  "last_success": "2026-12-20T02:46:41.957470+00:00",
+  "last_success": "2026-12-20T03:02:05.194444+00:00",
   "national": {
     "alerted": [
       {
@@ -38004,7 +38004,7 @@
       },
       "warned": "2026-12-19T10:12:12.238352+00:00"
     },
-    "last_run": "2026-12-20T02:47:34.737684+00:00",
+    "last_run": "2026-12-20T03:03:16.232937+00:00",
     "pib_mark": 2351999,
     "seen": [
       "gazette:CG-DL-E-01122026-278345",
@@ -40498,6 +40498,7 @@
       "quake:ncs:UkZIbHVkb3BZekxJWTBrVElWcEpiUT09",
       "page:https://www.pmindia.gov.in/en/news_updates/pms-address-to-the-indian-community-in-new-zealand",
       "page:https://www.pmindia.gov.in/en/news_updates/pm-leads-the-national-observance-of-the-12th-international-day-of-yoga-from-red-road-in-kolkata-west-bengal",
+      "watch:bulletin:LS|2026-12-19|Bulletin-II",
       "page:https://www.pmindia.gov.in/en/news_updates/pm-remembers-the-legendary-singer-mohammed-rafi-on-his-100th-birth-anniversary",
       "page:https://www.pmindia.gov.in/en/news_updates/pms-interaction-with-beneficiaries-and-speech-while-distribution-of-property-cards-under-svamitva-scheme",
       "feed:https://www.telangana.gov.in/news/press-releases/2026/12/honble-cm-sri-a-revanth-reddy-participated-in-the-virtual-groundbreaking-ceremony-of-meil-groups-proposed-%e2%82%b910000-crore-integrated-electric-vehicle-manufacturing-ecosystem-i/",
@@ -40999,7 +41000,6 @@
       "page:https://www.pmindia.gov.in/en/news_updates/pm-congratulates-roosevelt-skerrit-on-his-re-election-as-prime-minister-of-dominica",
       "gazette:CG-DL-E-19122026-278963",
       "mea:42093",
-      "watch:bulletin:LS|2026-12-19|Bulletin-II",
       "quake:ncs:ZEliSnNnb2MzeVhXWmJZZjhVRHZBUT09",
       "site:ai:UN News|https://news.un.org/feed/view/en/story/2026/12/1169035",
       "site:ai:UN News|https://news.un.org/feed/view/en/story/2026/12/1169022",
@@ -42393,7 +42393,7 @@
     "news: india semiconductors": 1797646944147,
     "news: india tech policy": 1797732160702,
     "news: india telecom": 1797711690077,
-    "news: indian it majors": 1797733960493,
+    "news: indian it majors": 1797734030493,
     "news: indian it midcaps": 1797731157383,
     "news: pib releases": 1790159940641,
     "news: tech leaders": 1797720190713,
@@ -56596,7 +56596,7 @@
         ]
       }
     },
-    "at": "2026-12-20T08:18:48.668231+05:30",
+    "at": "2026-12-20T08:34:24.338477+05:30",
     "missing": {},
     "pending": [
       {
@@ -56636,7 +56636,7 @@
       "e-Gazette - MHA extraordinary",
       "e-Gazette - MeitY"
     ],
-    "last_server_run": "2026-12-20T02:46:42.868279+00:00",
+    "last_server_run": "2026-12-20T03:02:06.166494+00:00",
     "pages": {
       "https://www.enforcementdirectorate.gov.in/performance/performance-summary/": {
         "checked": "2026-12-20T01:47:45.485187+00:00",
@@ -71572,12 +71572,8 @@
     ],
     "gazette_scanned": [],
     "health": {},
-    "last_run": "2026-12-20T02:47:40.533929+00:00",
+    "last_run": "2026-12-20T03:03:22.848747+00:00",
     "seen": [
-      "x:2133246678144889100",
-      "x:2133246888073728237",
-      "x:2133247063433597168",
-      "x:2133247159495786922",
       "x:2133247170291884139",
       "x:2133247270778994877",
       "x:2133247325837607340",
@@ -74573,7 +74569,11 @@
       "x:2134477209675120928",
       "x:2134477638106329280",
       "x:2134478210356347305",
-      "x:2134478472005505076"
+      "x:2134478472005505076",
+      "x:2134480068625977537",
+      "x:2134480806341210324",
+      "x:2134480822837330232",
+      "x:2134481582216069545"
     ],
     "source_failures": {},
     "sources": []
