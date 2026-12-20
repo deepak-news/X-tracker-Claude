@@ -1,6 +1,6 @@
 {
   "ai_last_fail": "2026-12-15T22:31:43.968886+00:00",
-  "ai_last_ok": "2026-12-20T01:02:59.862879+00:00",
+  "ai_last_ok": "2026-12-20T01:17:13.494730+00:00",
   "alerted": [
     {
       "at": "2026-12-11T10:35:06.001964+00:00",
@@ -18191,7 +18191,7 @@
       },
       "warned": "2026-12-19T10:14:13.122022+00:00"
     },
-    "last_run": "2026-12-20T01:03:08.146051+00:00",
+    "last_run": "2026-12-20T01:17:21.683658+00:00",
     "pib_mark": 2351999,
     "seen": [
       "watch:bulletin:LS|2026-12-03|Bulletin-I",
@@ -20739,8 +20739,6 @@
       "site:Delhi Police press releases|dp-press:12/19/2026 12:00:00 AM|HEROIN SUPPLY NETWORK BUSTED BY SPECIAL STAFF, ROHINI, TOTAL FOUR ACCUSED ARRESTED",
       "site:Delhi Police press releases|dp-press:12/19/2026 12:00:00 AM|OUTER DISTRICT CRACKDOWN ON PROCLAIMED OFFENDERS",
       "site:Delhi Police press releases|dp-press:12/19/2026 12:00:00 AM|48 HOUR SPECIAL DRIVE AGAINST DRUG TRAFFICKING",
-      "page:https://www.pmindia.gov.in/en/news_updates/pm-leads-the-national-observance-of-the-12th-international-day-of-yoga-from-red-road-in-kolkata-west-bengal",
-      "page:https://www.pmindia.gov.in/en/news_updates/pms-address-to-the-indian-community-in-new-zealand",
       "site:who-don:2026-DON634",
       "site:Delhi Police press releases|dp-press:12/19/2026 12:00:00 AM|EXTORTION CASE WORKED OUT BY THE JOINT TEAM OF P.S. VIJAY VIHAR AND PS AMAN VIHAR",
       "site:Delhi Police press releases|dp-press:12/19/2026 12:00:00 AM|OUTER DISTRICT POLICE CRACKDOWN ON STREET CRIME",
@@ -20748,6 +20746,10 @@
       "site:Delhi Police press releases|dp-press:12/19/2026 12:00:00 AM|CYBER POLICE STATION BUSTS INTERSTATE DIGITAL LOAN FRAUD RACKET, THREE ACCUSED ARRESTED",
       "page:https://www.pmindia.gov.in/en/news_updates/pms-interaction-with-beneficiaries-and-speech-while-distribution-of-property-cards-under-svamitva-scheme",
       "page:https://www.pmindia.gov.in/en/news_updates/pm-remembers-the-legendary-singer-mohammed-rafi-on-his-100th-birth-anniversary",
+      "site:Delhi Police press releases|dp-press:12/19/2026 12:00:00 AM|DWARKA DISTRICT POLICE ORGANISES \u201cNASHA NOT COOL 2.0\u201d DRUG AWARENESS RALLY WITH STUDENTS OF SARVODAYA BAL VIDYALAYA, DEENDARPUR, MARCHING TOGETHER FOR A DRUG FREE TOMORROW",
+      "site:Delhi Police press releases|dp-press:12/19/2026 12:00:00 AM|JAN SUNWAI CUM JAN SAMVAD PROGRAMME HELD AT VILLAGE PANDWALA KALAN BY DWARKA DISTRICT POLICE TO ADDRESS PUBLIC GRIEVANCES AND PROMOTE AWARENESS ABOUT DRUG ABUSE, WOMEN'S SAFETY AND CYBER SECURITY.",
+      "page:https://www.pmindia.gov.in/en/news_updates/pm-leads-the-national-observance-of-the-12th-international-day-of-yoga-from-red-road-in-kolkata-west-bengal",
+      "page:https://www.pmindia.gov.in/en/news_updates/pms-address-to-the-indian-community-in-new-zealand",
       "page:https://internal.imd.gov.in/press_release/20261112_pr_5483.pdf",
       "page:https://internal.imd.gov.in/press_release/20261112_pr_5485.pdf",
       "page:https://internal.imd.gov.in/press_release/20261113_pr_5488.pdf",
@@ -21186,8 +21188,6 @@
       "page:https://www.pmindia.gov.in/en/news_updates/pm-congratulates-roosevelt-skerrit-on-his-re-election-as-prime-minister-of-dominica",
       "gazette:CG-TL-E-19122026-278964",
       "gazette:CG-DL-E-19122026-278963",
-      "site:Delhi Police press releases|dp-press:12/19/2026 12:00:00 AM|DWARKA DISTRICT POLICE ORGANISES \u201cNASHA NOT COOL 2.0\u201d DRUG AWARENESS RALLY WITH STUDENTS OF SARVODAYA BAL VIDYALAYA, DEENDARPUR, MARCHING TOGETHER FOR A DRUG FREE TOMORROW",
-      "site:Delhi Police press releases|dp-press:12/19/2026 12:00:00 AM|JAN SUNWAI CUM JAN SAMVAD PROGRAMME HELD AT VILLAGE PANDWALA KALAN BY DWARKA DISTRICT POLICE TO ADDRESS PUBLIC GRIEVANCES AND PROMOTE AWARENESS ABOUT DRUG ABUSE, WOMEN'S SAFETY AND CYBER SECURITY.",
       "mea:42093",
       "watch:bulletin:LS|2026-12-19|Bulletin-II",
       "site:ai:UN News|https://news.un.org/feed/view/en/story/2026/12/1169034",
@@ -25887,7 +25887,10 @@
     "1797640285162",
     "1797691183065",
     "1797641936848",
-    "1797695907919",
+    "1797642450034",
+    "1797642850410",
+    "1797646492944",
+    "1797696300267",
     "1751544000582",
     "1752163200631",
     "1752580800211",
@@ -27091,15 +27094,12 @@
     "1797609600455",
     "1797620404035",
     "1797624047389",
-    "1797642450034",
-    "1797642850410",
     "1797643860692",
     "1797643862901",
     "1797644160612",
     "1797644764351",
     "1797646390790",
     "1797646450965",
-    "1797646492944",
     "1797648971100",
     "1797649021342",
     "1797649589074",
@@ -27191,9 +27191,9 @@
     "1797693984389",
     "1797695220654",
     "1797695464965",
+    "1797695907919",
     "1797696195372",
     "1797696290564",
-    "1797696300267",
     "1797696353278",
     "1797696600948",
     "1797697795651",
@@ -27295,32 +27295,9 @@
     "2351924"
   ],
   "last_digest_hour": "2026-12-20T06",
-  "last_success": "2026-12-20T01:02:02.627589+00:00",
+  "last_success": "2026-12-20T01:16:20.324481+00:00",
   "national": {
     "alerted": [
-      {
-        "at": "2026-11-24T11:59:58.932206+00:00",
-        "handle": "Delhi Police press releases",
-        "headline": "Cyber investment fraud syndicate busted, three arrested in \u20b924 lakh case",
-        "tier": 1,
-        "url": "https://delhipolice.gov.in/Images/newpressrelease/6361_24%2011%2026%20NED%20PS%20CYBER%20FRAUDSTER.pdf",
-        "words": [
-          "article",
-          "busted",
-          "cyber",
-          "delhi",
-          "district",
-          "east",
-          "fraud",
-          "fraudsters",
-          "investment",
-          "north",
-          "police",
-          "press",
-          "release",
-          "releases"
-        ]
-      },
       {
         "at": "2026-11-24T11:59:58.932206+00:00",
         "handle": "Delhi Police press releases",
@@ -35998,6 +35975,26 @@
           "turkey",
           "usgs"
         ]
+      },
+      {
+        "at": "2026-12-20T01:17:08.237474+00:00",
+        "handle": "Quake USGS",
+        "headline": "Magnitude 5.8 earthquake -- South Sandwich Islands region.",
+        "tier": 1,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7ci",
+        "words": [
+          "dec",
+          "deep",
+          "earthquake",
+          "islands",
+          "ist",
+          "magnitude",
+          "region",
+          "reported",
+          "sandwich",
+          "south",
+          "usgs"
+        ]
       }
     ],
     "gazette_mark": 278965,
@@ -38009,10 +38006,9 @@
       },
       "warned": "2026-12-19T10:12:12.238352+00:00"
     },
-    "last_run": "2026-12-20T01:02:54.282637+00:00",
+    "last_run": "2026-12-20T01:17:08.238777+00:00",
     "pib_mark": 2351999,
     "seen": [
-      "gazette:CG-DL-E-01122026-278347",
       "gazette:CG-DL-E-01122026-278345",
       "gazette:CG-KA-E-01122026-278350",
       "gazette:CG-RJ-E-01122026-278354",
@@ -40494,8 +40490,6 @@
       "site:Delhi Police press releases|dp-press:12/19/2026 12:00:00 AM|HEROIN SUPPLY NETWORK BUSTED BY SPECIAL STAFF, ROHINI, TOTAL FOUR ACCUSED ARRESTED",
       "site:Delhi Police press releases|dp-press:12/19/2026 12:00:00 AM|OUTER DISTRICT CRACKDOWN ON PROCLAIMED OFFENDERS",
       "site:Delhi Police press releases|dp-press:12/19/2026 12:00:00 AM|DUPLICATE REGISTRATION PLATE, KEY MAKING SCANNER, DUPLICATE KEYS AND MANY INSTRUMENTS RECOVERED",
-      "page:https://www.pmindia.gov.in/en/news_updates/pms-address-to-the-indian-community-in-new-zealand",
-      "page:https://www.pmindia.gov.in/en/news_updates/pm-leads-the-national-observance-of-the-12th-international-day-of-yoga-from-red-road-in-kolkata-west-bengal",
       "site:who-don:2026-DON634",
       "site:Delhi Police press releases|dp-press:12/19/2026 12:00:00 AM|MAJOR ACTION AGAINST DRUG TRAFFICKING, PROPERTIES WORTH \u20b963.98 LAKH FROZEN UNDER SECTION 68.F.2 OF NDPS ACT",
       "site:Delhi Police press releases|dp-press:12/19/2026 12:00:00 AM|OUTER DISTRICT POLICE CRACKDOWN ON STREET CRIME",
@@ -40503,6 +40497,10 @@
       "site:Delhi Police press releases|dp-press:12/19/2026 12:00:00 AM|CYBER POLICE STATION BUSTS INTERSTATE DIGITAL LOAN FRAUD RACKET, THREE ACCUSED ARRESTED",
       "page:https://www.pmindia.gov.in/en/news_updates/pm-remembers-the-legendary-singer-mohammed-rafi-on-his-100th-birth-anniversary",
       "page:https://www.pmindia.gov.in/en/news_updates/pms-interaction-with-beneficiaries-and-speech-while-distribution-of-property-cards-under-svamitva-scheme",
+      "site:Delhi Police press releases|dp-press:12/19/2026 12:00:00 AM|DWARKA DISTRICT POLICE ORGANISES \u201cNASHA NOT COOL 2.0\u201d DRUG AWARENESS RALLY WITH STUDENTS OF SARVODAYA BAL VIDYALAYA, DEENDARPUR, MARCHING TOGETHER FOR A DRUG FREE TOMORROW",
+      "site:Delhi Police press releases|dp-press:12/19/2026 12:00:00 AM|JAN SUNWAI CUM JAN SAMVAD PROGRAMME HELD AT VILLAGE PANDWALA KALAN BY DWARKA DISTRICT POLICE TO ADDRESS PUBLIC GRIEVANCES AND PROMOTE AWARENESS ABOUT DRUG ABUSE, WOMEN'S SAFETY AND CYBER SECURITY.",
+      "page:https://www.pmindia.gov.in/en/news_updates/pms-address-to-the-indian-community-in-new-zealand",
+      "page:https://www.pmindia.gov.in/en/news_updates/pm-leads-the-national-observance-of-the-12th-international-day-of-yoga-from-red-road-in-kolkata-west-bengal",
       "page:https://internal.imd.gov.in/press_release/20261112_pr_5483.pdf",
       "page:https://internal.imd.gov.in/press_release/20261112_pr_5485.pdf",
       "page:https://internal.imd.gov.in/press_release/20261113_pr_5488.pdf",
@@ -41001,8 +40999,6 @@
       "gazette:CG-TL-E-19122026-278964",
       "page:https://www.pmindia.gov.in/en/news_updates/pm-congratulates-roosevelt-skerrit-on-his-re-election-as-prime-minister-of-dominica",
       "gazette:CG-DL-E-19122026-278963",
-      "site:Delhi Police press releases|dp-press:12/19/2026 12:00:00 AM|DWARKA DISTRICT POLICE ORGANISES \u201cNASHA NOT COOL 2.0\u201d DRUG AWARENESS RALLY WITH STUDENTS OF SARVODAYA BAL VIDYALAYA, DEENDARPUR, MARCHING TOGETHER FOR A DRUG FREE TOMORROW",
-      "site:Delhi Police press releases|dp-press:12/19/2026 12:00:00 AM|JAN SUNWAI CUM JAN SAMVAD PROGRAMME HELD AT VILLAGE PANDWALA KALAN BY DWARKA DISTRICT POLICE TO ADDRESS PUBLIC GRIEVANCES AND PROMOTE AWARENESS ABOUT DRUG ABUSE, WOMEN'S SAFETY AND CYBER SECURITY.",
       "quake:ncs:UkZIbHVkb3BZekxJWTBrVElWcEpiUT09",
       "mea:42093",
       "watch:bulletin:LS|2026-12-19|Bulletin-II",
@@ -41011,7 +41007,8 @@
       "site:ai:UN News|https://news.un.org/feed/view/en/story/2026/12/1169022",
       "site:ai:UN News|https://news.un.org/feed/view/en/story/2026/12/1169034",
       "quake:usgs:us7000u7bn",
-      "site:GDACS disaster alerts|http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1583419"
+      "site:GDACS disaster alerts|http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1583419",
+      "quake:usgs:us7000u7ci"
     ],
     "source_failures": {
       "State: Uttar Pradesh": {
@@ -56601,7 +56598,7 @@
         ]
       }
     },
-    "at": "2026-12-20T06:33:56.308782+05:30",
+    "at": "2026-12-20T06:48:08.083952+05:30",
     "missing": {},
     "pending": [
       {
@@ -56641,7 +56638,7 @@
       "e-Gazette - MHA extraordinary",
       "e-Gazette - MeitY"
     ],
-    "last_server_run": "2026-12-20T01:02:03.692693+00:00",
+    "last_server_run": "2026-12-20T01:16:21.424568+00:00",
     "pages": {
       "https://www.enforcementdirectorate.gov.in/performance/performance-summary/": {
         "checked": "2026-12-19T23:47:32.948230+00:00",
@@ -71583,16 +71580,8 @@
     ],
     "gazette_scanned": [],
     "health": {},
-    "last_run": "2026-12-20T01:03:00.635154+00:00",
+    "last_run": "2026-12-20T01:17:15.067338+00:00",
     "seen": [
-      "x:2133238212655230992",
-      "x:2133238389990461451",
-      "x:2133238479748489405",
-      "x:2133238876223504814",
-      "x:2133238911220727908",
-      "x:2133239603377393993",
-      "x:2133239727465672827",
-      "x:2133239789948387807",
       "x:2133239908068368820",
       "x:2133239952205037907",
       "x:2133240015555805532",
@@ -74584,7 +74573,15 @@
       "x:2134449154428723493",
       "x:2134449955440099779",
       "x:2134450181928370224",
-      "x:2134451226636914921"
+      "x:2134451226636914921",
+      "x:2134453616631238851",
+      "x:2134453737565364664",
+      "x:2134453865013551581",
+      "x:2134454133600235957",
+      "x:2134455865025744954",
+      "x:2134456257490915484",
+      "x:2134456506590658669",
+      "x:2134456757045071941"
     ],
     "source_failures": {},
     "sources": []
