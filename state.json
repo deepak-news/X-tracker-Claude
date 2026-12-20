@@ -1,6 +1,6 @@
 {
   "ai_last_fail": "2026-12-15T22:31:43.968886+00:00",
-  "ai_last_ok": "2026-12-20T15:49:30.660252+00:00",
+  "ai_last_ok": "2026-12-20T16:03:13.034569+00:00",
   "alerted": [
     {
       "at": "2026-12-11T13:31:44.729662+00:00",
@@ -18192,10 +18192,9 @@
       },
       "warned": "2026-12-20T10:17:34.198589+00:00"
     },
-    "last_run": "2026-12-20T15:49:31.446493+00:00",
-    "pib_mark": 2352157,
+    "last_run": "2026-12-20T16:03:14.460413+00:00",
+    "pib_mark": 2352158,
     "seen": [
-      "page:https://irdai.gov.in/documents/37343/366347/Press+Release-Ease+of+filing+products+for+Agriculture.pdf/8013784d-f82d-cb8f-8b93-fff4c6d138f8",
       "page:https://irdai.gov.in/documents/37343/366347/Press+Release-Sophisticated+Add-Ons+to+Motor+-+Own+Damage+policy.pdf/3ffbfa97-6979-d6d9-3d04-88cd397a56e2",
       "page:https://irdai.gov.in/documents/37343/366347/Press+Release+-+Insurance+product+approvals+made+easy.pdf/6e364de8-5ea1-2793-014a-126f1102fabc",
       "page:https://irdai.gov.in/documents/37343/366347/PRESS+RELEASE+dated+15.07.2022.pdf/6419856c-cbad-e15f-3446-a8557cdfe472",
@@ -21194,7 +21193,8 @@
       "pib:2352138",
       "pib:2352153",
       "page:https://www.pmindia.gov.in/en/news_updates/pm-extends-greetings-to-sashastra-seema-bal-personnel-on-their-raising-day",
-      "pib:2352157"
+      "pib:2352157",
+      "pib:2352158"
     ],
     "source_failures": {
       "State: Uttar Pradesh": {
@@ -21294,10 +21294,6 @@
     "nano-banana-pro-preview": "2026-12-08T05:20:02.404319+00:00"
   },
   "handled": [
-    "1797227937288",
-    "1797229902094",
-    "1797145680070",
-    "1797145876062",
     "1797151893235",
     "1797165199728",
     "1797226109759",
@@ -25875,8 +25871,6 @@
     "1797773520948",
     "1797692661806",
     "1797693017580",
-    "1797739156403",
-    "1797745920549",
     "1797756423925",
     "1797773796567",
     "1797693523918",
@@ -25892,6 +25886,18 @@
     "1797720190713",
     "1797773520992",
     "1797781123449",
+    "1797698363521",
+    "1797705686054",
+    "1797719894230",
+    "1797721322275",
+    "1797721334029",
+    "1797725116113",
+    "1797730467182",
+    "1797731327211",
+    "1797741633595",
+    "1797773520618",
+    "1797777480537",
+    "1797779196567",
     "1751544000582",
     "1752163200631",
     "1752580800211",
@@ -27099,7 +27105,6 @@
     "1797660623794",
     "1797697398504",
     "1797697795651",
-    "1797698363521",
     "1797698833196",
     "1797700438860",
     "1797701451654",
@@ -27109,22 +27114,15 @@
     "1797704576601",
     "1797704689287",
     "1797704696693",
-    "1797705686054",
     "1797710757601",
     "1797711550585",
     "1797711690077",
     "1797714678378",
-    "1797719894230",
-    "1797721322275",
-    "1797721334029",
-    "1797725116113",
     "1797725358926",
     "1797725880177",
     "1797726240430",
     "1797727504680",
-    "1797730467182",
     "1797731157383",
-    "1797731327211",
     "1797732007829",
     "1797732160702",
     "1797733995778",
@@ -27139,14 +27137,15 @@
     "1797738600785",
     "1797738785097",
     "1797739093132",
+    "1797739156403",
     "1797739788110",
     "1797740160803",
     "1797740271973",
     "1797740365498",
-    "1797741633595",
     "1797741660455",
     "1797744790000",
     "1797745555184",
+    "1797745920549",
     "1797745948165",
     "1797746823931",
     "1797748312600",
@@ -27201,7 +27200,6 @@
     "1797772130037",
     "1797772265334",
     "1797772385090",
-    "1797773520618",
     "1797773556100",
     "1797773866336",
     "1797774313710",
@@ -27210,15 +27208,17 @@
     "1797775140283",
     "1797776340891",
     "1797776640346",
-    "1797777480537",
     "1797777788532",
     "1797778252427",
     "1797778860612",
     "1797779005525",
     "1797779072563",
-    "1797779196567",
     "1797780474822",
     "1797781162449",
+    "1797781781482",
+    "1797781893536",
+    "1797782065818",
+    "1797782221567",
     "2344201",
     "2344284",
     "2344307",
@@ -27296,7 +27296,7 @@
     "2352088"
   ],
   "last_digest_hour": "2026-12-20T21",
-  "last_success": "2026-12-20T15:48:20.669965+00:00",
+  "last_success": "2026-12-20T16:02:05.995088+00:00",
   "national": {
     "alerted": [
       {
@@ -38005,11 +38005,9 @@
       },
       "warned": "2026-12-20T10:17:08.904614+00:00"
     },
-    "last_run": "2026-12-20T15:49:18.824355+00:00",
-    "pib_mark": 2352153,
+    "last_run": "2026-12-20T16:02:59.073580+00:00",
+    "pib_mark": 2352158,
     "seen": [
-      "pib:2345596",
-      "pib:2345598",
       "pib:2345600",
       "pib:2345613",
       "pib:2345616",
@@ -41007,7 +41005,9 @@
       "pib:2352120",
       "pib:2352138",
       "pib:2352153",
-      "page:https://www.pmindia.gov.in/en/news_updates/pm-extends-greetings-to-sashastra-seema-bal-personnel-on-their-raising-day"
+      "page:https://www.pmindia.gov.in/en/news_updates/pm-extends-greetings-to-sashastra-seema-bal-personnel-on-their-raising-day",
+      "pib:2352158",
+      "pib:2352157"
     ],
     "source_failures": {
       "State: Uttar Pradesh": {
@@ -41071,7 +41071,26 @@
       "site: WTO"
     ]
   },
-  "news_queue": [],
+  "news_queue": [
+    {
+      "headline": "US Senate passes chip export restrictions following Nvidia spy scandal",
+      "post": {
+        "created_at": "2026-12-20T15:49:41+00:00",
+        "handle": "News: Global chips",
+        "id": "1797781781482",
+        "is_reply": false,
+        "is_repost": false,
+        "likes": 0,
+        "origin": "NDTV",
+        "reposts": 0,
+        "text": "US Senate Passes Chip Export Restriction After Nvidia Chinese Spy Scandal",
+        "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQcE1DU21wWHZZQV9WVmt2bG5aemR1SzZ5Q1JYTW1ZVXlvWDQ4MlRybV91SFgzczFpMFdqbnZFZVJHVkd1Z3JYbEIyakF6Nkt4ZGpXYnhmUzQtYmR4dG9oRk5IUlA3WWM5N011SHF2ZVV4bXk4VVV6YXpIb3VETWZEYjlodkFrWTYyZUl1cGlIQUZsZWVaSkRGWnU1ampYNmdkdlB4dFk4bkdiMzQtS2NsQV9oNHFSQnhVc1Y1TndJLV92ZjFSaEZjSWNIeDJvMk45Y3hfSEVR0gHeAUFVX3lxTE4xaDg4eFBBY04zRGNGRHlPV3c0UlBQdnRGdE1PS0ozZHR0T1pYc3oyV1VvdUFWVlJ6a0doc1VXOXhvRGwwM2NOQUJfN3V2bXpzZnpKSVBoYjdsS0lPaXMxbjBScEpSaFF0MV9hRDhxaWI4OFJmeWw2d2o2SnVsWk1SYnVYeGlNamtZT2Q0NWFBaEZ1Tl8xWUsxZnJZa3Ryb2V1X1BjZFhfX2xVSmNjUWVzRTlyWFZsUUlsRWVEWHNYS0huWFdXOWhBMmRaZjI2TEY0VUNhQW81U21BS0plQQ?oc=5"
+      },
+      "queued_at": "2026-12-20T16:02:05.893610+00:00",
+      "score": 7.0,
+      "why": "Significant regulatory move by the US affecting global chip trade and security."
+    }
+  ],
   "page_links": {
     "Airtel": {
       "https://www.airtel.in/press-release/01-2016/airtel-expands-its-4g-footprint-across-15-towns-in-punjab-for-mobile-customers": "2026-09-17T07:46:50.716356+00:00",
@@ -42385,8 +42404,8 @@
     "naukri": 1797417646500,
     "news: big tech platforms": 1797779005525,
     "news: consumer internet india": 1797778252427,
-    "news: global ai": 1797781162449,
-    "news: global chips": 1797779196567,
+    "news: global ai": 1797781893536,
+    "news: global chips": 1797782221567,
     "news: global it services": 1797744790000,
     "news: india ai deeptech": 1797777480537,
     "news: india edtech gaming": 1797779072563,
@@ -42397,7 +42416,7 @@
     "news: indian it majors": 1797774470630,
     "news: indian it midcaps": 1797772020789,
     "news: pib releases": 1790159940641,
-    "news: tech leaders": 1797781162449,
+    "news: tech leaders": 1797782221567,
     "nvidia": 1797267657467,
     "nvidia blog": 1797526835953,
     "openai": 1797593400149,
@@ -42424,7 +42443,9 @@
     "zoho": 1797602397729
   },
   "source_health": {
-    "down": {}
+    "down": {
+      "News: India AI deeptech": "2026-12-20T16:01:59.803392+00:00"
+    }
   },
   "starlink_faq": {
     "articles": {
@@ -56597,7 +56618,7 @@
         ]
       }
     },
-    "at": "2026-12-20T21:20:18.627463+05:30",
+    "at": "2026-12-20T21:33:59.500454+05:30",
     "missing": {},
     "pending": []
   },
@@ -56620,7 +56641,7 @@
       "e-Gazette - MHA extraordinary",
       "e-Gazette - MeitY"
     ],
-    "last_server_run": "2026-12-20T15:48:21.821698+00:00",
+    "last_server_run": "2026-12-20T16:02:06.992478+00:00",
     "pages": {
       "https://www.enforcementdirectorate.gov.in/performance/performance-summary/": {
         "checked": "2026-12-20T14:47:32.281299+00:00",
@@ -71483,15 +71504,8 @@
     ],
     "gazette_scanned": [],
     "health": {},
-    "last_run": "2026-12-20T15:49:23.448619+00:00",
+    "last_run": "2026-12-20T16:03:05.909715+00:00",
     "seen": [
-      "x:2133502625643397316",
-      "x:2133502683617050856",
-      "x:2133502773828444508",
-      "x:2133503431650558209",
-      "x:2133503639759261955",
-      "x:2133504009743081795",
-      "x:2133504149983760634",
       "x:2133504735869308969",
       "x:2133505037263315254",
       "x:2133505466462515369",
@@ -74484,7 +74498,14 @@
       "x:2134675906853798234",
       "x:2134676099200405605",
       "x:2134676153604686161",
-      "x:2134676614055420137"
+      "x:2134676614055420137",
+      "x:2134677999442338171",
+      "x:2134678043734286484",
+      "x:2134678149334204572",
+      "x:2134678489840415070",
+      "x:2134678549886091509",
+      "x:2134678714667700291",
+      "x:2134679469491380307"
     ],
     "source_failures": {},
     "sources": []
