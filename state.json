@@ -1,6 +1,6 @@
 {
   "ai_last_fail": "2026-12-15T22:31:43.968886+00:00",
-  "ai_last_ok": "2026-12-20T13:34:55.557635+00:00",
+  "ai_last_ok": "2026-12-20T13:48:49.815075+00:00",
   "alerted": [
     {
       "at": "2026-12-11T13:31:44.729662+00:00",
@@ -18188,10 +18188,9 @@
       },
       "warned": "2026-12-20T10:17:34.198589+00:00"
     },
-    "last_run": "2026-12-20T13:33:08.745022+00:00",
-    "pib_mark": 2352120,
+    "last_run": "2026-12-20T13:48:50.884138+00:00",
+    "pib_mark": 2352138,
     "seen": [
-      "page:https://irdai.gov.in/documents/37343/366347/Press+Release_Use+and+File+procedure+for+products.pdf/24f047ea-f979-5cdf-1e71-4f1e8bd1dd96",
       "page:https://irdai.gov.in/documents/37343/366347/Press+Release+-+Bima+Manthan.pdf/194ba18c-357e-e899-95bf-51c56abd36bd",
       "page:https://irdai.gov.in/documents/37343/366347/press+Release%28IRDAI+MOU+with+IFSCA%29.pdf/a3e77d71-63db-c3d9-a8b4-26789e77772a",
       "page:https://irdai.gov.in/documents/37343/366347/Press+Release+InsurTech+%E2%80%93+Catalyst+that+Inspires.pdf/a92a187e-3f8e-7992-4950-ab3c5b623586",
@@ -20721,10 +20720,10 @@
       "mea:42055",
       "mea:42053",
       "site:GDACS disaster alerts|http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1583419",
-      "page:https://www.pmindia.gov.in/en/news_updates/pm-leads-the-national-observance-of-the-12th-international-day-of-yoga-from-red-road-in-kolkata-west-bengal",
-      "page:https://www.pmindia.gov.in/en/news_updates/pms-address-to-the-indian-community-in-new-zealand",
       "page:https://www.pmindia.gov.in/en/news_updates/pms-interaction-with-beneficiaries-and-speech-while-distribution-of-property-cards-under-svamitva-scheme",
       "page:https://www.pmindia.gov.in/en/news_updates/pm-remembers-the-legendary-singer-mohammed-rafi-on-his-100th-birth-anniversary",
+      "page:https://www.pmindia.gov.in/en/news_updates/pm-leads-the-national-observance-of-the-12th-international-day-of-yoga-from-red-road-in-kolkata-west-bengal",
+      "page:https://www.pmindia.gov.in/en/news_updates/pms-address-to-the-indian-community-in-new-zealand",
       "feed:https://www.telangana.gov.in/news/press-releases/2026/12/honble-cm-sri-a-revanth-reddy-participated-in-the-virtual-groundbreaking-ceremony-of-meil-groups-proposed-%e2%82%b910000-crore-integrated-electric-vehicle-manufacturing-ecosystem-i/",
       "feed:https://www.telangana.gov.in/news/press-releases/2026/12/honble-cm-sri-a-revanth-reddy-participates-in-the-valedictory-session-of-invest-telangana-global-summit-2026-at-bharat-future-city-hyd/",
       "feed:https://www.telangana.gov.in/news/press-releases/2026/12/%e0%b0%ae%e0%b1%81%e0%b0%96%e0%b1%8d%e0%b0%af%e0%b0%ae%e0%b0%82%e0%b0%a4%e0%b1%8d%e0%b0%b0%e0%b0%bf-%e0%b0%97%e0%b0%be%e0%b0%b0%e0%b1%81-%e0%b0%9c%e0%b1%82%e0%b0%ac%e0%b1%8d%e0%b0%b2%e0%b1%80%e0%b0%b9/",
@@ -21190,7 +21189,8 @@
       "pib:2352119",
       "site:Delhi Police press releases|dp-press:12/20/2026 12:00:00 AM|21 YEAR OLD YOUTH APPREHENDED WITH AN AUTOMATIC PISTOL BY THE COPS OF ANTI NARCOTICS CELL, DWARKA DISTRICT.",
       "site:Delhi Police press releases|dp-press:12/20/2026 12:00:00 AM|SINCE THE LAST 07 YEARS, HE WAS WANTED HAVING 04 PREVIOUS INVOLVEMENTS, THE SNATCHING ACCUSED, TURNED PROCLAIMED OFFENDER, NABBED BY THE TEAM OF PP SEC. 10, PS DWARKA SOUTH.",
-      "pib:2352120"
+      "pib:2352120",
+      "pib:2352138"
     ],
     "source_failures": {
       "State: Uttar Pradesh": {
@@ -21290,9 +21290,6 @@
     "nano-banana-pro-preview": "2026-12-08T05:20:02.404319+00:00"
   },
   "handled": [
-    "1792699200319",
-    "1792760400238",
-    "1793592000417",
     "1793676600768",
     "1797178980576",
     "1797183000728",
@@ -25890,10 +25887,24 @@
     "1797707709806",
     "1797737820299",
     "1797686865489",
-    "1797721334029",
-    "1797725116113",
     "1797745347016",
     "1797772020789",
+    "1797687429165",
+    "1797687590380",
+    "1797705686054",
+    "1797719894230",
+    "1797722614416",
+    "1797733995778",
+    "1797736955828",
+    "1797736980622",
+    "1797739093132",
+    "1797739156403",
+    "1797739788110",
+    "1797752885673",
+    "1797759052550",
+    "1797769975054",
+    "1797771168010",
+    "1797771197278",
     "1751544000582",
     "1752163200631",
     "1752580800211",
@@ -27099,8 +27110,6 @@
     "1797624047389",
     "1797644764351",
     "1797660623794",
-    "1797687429165",
-    "1797687590380",
     "1797691078974",
     "1797691183065",
     "1797691302081",
@@ -27123,14 +27132,13 @@
     "1797703200495",
     "1797704576601",
     "1797704689287",
-    "1797705686054",
     "1797710757601",
     "1797711550585",
     "1797711690077",
     "1797711960965",
     "1797714678378",
-    "1797719894230",
-    "1797722614416",
+    "1797721334029",
+    "1797725116113",
     "1797725358926",
     "1797725880177",
     "1797726240430",
@@ -27138,23 +27146,17 @@
     "1797731157383",
     "1797731327211",
     "1797732160702",
-    "1797733995778",
     "1797734030493",
     "1797734591380",
     "1797735780360",
     "1797736401777",
-    "1797736955828",
-    "1797736980622",
     "1797737379774",
     "1797737403877",
     "1797737633610",
     "1797738600785",
     "1797738785097",
-    "1797739093132",
-    "1797739156403",
     "1797739320539",
     "1797739538244",
-    "1797739788110",
     "1797740160803",
     "1797740271973",
     "1797740365498",
@@ -27171,7 +27173,6 @@
     "1797751004430",
     "1797751512846",
     "1797751764656",
-    "1797752885673",
     "1797753936402",
     "1797753960251",
     "1797754020617",
@@ -27183,7 +27184,6 @@
     "1797758553041",
     "1797758700169",
     "1797758888846",
-    "1797759052550",
     "1797759360326",
     "1797760843047",
     "1797761138630",
@@ -27205,16 +27205,16 @@
     "1797768780416",
     "1797769609332",
     "1797769750567",
-    "1797769975054",
     "1797770156849",
     "1797770160166",
     "1797770160568",
     "1797770893100",
     "1797771154333",
-    "1797771168010",
-    "1797771197278",
     "1797772130037",
     "1797772385090",
+    "1797773520948",
+    "1797773556100",
+    "1797773866336",
     "2344201",
     "2344284",
     "2344307",
@@ -27292,7 +27292,7 @@
     "2352088"
   ],
   "last_digest_hour": "2026-12-20T19",
-  "last_success": "2026-12-20T13:31:55.407175+00:00",
+  "last_success": "2026-12-20T13:46:29.211088+00:00",
   "national": {
     "alerted": [
       {
@@ -38001,10 +38001,9 @@
       },
       "warned": "2026-12-20T10:17:08.904614+00:00"
     },
-    "last_run": "2026-12-20T13:32:48.248072+00:00",
-    "pib_mark": 2352120,
+    "last_run": "2026-12-20T13:47:51.572994+00:00",
+    "pib_mark": 2352138,
     "seen": [
-      "pib:2345584",
       "pib:2345582",
       "pib:2345595",
       "pib:2345596",
@@ -40473,11 +40472,11 @@
       "mea:42053",
       "quake:usgs:us7000u7bn",
       "site:GDACS disaster alerts|http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1583419",
-      "page:https://www.pmindia.gov.in/en/news_updates/pms-address-to-the-indian-community-in-new-zealand",
-      "page:https://www.pmindia.gov.in/en/news_updates/pm-leads-the-national-observance-of-the-12th-international-day-of-yoga-from-red-road-in-kolkata-west-bengal",
       "quake:usgs:us7000u7ci",
       "page:https://www.pmindia.gov.in/en/news_updates/pm-remembers-the-legendary-singer-mohammed-rafi-on-his-100th-birth-anniversary",
       "page:https://www.pmindia.gov.in/en/news_updates/pms-interaction-with-beneficiaries-and-speech-while-distribution-of-property-cards-under-svamitva-scheme",
+      "page:https://www.pmindia.gov.in/en/news_updates/pms-address-to-the-indian-community-in-new-zealand",
+      "page:https://www.pmindia.gov.in/en/news_updates/pm-leads-the-national-observance-of-the-12th-international-day-of-yoga-from-red-road-in-kolkata-west-bengal",
       "feed:https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13785&Mode=0",
       "feed:https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13784&Mode=0",
       "feed:https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13786&Mode=0",
@@ -41003,7 +41002,8 @@
       "pib:2352119",
       "site:Delhi Police press releases|dp-press:12/20/2026 12:00:00 AM|21 YEAR OLD YOUTH APPREHENDED WITH AN AUTOMATIC PISTOL BY THE COPS OF ANTI NARCOTICS CELL, DWARKA DISTRICT.",
       "site:Delhi Police press releases|dp-press:12/20/2026 12:00:00 AM|SINCE THE LAST 07 YEARS, HE WAS WANTED HAVING 04 PREVIOUS INVOLVEMENTS, THE SNATCHING ACCUSED, TURNED PROCLAIMED OFFENDER, NABBED BY THE TEAM OF PP SEC. 10, PS DWARKA SOUTH.",
-      "pib:2352120"
+      "pib:2352120",
+      "pib:2352138"
     ],
     "source_failures": {
       "State: Uttar Pradesh": {
@@ -41067,7 +41067,26 @@
       "site: WTO"
     ]
   },
-  "news_queue": [],
+  "news_queue": [
+    {
+      "headline": "OpenAI follows Anthropic with major mathematical breakthrough announcement",
+      "post": {
+        "created_at": "2026-12-20T13:32:36+00:00",
+        "handle": "News: Global AI",
+        "id": "1797773556100",
+        "is_reply": false,
+        "is_repost": false,
+        "likes": 0,
+        "origin": "Firstpost",
+        "reposts": 0,
+        "text": "OpenAI follows Anthropic's Riemann hypothesis claim with breakthrough in 60-year-old Birch and Swinnerton-D...",
+        "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNd2RqcUkzYnlfekF3UTZWQzlRRW04R256TTdZYTdhU1JsXzZZVGdMNmhVWkN2Q3hZb1lMNFVIWFRiN0l4NVBsNlRpUzJLQjR2bGhGLUxtbzhhSmtvbENkMnE5SVB6QjlTbXcwOVZ5VFBON1dpYmtxOVREWm1uTlVSakpFVTY1V2hqUGJQQ0lEd3VXcEJzb0UwRl9DeWVmaDZGdjc3cVZBdXJJNHVLQW9pWjBnM3JmS0V0Wi1xWFZ6TC1uaG9ZeVYwMU5DUkdkVU95UG52RkJjQVh3YlY1N1N2SUkzNmdxd2ZRS3JXcFdsbkpwbzhpY2ZQV0ZIMEtKZ9IB_gFBVV95cUxNd2RqcUkzYnlfekF3UTZWQzlRRW04R256TTdZYTdhU1JsXzZZVGdMNmhVWkN2Q3hZb1lMNFVIWFRiN0l4NVBsNlRpUzJLQjR2bGhGLUxtbzhhSmtvbENkMnE5SVB6QjlTbXcwOVZ5VFBON1dpYmtxOVREWm1uTlVSakpFVTY1V2hqUGJQQ0lEd3VXcEJzb0UwRl9DeWVmaDZGdjc3cVZBdXJJNHVLQW9pWjBnM3JmS0V0Wi1xWFZ6TC1uaG9ZeVYwMU5DUkdkVU95UG52RkJjQVh3YlY1N1N2SUkzNmdxd2ZRS3JXcFdsbkpwbzhpY2ZQV0ZIMEtKZw?oc=5"
+      },
+      "queued_at": "2026-12-20T13:46:29.110320+00:00",
+      "score": 8.0,
+      "why": "Major AI lab research breakthrough announcement by OpenAI counts as a significant wire story."
+    }
+  ],
   "page_links": {
     "Airtel": {
       "https://www.airtel.in/press-release/01-2016/airtel-expands-its-4g-footprint-across-15-towns-in-punjab-for-mobile-customers": "2026-09-17T07:46:50.716356+00:00",
@@ -42379,12 +42398,12 @@
     "microsoft service status": 1797260489873,
     "mistral ai": 1797508806910,
     "naukri": 1797417646500,
-    "news: big tech platforms": 1797771154333,
+    "news: big tech platforms": 1797773866336,
     "news: consumer internet india": 1797758888846,
-    "news: global ai": 1797772130037,
+    "news: global ai": 1797773556100,
     "news: global chips": 1797771197278,
     "news: global it services": 1797744790000,
-    "news: india ai deeptech": 1797758888846,
+    "news: india ai deeptech": 1797773520948,
     "news: india edtech gaming": 1797770156849,
     "news: india fintech": 1797758553041,
     "news: india semiconductors": 1797711960965,
@@ -42420,7 +42439,9 @@
     "zoho": 1797602397729
   },
   "source_health": {
-    "down": {}
+    "down": {
+      "News: Global chips": "2026-12-20T13:46:25.924039+00:00"
+    }
   },
   "starlink_faq": {
     "articles": {
@@ -56593,7 +56614,7 @@
         ]
       }
     },
-    "at": "2026-12-20T19:04:10.370060+05:30",
+    "at": "2026-12-20T19:19:40.651635+05:30",
     "missing": {},
     "pending": [
       {
@@ -56625,7 +56646,7 @@
       "e-Gazette - MHA extraordinary",
       "e-Gazette - MeitY"
     ],
-    "last_server_run": "2026-12-20T13:31:56.611052+00:00",
+    "last_server_run": "2026-12-20T13:46:30.267046+00:00",
     "pages": {
       "https://www.enforcementdirectorate.gov.in/performance/performance-summary/": {
         "checked": "2026-12-20T12:47:22.693322+00:00",
@@ -56765,7 +56786,7 @@
       },
       "last": {
         "calendar": "2026-12-20T13:02:28.418668+00:00",
-        "ls_reports": "2026-12-20T11:32:51.122197+00:00",
+        "ls_reports": "2026-12-20T13:47:13.318651+00:00",
         "rs_committee_press": "2026-12-20T12:47:09.096810+00:00",
         "rs_press": "2026-12-20T12:47:03.691239+00:00",
         "rs_reports": "2026-12-20T12:46:58.305058+00:00",
@@ -59939,37 +59960,6 @@
   },
   "x_test": {
     "alerted": [
-      {
-        "at": "2026-12-15T10:49:11.575628+00:00",
-        "headline": "Supreme Court upholds quashing of rape case against Sri Ramachandrapura Math seer",
-        "url": "https://x.com/verdictum_in/status/2132787897858445417",
-        "words": [
-          "1627802",
-          "against",
-          "alleged",
-          "case",
-          "court",
-          "gopal",
-          "https",
-          "improbable",
-          "inherently",
-          "karnataka",
-          "math",
-          "prosecutrix",
-          "quashing",
-          "ramachandrapura",
-          "rape",
-          "seer",
-          "sri",
-          "state",
-          "story",
-          "supreme",
-          "unbelievable",
-          "upholds",
-          "verdictum",
-          "www"
-        ]
-      },
       {
         "at": "2026-12-15T11:18:14.330062+00:00",
         "headline": "Amit Shah urges registration for Uttar Pradesh's Rs 20,000 women's assistance scheme",
@@ -71488,22 +71478,51 @@
           "https",
           "uixchyrmwm"
         ]
+      },
+      {
+        "at": "2026-12-20T13:48:40.381805+00:00",
+        "headline": "Supreme Court forms panel headed by Justice Chelameswar to inquire into Vantara.",
+        "url": "https://x.com/verdictum_in/status/2134644389607579866",
+        "words": [
+          "1628134",
+          "ambani",
+          "anant",
+          "animals",
+          "cannot",
+          "chelameswar",
+          "commission",
+          "constitutes",
+          "court",
+          "disclosure",
+          "employees",
+          "foundation",
+          "headed",
+          "https",
+          "inquire",
+          "into",
+          "justice",
+          "karanartham",
+          "ndas",
+          "panel",
+          "report",
+          "restrain",
+          "sit",
+          "source",
+          "supreme",
+          "truthful",
+          "union",
+          "utm",
+          "vantara",
+          "verdictum",
+          "viramah",
+          "www"
+        ]
       }
     ],
     "gazette_scanned": [],
     "health": {},
-    "last_run": "2026-12-20T13:32:59.692124+00:00",
+    "last_run": "2026-12-20T13:48:40.382093+00:00",
     "seen": [
-      "x:2133481784893477268",
-      "x:2133481975650382086",
-      "x:2133482427146494415",
-      "x:2133482470737850814",
-      "x:2133482772178330040",
-      "x:2133483060238627220",
-      "x:2133483120406261987",
-      "x:2133483169601175820",
-      "x:2133483251453022598",
-      "x:2133483272462364688",
       "x:2133483290279686246",
       "x:2133483452167237876",
       "x:2133483745550414278",
@@ -74493,7 +74512,17 @@
       "x:2134635845609308282",
       "x:2134638903806357764",
       "x:2134640472195019076",
-      "x:2134640719063323109"
+      "x:2134640719063323109",
+      "x:2134642216320782517",
+      "x:2134642590637326834",
+      "x:2134642825916801074",
+      "x:2134643148064428040",
+      "x:2134643182638174484",
+      "x:2134643822898360445",
+      "x:2134644389607579866",
+      "x:2134644400047476996",
+      "x:2134645076836176372",
+      "x:2134645499793907760"
     ],
     "source_failures": {},
     "sources": []
