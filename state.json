@@ -1,6 +1,6 @@
 {
   "ai_last_fail": "2026-12-15T22:31:43.968886+00:00",
-  "ai_last_ok": "2026-12-20T05:34:25.812821+00:00",
+  "ai_last_ok": "2026-12-20T05:47:34.921138+00:00",
   "alerted": [
     {
       "at": "2026-12-11T10:35:06.001964+00:00",
@@ -18189,10 +18189,9 @@
       },
       "warned": "2026-12-19T10:14:13.122022+00:00"
     },
-    "last_run": "2026-12-20T05:32:43.921525+00:00",
+    "last_run": "2026-12-20T05:47:35.750693+00:00",
     "pib_mark": 2352021,
     "seen": [
-      "site:ai:UN News|https://news.un.org/feed/view/en/story/2026/12/1168923",
       "cci-merger:C-2026/12/1497|Under Review",
       "site:ai:UN News|https://news.un.org/feed/view/en/story/2026/12/1168924",
       "site:who-don:2026-DON631",
@@ -20742,6 +20741,9 @@
       "page:https://www.pmindia.gov.in/en/news_updates/pm-shares-a-sanskrit-subhashitam-highlighting-the-virtues-of-generosity-valour-compassion-and-forgiveness",
       "page:https://www.pmindia.gov.in/en/news_updates/pm-leads-the-national-observance-of-the-12th-international-day-of-yoga-from-red-road-in-kolkata-west-bengal",
       "page:https://www.pmindia.gov.in/en/news_updates/pms-address-to-the-indian-community-in-new-zealand",
+      "site:ai:UN News|https://news.un.org/feed/view/en/story/2026/12/1169034",
+      "site:ai:UN News|https://news.un.org/feed/view/en/story/2026/12/1169035",
+      "site:ai:UN News|https://news.un.org/feed/view/en/story/2026/12/1169022",
       "page:https://www.pmindia.gov.in/en/news_updates/pms-interaction-with-beneficiaries-and-speech-while-distribution-of-property-cards-under-svamitva-scheme",
       "page:https://www.pmindia.gov.in/en/news_updates/pm-remembers-the-legendary-singer-mohammed-rafi-on-his-100th-birth-anniversary",
       "feed:https://www.telangana.gov.in/news/press-releases/2026/12/honble-cm-sri-a-revanth-reddy-participated-in-the-virtual-groundbreaking-ceremony-of-meil-groups-proposed-%e2%82%b910000-crore-integrated-electric-vehicle-manufacturing-ecosystem-i/",
@@ -21181,9 +21183,6 @@
       "gazette:CG-TL-E-19122026-278964",
       "gazette:CG-DL-E-19122026-278963",
       "mea:42093",
-      "site:ai:UN News|https://news.un.org/feed/view/en/story/2026/12/1169034",
-      "site:ai:UN News|https://news.un.org/feed/view/en/story/2026/12/1169035",
-      "site:ai:UN News|https://news.un.org/feed/view/en/story/2026/12/1169022",
       "site:GDACS disaster alerts|http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1583419",
       "pib:2352018",
       "pib:2352019",
@@ -21191,7 +21190,8 @@
       "pib:2352020",
       "pib:2352021",
       "page:https://www.pmindia.gov.in/en/news_updates/pm-condoles-the-loss-of-lives-due-to-a-mishap-in-nagaur-rajasthan",
-      "page:https://www.pmindia.gov.in/en/news_updates/pm-extends-greetings-to-citizens-on-gita-jayanti"
+      "page:https://www.pmindia.gov.in/en/news_updates/pm-extends-greetings-to-citizens-on-gita-jayanti",
+      "site:Delhi Police press releases|dp-press:12/19/2026 12:00:00 AM|PUBLIC HEARING JAN SUNWAI HELD AT PS VASANT VIHAR GRIEVANCES ADDRESSED"
     ],
     "source_failures": {
       "State: Uttar Pradesh": {
@@ -21291,7 +21291,6 @@
     "nano-banana-pro-preview": "2026-12-08T05:20:02.404319+00:00"
   },
   "handled": [
-    "1797133860271",
     "1797134246059",
     "1797134404053",
     "1797134886729",
@@ -25869,7 +25868,6 @@
     "1797655284810",
     "1797655339029",
     "1797655425332",
-    "1797698017049",
     "1797719894230",
     "1797655630775",
     "1797655680360",
@@ -25878,7 +25876,6 @@
     "1797670143869",
     "1797680220716",
     "1797682516243",
-    "1797721334029",
     "1797657244097",
     "1797669271147",
     "1794453440706",
@@ -25896,8 +25893,13 @@
     "1797657981069",
     "1797681702048",
     "1797684167172",
-    "1797695464965",
     "1797739971860",
+    "1797658327509",
+    "1797660600495",
+    "1797671679206",
+    "1797683700534",
+    "1797730467182",
+    "1797731327211",
     "1751544000582",
     "1752163200631",
     "1752580800211",
@@ -27102,9 +27104,7 @@
     "1797620404035",
     "1797624047389",
     "1797644764351",
-    "1797658327509",
     "1797659600003",
-    "1797660600495",
     "1797660623794",
     "1797661978423",
     "1797662621288",
@@ -27124,7 +27124,6 @@
     "1797669284287",
     "1797670452378",
     "1797671034272",
-    "1797671679206",
     "1797675690449",
     "1797676138247",
     "1797676408080",
@@ -27146,7 +27145,6 @@
     "1797683153439",
     "1797683452732",
     "1797683490109",
-    "1797683700534",
     "1797684167775",
     "1797684312135",
     "1797685230347",
@@ -27169,9 +27167,11 @@
     "1797693956207",
     "1797693992389",
     "1797695220654",
+    "1797695464965",
     "1797696195372",
     "1797696600948",
     "1797697795651",
+    "1797698017049",
     "1797698820004",
     "1797698833196",
     "1797700438860",
@@ -27190,19 +27190,19 @@
     "1797714678378",
     "1797715337282",
     "1797720190713",
+    "1797721334029",
     "1797722614416",
     "1797724189595",
     "1797726240430",
     "1797727005522",
     "1797727504680",
-    "1797730467182",
     "1797731157383",
-    "1797731327211",
     "1797731794897",
     "1797732160702",
     "1797733995778",
     "1797734030493",
     "1797734591380",
+    "1797736401777",
     "1797736955828",
     "1797736980622",
     "1797737379774",
@@ -27293,7 +27293,7 @@
     "2351924"
   ],
   "last_digest_hour": "2026-12-20T11",
-  "last_success": "2026-12-20T05:31:33.220610+00:00",
+  "last_success": "2026-12-20T05:46:22.794364+00:00",
   "national": {
     "alerted": [
       {
@@ -38002,10 +38002,9 @@
       },
       "warned": "2026-12-19T10:12:12.238352+00:00"
     },
-    "last_run": "2026-12-20T05:32:22.782667+00:00",
+    "last_run": "2026-12-20T05:47:13.342740+00:00",
     "pib_mark": 2352021,
     "seen": [
-      "gazette:CG-MP-E-02122026-278358",
       "gazette:CG-MP-E-02122026-278357",
       "gazette:CG-MP-E-02122026-278362",
       "gazette:SG-DL-E-02122026-278356",
@@ -40493,6 +40492,9 @@
       "page:https://www.pmindia.gov.in/en/news_updates/pm-shares-a-sanskrit-subhashitam-highlighting-the-virtues-of-generosity-valour-compassion-and-forgiveness",
       "page:https://www.pmindia.gov.in/en/news_updates/pms-address-to-the-indian-community-in-new-zealand",
       "page:https://www.pmindia.gov.in/en/news_updates/pm-leads-the-national-observance-of-the-12th-international-day-of-yoga-from-red-road-in-kolkata-west-bengal",
+      "site:ai:UN News|https://news.un.org/feed/view/en/story/2026/12/1169035",
+      "site:ai:UN News|https://news.un.org/feed/view/en/story/2026/12/1169022",
+      "site:ai:UN News|https://news.un.org/feed/view/en/story/2026/12/1169034",
       "page:https://www.pmindia.gov.in/en/news_updates/pm-remembers-the-legendary-singer-mohammed-rafi-on-his-100th-birth-anniversary",
       "page:https://www.pmindia.gov.in/en/news_updates/pms-interaction-with-beneficiaries-and-speech-while-distribution-of-property-cards-under-svamitva-scheme",
       "feed:https://www.telangana.gov.in/news/press-releases/2026/12/honble-cm-sri-a-revanth-reddy-participated-in-the-virtual-groundbreaking-ceremony-of-meil-groups-proposed-%e2%82%b910000-crore-integrated-electric-vehicle-manufacturing-ecosystem-i/",
@@ -40992,9 +40994,6 @@
       "page:https://www.pmindia.gov.in/en/news_updates/pm-congratulates-roosevelt-skerrit-on-his-re-election-as-prime-minister-of-dominica",
       "gazette:CG-DL-E-19122026-278963",
       "mea:42093",
-      "site:ai:UN News|https://news.un.org/feed/view/en/story/2026/12/1169035",
-      "site:ai:UN News|https://news.un.org/feed/view/en/story/2026/12/1169022",
-      "site:ai:UN News|https://news.un.org/feed/view/en/story/2026/12/1169034",
       "quake:usgs:us7000u7bn",
       "site:GDACS disaster alerts|http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1583419",
       "quake:usgs:us7000u7ci",
@@ -41004,7 +41003,8 @@
       "pib:2352020",
       "pib:2352021",
       "page:https://www.pmindia.gov.in/en/news_updates/pm-condoles-the-loss-of-lives-due-to-a-mishap-in-nagaur-rajasthan",
-      "page:https://www.pmindia.gov.in/en/news_updates/pm-extends-greetings-to-citizens-on-gita-jayanti"
+      "page:https://www.pmindia.gov.in/en/news_updates/pm-extends-greetings-to-citizens-on-gita-jayanti",
+      "site:Delhi Police press releases|dp-press:12/19/2026 12:00:00 AM|PUBLIC HEARING JAN SUNWAI HELD AT PS VASANT VIHAR GRIEVANCES ADDRESSED"
     ],
     "source_failures": {
       "State: Uttar Pradesh": {
@@ -42381,7 +42381,7 @@
     "mistral ai": 1797508806910,
     "naukri": 1797417646500,
     "news: big tech platforms": 1797741660455,
-    "news: consumer internet india": 1797727504680,
+    "news: consumer internet india": 1797736401777,
     "news: global ai": 1797741060143,
     "news: global chips": 1797742242101,
     "news: global it services": 1797631200223,
@@ -56594,7 +56594,7 @@
         ]
       }
     },
-    "at": "2026-12-20T11:03:31.573896+05:30",
+    "at": "2026-12-20T11:18:21.442727+05:30",
     "missing": {},
     "pending": [
       {
@@ -56634,7 +56634,7 @@
       "e-Gazette - MHA extraordinary",
       "e-Gazette - MeitY"
     ],
-    "last_server_run": "2026-12-20T05:31:34.182883+00:00",
+    "last_server_run": "2026-12-20T05:46:23.731431+00:00",
     "pages": {
       "https://www.enforcementdirectorate.gov.in/performance/performance-summary/": {
         "checked": "2026-12-20T04:03:12.483567+00:00",
@@ -71588,27 +71588,8 @@
     ],
     "gazette_scanned": [],
     "health": {},
-    "last_run": "2026-12-20T05:32:37.007111+00:00",
+    "last_run": "2026-12-20T05:47:23.679090+00:00",
     "seen": [
-      "x:2133267909262893557",
-      "x:2133267916707778873",
-      "x:2133268004876214495",
-      "x:2133268299828121948",
-      "x:2133268373484216766",
-      "x:2133268529541779521",
-      "x:2133269042907799992",
-      "x:2133269428909555785",
-      "x:2133271955239559497",
-      "x:2133273180576112863",
-      "x:2133273746312204672",
-      "x:2133274567640850506",
-      "x:2133276355030925708",
-      "x:2133277944466575776",
-      "x:2133278489348653394",
-      "x:2133278708756779316",
-      "x:2133278985346044382",
-      "x:2133279927906849101",
-      "x:2133280701965582745",
       "x:2133281734758445535",
       "x:2133286036566671816",
       "x:2133286685454860476",
@@ -74589,7 +74570,26 @@
       "x:2134520568586387803",
       "x:2134520728129008015",
       "x:2134520977891655944",
-      "x:2134521131462021479"
+      "x:2134521131462021479",
+      "x:2134521313373147365",
+      "x:2134521339231027468",
+      "x:2134521427458179090",
+      "x:2134521569330487437",
+      "x:2134521686620078088",
+      "x:2134521724792442908",
+      "x:2134521800394764572",
+      "x:2134522103034491104",
+      "x:2134522252335214969",
+      "x:2134522554052415619",
+      "x:2134522686084878389",
+      "x:2134522765122359614",
+      "x:2134523014339510627",
+      "x:2134523050355990806",
+      "x:2134523536836559056",
+      "x:2134523557581595000",
+      "x:2134524283514933376",
+      "x:2134524318252171468",
+      "x:2134524334882631824"
     ],
     "source_failures": {},
     "sources": []
