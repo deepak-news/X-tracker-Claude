@@ -1,6 +1,6 @@
 {
   "ai_last_fail": "2026-12-15T22:31:43.968886+00:00",
-  "ai_last_ok": "2026-12-20T02:03:23.211079+00:00",
+  "ai_last_ok": "2026-12-20T02:18:47.665928+00:00",
   "alerted": [
     {
       "at": "2026-12-11T10:35:06.001964+00:00",
@@ -18187,11 +18187,12 @@
     ],
     "health": {
       "down": {
+        "State: Telangana": "2026-12-20T02:20:14.719419+00:00",
         "State: Uttar Pradesh": "2026-12-16T09:36:13.855768+00:00"
       },
       "warned": "2026-12-19T10:14:13.122022+00:00"
     },
-    "last_run": "2026-12-20T02:03:31.855623+00:00",
+    "last_run": "2026-12-20T02:20:15.519062+00:00",
     "pib_mark": 2351999,
     "seen": [
       "watch:bulletin:LS|2026-12-03|Bulletin-I",
@@ -20748,6 +20749,16 @@
       "site:Delhi Police press releases|dp-press:12/19/2026 12:00:00 AM|JAN SUNWAI CUM JAN SAMVAD PROGRAMME HELD AT VILLAGE PANDWALA KALAN BY DWARKA DISTRICT POLICE TO ADDRESS PUBLIC GRIEVANCES AND PROMOTE AWARENESS ABOUT DRUG ABUSE, WOMEN'S SAFETY AND CYBER SECURITY.",
       "page:https://www.pmindia.gov.in/en/news_updates/pm-leads-the-national-observance-of-the-12th-international-day-of-yoga-from-red-road-in-kolkata-west-bengal",
       "page:https://www.pmindia.gov.in/en/news_updates/pms-address-to-the-indian-community-in-new-zealand",
+      "feed:https://www.telangana.gov.in/news/press-releases/2026/12/honble-cm-sri-a-revanth-reddy-participated-in-the-virtual-groundbreaking-ceremony-of-meil-groups-proposed-%e2%82%b910000-crore-integrated-electric-vehicle-manufacturing-ecosystem-i/",
+      "feed:https://www.telangana.gov.in/news/press-releases/2026/12/honble-cm-sri-a-revanth-reddy-participates-in-the-valedictory-session-of-invest-telangana-global-summit-2026-at-bharat-future-city-hyd/",
+      "feed:https://www.telangana.gov.in/news/press-releases/2026/12/%e0%b0%ae%e0%b1%81%e0%b0%96%e0%b1%8d%e0%b0%af%e0%b0%ae%e0%b0%82%e0%b0%a4%e0%b1%8d%e0%b0%b0%e0%b0%bf-%e0%b0%97%e0%b0%be%e0%b0%b0%e0%b1%81-%e0%b0%9c%e0%b1%82%e0%b0%ac%e0%b1%8d%e0%b0%b2%e0%b1%80%e0%b0%b9/",
+      "feed:https://www.telangana.gov.in/news/press-releases/2026/12/honble-cm-sri-a-revanth-reddy-with-honble-union-sports-minister-dr-mansukh-mandaviya-participates-in-the-inaugural-ceremony-of-the-8th-edition-of-khelo-india-youth-games-telangan/",
+      "feed:https://www.telangana.gov.in/news/press-releases/2026/12/%e0%b0%ac%e0%b1%8b%e0%b0%a7%e0%b0%bf-%e0%b0%aa%e0%b1%86%e0%b0%b5%e0%b0%bf%e0%b0%b2%e0%b0%bf%e0%b0%af%e0%b0%a8%e0%b1%8d%e0%b0%b2%e0%b1%8b-%e0%b0%a8%e0%b1%80%e0%b0%9f%e0%b0%bf%e0%b0%aa%e0%b0%be/",
+      "feed:https://www.telangana.gov.in/news/press-releases/2026/12/honble-cm-sri-a-revanth-reddy-invited-honble-president-of-india-smt-droupadi-murmu-to-grace-the-closing-ceremony-of-the-khelo-india-youth-games-2026/",
+      "feed:https://www.telangana.gov.in/news/press-releases/2026/12/honble-cm-sri-a-revanth-reddy-participates-in-the-valedictory-ceremony-of-the-special-foundation-course-for-all-india-services-ais-officers-at-dasarathi-hall-mcr-hrd-institute-hyd/",
+      "feed:https://www.telangana.gov.in/news/press-releases/2026/12/%e0%b0%ae%e0%b1%81%e0%b0%96%e0%b1%8d%e0%b0%af%e0%b0%ae%e0%b0%82%e0%b0%a4%e0%b1%8d%e0%b0%b0%e0%b0%bf-%e0%b0%b6%e0%b1%8d%e0%b0%b0%e0%b1%80-%e0%b0%8e-%e0%b0%b0%e0%b1%87%e0%b0%b5%e0%b0%82%e0%b0%a4-7/",
+      "feed:https://www.telangana.gov.in/videos/2026/12/honble-cm-sri-a-revanth-reddy-with-honble-union-sports-minister-dr-mansukh-mandaviya-participates-in-the-inaugural-ceremony-of-the-8th-edition-of-khelo-india-youth-games-telangan-2/",
+      "feed:https://www.telangana.gov.in/videos/2026/12/honble-cm-sri-a-revanth-reddy-participates-in-the-valedictory-session-of-invest-telangana-global-summit-2026-at-bharat-future-city-hyd-2/",
       "page:https://www.pmindia.gov.in/en/news_updates/pms-interaction-with-beneficiaries-and-speech-while-distribution-of-property-cards-under-svamitva-scheme",
       "page:https://www.pmindia.gov.in/en/news_updates/pm-remembers-the-legendary-singer-mohammed-rafi-on-his-100th-birth-anniversary",
       "page:https://internal.imd.gov.in/press_release/20261112_pr_5483.pdf",
@@ -20872,12 +20883,6 @@
       "feed:https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13789&Mode=0",
       "feed:https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13790&Mode=0",
       "feed:https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13787&Mode=0",
-      "feed:https://www.telangana.gov.in/news/press-releases/2026/12/honble-cm-sri-a-revanth-reddy-participated-in-the-virtual-groundbreaking-ceremony-of-meil-groups-proposed-%e2%82%b910000-crore-integrated-electric-vehicle-manufacturing-ecosystem-i/",
-      "feed:https://www.telangana.gov.in/news/press-releases/2026/12/honble-cm-sri-a-revanth-reddy-participates-in-the-valedictory-session-of-invest-telangana-global-summit-2026-at-bharat-future-city-hyd/",
-      "feed:https://www.telangana.gov.in/news/press-releases/2026/12/%e0%b0%ae%e0%b1%81%e0%b0%96%e0%b1%8d%e0%b0%af%e0%b0%ae%e0%b0%82%e0%b0%a4%e0%b1%8d%e0%b0%b0%e0%b0%bf-%e0%b0%97%e0%b0%be%e0%b0%b0%e0%b1%81-%e0%b0%9c%e0%b1%82%e0%b0%ac%e0%b1%8d%e0%b0%b2%e0%b1%80%e0%b0%b9/",
-      "feed:https://www.telangana.gov.in/news/press-releases/2026/12/honble-cm-sri-a-revanth-reddy-with-honble-union-sports-minister-dr-mansukh-mandaviya-participates-in-the-inaugural-ceremony-of-the-8th-edition-of-khelo-india-youth-games-telangan/",
-      "feed:https://www.telangana.gov.in/news/press-releases/2026/12/%e0%b0%ac%e0%b1%8b%e0%b0%a7%e0%b0%bf-%e0%b0%aa%e0%b1%86%e0%b0%b5%e0%b0%bf%e0%b0%b2%e0%b0%bf%e0%b0%af%e0%b0%a8%e0%b1%8d%e0%b0%b2%e0%b1%8b-%e0%b0%a8%e0%b1%80%e0%b0%9f%e0%b0%bf%e0%b0%aa%e0%b0%be/",
-      "feed:https://www.telangana.gov.in/news/press-releases/2026/12/honble-cm-sri-a-revanth-reddy-invited-honble-president-of-india-smt-droupadi-murmu-to-grace-the-closing-ceremony-of-the-khelo-india-youth-games-2026/",
       "mea:42077",
       "cci-pr:media-gallery|720",
       "cci-merger:C-2026/09/1471|Approved",
@@ -21133,11 +21138,7 @@
       "page:https://www.pmindia.gov.in/en/news_updates/pm-highlights-economic-growth-and-vast-opportunities-for-youth-from-three-trade-deals-concluded-this-week",
       "feed:https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64217",
       "page:https://www.pmindia.gov.in/en/news_updates/pm-shares-an-article-by-union-minister-shri-piyush-goyal-highlighting-how-the-india-eu-fta-will-boost-exports-strengthen-domestic-value-chains-and-create-jobs",
-      "feed:https://www.telangana.gov.in/news/press-releases/2026/12/honble-cm-sri-a-revanth-reddy-participates-in-the-valedictory-ceremony-of-the-special-foundation-course-for-all-india-services-ais-officers-at-dasarathi-hall-mcr-hrd-institute-hyd/",
-      "feed:https://www.telangana.gov.in/news/press-releases/2026/12/%e0%b0%ae%e0%b1%81%e0%b0%96%e0%b1%8d%e0%b0%af%e0%b0%ae%e0%b0%82%e0%b0%a4%e0%b1%8d%e0%b0%b0%e0%b0%bf-%e0%b0%b6%e0%b1%8d%e0%b0%b0%e0%b1%80-%e0%b0%8e-%e0%b0%b0%e0%b1%87%e0%b0%b5%e0%b0%82%e0%b0%a4-7/",
       "feed:https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64218",
-      "feed:https://www.telangana.gov.in/videos/2026/12/honble-cm-sri-a-revanth-reddy-with-honble-union-sports-minister-dr-mansukh-mandaviya-participates-in-the-inaugural-ceremony-of-the-8th-edition-of-khelo-india-youth-games-telangan-2/",
-      "feed:https://www.telangana.gov.in/videos/2026/12/honble-cm-sri-a-revanth-reddy-participates-in-the-valedictory-session-of-invest-telangana-global-summit-2026-at-bharat-future-city-hyd-2/",
       "feed:https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64219",
       "feed:https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64221",
       "feed:https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64220",
@@ -21196,6 +21197,9 @@
       "site:GDACS disaster alerts|http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1583419"
     ],
     "source_failures": {
+      "State: Telangana": {
+        "count": 1
+      },
       "State: Uttar Pradesh": {
         "count": 17,
         "until": "2026-12-20T06:18:44.456379+00:00"
@@ -21293,8 +21297,6 @@
     "nano-banana-pro-preview": "2026-12-08T05:20:02.404319+00:00"
   },
   "handled": [
-    "1797129360512",
-    "1797129865108",
     "1797135054507",
     "1797163444141",
     "1797174000137",
@@ -25887,8 +25889,14 @@
     "1797653694633",
     "1797644160612",
     "1797655284810",
-    "1797695907919",
     "1797683906236",
+    "1797646390790",
+    "1797646450965",
+    "1797646492944",
+    "1797666726851",
+    "1797692400695",
+    "1797696290564",
+    "1797721334029",
     "1751544000582",
     "1752163200631",
     "1752580800211",
@@ -27093,9 +27101,6 @@
     "1797620404035",
     "1797624047389",
     "1797644764351",
-    "1797646390790",
-    "1797646450965",
-    "1797646492944",
     "1797648971100",
     "1797649021342",
     "1797649589074",
@@ -27129,7 +27134,6 @@
     "1797664858251",
     "1797666135384",
     "1797666690506",
-    "1797666726851",
     "1797667835340",
     "1797667942752",
     "1797668100491",
@@ -27179,7 +27183,6 @@
     "1797691302081",
     "1797691302835",
     "1797692290815",
-    "1797692400695",
     "1797693017580",
     "1797693248859",
     "1797693523936",
@@ -27188,8 +27191,8 @@
     "1797693984389",
     "1797695220654",
     "1797695464965",
+    "1797695907919",
     "1797696195372",
-    "1797696290564",
     "1797696353278",
     "1797696600948",
     "1797697795651",
@@ -27212,13 +27215,14 @@
     "1797714678378",
     "1797715337282",
     "1797720190713",
-    "1797721334029",
     "1797722614416",
     "1797724189595",
+    "1797726240813",
     "1797727005522",
     "1797727504680",
     "1797731157383",
     "1797731327211",
+    "1797732160702",
     "2344201",
     "2344284",
     "2344307",
@@ -27295,7 +27299,7 @@
     "2351924"
   ],
   "last_digest_hour": "2026-12-20T07",
-  "last_success": "2026-12-20T02:02:02.714349+00:00",
+  "last_success": "2026-12-20T02:16:23.732812+00:00",
   "national": {
     "alerted": [
       {
@@ -38002,11 +38006,12 @@
     ],
     "health": {
       "down": {
+        "State: Telangana": "2026-12-20T02:18:38.965767+00:00",
         "State: Uttar Pradesh": "2026-12-16T09:34:13.861191+00:00"
       },
       "warned": "2026-12-19T10:12:12.238352+00:00"
     },
-    "last_run": "2026-12-20T02:03:17.991820+00:00",
+    "last_run": "2026-12-20T02:18:39.706852+00:00",
     "pib_mark": 2351999,
     "seen": [
       "gazette:CG-DL-E-01122026-278345",
@@ -40497,10 +40502,21 @@
       "site:Delhi Police press releases|dp-press:12/19/2026 12:00:00 AM|CYBER POLICE STATION BUSTS INTERSTATE DIGITAL LOAN FRAUD RACKET, THREE ACCUSED ARRESTED",
       "site:Delhi Police press releases|dp-press:12/19/2026 12:00:00 AM|DWARKA DISTRICT POLICE ORGANISES \u201cNASHA NOT COOL 2.0\u201d DRUG AWARENESS RALLY WITH STUDENTS OF SARVODAYA BAL VIDYALAYA, DEENDARPUR, MARCHING TOGETHER FOR A DRUG FREE TOMORROW",
       "site:Delhi Police press releases|dp-press:12/19/2026 12:00:00 AM|JAN SUNWAI CUM JAN SAMVAD PROGRAMME HELD AT VILLAGE PANDWALA KALAN BY DWARKA DISTRICT POLICE TO ADDRESS PUBLIC GRIEVANCES AND PROMOTE AWARENESS ABOUT DRUG ABUSE, WOMEN'S SAFETY AND CYBER SECURITY.",
-      "page:https://www.pmindia.gov.in/en/news_updates/pms-address-to-the-indian-community-in-new-zealand",
-      "page:https://www.pmindia.gov.in/en/news_updates/pm-leads-the-national-observance-of-the-12th-international-day-of-yoga-from-red-road-in-kolkata-west-bengal",
       "page:https://www.pmindia.gov.in/en/news_updates/pm-remembers-the-legendary-singer-mohammed-rafi-on-his-100th-birth-anniversary",
       "page:https://www.pmindia.gov.in/en/news_updates/pms-interaction-with-beneficiaries-and-speech-while-distribution-of-property-cards-under-svamitva-scheme",
+      "feed:https://www.telangana.gov.in/news/press-releases/2026/12/honble-cm-sri-a-revanth-reddy-participated-in-the-virtual-groundbreaking-ceremony-of-meil-groups-proposed-%e2%82%b910000-crore-integrated-electric-vehicle-manufacturing-ecosystem-i/",
+      "feed:https://www.telangana.gov.in/news/press-releases/2026/12/honble-cm-sri-a-revanth-reddy-participates-in-the-valedictory-session-of-invest-telangana-global-summit-2026-at-bharat-future-city-hyd/",
+      "feed:https://www.telangana.gov.in/news/press-releases/2026/12/honble-cm-sri-a-revanth-reddy-with-honble-union-sports-minister-dr-mansukh-mandaviya-participates-in-the-inaugural-ceremony-of-the-8th-edition-of-khelo-india-youth-games-telangan/",
+      "feed:https://www.telangana.gov.in/news/press-releases/2026/12/%e0%b0%ae%e0%b1%81%e0%b0%96%e0%b1%8d%e0%b0%af%e0%b0%ae%e0%b0%82%e0%b0%a4%e0%b1%8d%e0%b0%b0%e0%b0%bf-%e0%b0%97%e0%b0%be%e0%b0%b0%e0%b1%81-%e0%b0%9c%e0%b1%82%e0%b0%ac%e0%b1%8d%e0%b0%b2%e0%b1%80%e0%b0%b9/",
+      "feed:https://www.telangana.gov.in/news/press-releases/2026/12/%e0%b0%ac%e0%b1%8b%e0%b0%a7%e0%b0%bf-%e0%b0%aa%e0%b1%86%e0%b0%b5%e0%b0%bf%e0%b0%b2%e0%b0%bf%e0%b0%af%e0%b0%a8%e0%b1%8d%e0%b0%b2%e0%b1%8b-%e0%b0%a8%e0%b1%80%e0%b0%9f%e0%b0%bf%e0%b0%aa%e0%b0%be/",
+      "feed:https://www.telangana.gov.in/news/press-releases/2026/12/honble-cm-sri-a-revanth-reddy-invited-honble-president-of-india-smt-droupadi-murmu-to-grace-the-closing-ceremony-of-the-khelo-india-youth-games-2026/",
+      "feed:https://www.telangana.gov.in/news/press-releases/2026/12/%e0%b0%ae%e0%b1%81%e0%b0%96%e0%b1%8d%e0%b0%af%e0%b0%ae%e0%b0%82%e0%b0%a4%e0%b1%8d%e0%b0%b0%e0%b0%bf-%e0%b0%b6%e0%b1%8d%e0%b0%b0%e0%b1%80-%e0%b0%8e-%e0%b0%b0%e0%b1%87%e0%b0%b5%e0%b0%82%e0%b0%a4-7/",
+      "feed:https://www.telangana.gov.in/news/press-releases/2026/12/honble-cm-sri-a-revanth-reddy-participates-in-the-valedictory-ceremony-of-the-special-foundation-course-for-all-india-services-ais-officers-at-dasarathi-hall-mcr-hrd-institute-hyd/",
+      "feed:https://www.telangana.gov.in/videos/2026/12/honble-cm-sri-a-revanth-reddy-with-honble-union-sports-minister-dr-mansukh-mandaviya-participates-in-the-inaugural-ceremony-of-the-8th-edition-of-khelo-india-youth-games-telangan-2/",
+      "feed:https://www.telangana.gov.in/videos/2026/12/honble-cm-sri-a-revanth-reddy-participates-in-the-valedictory-session-of-invest-telangana-global-summit-2026-at-bharat-future-city-hyd-2/",
+      "quake:ncs:UkZIbHVkb3BZekxJWTBrVElWcEpiUT09",
+      "page:https://www.pmindia.gov.in/en/news_updates/pms-address-to-the-indian-community-in-new-zealand",
+      "page:https://www.pmindia.gov.in/en/news_updates/pm-leads-the-national-observance-of-the-12th-international-day-of-yoga-from-red-road-in-kolkata-west-bengal",
       "page:https://internal.imd.gov.in/press_release/20261112_pr_5483.pdf",
       "page:https://internal.imd.gov.in/press_release/20261112_pr_5485.pdf",
       "page:https://internal.imd.gov.in/press_release/20261113_pr_5488.pdf",
@@ -40632,12 +40648,6 @@
       "feed:https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13790&Mode=0",
       "feed:https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13792&Mode=0",
       "feed:https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13789&Mode=0",
-      "feed:https://www.telangana.gov.in/news/press-releases/2026/12/honble-cm-sri-a-revanth-reddy-participated-in-the-virtual-groundbreaking-ceremony-of-meil-groups-proposed-%e2%82%b910000-crore-integrated-electric-vehicle-manufacturing-ecosystem-i/",
-      "feed:https://www.telangana.gov.in/news/press-releases/2026/12/honble-cm-sri-a-revanth-reddy-participates-in-the-valedictory-session-of-invest-telangana-global-summit-2026-at-bharat-future-city-hyd/",
-      "feed:https://www.telangana.gov.in/news/press-releases/2026/12/honble-cm-sri-a-revanth-reddy-with-honble-union-sports-minister-dr-mansukh-mandaviya-participates-in-the-inaugural-ceremony-of-the-8th-edition-of-khelo-india-youth-games-telangan/",
-      "feed:https://www.telangana.gov.in/news/press-releases/2026/12/%e0%b0%ae%e0%b1%81%e0%b0%96%e0%b1%8d%e0%b0%af%e0%b0%ae%e0%b0%82%e0%b0%a4%e0%b1%8d%e0%b0%b0%e0%b0%bf-%e0%b0%97%e0%b0%be%e0%b0%b0%e0%b1%81-%e0%b0%9c%e0%b1%82%e0%b0%ac%e0%b1%8d%e0%b0%b2%e0%b1%80%e0%b0%b9/",
-      "feed:https://www.telangana.gov.in/news/press-releases/2026/12/%e0%b0%ac%e0%b1%8b%e0%b0%a7%e0%b0%bf-%e0%b0%aa%e0%b1%86%e0%b0%b5%e0%b0%bf%e0%b0%b2%e0%b0%bf%e0%b0%af%e0%b0%a8%e0%b1%8d%e0%b0%b2%e0%b1%8b-%e0%b0%a8%e0%b1%80%e0%b0%9f%e0%b0%bf%e0%b0%aa%e0%b0%be/",
-      "feed:https://www.telangana.gov.in/news/press-releases/2026/12/honble-cm-sri-a-revanth-reddy-invited-honble-president-of-india-smt-droupadi-murmu-to-grace-the-closing-ceremony-of-the-khelo-india-youth-games-2026/",
       "mea:42077",
       "cci-merger:C-2026/09/1471|Approved",
       "cci-pr:media-gallery|720",
@@ -40951,10 +40961,6 @@
       "page:https://www.pmindia.gov.in/en/news_updates/immediately-upon-return-from-four-nation-visit-pm-chairs-high-level-meeting-at-airport-to-review-ongoing-rescue-and-recovery-operations-at-chinakuri-no-3-mine-of-eastern-coalfields-limited-in-asanso",
       "page:https://www.pmindia.gov.in/en/news_updates/pm-highlights-economic-growth-and-vast-opportunities-for-youth-from-three-trade-deals-concluded-this-week",
       "page:https://www.pmindia.gov.in/en/news_updates/pm-shares-an-article-by-union-minister-shri-piyush-goyal-highlighting-how-the-india-eu-fta-will-boost-exports-strengthen-domestic-value-chains-and-create-jobs",
-      "feed:https://www.telangana.gov.in/news/press-releases/2026/12/%e0%b0%ae%e0%b1%81%e0%b0%96%e0%b1%8d%e0%b0%af%e0%b0%ae%e0%b0%82%e0%b0%a4%e0%b1%8d%e0%b0%b0%e0%b0%bf-%e0%b0%b6%e0%b1%8d%e0%b0%b0%e0%b1%80-%e0%b0%8e-%e0%b0%b0%e0%b1%87%e0%b0%b5%e0%b0%82%e0%b0%a4-7/",
-      "feed:https://www.telangana.gov.in/news/press-releases/2026/12/honble-cm-sri-a-revanth-reddy-participates-in-the-valedictory-ceremony-of-the-special-foundation-course-for-all-india-services-ais-officers-at-dasarathi-hall-mcr-hrd-institute-hyd/",
-      "feed:https://www.telangana.gov.in/videos/2026/12/honble-cm-sri-a-revanth-reddy-with-honble-union-sports-minister-dr-mansukh-mandaviya-participates-in-the-inaugural-ceremony-of-the-8th-edition-of-khelo-india-youth-games-telangan-2/",
-      "feed:https://www.telangana.gov.in/videos/2026/12/honble-cm-sri-a-revanth-reddy-participates-in-the-valedictory-session-of-invest-telangana-global-summit-2026-at-bharat-future-city-hyd-2/",
       "feed:http://www.presidentofindia.gov.in/speeches/address-honble-president-india-smt-droupadi-murmu-3-rd-edition-auroville-literature",
       "feed:https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/order-in-respect-of-gharda-chemicals-ltd-issued-under-rc-3747-of-2021-drawn-against-chromatic-india-ltd_106356.html",
       "feed:https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/order-in-respect-of-vijay-chemical-industries-india-p-ltd-issued-under-rc-3747-of-2021-drawn-against-chromatic-india-ltd_106357.html",
@@ -40999,7 +41005,6 @@
       "gazette:CG-TL-E-19122026-278964",
       "page:https://www.pmindia.gov.in/en/news_updates/pm-congratulates-roosevelt-skerrit-on-his-re-election-as-prime-minister-of-dominica",
       "gazette:CG-DL-E-19122026-278963",
-      "quake:ncs:UkZIbHVkb3BZekxJWTBrVElWcEpiUT09",
       "mea:42093",
       "watch:bulletin:LS|2026-12-19|Bulletin-II",
       "quake:ncs:ZEliSnNnb2MzeVhXWmJZZjhVRHZBUT09",
@@ -41011,6 +41016,9 @@
       "quake:usgs:us7000u7ci"
     ],
     "source_failures": {
+      "State: Telangana": {
+        "count": 1
+      },
       "State: Uttar Pradesh": {
         "count": 17,
         "until": "2026-12-20T06:17:10.641689+00:00"
@@ -41090,6 +41098,24 @@
       "queued_at": "2026-12-20T02:02:02.577034+00:00",
       "score": 9.0,
       "why": "Major regulatory and business impact on a leading Indian fintech firm."
+    },
+    {
+      "headline": "Three arrested in Delhi for running loan racket using forged Aadhaar",
+      "post": {
+        "created_at": "2026-12-20T02:02:40+00:00",
+        "handle": "News: India tech policy",
+        "id": "1797732160702",
+        "is_reply": false,
+        "is_repost": false,
+        "likes": 0,
+        "origin": "Hindustan Times",
+        "reposts": 0,
+        "text": "3 arrested for running loan racket using forged Aadhaar | Latest News Delhi",
+        "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPSUE3QVR0elhOYW1hR09PUDlISEh3LWI0Y1R2eEI4cG5ZSUZrYXZmSjk5TXFPVldoUzBRQTVmM2dkWmtaXy1PM21xdmlYczVvV2JpU0xxNWZPZ1U4aEI3QnBWcU82czYwbVNBSFNqQUZaZGFORVJBTm1KUVFHbHpkR0FKdThTS1JwcnBzWC1YalBjODN0Wk00ZVVDWTM4emNNSzJIWUJVTk5yWmg4WkMya2FfSHUwdm5QejBhV2lCRkUwc0nSAcgBQVVfeXFMTjhfMUJxWU5QYlJSMTdHWTRSQl9TM1RSWjk1eEpFZER5NUhJa0hJTXRfa3lzSUQ3Y29idUJMeGxhWDI2YWE5V2tWcUlpV1Q2T0pMTXhrOVg4ZzNLNzIwcVVwSFRlcUNIUGFlMGZvMHJ0TEFYdTE1aVBpZHFraFBsdUg4cDlaVmpSX0F3ek4zanR3bkp0cEszQmdMSEtxQThETDFQcERXZXpqa1FUd001blU0bW51UG8wdGliWC13UFlBUXpmOUVGZTQ?oc=5"
+      },
+      "queued_at": "2026-12-20T02:16:23.642363+00:00",
+      "score": 7.0,
+      "why": "It involves a major security breach and fraudulent use of Aadhaar, making it a filable story."
     }
   ],
   "page_links": {
@@ -42412,7 +42438,7 @@
     "news: india edtech gaming": 1797686865489,
     "news: india fintech": 1797721334029,
     "news: india semiconductors": 1797646944147,
-    "news: india tech policy": 1797701451889,
+    "news: india tech policy": 1797732160702,
     "news: india telecom": 1797711690077,
     "news: indian it majors": 1797714678378,
     "news: indian it midcaps": 1797731157383,
@@ -56617,7 +56643,7 @@
         ]
       }
     },
-    "at": "2026-12-20T07:34:29.870207+05:30",
+    "at": "2026-12-20T07:51:07.187306+05:30",
     "missing": {},
     "pending": [
       {
@@ -56657,7 +56683,7 @@
       "e-Gazette - MHA extraordinary",
       "e-Gazette - MeitY"
     ],
-    "last_server_run": "2026-12-20T02:02:03.846084+00:00",
+    "last_server_run": "2026-12-20T02:16:24.714629+00:00",
     "pages": {
       "https://www.enforcementdirectorate.gov.in/performance/performance-summary/": {
         "checked": "2026-12-20T01:47:45.485187+00:00",
@@ -71599,16 +71625,8 @@
     ],
     "gazette_scanned": [],
     "health": {},
-    "last_run": "2026-12-20T02:03:24.072156+00:00",
+    "last_run": "2026-12-20T02:18:48.488778+00:00",
     "seen": [
-      "x:2133241424246358372",
-      "x:2133242136703508614",
-      "x:2133243045835612619",
-      "x:2133243066526077217",
-      "x:2133243282746667156",
-      "x:2133243332881227783",
-      "x:2133244122115052017",
-      "x:2133244170760577268",
       "x:2133244198220644362",
       "x:2133244390567231668",
       "x:2133244580162347354",
@@ -74600,7 +74618,15 @@
       "x:2134461889992442045",
       "x:2134464147928822054",
       "x:2134464464070340813",
-      "x:2134467392042602622"
+      "x:2134467392042602622",
+      "x:2134468829879365698",
+      "x:2134468836392833426",
+      "x:2134470609048621368",
+      "x:2134471365604557230",
+      "x:2134472461433618575",
+      "x:2134472660629569886",
+      "x:2134472736366096655",
+      "x:2134472767781453884"
     ],
     "source_failures": {},
     "sources": []
