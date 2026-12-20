@@ -1,30 +1,7 @@
 {
   "ai_last_fail": "2026-12-15T22:31:43.968886+00:00",
-  "ai_last_ok": "2026-12-20T11:17:25.072786+00:00",
+  "ai_last_ok": "2026-12-20T11:35:00.410889+00:00",
   "alerted": [
-    {
-      "at": "2026-12-11T11:46:08.422323+00:00",
-      "handle": "REG CCI",
-      "headline": "CCI terminates Bain Capital and RMZ merger filing",
-      "tier": 1,
-      "url": "https://www.cci.gov.in/combination/order/details/summary/1817/0/orders-section31",
-      "words": [
-        "advisors",
-        "aif",
-        "bain",
-        "capital",
-        "cci",
-        "decision",
-        "gss",
-        "infotechpark",
-        "investment",
-        "limited",
-        "lvf",
-        "manager",
-        "merger",
-        "millennia"
-      ]
-    },
     {
       "at": "2026-12-11T12:32:35.514146+00:00",
       "handle": "News: Big tech platforms",
@@ -7478,6 +7455,24 @@
         "markets",
         "razorpay",
         "through"
+      ]
+    },
+    {
+      "at": "2026-12-20T11:31:51.529026+00:00",
+      "handle": "News: Global AI",
+      "headline": "OpenAI faces increased demands from lenders amid growing doubts",
+      "tier": 0,
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOTldDUXdEdzBLMDRtR1YxbDJzc0VVMkV6bGZYWjVVZ05XQjl3Q0Nzbnh6SDg4QTJZa2dPZnBnOTZIeS1iX29oVkNZczhfM3psN2JWbVc3SUdBQ0lTUG93ZllxRHRWaUl1LXpvREdta3QyM20zUjNHOG9WMC1XZ09XQzdLMHc?oc=5",
+      "words": [
+        "about",
+        "demands",
+        "doubts",
+        "faces",
+        "future",
+        "grow",
+        "harsher",
+        "lenders",
+        "openai"
       ]
     }
   ],
@@ -18190,7 +18185,7 @@
       },
       "warned": "2026-12-20T10:17:34.198589+00:00"
     },
-    "last_run": "2026-12-20T11:17:35.393079+00:00",
+    "last_run": "2026-12-20T11:33:29.539992+00:00",
     "pib_mark": 2352096,
     "seen": [
       "page:https://irdai.gov.in/documents/37343/366347/Press+release+on+08-04-2022.pdf/2acd7e22-91e5-74ed-ba49-8c1b1933f824",
@@ -21292,10 +21287,6 @@
     "nano-banana-pro-preview": "2026-12-08T05:20:02.404319+00:00"
   },
   "handled": [
-    "1797221615455",
-    "1797223743686",
-    "1797224671498",
-    "1797140615389",
     "1797144023980",
     "1797204194652",
     "1797214151968",
@@ -25904,7 +25895,9 @@
     "1797678260919",
     "1797678307024",
     "1797678960088",
-    "1797721334029",
+    "1797679740947",
+    "1797698363521",
+    "1797727005522",
     "1751544000582",
     "1752163200631",
     "1752580800211",
@@ -27110,7 +27103,6 @@
     "1797624047389",
     "1797644764351",
     "1797660623794",
-    "1797679740947",
     "1797680701453",
     "1797681301491",
     "1797681702143",
@@ -27138,7 +27130,6 @@
     "1797696195372",
     "1797697398504",
     "1797697795651",
-    "1797698363521",
     "1797698833196",
     "1797700438860",
     "1797701451654",
@@ -27153,12 +27144,12 @@
     "1797714678378",
     "1797715337282",
     "1797720190713",
+    "1797721334029",
     "1797722614416",
     "1797725116113",
     "1797725358926",
     "1797725880177",
     "1797726240430",
-    "1797727005522",
     "1797727504680",
     "1797731157383",
     "1797731327211",
@@ -27213,10 +27204,14 @@
     "1797760826326",
     "1797760843047",
     "1797761138630",
+    "1797761585979",
     "1797762071446",
     "1797762250607",
     "1797762600697",
     "1797764401056",
+    "1797765075746",
+    "1797765916634",
+    "1797765969671",
     "2344201",
     "2344284",
     "2344307",
@@ -27293,8 +27288,8 @@
     "2351924",
     "2352088"
   ],
-  "last_digest_hour": "2026-12-20T16",
-  "last_success": "2026-12-20T11:16:25.575473+00:00",
+  "last_digest_hour": "2026-12-20T17",
+  "last_success": "2026-12-20T11:31:51.623754+00:00",
   "national": {
     "alerted": [
       {
@@ -37999,11 +37994,12 @@
     ],
     "health": {
       "down": {
+        "RBI notifications": "2026-12-20T11:33:08.826686+00:00",
         "State: Uttar Pradesh": "2026-12-16T09:34:13.861191+00:00"
       },
       "warned": "2026-12-20T10:17:08.904614+00:00"
     },
-    "last_run": "2026-12-20T11:17:15.198911+00:00",
+    "last_run": "2026-12-20T11:33:10.356997+00:00",
     "pib_mark": 2352096,
     "seen": [
       "pib:2345500",
@@ -41008,6 +41004,9 @@
       "pib:2352096"
     ],
     "source_failures": {
+      "RBI notifications": {
+        "count": 1
+      },
       "State: Uttar Pradesh": {
         "count": 18,
         "until": "2026-12-20T12:17:13.812602+00:00"
@@ -41069,26 +41068,7 @@
       "site: WTO"
     ]
   },
-  "news_queue": [
-    {
-      "headline": "OpenAI faces increased demands from lenders amid growing doubts",
-      "post": {
-        "created_at": "2026-12-20T11:00:01+00:00",
-        "handle": "News: Global AI",
-        "id": "1797764401056",
-        "is_reply": false,
-        "is_repost": false,
-        "likes": 0,
-        "origin": "Financial Times",
-        "reposts": 0,
-        "text": "OpenAI faces harsher demands from lenders as doubts about its future grow",
-        "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOTldDUXdEdzBLMDRtR1YxbDJzc0VVMkV6bGZYWjVVZ05XQjl3Q0Nzbnh6SDg4QTJZa2dPZnBnOTZIeS1iX29oVkNZczhfM3psN2JWbVc3SUdBQ0lTUG93ZllxRHRWaUl1LXpvREdta3QyM20zUjNHOG9WMC1XZ09XQzdLMHc?oc=5"
-      },
-      "queued_at": "2026-12-20T11:16:25.458675+00:00",
-      "score": 8.0,
-      "why": "Lender pressure on major AI labs is a significant industry development."
-    }
-  ],
+  "news_queue": [],
   "page_links": {
     "Airtel": {
       "https://www.airtel.in/press-release/01-2016/airtel-expands-its-4g-footprint-across-15-towns-in-punjab-for-mobile-customers": "2026-09-17T07:46:50.716356+00:00",
@@ -42400,9 +42380,9 @@
     "microsoft service status": 1797260489873,
     "mistral ai": 1797508806910,
     "naukri": 1797417646500,
-    "news: big tech platforms": 1797762250607,
+    "news: big tech platforms": 1797765916634,
     "news: consumer internet india": 1797758888846,
-    "news: global ai": 1797764401056,
+    "news: global ai": 1797765969671,
     "news: global chips": 1797759052550,
     "news: global it services": 1797631200223,
     "news: india ai deeptech": 1797758888846,
@@ -56614,7 +56594,7 @@
         ]
       }
     },
-    "at": "2026-12-20T16:48:21.491798+05:30",
+    "at": "2026-12-20T17:04:23.691553+05:30",
     "missing": {},
     "pending": [
       {
@@ -56646,7 +56626,7 @@
       "e-Gazette - MHA extraordinary",
       "e-Gazette - MeitY"
     ],
-    "last_server_run": "2026-12-20T11:16:26.651877+00:00",
+    "last_server_run": "2026-12-20T11:31:52.603938+00:00",
     "pages": {
       "https://www.enforcementdirectorate.gov.in/performance/performance-summary/": {
         "checked": "2026-12-20T10:32:50.169132+00:00",
@@ -56786,7 +56766,7 @@
       },
       "last": {
         "calendar": "2026-12-20T06:47:17.966093+00:00",
-        "ls_reports": "2026-12-20T09:32:32.759111+00:00",
+        "ls_reports": "2026-12-20T11:32:51.122197+00:00",
         "rs_committee_press": "2026-12-20T10:32:35.798531+00:00",
         "rs_press": "2026-12-20T10:32:30.989237+00:00",
         "rs_reports": "2026-12-20T10:32:25.940364+00:00",
@@ -71549,19 +71529,8 @@
     ],
     "gazette_scanned": [],
     "health": {},
-    "last_run": "2026-12-20T11:17:27.164477+00:00",
+    "last_run": "2026-12-20T11:33:18.208063+00:00",
     "seen": [
-      "x:2133461722157785172",
-      "x:2133461741103423836",
-      "x:2133461865762005064",
-      "x:2133462042191487204",
-      "x:2133462112433565972",
-      "x:2133462329560047989",
-      "x:2133462812743938520",
-      "x:2133462873926259061",
-      "x:2133462914854211779",
-      "x:2133462950673547701",
-      "x:2133463061642314118",
       "x:2133463066683842993",
       "x:2133463158169997509",
       "x:2133463986259812636",
@@ -74550,7 +74519,18 @@
       "x:2134607214216376463",
       "x:2134607359624499488",
       "x:2134607605167530154",
-      "x:2134607923615551948"
+      "x:2134607923615551948",
+      "x:2134608395072135538",
+      "x:2134609026499633570",
+      "x:2134609368805245317",
+      "x:2134609391542538743",
+      "x:2134609689312993436",
+      "x:2134610084487700592",
+      "x:2134610162841534587",
+      "x:2134610837474279897",
+      "x:2134611452241777139",
+      "x:2134611596089659863",
+      "x:2134611740600246772"
     ],
     "source_failures": {},
     "sources": []
