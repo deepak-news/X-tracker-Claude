@@ -1,6 +1,6 @@
 {
   "ai_last_fail": "2026-12-15T22:31:43.968886+00:00",
-  "ai_last_ok": "2026-12-20T04:03:52.760719+00:00",
+  "ai_last_ok": "2026-12-20T04:18:12.644192+00:00",
   "alerted": [
     {
       "at": "2026-12-11T10:35:06.001964+00:00",
@@ -7483,29 +7483,6 @@
   ],
   "bureau": {
     "alerted": [
-      {
-        "at": "2026-12-03T15:38:03.467000+00:00",
-        "handle": "PIB Ministry of Commerce & Industry",
-        "headline": "Commerce Minister Piyush Goyal sets one trillion dollar export target for current fiscal",
-        "tier": 1,
-        "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2345368",
-        "words": [
-          "commerce",
-          "current",
-          "exports",
-          "financial",
-          "goyal",
-          "industry",
-          "minister",
-          "ministry",
-          "piyush",
-          "shri",
-          "targets",
-          "trillion",
-          "union",
-          "year"
-        ]
-      },
       {
         "at": "2026-12-03T16:18:45.628204+00:00",
         "handle": "PMO",
@@ -16180,6 +16157,27 @@
           "raksha",
           "talks"
         ]
+      },
+      {
+        "at": "2026-12-20T04:18:15.469923+00:00",
+        "handle": "PIB Ministry of Defence",
+        "headline": "Indian Air Force to induct indigenous HTT-40 basic trainer at Tambaram",
+        "tier": 1,
+        "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2352019",
+        "words": [
+          "air",
+          "ankur",
+          "basic",
+          "defence",
+          "force",
+          "htt",
+          "indigenous",
+          "induct",
+          "ministry",
+          "station",
+          "tambaram",
+          "trainer"
+        ]
       }
     ],
     "gazette_mark": 278965,
@@ -18191,10 +18189,9 @@
       },
       "warned": "2026-12-19T10:14:13.122022+00:00"
     },
-    "last_run": "2026-12-20T04:03:55.230815+00:00",
-    "pib_mark": 2352018,
+    "last_run": "2026-12-20T04:18:15.471291+00:00",
+    "pib_mark": 2352019,
     "seen": [
-      "site:ECI|eci:18844",
       "site:Delhi Police press releases|dp-press:12/3/2026 12:00:00 AM|SOUTH DISTRICT POLICE INTENSIFIES ANTI DRUG AWARENESS CAMPAIGN UNDER \u201cNASHA NOT COOL 2.0\u201d EDUCATIONAL INSTITUTIONS AND COMMUNITY JOIN HANDS FOR A DRUG FREE INDIA",
       "watch:synopsis:LS|2026-12-03|Synopsis",
       "site:Delhi Police press releases|dp-press:12/3/2026 12:00:00 AM|SOUTH DISTRICT POLICE CONDUCTS WOMEN AND CHILD SAFETY AND CYBER AWARENESS PROGRAMMES",
@@ -21193,7 +21190,8 @@
       "site:ai:UN News|https://news.un.org/feed/view/en/story/2026/12/1169035",
       "site:ai:UN News|https://news.un.org/feed/view/en/story/2026/12/1169022",
       "site:GDACS disaster alerts|http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1583419",
-      "pib:2352018"
+      "pib:2352018",
+      "pib:2352019"
     ],
     "source_failures": {
       "State: Uttar Pradesh": {
@@ -21293,10 +21291,6 @@
     "nano-banana-pro-preview": "2026-12-08T05:20:02.404319+00:00"
   },
   "handled": [
-    "1797179756647",
-    "1797194124395",
-    "1797202860936",
-    "1797214066711",
     "1797216872392",
     "1797217560082",
     "1797132968000",
@@ -25888,11 +25882,10 @@
     "1797696290564",
     "1797729580823",
     "1797736980374",
-    "1797660600495",
-    "1797666726851",
     "1797683865691",
     "1797690720453",
     "1797721334029",
+    "1797684167775",
     "1751544000582",
     "1752163200631",
     "1752580800211",
@@ -27112,6 +27105,7 @@
     "1797657981069",
     "1797658327509",
     "1797659600003",
+    "1797660600495",
     "1797660623794",
     "1797661978423",
     "1797662621288",
@@ -27121,6 +27115,8 @@
     "1797664858925",
     "1797666135384",
     "1797666690506",
+    "1797666726851",
+    "1797667516397",
     "1797667835340",
     "1797667942752",
     "1797668100491",
@@ -27154,7 +27150,6 @@
     "1797683700534",
     "1797684039198",
     "1797684167172",
-    "1797684167775",
     "1797684312135",
     "1797685230347",
     "1797685525131",
@@ -27219,6 +27214,9 @@
     "1797737633610",
     "1797738600785",
     "1797738785097",
+    "1797739093132",
+    "1797739538244",
+    "1797739788110",
     "2344201",
     "2344284",
     "2344307",
@@ -27295,32 +27293,9 @@
     "2351924"
   ],
   "last_digest_hour": "2026-12-20T09",
-  "last_success": "2026-12-20T04:01:44.919342+00:00",
+  "last_success": "2026-12-20T04:16:38.858075+00:00",
   "national": {
     "alerted": [
-      {
-        "at": "2026-11-24T11:59:58.932206+00:00",
-        "handle": "Delhi Police press releases",
-        "headline": "Cryptocurrency fraud syndicate busted, four arrested, \u20b95 lakh refunded",
-        "tier": 1,
-        "url": "https://delhipolice.gov.in/Images/newpressrelease/35886_24%2011%2026%20SWD%20PS%20CYBER%20FRAUDSTERS.pdf",
-        "words": [
-          "busted",
-          "cryptocurrency",
-          "cyber",
-          "delhi",
-          "distric",
-          "district",
-          "fraud",
-          "fraudsters",
-          "links",
-          "phishing",
-          "police",
-          "press",
-          "releases",
-          "south"
-        ]
-      },
       {
         "at": "2026-11-24T11:59:58.932206+00:00",
         "handle": "Delhi Police press releases",
@@ -35995,6 +35970,27 @@
           "south",
           "usgs"
         ]
+      },
+      {
+        "at": "2026-12-20T04:17:59.913789+00:00",
+        "handle": "PIB Ministry of Defence",
+        "headline": "Indian Air Force to induct indigenous HTT-40 basic trainer aircraft",
+        "tier": 1,
+        "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2352019",
+        "words": [
+          "air",
+          "ankur",
+          "basic",
+          "defence",
+          "force",
+          "htt",
+          "indigenous",
+          "induct",
+          "ministry",
+          "station",
+          "tambaram",
+          "trainer"
+        ]
       }
     ],
     "gazette_mark": 278965,
@@ -38006,10 +38002,9 @@
       },
       "warned": "2026-12-19T10:12:12.238352+00:00"
     },
-    "last_run": "2026-12-20T04:03:33.755864+00:00",
-    "pib_mark": 2352018,
+    "last_run": "2026-12-20T04:17:59.915030+00:00",
+    "pib_mark": 2352019,
     "seen": [
-      "gazette:CG-KA-E-01122026-278350",
       "gazette:CG-RJ-E-01122026-278354",
       "gazette:CG-DL-E-01122026-278355",
       "gazette:CG-CG-E-02122026-278361",
@@ -40498,10 +40493,11 @@
       "site:Delhi Police press releases|dp-press:12/19/2026 12:00:00 AM|JAN SUNWAI CUM JAN SAMVAD PROGRAMME HELD AT VILLAGE PANDWALA KALAN BY DWARKA DISTRICT POLICE TO ADDRESS PUBLIC GRIEVANCES AND PROMOTE AWARENESS ABOUT DRUG ABUSE, WOMEN'S SAFETY AND CYBER SECURITY.",
       "quake:ncs:UkZIbHVkb3BZekxJWTBrVElWcEpiUT09",
       "watch:bulletin:LS|2026-12-19|Bulletin-II",
-      "page:https://www.pmindia.gov.in/en/news_updates/pm-remembers-the-legendary-singer-mohammed-rafi-on-his-100th-birth-anniversary",
-      "page:https://www.pmindia.gov.in/en/news_updates/pms-interaction-with-beneficiaries-and-speech-while-distribution-of-property-cards-under-svamitva-scheme",
       "page:https://www.pmindia.gov.in/en/news_updates/pms-address-to-the-indian-community-in-new-zealand",
       "page:https://www.pmindia.gov.in/en/news_updates/pm-leads-the-national-observance-of-the-12th-international-day-of-yoga-from-red-road-in-kolkata-west-bengal",
+      "quake:ncs:ZEliSnNnb2MzeVhXWmJZZjhVRHZBUT09",
+      "page:https://www.pmindia.gov.in/en/news_updates/pm-remembers-the-legendary-singer-mohammed-rafi-on-his-100th-birth-anniversary",
+      "page:https://www.pmindia.gov.in/en/news_updates/pms-interaction-with-beneficiaries-and-speech-while-distribution-of-property-cards-under-svamitva-scheme",
       "feed:https://www.telangana.gov.in/news/press-releases/2026/12/honble-cm-sri-a-revanth-reddy-participated-in-the-virtual-groundbreaking-ceremony-of-meil-groups-proposed-%e2%82%b910000-crore-integrated-electric-vehicle-manufacturing-ecosystem-i/",
       "feed:https://www.telangana.gov.in/news/press-releases/2026/12/honble-cm-sri-a-revanth-reddy-participates-in-the-valedictory-session-of-invest-telangana-global-summit-2026-at-bharat-future-city-hyd/",
       "feed:https://www.telangana.gov.in/news/press-releases/2026/12/honble-cm-sri-a-revanth-reddy-with-honble-union-sports-minister-dr-mansukh-mandaviya-participates-in-the-inaugural-ceremony-of-the-8th-edition-of-khelo-india-youth-games-telangan/",
@@ -41001,14 +40997,14 @@
       "page:https://www.pmindia.gov.in/en/news_updates/pm-congratulates-roosevelt-skerrit-on-his-re-election-as-prime-minister-of-dominica",
       "gazette:CG-DL-E-19122026-278963",
       "mea:42093",
-      "quake:ncs:ZEliSnNnb2MzeVhXWmJZZjhVRHZBUT09",
       "site:ai:UN News|https://news.un.org/feed/view/en/story/2026/12/1169035",
       "site:ai:UN News|https://news.un.org/feed/view/en/story/2026/12/1169022",
       "site:ai:UN News|https://news.un.org/feed/view/en/story/2026/12/1169034",
       "quake:usgs:us7000u7bn",
       "site:GDACS disaster alerts|http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1583419",
       "quake:usgs:us7000u7ci",
-      "pib:2352018"
+      "pib:2352018",
+      "pib:2352019"
     ],
     "source_failures": {
       "State: Uttar Pradesh": {
@@ -42384,15 +42380,15 @@
     "microsoft service status": 1797260489873,
     "mistral ai": 1797508806910,
     "naukri": 1797417646500,
-    "news: big tech platforms": 1797738785097,
+    "news: big tech platforms": 1797739538244,
     "news: consumer internet india": 1797727504680,
     "news: global ai": 1797731794897,
-    "news: global chips": 1797737633610,
+    "news: global chips": 1797739788110,
     "news: global it services": 1797631200223,
     "news: india ai deeptech": 1797731327211,
     "news: india edtech gaming": 1797686865489,
     "news: india fintech": 1797721334029,
-    "news: india semiconductors": 1797646944147,
+    "news: india semiconductors": 1797667516397,
     "news: india tech policy": 1797734591380,
     "news: india telecom": 1797711690077,
     "news: indian it majors": 1797734030493,
@@ -56598,7 +56594,7 @@
         ]
       }
     },
-    "at": "2026-12-20T09:34:51.297658+05:30",
+    "at": "2026-12-20T09:49:06.773034+05:30",
     "missing": {},
     "pending": [
       {
@@ -56638,7 +56634,7 @@
       "e-Gazette - MHA extraordinary",
       "e-Gazette - MeitY"
     ],
-    "last_server_run": "2026-12-20T04:01:46.013456+00:00",
+    "last_server_run": "2026-12-20T04:16:39.921207+00:00",
     "pages": {
       "https://www.enforcementdirectorate.gov.in/performance/performance-summary/": {
         "checked": "2026-12-20T04:03:12.483567+00:00",
@@ -71574,10 +71570,8 @@
     ],
     "gazette_scanned": [],
     "health": {},
-    "last_run": "2026-12-20T04:03:42.795139+00:00",
+    "last_run": "2026-12-20T04:18:05.736803+00:00",
     "seen": [
-      "x:2133250651065033016",
-      "x:2133250788680216703",
       "x:2133251232886395205",
       "x:2133251258190578069",
       "x:2133251712026906904",
@@ -74575,7 +74569,9 @@
       "x:2134498065071722595",
       "x:2134499034211737644",
       "x:2134499036690354489",
-      "x:2134499098825007412"
+      "x:2134499098825007412",
+      "x:2134501545492582417",
+      "x:2134501885432541332"
     ],
     "source_failures": {},
     "sources": []
