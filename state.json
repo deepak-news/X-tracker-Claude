@@ -1,6 +1,6 @@
 {
   "ai_last_fail": "2026-12-15T22:31:43.968886+00:00",
-  "ai_last_ok": "2026-12-20T19:03:27.711065+00:00",
+  "ai_last_ok": "2026-12-20T19:19:03.529519+00:00",
   "alerted": [
     {
       "at": "2026-12-11T14:31:27.477804+00:00",
@@ -18191,12 +18191,9 @@
       },
       "warned": "2026-12-20T10:17:34.198589+00:00"
     },
-    "last_run": "2026-12-20T19:03:37.953271+00:00",
+    "last_run": "2026-12-20T19:19:04.175348+00:00",
     "pib_mark": 2352188,
     "seen": [
-      "feed:https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64112",
-      "feed:https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13767&Mode=0",
-      "gazette:SG-DL-E-01122026-278293",
       "feed:https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64113",
       "feed:https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64114",
       "gazette:CG-DL-E-01122026-278322",
@@ -20719,6 +20716,9 @@
       "site:Delhi Police press releases|dp-press:12/20/2026 12:00:00 AM|SNATCHING CASE WORKED OUT BY PS DAYALPUR NOTORIOUS SNATCHER, A BC OF PS DAYALPUR, ARRESTED",
       "site:Delhi Police press releases|dp-press:12/20/2026 12:00:00 AM|SOUTH EAST DISTRICT POLICE CONDUCTS PINK FORCE SCOOTY AND FOOT PATROLLING TO REINFORCE WOMEN\u2019S SAFETY",
       "site:Delhi Police press releases|dp-press:12/20/2026 12:00:00 AM|ROBBERY CASE WORKED OUT BY PS HARSH VIHAR TWO ACCUSED PERSONS ARRESTED",
+      "page:https://www.pmindia.gov.in/en/news_updates/immediately-upon-return-from-four-nation-visit-pm-chairs-high-level-meeting-at-airport-to-review-ongoing-rescue-and-recovery-operations-at-chinakuri-no-3-mine-of-eastern-coalfields-limited-in-asanso",
+      "page:https://www.pmindia.gov.in/en/news_updates/pm-highlights-economic-growth-and-vast-opportunities-for-youth-from-three-trade-deals-concluded-this-week",
+      "page:https://www.pmindia.gov.in/en/news_updates/pm-shares-an-article-by-union-minister-shri-piyush-goyal-highlighting-how-the-india-eu-fta-will-boost-exports-strengthen-domestic-value-chains-and-create-jobs",
       "page:https://www.pmindia.gov.in/en/news_updates/pms-interaction-with-beneficiaries-and-speech-while-distribution-of-property-cards-under-svamitva-scheme",
       "page:https://www.pmindia.gov.in/en/news_updates/pm-remembers-the-legendary-singer-mohammed-rafi-on-his-100th-birth-anniversary",
       "feed:https://www.telangana.gov.in/news/press-releases/2026/12/honble-cm-sri-a-revanth-reddy-participated-in-the-virtual-groundbreaking-ceremony-of-meil-groups-proposed-%e2%82%b910000-crore-integrated-electric-vehicle-manufacturing-ecosystem-i/",
@@ -21098,10 +21098,7 @@
       "feed:https://www.sebi.gov.in/enforcement/orders/dec-2026/appeal-no-7188-of-2026-filed-by-hemant-chhajer_106347.html",
       "feed:https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64216",
       "mea:42089",
-      "page:https://www.pmindia.gov.in/en/news_updates/immediately-upon-return-from-four-nation-visit-pm-chairs-high-level-meeting-at-airport-to-review-ongoing-rescue-and-recovery-operations-at-chinakuri-no-3-mine-of-eastern-coalfields-limited-in-asanso",
-      "page:https://www.pmindia.gov.in/en/news_updates/pm-highlights-economic-growth-and-vast-opportunities-for-youth-from-three-trade-deals-concluded-this-week",
       "feed:https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64217",
-      "page:https://www.pmindia.gov.in/en/news_updates/pm-shares-an-article-by-union-minister-shri-piyush-goyal-highlighting-how-the-india-eu-fta-will-boost-exports-strengthen-domestic-value-chains-and-create-jobs",
       "feed:https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64218",
       "feed:https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64219",
       "feed:https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64221",
@@ -21193,7 +21190,10 @@
       "watch:lob:LS|2026-12-21|List Of Business",
       "watch:papers:LS|2026-12-21|Papers To Be Laid",
       "watch:lob:RS|2026-12-21|List of Business",
-      "watch:lob:LS|2026-12-21|Revised List of Business"
+      "watch:lob:LS|2026-12-21|Revised List of Business",
+      "page:https://www.pmindia.gov.in/en/news_updates/pm-condoles-the-loss-of-lives-due-to-a-mishap-in-surat-gujarat",
+      "page:https://www.pmindia.gov.in/en/news_updates/prime-minister-condoles-the-passing-of-senior-journalist-and-author-shri-achyutanand-mishra-ji",
+      "page:https://www.pmindia.gov.in/en/news_updates/pm-highlights-global-opportunities-opened-up-by-three-recent-trade-agreements"
     ],
     "source_failures": {
       "State: Uttar Pradesh": {
@@ -21293,7 +21293,6 @@
     "nano-banana-pro-preview": "2026-12-08T05:20:02.404319+00:00"
   },
   "handled": [
-    "1797214415039",
     "1797215460793",
     "1797216016738",
     "1797223398069",
@@ -25875,31 +25874,21 @@
     "1797704696693",
     "1797738785097",
     "1797782274532",
-    "1797785861207",
     "1797705686054",
     "1797725880177",
     "1797736955828",
     "1797768600684",
     "1797786233028",
-    "1797787553897",
     "1797710757601",
     "1797733995778",
-    "1797736980622",
-    "1797739156403",
     "1797745948165",
-    "1797759052550",
-    "1797771197805",
-    "1797772265334",
-    "1797772768000",
-    "1797778860612",
     "1797781162449",
-    "1797787565532",
     "1797787873319",
-    "1797788220846",
-    "1797788394684",
     "1797789996567",
-    "1797791048032",
     "1797791649155",
+    "1797725116113",
+    "1797741633595",
+    "1797772450033",
     "1751544000582",
     "1752163200631",
     "1752580800211",
@@ -27109,7 +27098,6 @@
     "1797714678378",
     "1797719894230",
     "1797721334029",
-    "1797725116113",
     "1797725358926",
     "1797726240430",
     "1797727504680",
@@ -27121,13 +27109,14 @@
     "1797734591380",
     "1797735780360",
     "1797736401777",
+    "1797736980622",
     "1797737403877",
     "1797737633610",
     "1797738600785",
+    "1797739156403",
     "1797740160803",
     "1797740271973",
     "1797740365498",
-    "1797741633595",
     "1797744790000",
     "1797745920549",
     "1797746823931",
@@ -27146,6 +27135,7 @@
     "1797758553041",
     "1797758700169",
     "1797758888846",
+    "1797759052550",
     "1797759360326",
     "1797760843047",
     "1797761138630",
@@ -27173,10 +27163,12 @@
     "1797770160568",
     "1797770893100",
     "1797771154333",
+    "1797771197805",
     "1797772020789",
     "1797772130037",
+    "1797772265334",
     "1797772385090",
-    "1797772450033",
+    "1797772768000",
     "1797773520618",
     "1797773866336",
     "1797774313710",
@@ -27190,6 +27182,7 @@
     "1797776640346",
     "1797777480537",
     "1797778252427",
+    "1797778860612",
     "1797779072563",
     "1797780474822",
     "1797781216935",
@@ -27206,18 +27199,25 @@
     "1797785677135",
     "1797785701437",
     "1797785805926",
+    "1797785861207",
     "1797786867047",
+    "1797787553897",
+    "1797787565532",
     "1797787710327",
     "1797787765268",
     "1797787931819",
+    "1797788220846",
+    "1797788394684",
     "1797788976122",
     "1797790080747",
     "1797790496984",
     "1797790504649",
+    "1797791048032",
     "1797791115449",
     "1797791401383",
     "1797792317982",
     "1797793158567",
+    "1797793200185",
     "2344201",
     "2344284",
     "2344307",
@@ -27295,32 +27295,9 @@
     "2352088"
   ],
   "last_digest_hour": "2026-12-21T00",
-  "last_success": "2026-12-20T19:01:59.174721+00:00",
+  "last_success": "2026-12-20T19:16:23.902557+00:00",
   "national": {
     "alerted": [
-      {
-        "at": "2026-11-24T18:22:14.918542+00:00",
-        "handle": "IRDAI",
-        "headline": "IRDAI forms study groups to improve health insurance claim transparency",
-        "tier": 1,
-        "url": "https://irdai.gov.in/documents/37343/366347/Press+release+-+IRDAI+forms+two+study+groups+to+enhance+transparency+and+strengthen+accountability+in+health+insurance+claims.pdf/21cbd70f-fc2f-acc3-4636-4b3411389f04",
-        "words": [
-          "accountability",
-          "article",
-          "claims",
-          "enhance",
-          "forms",
-          "groups",
-          "health",
-          "insurance",
-          "irdai",
-          "press",
-          "published",
-          "regulatory",
-          "release",
-          "strengthen"
-        ]
-      },
       {
         "at": "2026-11-24T18:22:14.918542+00:00",
         "handle": "UN News",
@@ -35993,6 +35970,24 @@
           "right",
           "righting"
         ]
+      },
+      {
+        "at": "2026-12-20T19:18:47.365665+00:00",
+        "handle": "PMO",
+        "headline": "Prime Minister condoles loss of lives in Surat mishap and announces relief",
+        "tier": 1,
+        "url": "https://www.pmindia.gov.in/en/news_updates/pm-condoles-the-loss-of-lives-due-to-a-mishap-in-surat-gujarat",
+        "words": [
+          "condoles",
+          "due",
+          "gujarat",
+          "lives",
+          "loss",
+          "mishap",
+          "pmo",
+          "published",
+          "surat"
+        ]
       }
     ],
     "gazette_mark": 278965,
@@ -38004,12 +37999,9 @@
       },
       "warned": "2026-12-20T10:17:08.904614+00:00"
     },
-    "last_run": "2026-12-20T19:03:22.393872+00:00",
+    "last_run": "2026-12-20T19:18:47.366725+00:00",
     "pib_mark": 2352188,
     "seen": [
-      "pib:2345565",
-      "pib:2345673",
-      "pib:2345683",
       "pib:2345679",
       "pib:2345721",
       "pib:2345736",
@@ -40472,6 +40464,9 @@
       "site:Delhi Police press releases|dp-press:12/20/2026 12:00:00 AM|SPECIAL CP SHRI DEVESH CHANDRA SRIVASTAVA INTERACTS WITH STUDENTS AT VIDYA BAL BHAWAN SENIOR SECONDARY SCHOOL, EMPHASISES SAFETY, RESPONSIBILITY AND SOCIAL VALUES",
       "site:Delhi Police press releases|dp-press:12/20/2026 12:00:00 AM|SOUTH EAST DISTRICT POLICE CONDUCTS PINK FORCE SCOOTY AND FOOT PATROLLING TO REINFORCE WOMEN\u2019S SAFETY",
       "site:Delhi Police press releases|dp-press:12/20/2026 12:00:00 AM|SNATCHING CASE WORKED OUT BY PS DAYALPUR NOTORIOUS SNATCHER, A BC OF PS DAYALPUR, ARRESTED",
+      "page:https://www.pmindia.gov.in/en/news_updates/immediately-upon-return-from-four-nation-visit-pm-chairs-high-level-meeting-at-airport-to-review-ongoing-rescue-and-recovery-operations-at-chinakuri-no-3-mine-of-eastern-coalfields-limited-in-asanso",
+      "page:https://www.pmindia.gov.in/en/news_updates/pm-highlights-economic-growth-and-vast-opportunities-for-youth-from-three-trade-deals-concluded-this-week",
+      "page:https://www.pmindia.gov.in/en/news_updates/pm-shares-an-article-by-union-minister-shri-piyush-goyal-highlighting-how-the-india-eu-fta-will-boost-exports-strengthen-domestic-value-chains-and-create-jobs",
       "page:https://www.pmindia.gov.in/en/news_updates/pm-remembers-the-legendary-singer-mohammed-rafi-on-his-100th-birth-anniversary",
       "page:https://www.pmindia.gov.in/en/news_updates/pms-interaction-with-beneficiaries-and-speech-while-distribution-of-property-cards-under-svamitva-scheme",
       "feed:https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13785&Mode=0",
@@ -40919,9 +40914,6 @@
       "feed:https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/general-remittance-dated-17-12-2026-against-pratik-rameshchandra-shah-pan-alwps7673q-defaulter-in-the-matter-of-platinum-corporations-ltd-under-recovery-certificate-no-582-of-2015_106337.html",
       "feed:http://www.presidentofindia.gov.in/speeches/address-honble-president-india-smt-droupadi-murmu-occasion-state-level-launch-initiative",
       "mea:42089",
-      "page:https://www.pmindia.gov.in/en/news_updates/immediately-upon-return-from-four-nation-visit-pm-chairs-high-level-meeting-at-airport-to-review-ongoing-rescue-and-recovery-operations-at-chinakuri-no-3-mine-of-eastern-coalfields-limited-in-asanso",
-      "page:https://www.pmindia.gov.in/en/news_updates/pm-highlights-economic-growth-and-vast-opportunities-for-youth-from-three-trade-deals-concluded-this-week",
-      "page:https://www.pmindia.gov.in/en/news_updates/pm-shares-an-article-by-union-minister-shri-piyush-goyal-highlighting-how-the-india-eu-fta-will-boost-exports-strengthen-domestic-value-chains-and-create-jobs",
       "feed:http://www.presidentofindia.gov.in/speeches/address-honble-president-india-smt-droupadi-murmu-3-rd-edition-auroville-literature",
       "feed:https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/order-in-respect-of-gharda-chemicals-ltd-issued-under-rc-3747-of-2021-drawn-against-chromatic-india-ltd_106356.html",
       "feed:https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/order-in-respect-of-vijay-chemical-industries-india-p-ltd-issued-under-rc-3747-of-2021-drawn-against-chromatic-india-ltd_106357.html",
@@ -41006,7 +40998,10 @@
       "watch:lob:LS|2026-12-21|Revised List of Business",
       "watch:papers:RS|2026-12-21|Papers To Be Laid",
       "watch:lob:LS|2026-12-21|List Of Business",
-      "watch:lob:RS|2026-12-21|List of Business"
+      "watch:lob:RS|2026-12-21|List of Business",
+      "page:https://www.pmindia.gov.in/en/news_updates/pm-highlights-global-opportunities-opened-up-by-three-recent-trade-agreements",
+      "page:https://www.pmindia.gov.in/en/news_updates/prime-minister-condoles-the-passing-of-senior-journalist-and-author-shri-achyutanand-mishra-ji",
+      "page:https://www.pmindia.gov.in/en/news_updates/pm-condoles-the-loss-of-lives-due-to-a-mishap-in-surat-gujarat"
     ],
     "source_failures": {
       "State: Uttar Pradesh": {
@@ -42384,8 +42379,8 @@
     "naukri": 1797417646500,
     "news: big tech platforms": 1797788976122,
     "news: consumer internet india": 1797791115449,
-    "news: global ai": 1797792317982,
-    "news: global chips": 1797791649155,
+    "news: global ai": 1797793200185,
+    "news: global chips": 1797793158567,
     "news: global it services": 1797790080747,
     "news: india ai deeptech": 1797777480537,
     "news: india edtech gaming": 1797779072563,
@@ -42423,9 +42418,7 @@
     "zoho": 1797602397729
   },
   "source_health": {
-    "down": {
-      "News: Global chips": "2026-12-20T19:01:52.906710+00:00"
-    }
+    "down": {}
   },
   "starlink_faq": {
     "articles": {
@@ -56598,7 +56591,7 @@
         ]
       }
     },
-    "at": "2026-12-21T00:34:35.671890+05:30",
+    "at": "2026-12-21T00:49:51.505849+05:30",
     "missing": {},
     "pending": []
   },
@@ -56621,17 +56614,17 @@
       "e-Gazette - MHA extraordinary",
       "e-Gazette - MeitY"
     ],
-    "last_server_run": "2026-12-20T19:02:00.109355+00:00",
+    "last_server_run": "2026-12-20T19:16:24.908870+00:00",
     "pages": {
       "https://www.enforcementdirectorate.gov.in/performance/performance-summary/": {
-        "checked": "2026-12-20T17:17:27.623429+00:00",
+        "checked": "2026-12-20T19:17:38.426121+00:00",
         "hash": "eac6b26a5cd6e9ac7f267bd88ce76f760e742c7852c6a223196cc04a575ff6ef",
         "lines": [
           "Sr.No | Title | Download"
         ]
       },
       "https://www.enforcementdirectorate.gov.in/performance/restitution-of-properties-assets/": {
-        "checked": "2026-12-20T17:17:19.809614+00:00",
+        "checked": "2026-12-20T19:17:30.478355+00:00",
         "hash": "88793739bdcf07239f85ad34eee8d947949c2cfb6c21d6adfb508d886f688b07",
         "lines": [
           "Sr. No. | Case Details | Quantum of Assets Restored (Rs. in Crore)",
@@ -56707,7 +56700,7 @@
         ]
       },
       "https://www.enforcementdirectorate.gov.in/performance/statistics/": {
-        "checked": "2026-12-20T17:17:23.655989+00:00",
+        "checked": "2026-12-20T19:17:34.315927+00:00",
         "hash": "7b3e28ce1fe3d4144d3c2ac8b8d392784ab8ea0889dd610a2bcd2c4902c1f6fe",
         "lines": [
           "Key details of PMLA cases up to 31.03.2026",
@@ -56762,10 +56755,10 @@
       "last": {
         "calendar": "2026-12-20T19:02:41.637406+00:00",
         "ls_reports": "2026-12-20T18:02:39.093045+00:00",
-        "rs_committee_press": "2026-12-20T17:17:14.244347+00:00",
-        "rs_press": "2026-12-20T17:17:09.016097+00:00",
-        "rs_reports": "2026-12-20T17:17:04.650183+00:00",
-        "rs_updates": "2026-12-20T17:17:15.886704+00:00"
+        "rs_committee_press": "2026-12-20T19:17:24.294248+00:00",
+        "rs_press": "2026-12-20T19:17:18.927146+00:00",
+        "rs_reports": "2026-12-20T19:17:12.565005+00:00",
+        "rs_updates": "2026-12-20T19:17:26.278655+00:00"
       }
     },
     "scanned": [
@@ -71447,7 +71440,7 @@
     ],
     "gazette_scanned": [],
     "health": {},
-    "last_run": "2026-12-20T19:03:28.534269+00:00",
+    "last_run": "2026-12-20T19:18:50.515665+00:00",
     "seen": [
       "x:2133523661600813470",
       "x:2133523762100445478",
