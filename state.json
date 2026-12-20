@@ -1,6 +1,6 @@
 {
   "ai_last_fail": "2026-12-15T22:31:43.968886+00:00",
-  "ai_last_ok": "2026-12-20T17:17:50.967998+00:00",
+  "ai_last_ok": "2026-12-20T17:21:53.943958+00:00",
   "alerted": [
     {
       "at": "2026-12-11T14:31:27.477804+00:00",
@@ -7484,29 +7484,6 @@
   ],
   "bureau": {
     "alerted": [
-      {
-        "at": "2026-12-04T03:48:23.131925+00:00",
-        "handle": "PIB Prime Minister's Office",
-        "headline": "Prime Minister welcomes parliamentary passage of women's reservation and delimitation bills in Rajya Sabha.",
-        "tier": 1,
-        "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2345443",
-        "words": [
-          "bharat",
-          "bills",
-          "milestone",
-          "minister",
-          "office",
-          "passage",
-          "prime",
-          "rajya",
-          "related",
-          "reservation",
-          "sabha",
-          "towards",
-          "viksit",
-          "welcomes"
-        ]
-      },
       {
         "at": "2026-12-04T05:04:26.917099+00:00",
         "handle": "PMO",
@@ -16180,6 +16157,29 @@
           "press",
           "psychotropic"
         ]
+      },
+      {
+        "at": "2026-12-20T17:21:56.048574+00:00",
+        "handle": "ISRO",
+        "headline": "ISRO successfully tests Crew Module Uprighting System for Gaganyaan mission",
+        "tier": 1,
+        "url": "https://www.isro.gov.in/Successful_Development_of_CMUS_Gaganyaan_G1_mission.html",
+        "words": [
+          "article",
+          "cmus",
+          "crew",
+          "development",
+          "ensuring",
+          "gaganyaan",
+          "important",
+          "isro",
+          "mission",
+          "module",
+          "one",
+          "position",
+          "right",
+          "righting"
+        ]
       }
     ],
     "gazette_mark": 278965,
@@ -18191,10 +18191,9 @@
       },
       "warned": "2026-12-20T10:17:34.198589+00:00"
     },
-    "last_run": "2026-12-20T17:18:03.197527+00:00",
+    "last_run": "2026-12-20T17:21:56.063630+00:00",
     "pib_mark": 2352158,
     "seen": [
-      "page:https://irdai.gov.in/documents/37343/366347/Press+Release-Sophisticated+Add-Ons+to+Motor+-+Own+Damage+policy.pdf/3ffbfa97-6979-d6d9-3d04-88cd397a56e2",
       "page:https://irdai.gov.in/documents/37343/366347/Press+Release+-+Insurance+product+approvals+made+easy.pdf/6e364de8-5ea1-2793-014a-126f1102fabc",
       "page:https://irdai.gov.in/documents/37343/366347/PRESS+RELEASE+dated+15.07.2022.pdf/6419856c-cbad-e15f-3446-a8557cdfe472",
       "page:https://irdai.gov.in/documents/37343/366347/IRDAI+eases+capital+requirement+under+PMJJBY.pdf/17bc642a-b720-77ad-c512-44ad71380c98",
@@ -21193,7 +21192,8 @@
       "pib:2352153",
       "page:https://www.pmindia.gov.in/en/news_updates/pm-extends-greetings-to-sashastra-seema-bal-personnel-on-their-raising-day",
       "pib:2352157",
-      "pib:2352158"
+      "pib:2352158",
+      "site:ai:ISRO|https://www.isro.gov.in/Successful_Development_of_CMUS_Gaganyaan_G1_mission.html"
     ],
     "source_failures": {
       "State: Uttar Pradesh": {
@@ -25878,19 +25878,22 @@
     "1797782611825",
     "1797698363521",
     "1797751512846",
-    "1797769975054",
     "1797780780972",
     "1797782221567",
     "1797698833196",
     "1797700438860",
     "1797721322275",
-    "1797739156403",
     "1797739788110",
     "1797745920549",
     "1797762071446",
     "1797765328240",
     "1797777788532",
     "1797779005525",
+    "1797720190713",
+    "1797725116113",
+    "1797725880177",
+    "1797741633595",
+    "1797772450033",
     "1751544000582",
     "1752163200631",
     "1752580800211",
@@ -27107,11 +27110,8 @@
     "1797711690077",
     "1797711960965",
     "1797714678378",
-    "1797720190713",
     "1797721334029",
-    "1797725116113",
     "1797725358926",
-    "1797725880177",
     "1797726240430",
     "1797727504680",
     "1797731157383",
@@ -27130,11 +27130,11 @@
     "1797738600785",
     "1797738785097",
     "1797739093132",
+    "1797739156403",
     "1797739752110",
     "1797740160803",
     "1797740271973",
     "1797740365498",
-    "1797741633595",
     "1797741660455",
     "1797744790000",
     "1797745555184",
@@ -27179,6 +27179,7 @@
     "1797768780416",
     "1797769609332",
     "1797769636834",
+    "1797769975054",
     "1797770156849",
     "1797770160166",
     "1797770160568",
@@ -27189,7 +27190,6 @@
     "1797772130037",
     "1797772265334",
     "1797772385090",
-    "1797772450033",
     "1797773520618",
     "1797773556100",
     "1797773866336",
@@ -27295,7 +27295,7 @@
     "2352088"
   ],
   "last_digest_hour": "2026-12-20T22",
-  "last_success": "2026-12-20T17:16:25.489769+00:00",
+  "last_success": "2026-12-20T17:20:49.680058+00:00",
   "national": {
     "alerted": [
       {
@@ -38004,7 +38004,7 @@
       },
       "warned": "2026-12-20T10:17:08.904614+00:00"
     },
-    "last_run": "2026-12-20T17:17:40.909960+00:00",
+    "last_run": "2026-12-20T17:21:38.635547+00:00",
     "pib_mark": 2352158,
     "seen": [
       "pib:2345613",
@@ -56596,7 +56596,7 @@
         ]
       }
     },
-    "at": "2026-12-20T22:48:52.671231+05:30",
+    "at": "2026-12-20T22:52:43.407910+05:30",
     "missing": {},
     "pending": []
   },
@@ -56619,7 +56619,7 @@
       "e-Gazette - MHA extraordinary",
       "e-Gazette - MeitY"
     ],
-    "last_server_run": "2026-12-20T17:16:26.553812+00:00",
+    "last_server_run": "2026-12-20T17:20:50.715760+00:00",
     "pages": {
       "https://www.enforcementdirectorate.gov.in/performance/performance-summary/": {
         "checked": "2026-12-20T17:17:27.623429+00:00",
@@ -71482,11 +71482,8 @@
     ],
     "gazette_scanned": [],
     "health": {},
-    "last_run": "2026-12-20T17:17:51.923359+00:00",
+    "last_run": "2026-12-20T17:21:45.406091+00:00",
     "seen": [
-      "x:2133516905805693264",
-      "x:2133517229480407527",
-      "x:2133517373974143461",
       "x:2133517437450510403",
       "x:2133517507634106593",
       "x:2133517545571602894",
@@ -74483,7 +74480,10 @@
       "x:2134697094078493082",
       "x:2134697745453924425",
       "x:2134697847828480377",
-      "x:2134698658671259658"
+      "x:2134698658671259658",
+      "x:2134699061672628302",
+      "x:2134699080546939066",
+      "x:2134699770623177114"
     ],
     "source_failures": {},
     "sources": []
