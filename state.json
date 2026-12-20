@@ -1,6 +1,6 @@
 {
   "ai_last_fail": "2026-12-15T22:31:43.968886+00:00",
-  "ai_last_ok": "2026-12-20T04:34:07.242036+00:00",
+  "ai_last_ok": "2026-12-20T04:47:38.655441+00:00",
   "alerted": [
     {
       "at": "2026-12-11T10:35:06.001964+00:00",
@@ -18189,12 +18189,9 @@
       },
       "warned": "2026-12-19T10:14:13.122022+00:00"
     },
-    "last_run": "2026-12-20T04:32:52.406571+00:00",
-    "pib_mark": 2352019,
+    "last_run": "2026-12-20T04:47:39.692444+00:00",
+    "pib_mark": 2352021,
     "seen": [
-      "site:Delhi Police press releases|dp-press:12/3/2026 12:00:00 AM|SOUTH DISTRICT POLICE INTENSIFIES ANTI DRUG AWARENESS CAMPAIGN UNDER \u201cNASHA NOT COOL 2.0\u201d EDUCATIONAL INSTITUTIONS AND COMMUNITY JOIN HANDS FOR A DRUG FREE INDIA",
-      "watch:synopsis:LS|2026-12-03|Synopsis",
-      "site:Delhi Police press releases|dp-press:12/3/2026 12:00:00 AM|SOUTH DISTRICT POLICE CONDUCTS WOMEN AND CHILD SAFETY AND CYBER AWARENESS PROGRAMMES",
       "site:ai:UN News|https://news.un.org/feed/view/en/story/2026/12/1168922",
       "feed:https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64105",
       "site:ai:UN News|https://news.un.org/feed/view/en/story/2026/12/1168923",
@@ -20743,10 +20740,10 @@
       "site:Delhi Police press releases|dp-press:12/19/2026 12:00:00 AM|DWARKA DISTRICT POLICE ORGANISES \u201cNASHA NOT COOL 2.0\u201d DRUG AWARENESS RALLY WITH STUDENTS OF SARVODAYA BAL VIDYALAYA, DEENDARPUR, MARCHING TOGETHER FOR A DRUG FREE TOMORROW",
       "site:Delhi Police press releases|dp-press:12/19/2026 12:00:00 AM|JAN SUNWAI CUM JAN SAMVAD PROGRAMME HELD AT VILLAGE PANDWALA KALAN BY DWARKA DISTRICT POLICE TO ADDRESS PUBLIC GRIEVANCES AND PROMOTE AWARENESS ABOUT DRUG ABUSE, WOMEN'S SAFETY AND CYBER SECURITY.",
       "watch:bulletin:LS|2026-12-19|Bulletin-II",
-      "page:https://www.pmindia.gov.in/en/news_updates/pms-interaction-with-beneficiaries-and-speech-while-distribution-of-property-cards-under-svamitva-scheme",
-      "page:https://www.pmindia.gov.in/en/news_updates/pm-remembers-the-legendary-singer-mohammed-rafi-on-his-100th-birth-anniversary",
       "page:https://www.pmindia.gov.in/en/news_updates/pm-leads-the-national-observance-of-the-12th-international-day-of-yoga-from-red-road-in-kolkata-west-bengal",
       "page:https://www.pmindia.gov.in/en/news_updates/pms-address-to-the-indian-community-in-new-zealand",
+      "page:https://www.pmindia.gov.in/en/news_updates/pms-interaction-with-beneficiaries-and-speech-while-distribution-of-property-cards-under-svamitva-scheme",
+      "page:https://www.pmindia.gov.in/en/news_updates/pm-remembers-the-legendary-singer-mohammed-rafi-on-his-100th-birth-anniversary",
       "feed:https://www.telangana.gov.in/news/press-releases/2026/12/honble-cm-sri-a-revanth-reddy-participated-in-the-virtual-groundbreaking-ceremony-of-meil-groups-proposed-%e2%82%b910000-crore-integrated-electric-vehicle-manufacturing-ecosystem-i/",
       "feed:https://www.telangana.gov.in/news/press-releases/2026/12/honble-cm-sri-a-revanth-reddy-participates-in-the-valedictory-session-of-invest-telangana-global-summit-2026-at-bharat-future-city-hyd/",
       "feed:https://www.telangana.gov.in/news/press-releases/2026/12/%e0%b0%ae%e0%b1%81%e0%b0%96%e0%b1%8d%e0%b0%af%e0%b0%ae%e0%b0%82%e0%b0%a4%e0%b1%8d%e0%b0%b0%e0%b0%bf-%e0%b0%97%e0%b0%be%e0%b0%b0%e0%b1%81-%e0%b0%9c%e0%b1%82%e0%b0%ac%e0%b1%8d%e0%b0%b2%e0%b1%80%e0%b0%b9/",
@@ -21191,7 +21188,10 @@
       "site:ai:UN News|https://news.un.org/feed/view/en/story/2026/12/1169022",
       "site:GDACS disaster alerts|http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1583419",
       "pib:2352018",
-      "pib:2352019"
+      "pib:2352019",
+      "site:BCCI|https://www.bcci.tv/news/article/india-u19-women-to-play-t20-series-against-south-africa-ahead-of-world-cup",
+      "pib:2352020",
+      "pib:2352021"
     ],
     "source_failures": {
       "State: Uttar Pradesh": {
@@ -21291,9 +21291,6 @@
     "nano-banana-pro-preview": "2026-12-08T05:20:02.404319+00:00"
   },
   "handled": [
-    "1797132968000",
-    "1797199200741",
-    "1797206940010",
     "1797209326841",
     "1797218649694",
     "1797133609008",
@@ -25714,7 +25711,6 @@
     "1797599808232",
     "1797600019203",
     "1797600101030",
-    "1797670143869",
     "1797679440816",
     "1797601320366",
     "1797670008328",
@@ -25882,10 +25878,16 @@
     "1797736980374",
     "1797683865691",
     "1797690720453",
-    "1797721334029",
-    "1797666726851",
     "1797684039198",
     "1797685650411",
+    "1797654842235",
+    "1797655095725",
+    "1797655284810",
+    "1797655339029",
+    "1797655425332",
+    "1797684167775",
+    "1797698017049",
+    "1797719894230",
     "1751544000582",
     "1752163200631",
     "1752580800211",
@@ -27090,11 +27092,6 @@
     "1797620404035",
     "1797624047389",
     "1797644764351",
-    "1797654842235",
-    "1797655095725",
-    "1797655284810",
-    "1797655339029",
-    "1797655425332",
     "1797655630775",
     "1797655680360",
     "1797655722054",
@@ -27115,6 +27112,7 @@
     "1797664858925",
     "1797666135384",
     "1797666690506",
+    "1797666726851",
     "1797667516397",
     "1797667835340",
     "1797667942752",
@@ -27122,6 +27120,7 @@
     "1797668939242",
     "1797669004585",
     "1797669284287",
+    "1797670143869",
     "1797670452378",
     "1797671034272",
     "1797675690449",
@@ -27143,12 +27142,12 @@
     "1797680701453",
     "1797681702048",
     "1797682021519",
+    "1797682516243",
     "1797683153439",
     "1797683452732",
     "1797683490109",
     "1797683700534",
     "1797684167172",
-    "1797684167775",
     "1797684312135",
     "1797685230347",
     "1797685525131",
@@ -27174,7 +27173,6 @@
     "1797696195372",
     "1797696600948",
     "1797697795651",
-    "1797698017049",
     "1797698820004",
     "1797698833196",
     "1797700438860",
@@ -27192,8 +27190,8 @@
     "1797711690077",
     "1797714678378",
     "1797715337282",
-    "1797719894230",
     "1797720190713",
+    "1797721334029",
     "1797722614416",
     "1797724189595",
     "1797726240430",
@@ -27217,6 +27215,8 @@
     "1797739538244",
     "1797739788110",
     "1797740160803",
+    "1797741060143",
+    "1797741660455",
     "2344201",
     "2344284",
     "2344307",
@@ -27293,7 +27293,7 @@
     "2351924"
   ],
   "last_digest_hour": "2026-12-20T10",
-  "last_success": "2026-12-20T04:31:40.895582+00:00",
+  "last_success": "2026-12-20T04:46:32.460255+00:00",
   "national": {
     "alerted": [
       {
@@ -38002,12 +38002,9 @@
       },
       "warned": "2026-12-19T10:12:12.238352+00:00"
     },
-    "last_run": "2026-12-20T04:32:29.860092+00:00",
-    "pib_mark": 2352019,
+    "last_run": "2026-12-20T04:47:19.584390+00:00",
+    "pib_mark": 2352021,
     "seen": [
-      "gazette:CG-RJ-E-01122026-278354",
-      "gazette:CG-DL-E-01122026-278355",
-      "gazette:CG-CG-E-02122026-278361",
       "gazette:CG-CG-E-02122026-278360",
       "gazette:CG-MP-E-02122026-278359",
       "gazette:CG-MP-E-02122026-278358",
@@ -40494,10 +40491,10 @@
       "quake:ncs:UkZIbHVkb3BZekxJWTBrVElWcEpiUT09",
       "watch:bulletin:LS|2026-12-19|Bulletin-II",
       "quake:ncs:ZEliSnNnb2MzeVhXWmJZZjhVRHZBUT09",
-      "page:https://www.pmindia.gov.in/en/news_updates/pm-remembers-the-legendary-singer-mohammed-rafi-on-his-100th-birth-anniversary",
-      "page:https://www.pmindia.gov.in/en/news_updates/pms-interaction-with-beneficiaries-and-speech-while-distribution-of-property-cards-under-svamitva-scheme",
       "page:https://www.pmindia.gov.in/en/news_updates/pms-address-to-the-indian-community-in-new-zealand",
       "page:https://www.pmindia.gov.in/en/news_updates/pm-leads-the-national-observance-of-the-12th-international-day-of-yoga-from-red-road-in-kolkata-west-bengal",
+      "page:https://www.pmindia.gov.in/en/news_updates/pm-remembers-the-legendary-singer-mohammed-rafi-on-his-100th-birth-anniversary",
+      "page:https://www.pmindia.gov.in/en/news_updates/pms-interaction-with-beneficiaries-and-speech-while-distribution-of-property-cards-under-svamitva-scheme",
       "feed:https://www.telangana.gov.in/news/press-releases/2026/12/honble-cm-sri-a-revanth-reddy-participated-in-the-virtual-groundbreaking-ceremony-of-meil-groups-proposed-%e2%82%b910000-crore-integrated-electric-vehicle-manufacturing-ecosystem-i/",
       "feed:https://www.telangana.gov.in/news/press-releases/2026/12/honble-cm-sri-a-revanth-reddy-participates-in-the-valedictory-session-of-invest-telangana-global-summit-2026-at-bharat-future-city-hyd/",
       "feed:https://www.telangana.gov.in/news/press-releases/2026/12/honble-cm-sri-a-revanth-reddy-with-honble-union-sports-minister-dr-mansukh-mandaviya-participates-in-the-inaugural-ceremony-of-the-8th-edition-of-khelo-india-youth-games-telangan/",
@@ -41004,7 +41001,10 @@
       "site:GDACS disaster alerts|http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1583419",
       "quake:usgs:us7000u7ci",
       "pib:2352018",
-      "pib:2352019"
+      "pib:2352019",
+      "site:BCCI|https://www.bcci.tv/news/article/india-u19-women-to-play-t20-series-against-south-africa-ahead-of-world-cup",
+      "pib:2352020",
+      "pib:2352021"
     ],
     "source_failures": {
       "State: Uttar Pradesh": {
@@ -42380,9 +42380,9 @@
     "microsoft service status": 1797260489873,
     "mistral ai": 1797508806910,
     "naukri": 1797417646500,
-    "news: big tech platforms": 1797739538244,
+    "news: big tech platforms": 1797741660455,
     "news: consumer internet india": 1797727504680,
-    "news: global ai": 1797731794897,
+    "news: global ai": 1797741060143,
     "news: global chips": 1797739788110,
     "news: global it services": 1797631200223,
     "news: india ai deeptech": 1797731327211,
@@ -56594,7 +56594,7 @@
         ]
       }
     },
-    "at": "2026-12-20T10:03:45.444516+05:30",
+    "at": "2026-12-20T10:18:31.731896+05:30",
     "missing": {},
     "pending": [
       {
@@ -56634,7 +56634,7 @@
       "e-Gazette - MHA extraordinary",
       "e-Gazette - MeitY"
     ],
-    "last_server_run": "2026-12-20T04:31:42.066641+00:00",
+    "last_server_run": "2026-12-20T04:46:33.418602+00:00",
     "pages": {
       "https://www.enforcementdirectorate.gov.in/performance/performance-summary/": {
         "checked": "2026-12-20T04:03:12.483567+00:00",
@@ -71563,20 +71563,8 @@
     ],
     "gazette_scanned": [],
     "health": {},
-    "last_run": "2026-12-20T04:32:42.905536+00:00",
+    "last_run": "2026-12-20T04:47:30.428075+00:00",
     "seen": [
-      "x:2133254707527479440",
-      "x:2133254978215264277",
-      "x:2133255186865078300",
-      "x:2133255250106790276",
-      "x:2133255424652840985",
-      "x:2133255437734842370",
-      "x:2133255503447007673",
-      "x:2133255696204636194",
-      "x:2133255700268917173",
-      "x:2133255823178768476",
-      "x:2133255997926088982",
-      "x:2133256520523809015",
       "x:2133257010573717590",
       "x:2133258210681508317",
       "x:2133258423924129910",
@@ -74564,7 +74552,19 @@
       "x:2134505189591970148",
       "x:2134505672700301390",
       "x:2134506075143745642",
-      "x:2134506109109157928"
+      "x:2134506109109157928",
+      "x:2134506396981105104",
+      "x:2134506582486520056",
+      "x:2134506587696025901",
+      "x:2134506590892118395",
+      "x:2134507328905064917",
+      "x:2134507623026463027",
+      "x:2134507648649507044",
+      "x:2134507745634373724",
+      "x:2134507837133091115",
+      "x:2134507837258911890",
+      "x:2134509312378912923",
+      "x:2134509468759232908"
     ],
     "source_failures": {},
     "sources": []
