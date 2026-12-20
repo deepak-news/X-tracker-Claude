@@ -1,6 +1,6 @@
 {
   "ai_last_fail": "2026-12-15T22:31:43.968886+00:00",
-  "ai_last_ok": "2026-12-20T12:34:21.070393+00:00",
+  "ai_last_ok": "2026-12-20T12:48:07.966069+00:00",
   "alerted": [
     {
       "at": "2026-12-11T12:32:35.514146+00:00",
@@ -18185,11 +18185,9 @@
       },
       "warned": "2026-12-20T10:17:34.198589+00:00"
     },
-    "last_run": "2026-12-20T12:33:01.750800+00:00",
+    "last_run": "2026-12-20T12:48:08.911173+00:00",
     "pib_mark": 2352119,
     "seen": [
-      "page:https://irdai.gov.in/documents/37343/366347/Press+release+on+InsurTech+-+Catalyst+that+Inspires.pdf/00d9748f-3a4b-b81e-f471-50e82f34239c",
-      "page:https://irdai.gov.in/documents/37343/366347/Press+release+on+solvency+margin+requirement+for+crop+Insurance.pdf/17a524a1-d9e0-6b72-8816-5f0ba3e6c842",
       "page:https://irdai.gov.in/documents/37343/366347/PRESS+RELEASE+ON+OPEN+HOUSE+at+IRDAI.pdf/844c9097-ab60-82ea-84a1-9158c50852ba",
       "page:https://irdai.gov.in/documents/37343/366347/Press+Release_Use+and+File+procedure+for+products.pdf/24f047ea-f979-5cdf-1e71-4f1e8bd1dd96",
       "page:https://irdai.gov.in/documents/37343/366347/Press+Release+-+Bima+Manthan.pdf/194ba18c-357e-e899-95bf-51c56abd36bd",
@@ -20720,11 +20718,11 @@
       "site:ai:UN News|https://news.un.org/feed/view/en/story/2026/12/1169022",
       "mea:42055",
       "mea:42053",
-      "page:https://www.pmindia.gov.in/en/news_updates/pm-leads-the-national-observance-of-the-12th-international-day-of-yoga-from-red-road-in-kolkata-west-bengal",
-      "page:https://www.pmindia.gov.in/en/news_updates/pms-address-to-the-indian-community-in-new-zealand",
       "site:GDACS disaster alerts|http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1583419",
       "page:https://www.pmindia.gov.in/en/news_updates/pms-interaction-with-beneficiaries-and-speech-while-distribution-of-property-cards-under-svamitva-scheme",
       "page:https://www.pmindia.gov.in/en/news_updates/pm-remembers-the-legendary-singer-mohammed-rafi-on-his-100th-birth-anniversary",
+      "page:https://www.pmindia.gov.in/en/news_updates/pm-leads-the-national-observance-of-the-12th-international-day-of-yoga-from-red-road-in-kolkata-west-bengal",
+      "page:https://www.pmindia.gov.in/en/news_updates/pms-address-to-the-indian-community-in-new-zealand",
       "feed:https://www.telangana.gov.in/news/press-releases/2026/12/honble-cm-sri-a-revanth-reddy-participated-in-the-virtual-groundbreaking-ceremony-of-meil-groups-proposed-%e2%82%b910000-crore-integrated-electric-vehicle-manufacturing-ecosystem-i/",
       "feed:https://www.telangana.gov.in/news/press-releases/2026/12/honble-cm-sri-a-revanth-reddy-participates-in-the-valedictory-session-of-invest-telangana-global-summit-2026-at-bharat-future-city-hyd/",
       "feed:https://www.telangana.gov.in/news/press-releases/2026/12/%e0%b0%ae%e0%b1%81%e0%b0%96%e0%b1%8d%e0%b0%af%e0%b0%ae%e0%b0%82%e0%b0%a4%e0%b1%8d%e0%b0%b0%e0%b0%bf-%e0%b0%97%e0%b0%be%e0%b0%b0%e0%b1%81-%e0%b0%9c%e0%b1%82%e0%b0%ac%e0%b1%8d%e0%b0%b2%e0%b1%80%e0%b0%b9/",
@@ -21187,7 +21185,9 @@
       "pib:2352096",
       "pib:2352110",
       "pib:2352116",
-      "pib:2352119"
+      "pib:2352119",
+      "site:Delhi Police press releases|dp-press:12/20/2026 12:00:00 AM|21 YEAR OLD YOUTH APPREHENDED WITH AN AUTOMATIC PISTOL BY THE COPS OF ANTI NARCOTICS CELL, DWARKA DISTRICT.",
+      "site:Delhi Police press releases|dp-press:12/20/2026 12:00:00 AM|SINCE THE LAST 07 YEARS, HE WAS WANTED HAVING 04 PREVIOUS INVOLVEMENTS, THE SNATCHING ACCUSED, TURNED PROCLAIMED OFFENDER, NABBED BY THE TEAM OF PP SEC. 10, PS DWARKA SOUTH."
     ],
     "source_failures": {
       "State: Uttar Pradesh": {
@@ -21287,13 +21287,6 @@
     "nano-banana-pro-preview": "2026-12-08T05:20:02.404319+00:00"
   },
   "handled": [
-    "1797215032601",
-    "1797219232785",
-    "1797222540427",
-    "1797226172264",
-    "1797226620460",
-    "1797141848378",
-    "1797153430023",
     "1797157954918",
     "1797168421703",
     "1797168600745",
@@ -25882,9 +25875,7 @@
     "1797680701453",
     "1797688713974",
     "1797681301491",
-    "1797698363521",
     "1797731794897",
-    "1797739156403",
     "1797757033408",
     "1797681702143",
     "1797682021519",
@@ -25899,6 +25890,10 @@
     "1797683452732",
     "1797684167775",
     "1797765821647",
+    "1797684312774",
+    "1797721334029",
+    "1797725116113",
+    "1797768396567",
     "1751544000582",
     "1752163200631",
     "1752580800211",
@@ -27104,7 +27099,6 @@
     "1797624047389",
     "1797644764351",
     "1797660623794",
-    "1797684312774",
     "1797685140415",
     "1797685230347",
     "1797686865489",
@@ -27124,6 +27118,7 @@
     "1797695220654",
     "1797697398504",
     "1797697795651",
+    "1797698363521",
     "1797698833196",
     "1797700438860",
     "1797701451654",
@@ -27137,9 +27132,7 @@
     "1797711550585",
     "1797711690077",
     "1797714678378",
-    "1797721334029",
     "1797722614416",
-    "1797725116113",
     "1797725358926",
     "1797725880177",
     "1797726240430",
@@ -27161,6 +27154,7 @@
     "1797738600785",
     "1797738785097",
     "1797739093132",
+    "1797739156403",
     "1797739320539",
     "1797739538244",
     "1797739788110",
@@ -27170,6 +27164,7 @@
     "1797741060143",
     "1797741660455",
     "1797744790000",
+    "1797745347016",
     "1797745555184",
     "1797745920549",
     "1797745948165",
@@ -27200,6 +27195,7 @@
     "1797762071446",
     "1797762250607",
     "1797762600697",
+    "1797763200069",
     "1797764401056",
     "1797765075746",
     "1797765821814",
@@ -27208,10 +27204,14 @@
     "1797766380337",
     "1797766664993",
     "1797767955917",
-    "1797768396567",
     "1797768562109",
     "1797768600684",
     "1797768780416",
+    "1797769609332",
+    "1797769750567",
+    "1797770156849",
+    "1797770160166",
+    "1797770160568",
     "2344201",
     "2344284",
     "2344307",
@@ -27289,7 +27289,7 @@
     "2352088"
   ],
   "last_digest_hour": "2026-12-20T18",
-  "last_success": "2026-12-20T12:31:46.842552+00:00",
+  "last_success": "2026-12-20T12:46:19.651706+00:00",
   "national": {
     "alerted": [
       {
@@ -37998,11 +37998,9 @@
       },
       "warned": "2026-12-20T10:17:08.904614+00:00"
     },
-    "last_run": "2026-12-20T12:32:38.141426+00:00",
+    "last_run": "2026-12-20T12:47:41.920111+00:00",
     "pib_mark": 2352119,
     "seen": [
-      "pib:2345543",
-      "pib:2345580",
       "pib:2345576",
       "pib:2345584",
       "pib:2345582",
@@ -40473,10 +40471,10 @@
       "mea:42053",
       "quake:usgs:us7000u7bn",
       "site:GDACS disaster alerts|http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1583419",
-      "page:https://www.pmindia.gov.in/en/news_updates/pms-address-to-the-indian-community-in-new-zealand",
-      "page:https://www.pmindia.gov.in/en/news_updates/pm-leads-the-national-observance-of-the-12th-international-day-of-yoga-from-red-road-in-kolkata-west-bengal",
       "page:https://www.pmindia.gov.in/en/news_updates/pm-remembers-the-legendary-singer-mohammed-rafi-on-his-100th-birth-anniversary",
       "page:https://www.pmindia.gov.in/en/news_updates/pms-interaction-with-beneficiaries-and-speech-while-distribution-of-property-cards-under-svamitva-scheme",
+      "page:https://www.pmindia.gov.in/en/news_updates/pms-address-to-the-indian-community-in-new-zealand",
+      "page:https://www.pmindia.gov.in/en/news_updates/pm-leads-the-national-observance-of-the-12th-international-day-of-yoga-from-red-road-in-kolkata-west-bengal",
       "feed:https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13785&Mode=0",
       "feed:https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13784&Mode=0",
       "feed:https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13786&Mode=0",
@@ -41000,7 +40998,9 @@
       "pib:2352096",
       "pib:2352110",
       "pib:2352116",
-      "pib:2352119"
+      "pib:2352119",
+      "site:Delhi Police press releases|dp-press:12/20/2026 12:00:00 AM|21 YEAR OLD YOUTH APPREHENDED WITH AN AUTOMATIC PISTOL BY THE COPS OF ANTI NARCOTICS CELL, DWARKA DISTRICT.",
+      "site:Delhi Police press releases|dp-press:12/20/2026 12:00:00 AM|SINCE THE LAST 07 YEARS, HE WAS WANTED HAVING 04 PREVIOUS INVOLVEMENTS, THE SNATCHING ACCUSED, TURNED PROCLAIMED OFFENDER, NABBED BY THE TEAM OF PP SEC. 10, PS DWARKA SOUTH."
     ],
     "source_failures": {
       "State: Uttar Pradesh": {
@@ -42376,21 +42376,21 @@
     "microsoft service status": 1797260489873,
     "mistral ai": 1797508806910,
     "naukri": 1797417646500,
-    "news: big tech platforms": 1797768600684,
+    "news: big tech platforms": 1797770160166,
     "news: consumer internet india": 1797758888846,
     "news: global ai": 1797768780416,
-    "news: global chips": 1797768396567,
+    "news: global chips": 1797769750567,
     "news: global it services": 1797744790000,
     "news: india ai deeptech": 1797758888846,
-    "news: india edtech gaming": 1797686865489,
+    "news: india edtech gaming": 1797770156849,
     "news: india fintech": 1797758553041,
     "news: india semiconductors": 1797685140415,
-    "news: india tech policy": 1797734591380,
+    "news: india tech policy": 1797770160568,
     "news: india telecom": 1797737403877,
-    "news: indian it majors": 1797748312600,
+    "news: indian it majors": 1797769609332,
     "news: indian it midcaps": 1797731157383,
     "news: pib releases": 1790159940641,
-    "news: tech leaders": 1797768396567,
+    "news: tech leaders": 1797769750567,
     "nvidia": 1797267657467,
     "nvidia blog": 1797526835953,
     "openai": 1797593400149,
@@ -56590,7 +56590,7 @@
         ]
       }
     },
-    "at": "2026-12-20T18:03:49.081046+05:30",
+    "at": "2026-12-20T18:18:54.630545+05:30",
     "missing": {},
     "pending": [
       {
@@ -56622,17 +56622,17 @@
       "e-Gazette - MHA extraordinary",
       "e-Gazette - MeitY"
     ],
-    "last_server_run": "2026-12-20T12:31:47.823230+00:00",
+    "last_server_run": "2026-12-20T12:46:20.655537+00:00",
     "pages": {
       "https://www.enforcementdirectorate.gov.in/performance/performance-summary/": {
-        "checked": "2026-12-20T10:32:50.169132+00:00",
+        "checked": "2026-12-20T12:47:22.693322+00:00",
         "hash": "eac6b26a5cd6e9ac7f267bd88ce76f760e742c7852c6a223196cc04a575ff6ef",
         "lines": [
           "Sr.No | Title | Download"
         ]
       },
       "https://www.enforcementdirectorate.gov.in/performance/restitution-of-properties-assets/": {
-        "checked": "2026-12-20T10:32:41.709478+00:00",
+        "checked": "2026-12-20T12:47:14.709397+00:00",
         "hash": "88793739bdcf07239f85ad34eee8d947949c2cfb6c21d6adfb508d886f688b07",
         "lines": [
           "Sr. No. | Case Details | Quantum of Assets Restored (Rs. in Crore)",
@@ -56708,7 +56708,7 @@
         ]
       },
       "https://www.enforcementdirectorate.gov.in/performance/statistics/": {
-        "checked": "2026-12-20T10:32:46.014206+00:00",
+        "checked": "2026-12-20T12:47:18.651876+00:00",
         "hash": "7b3e28ce1fe3d4144d3c2ac8b8d392784ab8ea0889dd610a2bcd2c4902c1f6fe",
         "lines": [
           "Key details of PMLA cases up to 31.03.2026",
@@ -56763,10 +56763,10 @@
       "last": {
         "calendar": "2026-12-20T06:47:17.966093+00:00",
         "ls_reports": "2026-12-20T11:32:51.122197+00:00",
-        "rs_committee_press": "2026-12-20T10:32:35.798531+00:00",
-        "rs_press": "2026-12-20T10:32:30.989237+00:00",
-        "rs_reports": "2026-12-20T10:32:25.940364+00:00",
-        "rs_updates": "2026-12-20T10:32:37.469775+00:00"
+        "rs_committee_press": "2026-12-20T12:47:09.096810+00:00",
+        "rs_press": "2026-12-20T12:47:03.691239+00:00",
+        "rs_reports": "2026-12-20T12:46:58.305058+00:00",
+        "rs_updates": "2026-12-20T12:47:10.751152+00:00"
       }
     },
     "scanned": [
@@ -59936,31 +59936,6 @@
   },
   "x_test": {
     "alerted": [
-      {
-        "at": "2026-12-15T10:49:11.575628+00:00",
-        "headline": "Calcutta High Court acquits man of rape and orders compensation for malicious prosecution",
-        "url": "https://x.com/LiveLawIndia/status/2132785647480094784",
-        "words": [
-          "acquits",
-          "calcutta",
-          "compensation",
-          "convicted",
-          "court",
-          "govt",
-          "high",
-          "https",
-          "lakh",
-          "livelaw",
-          "malicious",
-          "man",
-          "orders",
-          "pay",
-          "prosecution",
-          "rape",
-          "state",
-          "www"
-        ]
-      },
       {
         "at": "2026-12-15T10:49:11.575628+00:00",
         "headline": "Delhi court rejects plea seeking FIR against Congress President Mallikarjun Kharge",
@@ -71496,22 +71471,47 @@
           "union",
           "visited"
         ]
+      },
+      {
+        "at": "2026-12-20T12:47:54.022665+00:00",
+        "headline": "Delhi cabinet approves setting up the Delhi Tourism Board to boost tourism.",
+        "url": "https://x.com/CMODelhi/status/2134628138164552188",
+        "words": [
+          "all",
+          "approved",
+          "board",
+          "buzzing",
+          "cabinet",
+          "centuries",
+          "chaired",
+          "cultural",
+          "delhi",
+          "deserves",
+          "discover",
+          "experience",
+          "food",
+          "formation",
+          "forward",
+          "gateway",
+          "heritage",
+          "iconic",
+          "just",
+          "nightlife",
+          "old",
+          "scene",
+          "street",
+          "taking",
+          "thriving",
+          "tourism",
+          "vision",
+          "world"
+        ]
       }
     ],
     "gazette_scanned": [],
     "health": {},
-    "last_run": "2026-12-20T12:32:52.537010+00:00",
+    "last_run": "2026-12-20T12:47:54.022958+00:00",
     "seen": [
-      "x:2133473744978850102",
-      "x:2133474220160213119",
-      "x:2133474436229836800",
-      "x:2133475066679799928",
-      "x:2133475147256565769",
-      "x:2133475252051300388",
-      "x:2133475404816216082",
-      "x:2133475433782128895",
-      "x:2133475496906399944",
-      "x:2133476483578687602",
       "x:2133476544341528905",
       "x:2133476787296641219",
       "x:2133476830133014993",
@@ -74501,7 +74501,17 @@
       "x:2134625561301369331",
       "x:2134625625449357753",
       "x:2134625742558474382",
-      "x:2134625875044008318"
+      "x:2134625875044008318",
+      "x:2134627381268906144",
+      "x:2134627434599420291",
+      "x:2134627686983373165",
+      "x:2134628138164552188",
+      "x:2134628699869958207",
+      "x:2134628803804881349",
+      "x:2134628821378957653",
+      "x:2134629770046710263",
+      "x:2134630037873991978",
+      "x:2134630419756920978"
     ],
     "source_failures": {},
     "sources": []
