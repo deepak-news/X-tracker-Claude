@@ -1,6 +1,6 @@
 {
   "ai_last_fail": "2026-12-15T22:31:43.968886+00:00",
-  "ai_last_ok": "2026-12-20T07:03:47.500911+00:00",
+  "ai_last_ok": "2026-12-20T07:17:47.431480+00:00",
   "alerted": [
     {
       "at": "2026-12-11T10:35:06.001964+00:00",
@@ -7483,29 +7483,6 @@
   ],
   "bureau": {
     "alerted": [
-      {
-        "at": "2026-12-03T16:18:45.628204+00:00",
-        "handle": "PMO",
-        "headline": "Prime Minister to visit Andhra Pradesh and Tamil Nadu from December 4-6",
-        "tier": 1,
-        "url": "https://www.pmindia.gov.in/en/news_updates/pm-to-visit-andhra-pradesh-and-tamil-nadu-from-4-6-december",
-        "words": [
-          "61st",
-          "all",
-          "andhra",
-          "article",
-          "conference",
-          "december",
-          "direc",
-          "nadu",
-          "participate",
-          "pmo",
-          "pradesh",
-          "published",
-          "tamil",
-          "visit"
-        ]
-      },
       {
         "at": "2026-12-03T16:34:15.405783+00:00",
         "handle": "Gazette Ministry of Ports, Shipping and Waterways",
@@ -16178,6 +16155,29 @@
           "tambaram",
           "trainer"
         ]
+      },
+      {
+        "at": "2026-12-20T07:17:49.667494+00:00",
+        "handle": "PIB Ministry of Environment, Forest and Climate Change",
+        "headline": "National Biodiversity Authority disburses Rs. 13.97 crore for biodiversity conservation and community welfare.",
+        "tier": 1,
+        "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2352047",
+        "words": [
+          "access",
+          "benefit",
+          "biodiversity",
+          "change",
+          "climate",
+          "community",
+          "conservation",
+          "disburses",
+          "environment",
+          "forest",
+          "mechanism",
+          "ministry",
+          "nba",
+          "sharing"
+        ]
       }
     ],
     "gazette_mark": 278965,
@@ -18189,10 +18189,9 @@
       },
       "warned": "2026-12-19T10:14:13.122022+00:00"
     },
-    "last_run": "2026-12-20T07:04:00.992967+00:00",
-    "pib_mark": 2352043,
+    "last_run": "2026-12-20T07:17:49.668861+00:00",
+    "pib_mark": 2352047,
     "seen": [
-      "feed:https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64106",
       "feed:https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64107",
       "feed:https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64108",
       "feed:https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13765&Mode=0",
@@ -21191,7 +21190,8 @@
       "site:Delhi Police press releases|dp-press:12/20/2026 12:00:00 AM|SPECIAL CP SHRI DEVESH CHANDRA SRIVASTAVA INTERACTS WITH STUDENTS AT VIDYA BAL BHAWAN SENIOR SECONDARY SCHOOL, EMPHASISES SAFETY, RESPONSIBILITY AND SOCIAL VALUES",
       "site:Delhi Police press releases|dp-press:12/20/2026 12:00:00 AM|SNATCHING CASE WORKED OUT BY PS DAYALPUR NOTORIOUS SNATCHER, A BC OF PS DAYALPUR, ARRESTED",
       "site:Delhi Police press releases|dp-press:12/20/2026 12:00:00 AM|SOUTH EAST DISTRICT POLICE CONDUCTS PINK FORCE SCOOTY AND FOOT PATROLLING TO REINFORCE WOMEN\u2019S SAFETY",
-      "site:Delhi Police press releases|dp-press:12/20/2026 12:00:00 AM|ROBBERY CASE WORKED OUT BY PS HARSH VIHAR TWO ACCUSED PERSONS ARRESTED"
+      "site:Delhi Police press releases|dp-press:12/20/2026 12:00:00 AM|ROBBERY CASE WORKED OUT BY PS HARSH VIHAR TWO ACCUSED PERSONS ARRESTED",
+      "pib:2352047"
     ],
     "source_failures": {
       "State: Uttar Pradesh": {
@@ -21291,7 +21291,6 @@
     "nano-banana-pro-preview": "2026-12-08T05:20:02.404319+00:00"
   },
   "handled": [
-    "1797134738740",
     "1797135279010",
     "1797173292324",
     "1797212568189",
@@ -25845,7 +25844,6 @@
     "1797651587236",
     "1797692400695",
     "1797696290564",
-    "1797729580823",
     "1797736980374",
     "1797683865691",
     "1797690720453",
@@ -25893,28 +25891,19 @@
     "1797737429236",
     "1797739470069",
     "1797676138247",
-    "1797695464965",
     "1797698363521",
     "1797731327211",
     "1797661978423",
     "1797662621288",
-    "1797739156403",
     "1797663660086",
     "1797663668378",
-    "1797685871059",
-    "1797687060535",
-    "1797693248859",
-    "1797693992389",
-    "1797708840194",
-    "1797710757601",
-    "1797715337282",
-    "1797727005522",
-    "1797731794897",
-    "1797739971860",
-    "1797740365498",
-    "1797741060143",
-    "1797745555184",
-    "1797746823931",
+    "1797664410612",
+    "1797677918194",
+    "1797696600948",
+    "1797705686054",
+    "1797719894230",
+    "1797721334029",
+    "1797737820299",
     "1751544000582",
     "1752163200631",
     "1752580800211",
@@ -27120,7 +27109,6 @@
     "1797624047389",
     "1797644764351",
     "1797660623794",
-    "1797664410612",
     "1797664858925",
     "1797666135384",
     "1797666690506",
@@ -27142,7 +27130,6 @@
     "1797676706802",
     "1797676843141",
     "1797677460678",
-    "1797677918194",
     "1797678000275",
     "1797678260919",
     "1797678307024",
@@ -27158,7 +27145,9 @@
     "1797684312774",
     "1797685230347",
     "1797685525131",
+    "1797685871059",
     "1797686865489",
+    "1797687060535",
     "1797687429165",
     "1797687590380",
     "1797688713974",
@@ -27167,12 +27156,14 @@
     "1797691302835",
     "1797692290815",
     "1797693017580",
+    "1797693248859",
     "1797693523936",
     "1797693705735",
     "1797693956207",
+    "1797693992389",
     "1797695220654",
+    "1797695464965",
     "1797696195372",
-    "1797696600948",
     "1797697795651",
     "1797698820004",
     "1797698833196",
@@ -27185,18 +27176,21 @@
     "1797703200495",
     "1797704576601",
     "1797704689287",
-    "1797705686054",
     "1797707709806",
+    "1797708840194",
+    "1797710757601",
     "1797711690077",
     "1797714678378",
-    "1797719894230",
+    "1797715337282",
     "1797720190713",
-    "1797721334029",
     "1797722614416",
     "1797724189595",
     "1797726240430",
+    "1797727005522",
     "1797727504680",
+    "1797729580823",
     "1797731157383",
+    "1797731794897",
     "1797732160702",
     "1797733995778",
     "1797734030493",
@@ -27206,17 +27200,23 @@
     "1797736980622",
     "1797737379774",
     "1797737633610",
-    "1797737820299",
     "1797738600785",
     "1797738785097",
     "1797739093132",
+    "1797739156403",
     "1797739538244",
     "1797739788110",
+    "1797739971860",
     "1797740160803",
+    "1797740365498",
+    "1797741060143",
     "1797741660455",
     "1797742242101",
+    "1797745555184",
     "1797745948165",
+    "1797746823931",
     "1797748312600",
+    "1797749105440",
     "2344201",
     "2344284",
     "2344307",
@@ -27293,7 +27293,7 @@
     "2351924"
   ],
   "last_digest_hour": "2026-12-20T12",
-  "last_success": "2026-12-20T07:02:02.210623+00:00",
+  "last_success": "2026-12-20T07:16:31.386556+00:00",
   "national": {
     "alerted": [
       {
@@ -38002,10 +38002,9 @@
       },
       "warned": "2026-12-19T10:12:12.238352+00:00"
     },
-    "last_run": "2026-12-20T07:03:36.784064+00:00",
-    "pib_mark": 2352043,
+    "last_run": "2026-12-20T07:17:28.799430+00:00",
+    "pib_mark": 2352047,
     "seen": [
-      "feed:https://www.sebi.gov.in/enforcement/orders/dec-2026/appeal-no-7175-of-2026-filed-by-narendran-k-_106079.html",
       "feed:https://www.sebi.gov.in/enforcement/orders/dec-2026/appeal-no-7171-of-2026-filed-by-varun-chikhale-_106074.html",
       "site:ai:UN News|https://news.un.org/feed/view/en/story/2026/12/1168928",
       "site:ai:UN News|https://news.un.org/feed/view/en/story/2026/12/1168929",
@@ -41004,7 +41003,8 @@
       "site:Delhi Police press releases|dp-press:12/20/2026 12:00:00 AM|ROBBERY CASE WORKED OUT BY PS HARSH VIHAR TWO ACCUSED PERSONS ARRESTED",
       "site:Delhi Police press releases|dp-press:12/20/2026 12:00:00 AM|SPECIAL CP SHRI DEVESH CHANDRA SRIVASTAVA INTERACTS WITH STUDENTS AT VIDYA BAL BHAWAN SENIOR SECONDARY SCHOOL, EMPHASISES SAFETY, RESPONSIBILITY AND SOCIAL VALUES",
       "site:Delhi Police press releases|dp-press:12/20/2026 12:00:00 AM|SOUTH EAST DISTRICT POLICE CONDUCTS PINK FORCE SCOOTY AND FOOT PATROLLING TO REINFORCE WOMEN\u2019S SAFETY",
-      "site:Delhi Police press releases|dp-press:12/20/2026 12:00:00 AM|SNATCHING CASE WORKED OUT BY PS DAYALPUR NOTORIOUS SNATCHER, A BC OF PS DAYALPUR, ARRESTED"
+      "site:Delhi Police press releases|dp-press:12/20/2026 12:00:00 AM|SNATCHING CASE WORKED OUT BY PS DAYALPUR NOTORIOUS SNATCHER, A BC OF PS DAYALPUR, ARRESTED",
+      "pib:2352047"
     ],
     "source_failures": {
       "State: Uttar Pradesh": {
@@ -42382,7 +42382,7 @@
     "naukri": 1797417646500,
     "news: big tech platforms": 1797741660455,
     "news: consumer internet india": 1797739156403,
-    "news: global ai": 1797746823931,
+    "news: global ai": 1797749105440,
     "news: global chips": 1797745948165,
     "news: global it services": 1797631200223,
     "news: india ai deeptech": 1797731327211,
@@ -42421,9 +42421,7 @@
     "zoho": 1797602397729
   },
   "source_health": {
-    "down": {
-      "News: Global AI": "2026-12-20T07:02:01.183540+00:00"
-    }
+    "down": {}
   },
   "starlink_faq": {
     "articles": {
@@ -56596,7 +56594,7 @@
         ]
       }
     },
-    "at": "2026-12-20T12:35:07.099538+05:30",
+    "at": "2026-12-20T12:48:37.656822+05:30",
     "missing": {},
     "pending": [
       {
@@ -56628,7 +56626,7 @@
       "e-Gazette - MHA extraordinary",
       "e-Gazette - MeitY"
     ],
-    "last_server_run": "2026-12-20T07:02:03.379051+00:00",
+    "last_server_run": "2026-12-20T07:16:32.418978+00:00",
     "pages": {
       "https://www.enforcementdirectorate.gov.in/performance/performance-summary/": {
         "checked": "2026-12-20T06:03:28.537664+00:00",
@@ -56768,7 +56766,7 @@
       },
       "last": {
         "calendar": "2026-12-20T06:47:17.966093+00:00",
-        "ls_reports": "2026-12-20T05:03:23.229069+00:00",
+        "ls_reports": "2026-12-20T07:17:13.196938+00:00",
         "rs_committee_press": "2026-12-20T06:03:13.610454+00:00",
         "rs_press": "2026-12-20T06:03:08.065306+00:00",
         "rs_reports": "2026-12-20T06:03:03.382275+00:00",
@@ -71608,14 +71606,8 @@
     ],
     "gazette_scanned": [],
     "health": {},
-    "last_run": "2026-12-20T07:03:50.681649+00:00",
+    "last_run": "2026-12-20T07:17:39.802035+00:00",
     "seen": [
-      "x:2133427686832050617",
-      "x:2133427783527526404",
-      "x:2133427938179821808",
-      "x:2133427969985315207",
-      "x:2133428249334284487",
-      "x:2133428506499666211",
       "x:2133428649483452900",
       "x:2133429056003776771",
       "x:2133429087440167422",
@@ -74609,7 +74601,13 @@
       "x:2134544048673198506",
       "x:2134544334582411772",
       "x:2134544368786948559",
-      "x:2134544804726055182"
+      "x:2134544804726055182",
+      "x:2134545822553370708",
+      "x:2134546264813613352",
+      "x:2134546488147452353",
+      "x:2134546554824339854",
+      "x:2134546692158488917",
+      "x:2134547305739289060"
     ],
     "source_failures": {},
     "sources": []
