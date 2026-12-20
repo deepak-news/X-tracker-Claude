@@ -1,6 +1,6 @@
 {
   "ai_last_fail": "2026-12-15T22:31:43.968886+00:00",
-  "ai_last_ok": "2026-12-20T09:35:37.995306+00:00",
+  "ai_last_ok": "2026-12-20T09:48:16.099667+00:00",
   "alerted": [
     {
       "at": "2026-12-11T11:46:08.422323+00:00",
@@ -7483,29 +7483,6 @@
   ],
   "bureau": {
     "alerted": [
-      {
-        "at": "2026-12-04T03:34:27.029656+00:00",
-        "handle": "ISRO",
-        "headline": "ISRO successfully places NVS-03 navigation satellite into geosynchronous orbit.",
-        "tier": 1,
-        "url": "https://www.isro.gov.in/Update_on_GSLV_F18_NVS_03.html",
-        "words": [
-          "111",
-          "activities",
-          "article",
-          "been",
-          "east",
-          "f18",
-          "geo",
-          "gslv",
-          "isro",
-          "mission",
-          "nvs",
-          "orbit",
-          "placed",
-          "satellite"
-        ]
-      },
       {
         "at": "2026-12-04T03:48:23.131925+00:00",
         "handle": "PIB Prime Minister's Office",
@@ -16179,6 +16156,29 @@
           "releases",
           "senior"
         ]
+      },
+      {
+        "at": "2026-12-20T09:48:17.768999+00:00",
+        "handle": "Delhi Police press releases",
+        "headline": "Delhi Police busts inter-state drug syndicate, recovers 54,000 psychotropic pills",
+        "tier": 1,
+        "url": "https://delhipolice.gov.in/Images/newpressrelease/91683_20%2012%202026%20ND%20Special%20Staff%20Drug%20Supply%20Syndicate.pdf",
+        "words": [
+          "accused",
+          "arrested",
+          "article",
+          "busted",
+          "date",
+          "delhi",
+          "district",
+          "drug",
+          "inter",
+          "north",
+          "peddlers",
+          "police",
+          "press",
+          "psychotropic"
+        ]
       }
     ],
     "gazette_mark": 278965,
@@ -18190,13 +18190,9 @@
       },
       "warned": "2026-12-19T10:14:13.122022+00:00"
     },
-    "last_run": "2026-12-20T09:33:18.068631+00:00",
+    "last_run": "2026-12-20T09:48:17.836002+00:00",
     "pib_mark": 2352047,
     "seen": [
-      "page:https://www.pmindia.gov.in/en/news_updates/pm-addresses-rajya-sabha-during-the-special-sitting-of-parliament",
-      "page:https://internal.imd.gov.in/press_release/20261027_pr_5439.pdf",
-      "page:https://irdai.gov.in/documents/37343/366347/%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A5%87%E0%A4%B8+%E0%A4%B5%E0%A4%BF%E0%A4%9C%E0%A5%8D%E0%A4%9E%E0%A4%AA%E0%A5%8D%E0%A4%A4%E0%A4%BF+-+137%E0%A4%B5%E0%A5%80%E0%A4%82+%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%BE%E0%A4%A7%E0%A4%BF%E0%A4%95%E0%A4%B0%E0%A4%A3+%E0%A4%AC%E0%A5%88%E0%A4%A0%E0%A4%95+_+Press+release+-+137th+Authority+Meeting.pdf/09fdc70e-a723-98dc-bc69-9062a85d22f4",
-      "page:https://irdai.gov.in/documents/37343/366347/%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A5%87%E0%A4%B8+%E0%A4%B5%E0%A4%BF%E0%A4%9C%E0%A5%8D%E0%A4%9E%E0%A4%AA%E0%A5%8D%E0%A4%A4%E0%A4%BF+-+%E0%A4%85%E0%A4%B8%E0%A4%AE+%E0%A4%95%E0%A5%87+%E0%A4%9A%E0%A4%BE%E0%A4%B0+%E0%A4%9C%E0%A4%BC%E0%A4%BF%E0%A4%B2%E0%A5%8B%E0%A4%82+%E0%A4%95%E0%A5%8B+%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%AD%E0%A4%BE%E0%A4%B5%E0%A4%BF%E0%A4%A4+%E0%A4%95%E0%A4%B0%E0%A4%A8%E0%A5%87+%E0%A4%B5%E0%A4%BE%E0%A4%B2%E0%A5%80+%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%BE%E0%A4%95%E0%A5%83%E0%A4%A4%E0%A4%BF%E0%A4%95+%E0%A4%86%E0%A4%AA%E0%A4%A6%E0%A4%BE+Press+Release+-+Natural+disaster+affecting+four+districts+of+Assam.pdf/d3bbec2d-443e-b211-6e93-92d79d70ac16",
       "page:https://irdai.gov.in/documents/37343/366347/Press+Release++-+Joining+of+Member+%28Distribution%29+-+Smt.+Girija+Subramanian.pdf/e7dc81d0-ef10-6bfb-87ab-ed14fe2ca884",
       "page:https://irdai.gov.in/documents/37343/366347/%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A5%87%E0%A4%B8+%E0%A4%B5%E0%A4%BF%E0%A4%9C%E0%A5%8D%E0%A4%9E%E0%A4%AA%E0%A5%8D%E0%A4%A4%E0%A4%BF+-+%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%AC%E0%A4%82%E0%A4%A7%E0%A4%A8+%E0%A4%B5%E0%A5%8D%E0%A4%AF%E0%A4%AF%E0%A5%8B%E0%A4%82+%E0%A4%95%E0%A5%80+%E0%A4%B8%E0%A5%80%E0%A4%AE%E0%A4%BE%E0%A4%93%E0%A4%82+%E0%A4%95%E0%A4%BE+%E0%A4%85%E0%A4%A8%E0%A4%A8%E0%A5%81%E0%A4%AA%E0%A4%BE%E0%A4%B2%E0%A4%A8+%E0%A4%B8%E0%A4%AE%E0%A5%8D%E0%A4%AC%E0%A4%82%E0%A4%A7%E0%A5%80+_+Press+Release-+Non+Compliance+with+Expenses+of+Management+limits.pdf/6300d74c-666e-e82a-1eeb-3998b8128fb7",
       "page:https://irdai.gov.in/documents/37343/366347/Press+release+on+08-04-2022.pdf/2acd7e22-91e5-74ed-ba49-8c1b1933f824",
@@ -20734,10 +20730,10 @@
       "site:ai:UN News|https://news.un.org/feed/view/en/story/2026/12/1169022",
       "mea:42055",
       "mea:42053",
-      "page:https://www.pmindia.gov.in/en/news_updates/pms-interaction-with-beneficiaries-and-speech-while-distribution-of-property-cards-under-svamitva-scheme",
-      "page:https://www.pmindia.gov.in/en/news_updates/pm-remembers-the-legendary-singer-mohammed-rafi-on-his-100th-birth-anniversary",
       "page:https://www.pmindia.gov.in/en/news_updates/pm-leads-the-national-observance-of-the-12th-international-day-of-yoga-from-red-road-in-kolkata-west-bengal",
       "page:https://www.pmindia.gov.in/en/news_updates/pms-address-to-the-indian-community-in-new-zealand",
+      "page:https://www.pmindia.gov.in/en/news_updates/pms-interaction-with-beneficiaries-and-speech-while-distribution-of-property-cards-under-svamitva-scheme",
+      "page:https://www.pmindia.gov.in/en/news_updates/pm-remembers-the-legendary-singer-mohammed-rafi-on-his-100th-birth-anniversary",
       "feed:https://www.telangana.gov.in/news/press-releases/2026/12/honble-cm-sri-a-revanth-reddy-participated-in-the-virtual-groundbreaking-ceremony-of-meil-groups-proposed-%e2%82%b910000-crore-integrated-electric-vehicle-manufacturing-ecosystem-i/",
       "feed:https://www.telangana.gov.in/news/press-releases/2026/12/honble-cm-sri-a-revanth-reddy-participates-in-the-valedictory-session-of-invest-telangana-global-summit-2026-at-bharat-future-city-hyd/",
       "feed:https://www.telangana.gov.in/news/press-releases/2026/12/%e0%b0%ae%e0%b1%81%e0%b0%96%e0%b1%8d%e0%b0%af%e0%b0%ae%e0%b0%82%e0%b0%a4%e0%b1%8d%e0%b0%b0%e0%b0%bf-%e0%b0%97%e0%b0%be%e0%b0%b0%e0%b1%81-%e0%b0%9c%e0%b1%82%e0%b0%ac%e0%b1%8d%e0%b0%b2%e0%b1%80%e0%b0%b9/",
@@ -21192,7 +21188,11 @@
       "site:Delhi Police press releases|dp-press:12/20/2026 12:00:00 AM|OPERATION VISHWAAS OUTER NORTH DISTRICT POLICE RETURNS MORE THAN 100 LOST STOLEN MOBILE PHONES TO THEIR RIGHTFUL OWNERS BRINGS SMILES BACK TO FACES.",
       "mea:42095",
       "site:BCCI|https://www.bcci.tv/news/article/bcci-statement-on-bank-of-maharashtra-cyber-attack",
-      "mea:42094"
+      "mea:42094",
+      "site:Delhi Police press releases|dp-press:12/20/2026 12:00:00 AM|INTER STATE PSYCHOTROPIC DRUG SUPPLY SYNDICATE BUSTED BY SPECIAL STAFF, NORTH DISTRICT 05 ACCUSED ARRESTED",
+      "site:Delhi Police press releases|dp-press:12/20/2026 12:00:00 AM|NO ROOM FOR DRUG PEDDLERS ALERT STAFF OF PRASAD NAGAR, CENTRAL DISTRICT ARRESTED ACCUSED WITH 1.254 KG OF MARIJUANA",
+      "site:Delhi Police press releases|dp-press:12/20/2026 12:00:00 AM|FUGITIVE DUO WANTED IN A HALF DECADE OLD KIDNAPPING FOR RANSOM AND MURDER CASE OF PS MOTI NAGAR, DELHI, ARRESTED BY ARSC, CRIME BRANCH",
+      "site:Delhi Police press releases|dp-press:12/20/2026 12:00:00 AM|CENTRAL DISTRICT POLICE CONVENED PAHARGANJ SUB DIVISIONAL RWA/MWA MEETING AT PS PAHARGANJ"
     ],
     "source_failures": {
       "State: Uttar Pradesh": {
@@ -21292,11 +21292,6 @@
     "nano-banana-pro-preview": "2026-12-08T05:20:02.404319+00:00"
   },
   "handled": [
-    "1797213954192",
-    "1797214007030",
-    "1797215350030",
-    "1797216240685",
-    "1797217343653",
     "1797219300885",
     "1797219938124",
     "1797220603189",
@@ -25895,10 +25890,15 @@
     "1797701451889",
     "1797685525131",
     "1797698363521",
-    "1797705686054",
-    "1797719894230",
     "1797723230632",
     "1797739320539",
+    "1797673286180",
+    "1797679740947",
+    "1797694074347",
+    "1797721334029",
+    "1797730467182",
+    "1797742242101",
+    "1797756423886",
     "1751544000582",
     "1752163200631",
     "1752580800211",
@@ -27104,7 +27104,6 @@
     "1797624047389",
     "1797644764351",
     "1797660623794",
-    "1797673286180",
     "1797675690449",
     "1797676138247",
     "1797676408080",
@@ -27119,7 +27118,6 @@
     "1797678260919",
     "1797678307024",
     "1797678960088",
-    "1797679740947",
     "1797680701453",
     "1797681301491",
     "1797681702143",
@@ -27128,6 +27126,7 @@
     "1797683452732",
     "1797684167775",
     "1797684312774",
+    "1797685140415",
     "1797685230347",
     "1797685871059",
     "1797686865489",
@@ -27144,7 +27143,6 @@
     "1797693523936",
     "1797693705735",
     "1797693956207",
-    "1797694074347",
     "1797695220654",
     "1797696195372",
     "1797697795651",
@@ -27158,6 +27156,7 @@
     "1797703200495",
     "1797704576601",
     "1797704689287",
+    "1797705686054",
     "1797707709806",
     "1797708840194",
     "1797710757601",
@@ -27165,15 +27164,14 @@
     "1797711690077",
     "1797714678378",
     "1797715337282",
+    "1797719894230",
     "1797720190713",
-    "1797721334029",
     "1797722614416",
     "1797725116113",
     "1797725358926",
     "1797726240430",
     "1797727005522",
     "1797727504680",
-    "1797730467182",
     "1797731157383",
     "1797731327211",
     "1797731794897",
@@ -27196,7 +27194,6 @@
     "1797740365498",
     "1797741060143",
     "1797741660455",
-    "1797742242101",
     "1797745555184",
     "1797745948165",
     "1797746823994",
@@ -27214,10 +27211,13 @@
     "1797755331132",
     "1797755374927",
     "1797755620390",
-    "1797756423886",
+    "1797756423925",
     "1797757033408",
     "1797758550846",
     "1797758553041",
+    "1797758700169",
+    "1797759052550",
+    "1797759360326",
     "2344201",
     "2344284",
     "2344307",
@@ -27294,32 +27294,9 @@
     "2351924"
   ],
   "last_digest_hour": "2026-12-20T15",
-  "last_success": "2026-12-20T09:31:49.706928+00:00",
+  "last_success": "2026-12-20T09:46:36.230495+00:00",
   "national": {
     "alerted": [
-      {
-        "at": "2026-11-24T14:12:41.059228+00:00",
-        "handle": "Gazette Rajya Sabha Secretariat",
-        "headline": "Rajya Sabha member Dr Ramrao Sakharam Wadkute passes away",
-        "tier": 1,
-        "url": "https://egazette.gov.in/WriteReadData/2026/278155.pdf",
-        "words": [
-          "2026",
-          "away",
-          "extraordinary",
-          "gazette",
-          "issued",
-          "member",
-          "nov",
-          "part",
-          "passed",
-          "rajya",
-          "ramrao",
-          "sabha",
-          "sakharam",
-          "secretariat"
-        ]
-      },
       {
         "at": "2026-11-24T14:12:41.059228+00:00",
         "handle": "Gazette Ministry of Health and Family Welfare",
@@ -35992,6 +35969,29 @@
           "releases",
           "senior"
         ]
+      },
+      {
+        "at": "2026-12-20T09:47:45.461146+00:00",
+        "handle": "Delhi Police press releases",
+        "headline": "Delhi Police busts inter-state drug syndicate, seizes 54,000 psychotropic pills",
+        "tier": 1,
+        "url": "https://delhipolice.gov.in/Images/newpressrelease/91683_20%2012%202026%20ND%20Special%20Staff%20Drug%20Supply%20Syndicate.pdf",
+        "words": [
+          "accused",
+          "arrested",
+          "article",
+          "busted",
+          "date",
+          "delhi",
+          "district",
+          "drug",
+          "inter",
+          "north",
+          "peddlers",
+          "police",
+          "press",
+          "psychotropic"
+        ]
       }
     ],
     "gazette_mark": 278965,
@@ -38003,13 +38003,9 @@
       },
       "warned": "2026-12-19T10:12:12.238352+00:00"
     },
-    "last_run": "2026-12-20T09:33:01.673145+00:00",
+    "last_run": "2026-12-20T09:47:45.527795+00:00",
     "pib_mark": 2352047,
     "seen": [
-      "certin:CIAD-2026-0058",
-      "site:Delhi Police press releases|dp-press:12/4/2026 12:00:00 AM|WANTED ROBBER ARRESTED BY PS DAYALPUR AFTER PROLONGED EVASION, ROBBED GOLD JEWELLERY RECOVERED",
-      "pib:2345444",
-      "pib:2345443",
       "pib:2345494",
       "pib:2345493",
       "pib:2345500",
@@ -40485,10 +40481,11 @@
       "site:ai:UN News|https://news.un.org/feed/view/en/story/2026/12/1169034",
       "mea:42055",
       "mea:42053",
-      "page:https://www.pmindia.gov.in/en/news_updates/pm-remembers-the-legendary-singer-mohammed-rafi-on-his-100th-birth-anniversary",
-      "page:https://www.pmindia.gov.in/en/news_updates/pms-interaction-with-beneficiaries-and-speech-while-distribution-of-property-cards-under-svamitva-scheme",
       "page:https://www.pmindia.gov.in/en/news_updates/pms-address-to-the-indian-community-in-new-zealand",
       "page:https://www.pmindia.gov.in/en/news_updates/pm-leads-the-national-observance-of-the-12th-international-day-of-yoga-from-red-road-in-kolkata-west-bengal",
+      "quake:usgs:us7000u7bn",
+      "page:https://www.pmindia.gov.in/en/news_updates/pm-remembers-the-legendary-singer-mohammed-rafi-on-his-100th-birth-anniversary",
+      "page:https://www.pmindia.gov.in/en/news_updates/pms-interaction-with-beneficiaries-and-speech-while-distribution-of-property-cards-under-svamitva-scheme",
       "feed:https://www.telangana.gov.in/news/press-releases/2026/12/honble-cm-sri-a-revanth-reddy-participated-in-the-virtual-groundbreaking-ceremony-of-meil-groups-proposed-%e2%82%b910000-crore-integrated-electric-vehicle-manufacturing-ecosystem-i/",
       "feed:https://www.telangana.gov.in/news/press-releases/2026/12/honble-cm-sri-a-revanth-reddy-participates-in-the-valedictory-session-of-invest-telangana-global-summit-2026-at-bharat-future-city-hyd/",
       "feed:https://www.telangana.gov.in/news/press-releases/2026/12/honble-cm-sri-a-revanth-reddy-with-honble-union-sports-minister-dr-mansukh-mandaviya-participates-in-the-inaugural-ceremony-of-the-8th-edition-of-khelo-india-youth-games-telangan/",
@@ -40984,7 +40981,6 @@
       "page:https://www.pmindia.gov.in/en/news_updates/pm-congratulates-roosevelt-skerrit-on-his-re-election-as-prime-minister-of-dominica",
       "gazette:CG-DL-E-19122026-278963",
       "mea:42093",
-      "quake:usgs:us7000u7bn",
       "site:GDACS disaster alerts|http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1583419",
       "quake:usgs:us7000u7ci",
       "pib:2352018",
@@ -41005,7 +41001,11 @@
       "site:Delhi Police press releases|dp-press:12/20/2026 12:00:00 AM|OPERATION VISHWAAS OUTER NORTH DISTRICT POLICE RETURNS MORE THAN 100 LOST STOLEN MOBILE PHONES TO THEIR RIGHTFUL OWNERS BRINGS SMILES BACK TO FACES.",
       "mea:42094",
       "site:BCCI|https://www.bcci.tv/news/article/bcci-statement-on-bank-of-maharashtra-cyber-attack",
-      "mea:42095"
+      "mea:42095",
+      "site:Delhi Police press releases|dp-press:12/20/2026 12:00:00 AM|NO ROOM FOR DRUG PEDDLERS ALERT STAFF OF PRASAD NAGAR, CENTRAL DISTRICT ARRESTED ACCUSED WITH 1.254 KG OF MARIJUANA",
+      "site:Delhi Police press releases|dp-press:12/20/2026 12:00:00 AM|CENTRAL DISTRICT POLICE CONVENED PAHARGANJ SUB DIVISIONAL RWA/MWA MEETING AT PS PAHARGANJ",
+      "site:Delhi Police press releases|dp-press:12/20/2026 12:00:00 AM|FUGITIVE DUO WANTED IN A HALF DECADE OLD KIDNAPPING FOR RANSOM AND MURDER CASE OF PS MOTI NAGAR, DELHI, ARRESTED BY ARSC, CRIME BRANCH",
+      "site:Delhi Police press releases|dp-press:12/20/2026 12:00:00 AM|INTER STATE PSYCHOTROPIC DRUG SUPPLY SYNDICATE BUSTED BY SPECIAL STAFF, NORTH DISTRICT 05 ACCUSED ARRESTED"
     ],
     "source_failures": {
       "State: Uttar Pradesh": {
@@ -42381,21 +42381,21 @@
     "microsoft service status": 1797260489873,
     "mistral ai": 1797508806910,
     "naukri": 1797417646500,
-    "news: big tech platforms": 1797753960251,
+    "news: big tech platforms": 1797759360326,
     "news: consumer internet india": 1797758550846,
-    "news: global ai": 1797756423886,
-    "news: global chips": 1797751004430,
+    "news: global ai": 1797756423925,
+    "news: global chips": 1797759052550,
     "news: global it services": 1797631200223,
     "news: india ai deeptech": 1797758550846,
     "news: india edtech gaming": 1797686865489,
     "news: india fintech": 1797758553041,
-    "news: india semiconductors": 1797667516397,
+    "news: india semiconductors": 1797685140415,
     "news: india tech policy": 1797734591380,
     "news: india telecom": 1797719894230,
     "news: indian it majors": 1797748312600,
     "news: indian it midcaps": 1797731157383,
     "news: pib releases": 1790159940641,
-    "news: tech leaders": 1797754020787,
+    "news: tech leaders": 1797759360326,
     "nvidia": 1797267657467,
     "nvidia blog": 1797526835953,
     "openai": 1797593400149,
@@ -56595,7 +56595,7 @@
         ]
       }
     },
-    "at": "2026-12-20T15:04:09.199102+05:30",
+    "at": "2026-12-20T15:19:03.550746+05:30",
     "missing": {},
     "pending": [
       {
@@ -56627,7 +56627,7 @@
       "e-Gazette - MHA extraordinary",
       "e-Gazette - MeitY"
     ],
-    "last_server_run": "2026-12-20T09:31:50.793317+00:00",
+    "last_server_run": "2026-12-20T09:46:37.285291+00:00",
     "pages": {
       "https://www.enforcementdirectorate.gov.in/performance/performance-summary/": {
         "checked": "2026-12-20T08:17:38.691203+00:00",
@@ -71600,14 +71600,8 @@
     ],
     "gazette_scanned": [],
     "health": {},
-    "last_run": "2026-12-20T09:33:10.033948+00:00",
+    "last_run": "2026-12-20T09:47:53.953168+00:00",
     "seen": [
-      "x:2133448021761503456",
-      "x:2133448439208005812",
-      "x:2133448460317999315",
-      "x:2133448772529345012",
-      "x:2133448840644796583",
-      "x:2133448938367926512",
       "x:2133449007360057561",
       "x:2133449049345065346",
       "x:2133449374923706649",
@@ -74601,7 +74595,13 @@
       "x:2134578323988840513",
       "x:2134578924814225413",
       "x:2134579043471442302",
-      "x:2134581363231859127"
+      "x:2134581363231859127",
+      "x:2134582004616433902",
+      "x:2134582709737701692",
+      "x:2134584592753692968",
+      "x:2134584612500451766",
+      "x:2134584901055775083",
+      "x:2134585142228451629"
     ],
     "source_failures": {},
     "sources": []
