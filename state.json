@@ -1,6 +1,6 @@
 {
   "ai_last_fail": "2026-12-15T22:31:43.968886+00:00",
-  "ai_last_ok": "2026-12-21T14:09:22.688291+00:00",
+  "ai_last_ok": "2026-12-21T14:23:24.215278+00:00",
   "alerted": [
     {
       "at": "2026-12-12T17:31:23.913492+00:00",
@@ -7461,29 +7461,6 @@
   ],
   "bureau": {
     "alerted": [
-      {
-        "at": "2026-12-04T17:35:12.293644+00:00",
-        "handle": "Gazette Lok Sabha Secretariat",
-        "headline": "President Droupadi Murmu issues order to prorogue the Lok Sabha.",
-        "tier": 1,
-        "url": "https://egazette.gov.in/WriteReadData/2026/278454.pdf",
-        "words": [
-          "04122026",
-          "2026",
-          "278454",
-          "dec",
-          "extraordinary",
-          "gazette",
-          "house",
-          "issued",
-          "lok",
-          "part",
-          "prorogation",
-          "published",
-          "sabha",
-          "secretariat"
-        ]
-      },
       {
         "at": "2026-12-05T04:33:40.816074+00:00",
         "handle": "PIB PIB Backgrounder",
@@ -16123,11 +16100,33 @@
           "parliamentary",
           "part"
         ]
+      },
+      {
+        "at": "2026-12-21T14:22:12.112032+00:00",
+        "handle": "Gazette Ministry of Home Affairs",
+        "headline": "Government notifies second amendment to immigration and foreigners order for 2026",
+        "tier": 1,
+        "url": "https://egazette.gov.in/WriteReadData/2026/278976.pdf",
+        "words": [
+          "2026",
+          "affairs",
+          "amendment",
+          "division",
+          "extraordinary",
+          "foreigners",
+          "gazette",
+          "home",
+          "immigration",
+          "ministry",
+          "order",
+          "part",
+          "second",
+          "section"
+        ]
       }
     ],
-    "gazette_mark": 278970,
+    "gazette_mark": 278976,
     "gazette_scanned": [
-      "CG-TL-E-07102026-276894",
       "CG-UP-E-06102026-276849",
       "CG-UP-E-06102026-276854",
       "CG-WB-E-07102026-276895",
@@ -18126,7 +18125,8 @@
       "CG-UP-E-19122026-278960",
       "CG-TL-E-19122026-278964",
       "CG-DL-E-19122026-278963",
-      "CG-DL-E-21122026-278970"
+      "CG-DL-E-21122026-278970",
+      "CG-DL-E-21122026-278976"
     ],
     "health": {
       "down": {
@@ -18135,11 +18135,9 @@
       },
       "warned": "2026-12-21T10:18:11.413127+00:00"
     },
-    "last_run": "2026-12-21T14:07:38.126304+00:00",
-    "pib_mark": 2352642,
+    "last_run": "2026-12-21T14:22:12.156389+00:00",
+    "pib_mark": 2352652,
     "seen": [
-      "site:ICC|https://www.icc-cricket.com/media-releases/aliss-al-islam-suspended-from-bowling-in-international-cricket",
-      "mea:41983",
       "site:ai:UN News|https://news.un.org/feed/view/en/story/2026/12/1168932",
       "site:ai:UN News|https://news.un.org/feed/view/en/story/2026/12/1168931",
       "site:ai:UN News|https://news.un.org/feed/view/en/story/2026/12/1168934",
@@ -20584,6 +20582,7 @@
       "gazette:CG-DL-E-18122026-278920",
       "feed:https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64222",
       "feed:http://www.presidentofindia.gov.in/speeches/address-honble-president-india-smt-droupadi-murmu-21-st-convocation-ceremony-mizoram",
+      "gazette:CG-DL-E-18122026-278921",
       "feed:https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13785&Mode=0",
       "feed:https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13786&Mode=0",
       "feed:https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13788&Mode=0",
@@ -20603,7 +20602,6 @@
       "feed:https://www.telangana.gov.in/news/press-releases/2026/12/honble-cm-sri-a-revanth-reddy-participates-in-the-valedictory-ceremony-of-the-special-foundation-course-for-all-india-services-ais-officers-at-dasarathi-hall-mcr-hrd-institute-hyd/",
       "feed:https://www.telangana.gov.in/news/press-releases/2026/12/%e0%b0%ae%e0%b1%81%e0%b0%96%e0%b1%8d%e0%b0%af%e0%b0%ae%e0%b0%82%e0%b0%a4%e0%b1%8d%e0%b0%b0%e0%b0%bf-%e0%b0%b6%e0%b1%8d%e0%b0%b0%e0%b1%80-%e0%b0%8e-%e0%b0%b0%e0%b1%87%e0%b0%b5%e0%b0%82%e0%b0%a4-7/",
       "feed:https://www.telangana.gov.in/videos/2026/12/honble-cm-sri-a-revanth-reddy-with-honble-union-sports-minister-dr-mansukh-mandaviya-participates-in-the-inaugural-ceremony-of-the-8th-edition-of-khelo-india-youth-games-telangan-2/",
-      "gazette:CG-DL-E-18122026-278921",
       "gazette:CG-MH-E-18122026-278926",
       "gazette:CG-MH-E-18122026-278925",
       "gazette:CG-DL-E-18122026-278922",
@@ -21137,7 +21135,9 @@
       "watch:bulletin:RS|2026-12-21|Bulletin Part-II",
       "pib:2352637",
       "feed:http://www.presidentofindia.gov.in/speeches/address-honble-president-india-smt-droupadi-murmu-2-nd-convocation-ceremony-english-and",
-      "pib:2352642"
+      "pib:2352642",
+      "pib:2352652",
+      "gazette:CG-DL-E-21122026-278976"
     ],
     "source_failures": {
       "IRDAI": {
@@ -21211,7 +21211,7 @@
     "deep-research-preview-04-2026": "2026-11-26T04:53:34.785697+00:00",
     "gemini-2.5-computer-use-preview-10-2025": "2026-12-08T03:33:47.895830+00:00",
     "gemini-2.5-flash": "2026-12-21T14:07:09.352774+00:00",
-    "gemini-2.5-flash-lite": "2026-12-15T17:05:21.552084+00:00",
+    "gemini-2.5-flash-lite": "2026-12-21T14:19:16.261351+00:00",
     "gemini-3-flash-preview": "2026-12-11T14:42:39.503471+00:00",
     "gemini-3.1-flash-lite": "2026-12-08T04:35:32.943755+00:00",
     "gemini-3.1-flash-lite-preview": "2026-12-08T04:27:03.754572+00:00",
@@ -21241,19 +21241,6 @@
     "nano-banana-pro-preview": "2026-12-08T05:20:02.404319+00:00"
   },
   "handled": [
-    "1797222861621",
-    "1797223193198",
-    "1797224065378",
-    "1797224080860",
-    "1797255434983",
-    "1797261680753",
-    "1797274274715",
-    "1797224654212",
-    "1797246689642",
-    "1797248420182",
-    "1797267128858",
-    "1797267600644",
-    "1797283236118",
     "1797283766572",
     "1797286285816",
     "1797303537629",
@@ -25684,7 +25671,6 @@
     "1797853319700",
     "1797854521505",
     "1797855770120",
-    "1797856478388",
     "1794812400401",
     "1797591730470",
     "1797772020789",
@@ -25692,12 +25678,10 @@
     "1797816000712",
     "1797821940602",
     "1797823828029",
-    "1797834257191",
     "1797835506974",
     "1797838218653",
     "1797849493582",
     "1797851580343",
-    "1797853273518",
     "1797853428700",
     "1797855776080",
     "1797856068867",
@@ -25711,7 +25695,6 @@
     "1797858548487",
     "1797773520618",
     "1797773695476",
-    "1797798477439",
     "1797824183764",
     "1797829102891",
     "1797835701061",
@@ -25730,7 +25713,6 @@
     "1796793033663",
     "1796882758336",
     "1797211832350",
-    "1797789731607",
     "1797791658834",
     "1797821373512",
     "1797822443054",
@@ -25744,7 +25726,27 @@
     "1797851921385",
     "1797852564287",
     "1797854340802",
-    "1797856667581",
+    "1795305600753",
+    "1795420800136",
+    "1795420800613",
+    "1797775442818",
+    "1797820222681",
+    "1797820361164",
+    "1797823502680",
+    "1797835680364",
+    "1797840983854",
+    "1797842453921",
+    "1797848113270",
+    "1797850592770",
+    "1797855473384",
+    "1797856620887",
+    "1797856667673",
+    "1797856760502",
+    "1797858828700",
+    "1797859260341",
+    "1797860701484",
+    "1797861363816",
+    "1797861465300",
     "1750840795868",
     "1751544000582",
     "1752163200631",
@@ -26563,14 +26565,11 @@
     "1795178755776",
     "1795232752123",
     "1795258800773",
-    "1795305600753",
     "1795361478921",
     "1795402836676",
     "1795410000384",
     "1795417200855",
     "1795417290938",
-    "1795420800136",
-    "1795420800613",
     "1795420800853",
     "1795435200615",
     "1795442423205",
@@ -26928,7 +26927,6 @@
     "1797644764351",
     "1797651000687",
     "1797660623794",
-    "1797775442818",
     "1797776220707",
     "1797777480537",
     "1797778980395",
@@ -26940,8 +26938,10 @@
     "1797787765268",
     "1797787931819",
     "1797788976122",
+    "1797789731607",
     "1797790080747",
     "1797791401383",
+    "1797798477439",
     "1797800460967",
     "1797806141764",
     "1797808260822",
@@ -26962,9 +26962,7 @@
     "1797819300091",
     "1797819660948",
     "1797819840307",
-    "1797820222681",
     "1797820257986",
-    "1797820361164",
     "1797820380749",
     "1797820517011",
     "1797820554624",
@@ -26973,7 +26971,6 @@
     "1797821258327",
     "1797822085631",
     "1797822372662",
-    "1797823502680",
     "1797824237630",
     "1797824323775",
     "1797824492537",
@@ -26997,18 +26994,20 @@
     "1797831163966",
     "1797831550845",
     "1797831687916",
+    "1797831840293",
     "1797831841093",
     "1797832800062",
+    "1797832800681",
     "1797833486775",
     "1797833621610",
     "1797834060474",
     "1797834146559",
+    "1797834257191",
     "1797834672913",
     "1797834953929",
     "1797835047833",
     "1797835374126",
     "1797835374993",
-    "1797835680364",
     "1797836089393",
     "1797836229200",
     "1797836626232",
@@ -27028,13 +27027,11 @@
     "1797840435507",
     "1797840510174",
     "1797840766137",
-    "1797840983854",
     "1797841101185",
     "1797841200585",
     "1797841533420",
     "1797841680327",
     "1797842285297",
-    "1797842453921",
     "1797842909313",
     "1797843054794",
     "1797843325653",
@@ -27068,7 +27065,7 @@
     "1797848084438",
     "1797848086012",
     "1797848112734",
-    "1797848113270",
+    "1797848113804",
     "1797848319165",
     "1797848385012",
     "1797848576187",
@@ -27094,7 +27091,6 @@
     "1797850350871",
     "1797850500543",
     "1797850535468",
-    "1797850592770",
     "1797851071408",
     "1797851402258",
     "1797851580734",
@@ -27112,6 +27108,7 @@
     "1797852650583",
     "1797852774815",
     "1797853273018",
+    "1797853273518",
     "1797853533295",
     "1797853623332",
     "1797853988987",
@@ -27121,7 +27118,6 @@
     "1797855349269",
     "1797855377682",
     "1797855397966",
-    "1797855473384",
     "1797855547920",
     "1797855600579",
     "1797855660895",
@@ -27130,11 +27126,10 @@
     "1797856068876",
     "1797856309666",
     "1797856372036",
+    "1797856478388",
     "1797856579885",
-    "1797856620887",
-    "1797856667673",
+    "1797856667581",
     "1797856691869",
-    "1797856760502",
     "1797857089370",
     "1797857125834",
     "1797857277416",
@@ -27145,23 +27140,28 @@
     "1797858449064",
     "1797858452369",
     "1797858570637",
-    "1797858828700",
     "1797858901795",
     "1797858999510",
     "1797859096066",
-    "1797859260341",
     "1797859416921",
     "1797859575292",
     "1797859995505",
     "1797860156003",
     "1797860160197",
+    "1797860280887",
     "1797860295556",
     "1797860296992",
-    "1797860701484",
+    "1797860527384",
+    "1797860701953",
     "1797860712864",
+    "1797860731073",
+    "1797860880554",
     "1797861000766",
-    "1797861363816",
-    "1797861465300",
+    "1797861034152",
+    "1797861465913",
+    "1797861600529",
+    "1797861785269",
+    "1797862360700",
     "1797874920380",
     "2344201",
     "2344284",
@@ -27243,7 +27243,7 @@
     "2352525"
   ],
   "last_digest_hour": "2026-12-21T19",
-  "last_success": "2026-12-21T14:02:20.484480+00:00",
+  "last_success": "2026-12-21T14:19:17.247833+00:00",
   "national": {
     "alerted": [
       {
@@ -35939,9 +35939,8 @@
         ]
       }
     ],
-    "gazette_mark": 278970,
+    "gazette_mark": 278976,
     "gazette_scanned": [
-      "CG-TL-E-06102026-276875",
       "CG-DL-E-07102026-276885",
       "CG-DL-E-07102026-276881",
       "CG-DL-E-07102026-276883",
@@ -37940,7 +37939,8 @@
       "CG-UP-E-19122026-278960",
       "CG-TL-E-19122026-278964",
       "CG-DL-E-19122026-278963",
-      "CG-DL-E-21122026-278970"
+      "CG-DL-E-21122026-278970",
+      "CG-DL-E-21122026-278976"
     ],
     "health": {
       "down": {
@@ -37949,12 +37949,9 @@
       },
       "warned": "2026-12-21T10:17:34.862823+00:00"
     },
-    "last_run": "2026-12-21T14:03:39.665934+00:00",
-    "pib_mark": 2352637,
+    "last_run": "2026-12-21T14:21:06.517184+00:00",
+    "pib_mark": 2352642,
     "seen": [
-      "site:Delhi Police press releases|dp-press:12/5/2026 12:00:00 AM|CRACK TEAM OF PS BINDAPUR ARRESTS TWO NOTORIOUS BURGLARS STOLEN CASH, GOLD AND SILVER JEWELLERY AND CONVERTED PROPERTY WORTH APPROX. RS 50 LAKH RECOVERED",
-      "site:Delhi Police press releases|dp-press:12/5/2026 12:00:00 AM|DWARKA DISTRICT POLICE ORGANISES DRUG AND CYBER AWARENESS PROGRAMME AT KENDRIYA VIDYALAYA, BSF CAMP, CHHAWLA APPROXIMATELY 600 STUDENTS SENSITISED",
-      "site:Delhi Police press releases|dp-press:12/5/2026 12:00:00 AM|ACCUSED WITH 58 PREVIOUS INVOLVEMENTS, EVADING TRIAL IN AN ARMS ACT CASE, TURNED PROCLAIMED OFFENDER, ARRESTED BY THE TEAM OF ANTI JAIL BAIL AND PROCLAIMED OFFENDERS CELL, DWARKA DISTRICT",
       "watch:bulletin:RS|2026-12-05|Bulletin Part-II",
       "page:https://www.mha.gov.in/files/whats_new_documents/Lists_withF_05092026.pdf",
       "page:https://www.pmindia.gov.in/en/news_updates/pm-praises-the-achievements-talent-and-contribution-of-persons-with-disabilities-on-international-day-of-persons-with-disabilities",
@@ -40339,6 +40336,8 @@
       "feed:https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/notice-of-attachment-of-demat-account-and-mutual-fund-folio-s-15936-of-2026-dated-december-15-2026-against-manish-mishra-pan-amppm6823l-dipak-dwiwedi-pan-atdpd4055c-vivek-chauhan-pan-ahppc962-_106330.html",
       "gazette:CG-DL-E-18122026-278920",
       "feed:https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64222",
+      "gazette:CG-DL-E-18122026-278921",
+      "feed:http://www.presidentofindia.gov.in/speeches/address-honble-president-india-smt-droupadi-murmu-21-st-convocation-ceremony-mizoram",
       "feed:https://www.telangana.gov.in/news/press-releases/2026/12/honble-cm-sri-a-revanth-reddy-participated-in-the-virtual-groundbreaking-ceremony-of-meil-groups-proposed-%e2%82%b910000-crore-integrated-electric-vehicle-manufacturing-ecosystem-i/",
       "feed:https://www.telangana.gov.in/news/press-releases/2026/12/honble-cm-sri-a-revanth-reddy-participates-in-the-valedictory-session-of-invest-telangana-global-summit-2026-at-bharat-future-city-hyd/",
       "feed:https://www.telangana.gov.in/news/press-releases/2026/12/honble-cm-sri-a-revanth-reddy-with-honble-union-sports-minister-dr-mansukh-mandaviya-participates-in-the-inaugural-ceremony-of-the-8th-edition-of-khelo-india-youth-games-telangan/",
@@ -40348,7 +40347,6 @@
       "feed:https://www.telangana.gov.in/news/press-releases/2026/12/%e0%b0%ae%e0%b1%81%e0%b0%96%e0%b1%8d%e0%b0%af%e0%b0%ae%e0%b0%82%e0%b0%a4%e0%b1%8d%e0%b0%b0%e0%b0%bf-%e0%b0%b6%e0%b1%8d%e0%b0%b0%e0%b1%80-%e0%b0%8e-%e0%b0%b0%e0%b1%87%e0%b0%b5%e0%b0%82%e0%b0%a4-7/",
       "feed:https://www.telangana.gov.in/news/press-releases/2026/12/honble-cm-sri-a-revanth-reddy-participates-in-the-valedictory-ceremony-of-the-special-foundation-course-for-all-india-services-ais-officers-at-dasarathi-hall-mcr-hrd-institute-hyd/",
       "feed:https://www.telangana.gov.in/videos/2026/12/honble-cm-sri-a-revanth-reddy-with-honble-union-sports-minister-dr-mansukh-mandaviya-participates-in-the-inaugural-ceremony-of-the-8th-edition-of-khelo-india-youth-games-telangan-2/",
-      "gazette:CG-DL-E-18122026-278921",
       "gazette:CG-MH-E-18122026-278926",
       "gazette:CG-MH-E-18122026-278925",
       "gazette:CG-DL-E-18122026-278922",
@@ -40468,7 +40466,6 @@
       "cci-merger:C-2026/12/1500|Deemed Approved (Section 6(5))",
       "cci-merger:C-2026/09/1476|Terminated",
       "mea:42054",
-      "feed:http://www.presidentofindia.gov.in/speeches/address-honble-president-india-smt-droupadi-murmu-21-st-convocation-ceremony-mizoram",
       "feed:http://www.presidentofindia.gov.in/speeches/address-honble-president-india-smt-droupadi-murmu-inaugural-ceremony-27-th-hornbill",
       "feed:http://www.presidentofindia.gov.in/speeches/bhaarata-kai-raasatarapatai-saraimatai-daraaupadai-mauramau-kaa-daivayaangajanaon-kae-0",
       "feed:http://www.presidentofindia.gov.in/speeches/address-honble-president-india-smt-droupadi-murmu-occasion-call-officer-trainees-indian-8",
@@ -40951,7 +40948,10 @@
       "watch:bulletin:RS|2026-12-21|Bulletin Part-II",
       "watch:bulletin:LS|2026-12-21|Bulletin-I",
       "pib:2352637",
-      "watch:meeting:LS|22788"
+      "watch:meeting:LS|22788",
+      "feed:http://www.presidentofindia.gov.in/speeches/address-honble-president-india-smt-droupadi-murmu-2-nd-convocation-ceremony-english-and",
+      "gazette:CG-DL-E-21122026-278976",
+      "pib:2352642"
     ],
     "source_failures": {
       "IRDAI": {
@@ -41073,6 +41073,78 @@
       "queued_at": "2026-12-21T14:02:20.419425+00:00",
       "score": 7.0,
       "why": "OpenAI is providing select companies access to powerful, unreleased AI models, indicating a significant step in AI development and access."
+    },
+    {
+      "headline": "OpenAI and Anthropic reportedly offer deals for unreleased AI models",
+      "post": {
+        "created_at": "2026-12-21T13:45:31+00:00",
+        "handle": "News: Global AI",
+        "id": "1797860731073",
+        "is_reply": false,
+        "is_repost": false,
+        "likes": 0,
+        "origin": "Axios",
+        "reposts": 0,
+        "text": "SCOOP: OpenAI, Anthropic float multi-million dollar deals for unreleased frontier AI",
+        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNWFFqbWxoUFdFbV9nRENtWDRVNldlaUJDcml2bDJxYjZCQ3RVZzJZZjVFcnJTZjRucU1WVWVmVUMxTGpmSjg5Q0djeVZXZ0wtU2Iwcl8tckJNZXQ4TTFtZTcwZHRkN0VORk1qZG55aTRHM3BZanBuVE9mTHJ5SFR0UkVyN1lJdw?oc=5"
+      },
+      "queued_at": "2026-12-21T14:19:17.153310+00:00",
+      "score": 8.0,
+      "why": "Significant report on high-value deals involving major AI companies."
+    },
+    {
+      "headline": "",
+      "post": {
+        "created_at": "2026-12-21T13:48:00+00:00",
+        "handle": "News: Global chips",
+        "id": "1797860880554",
+        "is_reply": false,
+        "is_repost": false,
+        "likes": 0,
+        "origin": "Barron's",
+        "reposts": 0,
+        "text": "3 Reasons to Stay Optimistic on Micron Stock After Its Post-Earnings Pullback",
+        "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBwNkhFUTBtTWJQYjRNVlZuMjlHekhJSWRXdV9fdVJGN0VNNWR1ck1BTUVqZk80UUxVSDBVR3cwRnl4Ui12bUlVQUllV0JMZW1tbVNoUDhqaDFrYUt2UmI4anZ1Ny1BTDhQMjR4MWdvSURHSEhyMUktWkVkaTdaQQ?oc=5"
+      },
+      "queued_at": "2026-12-21T14:19:17.153310+00:00",
+      "score": null,
+      "why": ""
+    },
+    {
+      "headline": "",
+      "post": {
+        "created_at": "2026-12-21T13:57:45+00:00",
+        "handle": "News: Global chips",
+        "id": "1797861465913",
+        "is_reply": false,
+        "is_repost": false,
+        "likes": 0,
+        "origin": "India Today",
+        "reposts": 0,
+        "text": "Nvidia board under fire as investors demand power to sack directors amid scandal",
+        "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNUHdSWDF0X2w2S1R3MDB4Wm1mYVJnd3VIcWdWUV9qWW13UUxpSzlZekp5bk9ZVjlKM0doeGtGd05qcm9vUEpPNXE1NjMwTWoyeDV0VWNaQU03c2d2MGRESHYwdUFxX0tVTml6OWI2NzJqTkMzekkyZ3F4S3A3SklXcUl1Q3RJQnJWVU9zVGRJZ01UV0Z4dTRzaXZiV0hzM3NiTGI1MTN5SkdiWl96TGR4d1FudlFSYjBUeHV5c2x3dEplWmFQaVJRLVp4cVhuRTDSAdQBQVVfeXFMTjlfWXhzLW1tcElFeThSUEpTUDVyeWd1TWc2ZGhuUGFscHVkdGd3OUJ6RHl0bGdJc1FoMC1MZE5pY24wS3JnRnhzQ2laVEtNaHhULS1fQnNTVWp4b0pOUlhJaDBfeFJTTk5lOXdJMC1MOG5wQkIxTGZXRVBYMGN5UGJ2c0JFY1RxVlRHNDhSRDNkS1dnNnYwUWFFYk9MY0pnZlVNYTFFZjBJc2JkcEZhMXZuN3ZpYnltUG15YUc5UUxvNVVuOC1zQnJSNm1hUFdBR0I4Ujc?oc=5"
+      },
+      "queued_at": "2026-12-21T14:19:17.153310+00:00",
+      "score": null,
+      "why": ""
+    },
+    {
+      "headline": "",
+      "post": {
+        "created_at": "2026-12-21T14:03:05+00:00",
+        "handle": "News: Global AI",
+        "id": "1797861785269",
+        "is_reply": false,
+        "is_repost": false,
+        "likes": 0,
+        "origin": "Mint",
+        "reposts": 0,
+        "text": "Anthropic shares turn volatile ahead of Nasdaq 100 inclusion, fall 2% in premarket but remain up 87% from IPO",
+        "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxOcVlRQU5aMXd3ZDhhMGdReWFaS1pyekVGTGp1NjllWU80bVV0a2NLRzdKcDlaQVlRdU9fNlVoYVY5d1pvNVZVaEduamFtbDl6ZUYxM2hZS3FLRHR1SkliM1BtVi14N3p2RXdsUDNod1JTQXVWdEJFTHV0amNQZHdrYVNnaXg0MHdESFUzZDVvemhFLTUtRWI5bURJTVZVUmRTUzNXVDBBS1M2R2c0OG1tZFBmSERuTmlmX05qbmgxemlkSzdwYnRJNUJpNS1OUHZfWU10UmRKZ0dvR2xlLUFGZjJ5a01xN3F4LTBjT2xvcV9SVFVnN0Z6YnlJVlpyNHh3ekNfaktuY9IBjAJBVV95cUxNTDhoWW5obXB2SkVIYnhHRy1sQU5KRUcxMjZsRENOZ1JUNURwMWlWaU5iM0tySVE1WjF4STFvTUdrWUVwWlFRZGZpTGRvUWZNeXp6ek1vaDZyQWNMYXYzUlR2RmtnNWpzYmpnNXYyZ25idlRrWVU5d2NrbTc3OEZCTnhDdHp2eXkwWjlPelpPRlREbzR3NEF0Qy1yeVpUOVlZcU1jM0lsSUwtVXFtRnloNnByemIxQWJlQUR4bkdFdGliOHZVMDlZdHJ4a1lFNUpPZHJ3TmZfQXJVSkduLVhfbG0zOUhqVy0ybEZRNll1VjlvVTduOTE4aFptNEdZc2QzSlV2TnU4SlZnakNs?oc=5"
+      },
+      "queued_at": "2026-12-21T14:19:17.153310+00:00",
+      "score": null,
+      "why": ""
     }
   ],
   "page_links": {
@@ -42384,8 +42456,8 @@
     "naukri": 1797417646500,
     "news: big tech platforms": 1797859995505,
     "news: consumer internet india": 1797858452369,
-    "news: global ai": 1797861363816,
-    "news: global chips": 1797861465300,
+    "news: global ai": 1797861785269,
+    "news: global chips": 1797862360700,
     "news: global it services": 1797857277416,
     "news: india ai deeptech": 1797859416921,
     "news: india edtech gaming": 1797856691869,
@@ -42393,13 +42465,13 @@
     "news: india semiconductors": 1797849899719,
     "news: india tech policy": 1797856068876,
     "news: india telecom": 1797853273018,
-    "news: indian it majors": 1797860295556,
+    "news: indian it majors": 1797861034152,
     "news: indian it midcaps": 1797849119650,
     "news: pib releases": 1790159940641,
-    "news: tech leaders": 1797855660895,
+    "news: tech leaders": 1797860527384,
     "nvidia": 1797267657467,
     "nvidia blog": 1797526835953,
-    "openai": 1797593400149,
+    "openai": 1797861600529,
     "oracle": 1797329762251,
     "phonepe": 1797225350422,
     "pib communications": 2352525,
@@ -56596,7 +56668,7 @@
         ]
       }
     },
-    "at": "2026-12-21T19:38:24.749026+05:30",
+    "at": "2026-12-21T19:53:02.660434+05:30",
     "missing": {},
     "pending": []
   },
@@ -56619,17 +56691,17 @@
       "e-Gazette - MHA extraordinary",
       "e-Gazette - MeitY"
     ],
-    "last_server_run": "2026-12-21T14:02:21.563156+00:00",
+    "last_server_run": "2026-12-21T14:19:18.386727+00:00",
     "pages": {
       "https://www.enforcementdirectorate.gov.in/performance/performance-summary/": {
-        "checked": "2026-12-21T12:18:04.481451+00:00",
+        "checked": "2026-12-21T14:20:43.807830+00:00",
         "hash": "eac6b26a5cd6e9ac7f267bd88ce76f760e742c7852c6a223196cc04a575ff6ef",
         "lines": [
           "Sr.No | Title | Download"
         ]
       },
       "https://www.enforcementdirectorate.gov.in/performance/restitution-of-properties-assets/": {
-        "checked": "2026-12-21T12:17:55.737646+00:00",
+        "checked": "2026-12-21T14:20:34.467944+00:00",
         "hash": "88793739bdcf07239f85ad34eee8d947949c2cfb6c21d6adfb508d886f688b07",
         "lines": [
           "Sr. No. | Case Details | Quantum of Assets Restored (Rs. in Crore)",
@@ -56705,7 +56777,7 @@
         ]
       },
       "https://www.enforcementdirectorate.gov.in/performance/statistics/": {
-        "checked": "2026-12-21T12:17:59.735184+00:00",
+        "checked": "2026-12-21T14:20:39.462890+00:00",
         "hash": "7b3e28ce1fe3d4144d3c2ac8b8d392784ab8ea0889dd610a2bcd2c4902c1f6fe",
         "lines": [
           "Key details of PMLA cases up to 31.03.2026",
@@ -56760,14 +56832,13 @@
       "last": {
         "calendar": "2026-12-21T13:17:38.148609+00:00",
         "ls_reports": "2026-12-21T13:03:26.429981+00:00",
-        "rs_committee_press": "2026-12-21T12:17:48.807276+00:00",
-        "rs_press": "2026-12-21T12:17:44.006812+00:00",
-        "rs_reports": "2026-12-21T12:17:39.173436+00:00",
-        "rs_updates": "2026-12-21T12:17:50.601658+00:00"
+        "rs_committee_press": "2026-12-21T14:20:28.346298+00:00",
+        "rs_press": "2026-12-21T14:20:22.504215+00:00",
+        "rs_reports": "2026-12-21T14:20:17.960132+00:00",
+        "rs_updates": "2026-12-21T14:20:30.143113+00:00"
       }
     },
     "scanned": [
-      "CG-DL-E-09102026-276984",
       "CG-DL-E-09102026-276985",
       "CG-DL-E-09102026-276986",
       "CG-DL-E-09102026-276987",
@@ -57562,6 +57633,7 @@
       "CG-DL-E-21112026-278118",
       "CG-DL-E-21112026-278125",
       "CG-DL-E-21122026-278970",
+      "CG-DL-E-21122026-278976",
       "CG-DL-E-22092026-276358",
       "CG-DL-E-22092026-276359",
       "CG-DL-E-22092026-276379",
@@ -59952,7 +60024,10 @@
       "bulletin:RS|2026-12-21|Bulletin Part-I",
       "bulletin:LS|2026-12-21|Bulletin-I",
       "bulletin:RS|2026-12-21|Bulletin Part-II",
-      "meeting:LS|22788"
+      "meeting:LS|22788",
+      "gazette:CG-DL-E-21122026-278976",
+      "gazette:CG-DL-E-21122026-278976|GAZETTE_MAIL_TO",
+      "gazette:CG-DL-E-21122026-278976|MHA_FINANCE_MAIL_TO"
     ]
   },
   "x_test": {
@@ -71377,20 +71452,8 @@
     ],
     "gazette_scanned": [],
     "health": {},
-    "last_run": "2026-12-21T14:07:12.627300+00:00",
+    "last_run": "2026-12-21T14:21:22.566854+00:00",
     "seen": [
-      "x:2133838532057968959",
-      "x:2133838564911902954",
-      "x:2133838620956168579",
-      "x:2133839004093276558",
-      "x:2133839885404668018",
-      "x:2133840747426390148",
-      "x:2133840936941826500",
-      "x:2133841339335036996",
-      "x:2133841518859636830",
-      "x:2133841617807393186",
-      "x:2133842022712873432",
-      "x:2133842035081957620",
       "x:2133842199372808566",
       "x:2133842314175168974",
       "x:2133843576912277772",
@@ -74378,7 +74441,19 @@
       "x:2135011445243031858",
       "x:2135012020756124058",
       "x:2135012134526579193",
-      "x:2135012430677999864"
+      "x:2135012430677999864",
+      "x:2135013355735892168",
+      "x:2135013369434521666",
+      "x:2135013523034128817",
+      "x:2135013587131490633",
+      "x:2135013714143375815",
+      "x:2135013740986913105",
+      "x:2135014654544060746",
+      "x:2135015176156123380",
+      "x:2135015474362794107",
+      "x:2135015917503627523",
+      "x:2135016681097576817",
+      "x:2135016912065355994"
     ],
     "source_failures": {},
     "sources": []
