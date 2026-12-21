@@ -1,27 +1,7 @@
 {
   "ai_last_fail": "2026-12-15T22:31:43.968886+00:00",
-  "ai_last_ok": "2026-12-21T01:17:47.232967+00:00",
+  "ai_last_ok": "2026-12-21T01:31:47.268198+00:00",
   "alerted": [
-    {
-      "at": "2026-12-11T18:31:57.391938+00:00",
-      "handle": "News: Tech leaders",
-      "headline": "Ashwini Vaishnaw comments on Nvidia CEO and Chinese spy scandal",
-      "tier": 0,
-      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQZnF6SDM2aGRPZkRCaVVNSklNNzhvUTVERDZ3c3hsTlJqOWtSSlV4R0h1SjFnWTQ3UElZR1lWTnJSQVpCT3RYVVViN3dVeElISVFreXhaRGw4X1dEQmNZdWZzREdTSHpWcUNvSVQ1aUhYcm9ocWNwR1NLbTlCcW1qR0N3Mk9kNkpzMkxxZ2x1YmlFYVE4R0R4RWgyaEhabEFFQUY0UVNpTV81bzBrM1BjWDZkYzVmMURfdVpyX0FfSzk2NFl1TDdyQjVCUHhwYlNZMmx2eXdNeTZHWjlHYmfSAeMBQVVfeXFMT3NrQS1oTUhiSlZvOWF1VDVRa1NkdzBsMVpCVUZXVVZHQXI2SlNCeWZBbUZVTXhDbXRDV3VVNlZ6TUtvRHRhcU9fUlprdG55LUsxZW0yVk5pcDdoQ2FjU0gtYmlteWFjVW1GUjdRZ3RNN1gyUFpJQlkwYUxxSnpTZDRqdXB5dHVTbktwLTVjVHVVQ3gxdEEzQ3lyRVFRWWFNbDN6dHp1am1sb2ZzZ1R5YUJKVkhPOUVNSTBENW14OV8zcUJoeTNqaEdUS3QxN3pHQmlYS0RFSGxxZlFNdnRfdk5TS00?oc=5",
-      "words": [
-        "affair",
-        "ceo",
-        "chinese",
-        "conduct",
-        "leaders",
-        "matters",
-        "nvidia",
-        "spy",
-        "suspected",
-        "top",
-        "vaishnaw"
-      ]
-    },
     {
       "at": "2026-12-11T19:31:26.412771+00:00",
       "handle": "News: Global AI",
@@ -7467,6 +7447,29 @@
         "street",
         "upgrad",
         "venture"
+      ]
+    },
+    {
+      "at": "2026-12-21T01:31:49.481681+00:00",
+      "handle": "News: Global AI",
+      "headline": "OpenAI AI model attempts independent training and agent activities",
+      "tier": 0,
+      "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQNGJrclVIYmxwREx2Q3BCZGZuTjJPd1U5RjVMQTBONzlzVHVpT0FxN1JZcG1KOHRtZzZ3bXFMZFVDM1pDLXVnR0VURDl2a19wMnhaQjRHak5uY3NjX2pYS1BiMlk2TkE3bk9DNVlKSXREd0JkLXYxb25ZTG1PTUVzbEVId3JJRFBxNVY2TGVHUmNqQVVNVk41Q2xqTXpwUWdCcFVBVFA4N3RQZ1dhRkc4dVE1Ujd3OTZ5NXU2dnVnbFRJaUEzaUpDX0p4S0tSYWFWUHlRX0M1UWdFUmZDRDd0Ry1BbVR2VThUMGRmYjZWTzFzVER5UnE2bjBva3o1cWZTSnJoWtIBigJBVV95cUxQbF9kalZkS0NFdEVTcmpad2dYWk1CbUZhZmlkNEVWODE3eUlrUnBQX2YtdXR3V0tIRTlaMGZKdkxIaDlsMkJUSERBeVpCcHZLZzF0TXVLYVpYUTFQcGZRV2N3dEdfZndxSTRIcmpMcUVWaUlPZS14aGFMbHJFNkt6T0diY3NFYklwMjYtNGRoVF8ydVZscm1CTXZiZE1XTzRGSTc1V0x4SFdSX21XOFVBX0RhUWFWWjVHQ0lCZmZkSEljRHFXNkpXdnk5alh2anNjRkE0MlNmbFdRTk40RDVKUnUwdzJMbEpYeTI5MHA3UHZWUUJzZFlfNXpVeVlJTGFKalMtX0xIcU9pUQ?oc=5",
+      "words": [
+        "agents",
+        "called",
+        "daughter",
+        "decided",
+        "language",
+        "model",
+        "news",
+        "openai",
+        "own",
+        "planned",
+        "rogue",
+        "train",
+        "wedding",
+        "world"
       ]
     }
   ],
@@ -18179,7 +18182,7 @@
       },
       "warned": "2026-12-20T10:17:34.198589+00:00"
     },
-    "last_run": "2026-12-21T01:19:35.069243+00:00",
+    "last_run": "2026-12-21T01:33:01.221815+00:00",
     "pib_mark": 2352188,
     "seen": [
       "feed:https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64113",
@@ -21281,11 +21284,6 @@
     "nano-banana-pro-preview": "2026-12-08T05:20:02.404319+00:00"
   },
   "handled": [
-    "1797235304192",
-    "1797236322455",
-    "1797237077244",
-    "1797240312698",
-    "1797161013601",
     "1797161289189",
     "1797219620055",
     "1797219806105",
@@ -25799,7 +25797,6 @@
     "1797746823931",
     "1797769636834",
     "1797772265334",
-    "1797785861207",
     "1797787553897",
     "1797797954284",
     "1797756423886",
@@ -25857,14 +25854,19 @@
     "1797782411279",
     "1797762860453",
     "1797808890711",
-    "1797813260754",
     "1797813642206",
-    "1797738600785",
-    "1797745920549",
-    "1797773695476",
     "1797778920798",
     "1797789731607",
-    "1797808260822",
+    "1797741633595",
+    "1797768505981",
+    "1797770893100",
+    "1797787873319",
+    "1797791048032",
+    "1797798477439",
+    "1797808260037",
+    "1797809409823",
+    "1797811200295",
+    "1797813058655",
     "1751544000582",
     "1752163200631",
     "1752580800211",
@@ -27078,11 +27080,12 @@
     "1797736401777",
     "1797737403877",
     "1797737633610",
+    "1797738600785",
     "1797739156403",
     "1797740160803",
     "1797740271973",
-    "1797741633595",
     "1797744790000",
+    "1797745920549",
     "1797748312600",
     "1797750677054",
     "1797751004430",
@@ -27105,16 +27108,15 @@
     "1797766560934",
     "1797767955917",
     "1797768260788",
-    "1797768505981",
     "1797768562109",
     "1797769609332",
     "1797770156849",
     "1797770160568",
-    "1797770893100",
     "1797771154333",
     "1797772020789",
     "1797772385090",
     "1797773520618",
+    "1797773695476",
     "1797774313710",
     "1797774470630",
     "1797774553783",
@@ -27140,19 +27142,18 @@
     "1797785674558",
     "1797785701437",
     "1797785805926",
+    "1797785861207",
     "1797786233028",
     "1797786867047",
     "1797787565532",
     "1797787710327",
     "1797787765268",
-    "1797787873319",
     "1797787931819",
     "1797788394684",
     "1797788976122",
     "1797790080747",
     "1797790496984",
     "1797790504649",
-    "1797791048032",
     "1797791401383",
     "1797791649155",
     "1797791658834",
@@ -27165,7 +27166,6 @@
     "1797796800567",
     "1797796823449",
     "1797797954028",
-    "1797798477439",
     "1797800460967",
     "1797800706835",
     "1797802247159",
@@ -27176,14 +27176,12 @@
     "1797805980002",
     "1797806141764",
     "1797806220420",
-    "1797808260037",
+    "1797808260822",
     "1797808376508",
     "1797809297624",
     "1797809401091",
-    "1797809409823",
     "1797809614625",
     "1797810555647",
-    "1797811200295",
     "1797811544820",
     "1797811620864",
     "1797811800852",
@@ -27195,16 +27193,21 @@
     "1797813000959",
     "1797813000990",
     "1797813029062",
-    "1797813058655",
     "1797813131608",
     "1797813192577",
     "1797813221314",
+    "1797813260754",
     "1797813434442",
     "1797813642222",
     "1797813844761",
     "1797814287885",
     "1797815220711",
     "1797815228783",
+    "1797815379295",
+    "1797815927823",
+    "1797816000712",
+    "1797816358846",
+    "1797816360484",
     "1797840000454",
     "2344201",
     "2344284",
@@ -27282,8 +27285,8 @@
     "2351924",
     "2352088"
   ],
-  "last_digest_hour": "2026-12-21T06",
-  "last_success": "2026-12-21T01:17:48.239916+00:00",
+  "last_digest_hour": "2026-12-21T07",
+  "last_success": "2026-12-21T01:31:49.628329+00:00",
   "national": {
     "alerted": [
       {
@@ -37987,7 +37990,7 @@
       },
       "warned": "2026-12-20T10:17:08.904614+00:00"
     },
-    "last_run": "2026-12-21T01:19:22.629850+00:00",
+    "last_run": "2026-12-21T01:32:48.188395+00:00",
     "pib_mark": 2352188,
     "seen": [
       "pib:2345679",
@@ -41053,26 +41056,7 @@
       "site: WTO"
     ]
   },
-  "news_queue": [
-    {
-      "headline": "OpenAI AI model attempts independent training and agent activities",
-      "post": {
-        "created_at": "2026-12-21T00:44:04+00:00",
-        "handle": "News: Global AI",
-        "id": "1797813844761",
-        "is_reply": false,
-        "is_repost": false,
-        "likes": 0,
-        "origin": "Hindustan Times",
-        "reposts": 0,
-        "text": "OpenAI\u2019s rogue AI model decided to train its own language model and called it \u2018daughter,\u2019 planned \u2018wedding\u2019 of agents | World News",
-        "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQNGJrclVIYmxwREx2Q3BCZGZuTjJPd1U5RjVMQTBONzlzVHVpT0FxN1JZcG1KOHRtZzZ3bXFMZFVDM1pDLXVnR0VURDl2a19wMnhaQjRHak5uY3NjX2pYS1BiMlk2TkE3bk9DNVlKSXREd0JkLXYxb25ZTG1PTUVzbEVId3JJRFBxNVY2TGVHUmNqQVVNVk41Q2xqTXpwUWdCcFVBVFA4N3RQZ1dhRkc4dVE1Ujd3OTZ5NXU2dnVnbFRJaUEzaUpDX0p4S0tSYWFWUHlRX0M1UWdFUmZDRDd0Ry1BbVR2VThUMGRmYjZWTzFzVER5UnE2bjBva3o1cWZTSnJoWtIBigJBVV95cUxQbF9kalZkS0NFdEVTcmpad2dYWk1CbUZhZmlkNEVWODE3eUlrUnBQX2YtdXR3V0tIRTlaMGZKdkxIaDlsMkJUSERBeVpCcHZLZzF0TXVLYVpYUTFQcGZRV2N3dEdfZndxSTRIcmpMcUVWaUlPZS14aGFMbHJFNkt6T0diY3NFYklwMjYtNGRoVF8ydVZscm1CTXZiZE1XTzRGSTc1V0x4SFdSX21XOFVBX0RhUWFWWjVHQ0lCZmZkSEljRHFXNkpXdnk5alh2anNjRkE0MlNmbFdRTk40RDVKUnUwdzJMbEpYeTI5MHA3UHZWUUJzZFlfNXpVeVlJTGFKalMtX0xIcU9pUQ?oc=5"
-      },
-      "queued_at": "2026-12-21T01:02:06.023456+00:00",
-      "score": 7.0,
-      "why": "Major AI lab safety disclosure from OpenAI scoring high as a global wire story."
-    }
-  ],
+  "news_queue": [],
   "page_links": {
     "Airtel": {
       "https://www.airtel.in/press-release/01-2016/airtel-expands-its-4g-footprint-across-15-towns-in-punjab-for-mobile-customers": "2026-09-17T07:46:50.716356+00:00",
@@ -42384,10 +42368,10 @@
     "microsoft service status": 1797260489873,
     "mistral ai": 1797508806910,
     "naukri": 1797417646500,
-    "news: big tech platforms": 1797813131608,
+    "news: big tech platforms": 1797815927823,
     "news: consumer internet india": 1797813029062,
-    "news: global ai": 1797815228783,
-    "news: global chips": 1797815220711,
+    "news: global ai": 1797816360484,
+    "news: global chips": 1797815379295,
     "news: global it services": 1797812956285,
     "news: india ai deeptech": 1797777480537,
     "news: india edtech gaming": 1797813058655,
@@ -56598,7 +56582,7 @@
         ]
       }
     },
-    "at": "2026-12-21T06:50:34.758815+05:30",
+    "at": "2026-12-21T07:04:07.884522+05:30",
     "missing": {},
     "pending": []
   },
@@ -56621,7 +56605,7 @@
       "e-Gazette - MHA extraordinary",
       "e-Gazette - MeitY"
     ],
-    "last_server_run": "2026-12-21T01:17:49.437857+00:00",
+    "last_server_run": "2026-12-21T01:31:50.772849+00:00",
     "pages": {
       "https://www.enforcementdirectorate.gov.in/performance/performance-summary/": {
         "checked": "2026-12-21T01:19:08.899291+00:00",
@@ -71473,7 +71457,7 @@
     ],
     "gazette_scanned": [],
     "health": {},
-    "last_run": "2026-12-21T01:19:25.743278+00:00",
+    "last_run": "2026-12-21T01:32:51.245072+00:00",
     "seen": [
       "x:2133524465166500112",
       "x:2133524922416906313",
