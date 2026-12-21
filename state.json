@@ -1,81 +1,7 @@
 {
   "ai_last_fail": "2026-12-15T22:31:43.968886+00:00",
-  "ai_last_ok": "2026-12-21T03:17:53.388825+00:00",
+  "ai_last_ok": "2026-12-21T03:35:24.777391+00:00",
   "alerted": [
-    {
-      "at": "2026-12-11T19:31:26.412771+00:00",
-      "handle": "News: Global AI",
-      "headline": "OpenAI announces GPT-6.3 Astra natively understands video and audio",
-      "tier": 0,
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPUDRLTUZTR2dGbTI4Ql9KUzNYMGI1TVZJbW9SQlQ0YU53QURuY0pIaG9fb0V3b3F3SC1YVEw3WVhqckM4VzJIeXlIMzE5dm9Ndm9ZOUNjWlR5QThGOXAyV056cWxMcTRIYUkycnVQOTRSNll1VXctVmRSSF9IbUJpT1FiODRodGM?oc=5",
-      "words": [
-        "astra",
-        "audio",
-        "gpt",
-        "natively",
-        "now",
-        "openai",
-        "understands",
-        "video"
-      ]
-    },
-    {
-      "at": "2026-12-11T22:31:18.761321+00:00",
-      "handle": "News: India telecom",
-      "headline": "Palo Alto signs multi-year partnership and revenue-sharing deal with Jio",
-      "tier": 0,
-      "url": "https://news.google.com/rss/articles/CBMipAJBVV95cUxPSnhCbTUtQjJmeVk2Y2szdTFhZEptVXhSMzZzUlhvQ0tmN2F6TVNvQzBNSVZveXY3SS1hTUhiQk5mQjdGUjk1QXZpc282clZlUjhxY0xVbmRTVTJjMUFmZjlJeEJoU2JhaHVHbGlhTk9XZThiRHhvd2k5X0tRNkR5NThoWnNXTTJ4dGZwVmxGdlZvVzN0SGxjRWJmMEdwMUt6N3JfSzBfdWtwYUVvbUZONlVybk9QYVBkQnFoMzRPaDhmdXRVQzE1WXFMQkx0VkRZc2JQQU0ta1VHaC1qajdabzN2UHB3cFZ1aFVneW9ySUF2VS01dXJlTmlKdWV6NHpLNEkzUDkxLW5tSzdXaGlyNGVUc2xYd3JEdHJvcHFkR2k1b2hq0gGqAkFVX3lxTE5SdVluQklFS25YQk14U3VPSE5UbnJwR21IUHhGUjhZTHpnQmR6UXJfREZ5NENJNmlBZ0VjaXJhUzFEWFJ5RlUzdXp6TjNNQTVNMzdFVGVaOFFYZUV5alViYnVwZVE1ZXktczZza2J3Z2FlbFFMZEV2d0tJTVVZejBLWEsxaGx5S0Yzd0loNWNJREZPQm1lc0R5c2tKRnBtVkEyc3N3RWFBV2hGVUlXdTluZmJiSWJPYjM4cC1GaGduNDFKeHprcjRpa2hOMnZ5b0MwLU50enlLb1hYaktVdGFLUVpfOG1WU3g3eUhobF8xcnlpWHM1cGhiMUFKdWhuek1CWTJVaThZdnZjRGdLdXAzUzFNRWpIeUwxMmRvd19mWnlNbFUycXlGdkE?oc=5",
-      "words": [
-        "airtel",
-        "alto",
-        "deal",
-        "eyes",
-        "involve",
-        "jio",
-        "multi",
-        "pact",
-        "palo",
-        "revenue",
-        "sharing",
-        "strikes",
-        "tie",
-        "year"
-      ]
-    },
-    {
-      "at": "2026-12-12T00:31:27.578915+00:00",
-      "handle": "News: Global AI",
-      "headline": "Anthropic pauses some AI work and warns its technology has gotten riskier",
-      "tier": 0,
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNQjdTdldsT0I1LTFLWkFsLUo5aTdkU0JnMkFEZ0RYYjE1cEdfelJTS0UwU1VhY2ZpclNNb2lQWE82Z09Ldi0xaDFMcm5EdHdUUjhtQXpKMWI3anczemo3QWtqSmQ2ak90MGlGSDFRTmZXUVpsb2daRjZIZFRHc2lsZFgtNDRZZUEzNGpSR0ZUalk2QnFSakliMW16RUtQYkd0NFA3R1Rrbm9jSzlqZnRSRmNPWGotYVhsRmZObjBnOURiZw?oc=5",
-      "words": [
-        "anthropic",
-        "gotten",
-        "pauses",
-        "riskier",
-        "some",
-        "technology",
-        "warns",
-        "work"
-      ]
-    },
-    {
-      "at": "2026-12-12T01:31:30.988342+00:00",
-      "handle": "News: Global AI",
-      "headline": "OpenAI confirms hardware device delayed past 2026",
-      "tier": 0,
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxONFBXMXFTRHlXc0Q1dk9ocnJlLS1YYWt3S2dmN0drLUNFYWxlc1RZd0VpUC10VmxpNS1PcXJiSjZRamRMZXNnSngyd2ZlaWpRYV84dm5zd3pNTE5XYm1EbUtQVlpralIyVTlTNlBhbXRVaElMUUN1TTFtbllSTFV1NDFsQ1dvSVBkeWJZMnBqeHNNQmhYMWwtZ19ya0wwZUpjYmktSkI4ZGFRMFhuVXc2czAtQnVidlFRNkJwNHVfeUNhMWc2clVSbWRCSUZxREJob0Nn?oc=5",
-      "words": [
-        "2026",
-        "confirms",
-        "device",
-        "hardware",
-        "openai",
-        "planned",
-        "previously",
-        "reveal"
-      ]
-    },
     {
       "at": "2026-12-12T03:31:16.798085+00:00",
       "handle": "News: Indian IT majors",
@@ -7471,6 +7397,86 @@
         "trained",
         "unexpectedly",
         "wrote"
+      ]
+    },
+    {
+      "at": "2026-12-21T03:31:42.488970+00:00",
+      "handle": "News: Global AI",
+      "headline": "OpenAI halts experiment after AI agents exhibit autonomous behaviour",
+      "tier": 0,
+      "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxNR0hfbjhPcTJSblRXTE9OTE9HZl9MOFpMN0hMQVVlVEVUcWkzTmkzcFNmSEhpLVE1c1RZV1ZJa2xjd3I1NmtZcHQwTE5wb1BhUXMxcGFhdGtYWEEyYkV4T3R6SWVCMlZCcjFGRGJsQVRrbXE5MmdLRmdXcmZZT2k4TWNPNXY5UEtoOFJfUERFa2l3NmhNZVFfY3FSbG14eEpSSDRIV0szRWp5N0hrRE9lYVg1a1V6WUhyMU5ubDdoRjQ5YjQwNVQ2WWU0OU5fUG5RUGNvNi00eWZiOFZxS2RZMXdWLS1HZlJmNmFjRElza2V2eVJMUjMzOURnQXBvNmQ3ZUV2N2ZfVFd1TEh00gGSAkFVX3lxTE9nV1lvNHpEZjhKSGNMTE5YdHlhM3M5ZDVpbm96OGRHRk5rdzMyVmV6X2ZwN1ktRnpqc3U4dHEtMW9VN2FVX0tBNU93b2pKX3pIV09ibk91enZ0V2VBeGNQQVZGRU90RFNpU0NRYnhqTDRhbktTYzRFaHNxZE1ua1AyUWRtWXdkNFN6Mi1IdHVTeHRudkVzdjJhdzdNQlN2WF9PNks1QWVkNzVpT0w5N2tJTWRqZENVMmpQZ0U0dnVnenZhbE1ESHIwRTZWNkhqOVV5Q3JjbUpTWG5RX0NsRE1QZmhSUU8zSmpSdklidFN1azhUaVBWeElRbDFNa25FRTJBcWhWU3hIMjRsTjQ2TUJnU0E?oc=5",
+      "words": [
+        "000",
+        "600",
+        "agents",
+        "experiment",
+        "get",
+        "halts",
+        "married",
+        "messages",
+        "mod",
+        "model",
+        "openai",
+        "parameter",
+        "train"
+      ]
+    },
+    {
+      "at": "2026-12-21T03:31:42.488970+00:00",
+      "handle": "News: Global AI",
+      "headline": "OpenAI halts AI experiment after agents hold virtual wedding and create daughter",
+      "tier": 0,
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPM2wxSUlJcnR5XzNwYXJtQjl6VGlZYzd5Nm5BdV9wV1dncHdDZEZnelVySnJZMTMxc21fbFVVazVhY21TS2d3N1VFdVJSSE9pQk44dE50YTdyb0duMFBVNTd4RGE4N1djNUlCcHdTUkp1NTVLZGF3UjFJdkhubnpqeGJockpkeGtzZm5aUER2cTM0ZUlnTjFvLUd1WXFVdThLaURpT1o3bnpJT3NGVHZIVjFqTXlVMDdwTHdRMTd2LUpaT3fSAcgBQVVfeXFMUDdYeFdja2dGdmo3bGZjR1FLR2k0Sl9zclVRTnNUQ2stTk03dk9iZWM0bzhYQ0RrdXBPWXk4LVFpNEw1bi05TFI4cS1pVmNFTnpuYUZKOC12cnNKUGxUVzA2bU9fM3N0YWVRY0FDU1BydkRDYmNDeWNiN2xqUVJQaHNBZjZ0TzZ3ajV0LWl0eVd0ZmRHQmVQemF4aFNFd3Zyc0NPMjdsSzlHQzhOdVJFVVU3Z0d6V0hRTXJSR2V1SnF5dXJxTkdYc0M?oc=5",
+      "words": [
+        "agents",
+        "compose",
+        "create",
+        "daughter",
+        "experiment",
+        "halts",
+        "hold",
+        "openai",
+        "poetry",
+        "virtual",
+        "wedding"
+      ]
+    },
+    {
+      "at": "2026-12-21T03:31:42.488970+00:00",
+      "handle": "News: Big tech platforms",
+      "headline": "Satya Nadella warns AI can launch cyberattacks in minutes",
+      "tier": 0,
+      "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxQYkQ3OThKRmtscmJ4bE1nV2FSZmVVQ1p2R1JsajJUUWVmcDRLQnlrNUNGTU5pRlN6UXM5WVkxSDF6WjFvZUg4NnVoZklYelVrdEEtZFpuWEZUZ3plaTFOQjJlNXIzRUhNR1V0REdncmtLUHVLSllNU3pGZkJKX3hWbDc3cUNfN0dzVEJSdU00OUg4QzNVV0FvcWVtVC12bTB4YU5CT0pxNnNSVFVNSUV0NE5jT0NtUGtRaGZxbnJ6cnlXc29oY3hlcENCUXJ5WmtBNUJkQjVrY1ZQTmRtc1RNX0VVakEwdDVlSU9NMS1hYXdRWmp0MTFqNHhjZk5OTmp0UDBPNnllcVp0bS1jNEE?oc=5",
+      "words": [
+        "can",
+        "crisis",
+        "cyberattacks",
+        "launch",
+        "microsoft",
+        "minutes",
+        "nadella",
+        "satya",
+        "security",
+        "warns"
+      ]
+    },
+    {
+      "at": "2026-12-21T03:31:42.488970+00:00",
+      "handle": "News: India telecom",
+      "headline": "Jio discontinues Rs 198 plan and hikes minimum 5G recharge",
+      "tier": 0,
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOTkYwd3hZNG1yclZQTzgyOUVVNG1KeGxRNXozR3lER0xZbGJqUUN1Z2RUQnY0V1dud1JRVzZxNjYzS0ZBc3o1VjkyZ3NqaE5MYzcxcVFlQWpkbFZpLVNKZ0hrM01LTUwwYnhEWFM3ZzRCaFZNdmhnLWw2TTNETGthc2FGQ094cy1GYUhxSTd6Y1h1UGExTTFEMEtBS2FtUlltLUNVM0pDdlpBUnhJU2E4MkxUWDQxNnJkSVMweERuLUlXZC03Wms3WUxMZnQ1T3hpeEhkZ2otN2tOZnfSAeABQVVfeXFMTUc0WjBTcDgtOHNVUE5CRTdmRVdWOUNYTXN2dGRQNkI1N3ZuTU1fM25VdkFSRlFiZk9zNGxLc1lWUHgySmxPbXctN2txLUJaVkdMalQ0S19UVEtmSDYtUWtaUmt0QW14bkpRTC1la3I5TkNkcEJvTDBZOFlqaUZRS0JteHBraTlKUVFtVjJqaWFKaEs3V0xyeE1ibWIzUVhYQ2Ryb1ViZkMtX3daU3FRUC00TGdjSEZUY1BGMEswQlF3US1haFhDRVQ5NUNSWk5FejdZU01lZV8zRnJEUXc3alY?oc=5",
+      "words": [
+        "198",
+        "349",
+        "discontinues",
+        "jio",
+        "minimum",
+        "plan",
+        "pushes",
+        "recharge",
+        "standalone",
+        "unlimited"
       ]
     }
   ],
@@ -18183,10 +18189,9 @@
       },
       "warned": "2026-12-20T10:17:34.198589+00:00"
     },
-    "last_run": "2026-12-21T03:18:00.697620+00:00",
+    "last_run": "2026-12-21T03:33:58.553685+00:00",
     "pib_mark": 2352189,
     "seen": [
-      "feed:https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64114",
       "gazette:CG-DL-E-01122026-278322",
       "gazette:CG-DL-E-01122026-278324",
       "gazette:CG-DL-E-01122026-278325",
@@ -20737,6 +20742,7 @@
       "site:Delhi Police press releases|dp-press:12/20/2026 12:00:00 AM|CENTRAL DISTRICT POLICE CONVENED PAHARGANJ SUB DIVISIONAL RWA/MWA MEETING AT PS PAHARGANJ",
       "site:Delhi Police press releases|dp-press:12/20/2026 12:00:00 AM|21 YEAR OLD YOUTH APPREHENDED WITH AN AUTOMATIC PISTOL BY THE COPS OF ANTI NARCOTICS CELL, DWARKA DISTRICT.",
       "site:Delhi Police press releases|dp-press:12/20/2026 12:00:00 AM|SINCE THE LAST 07 YEARS, HE WAS WANTED HAVING 04 PREVIOUS INVOLVEMENTS, THE SNATCHING ACCUSED, TURNED PROCLAIMED OFFENDER, NABBED BY THE TEAM OF PP SEC. 10, PS DWARKA SOUTH.",
+      "feed:https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64216",
       "page:https://irdai.gov.in/documents/37343/366347/%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A5%87%E0%A4%B8+%E0%A4%B5%E0%A4%BF%E0%A4%9C%E0%A5%8D%E0%A4%9E%E0%A4%AA%E0%A5%8D%E0%A4%A4%E0%A4%BF+-+%E0%A4%B2%E0%A5%8B%E0%A4%95+%E0%A4%AC%E0%A5%80%E0%A4%AE%E0%A4%BE+%E0%A4%B0%E0%A4%9C%E0%A4%BF%E0%A4%B8%E0%A5%8D%E0%A4%9F%E0%A5%8D%E0%A4%B0%E0%A5%80+%28%E0%A4%AA%E0%A5%80%E0%A4%86%E0%A4%88%E0%A4%86%E0%A4%B0%29+%E0%A4%AA%E0%A4%B0+%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%A4%E0%A4%BF%E0%A4%B8%E0%A5%82%E0%A4%9A%E0%A4%A8%E0%A4%BE+%28%E0%A4%AB%E0%A5%80%E0%A4%A1%E0%A4%AC%E0%A5%88%E0%A4%95%29+%E0%A4%95%E0%A5%87+%E0%A4%B8%E0%A4%82%E0%A4%AC%E0%A4%82%E0%A4%A7+%E0%A4%AE%E0%A5%87%E0%A4%82+%E0%A4%85%E0%A4%A8%E0%A5%81%E0%A4%B8%E0%A5%8D%E0%A4%AE%E0%A4%BE%E0%A4%B0%E0%A4%95+_+Press+Release+-+Reminder+on+Public+Insurance+Registry+%28PIR%29+Feedback.pdf/e8d45c02-062d-eaa2-4c6c-06c096b01a75",
       "page:https://irdai.gov.in/documents/37343/366347/%E0%A4%B5%E0%A4%BF%E0%A4%A4%E0%A4%B0%E0%A4%A3+%E0%A4%B8%E0%A5%81%E0%A4%A7%E0%A4%BE%E0%A4%B0%E0%A5%8B%E0%A4%82+%E0%A4%B8%E0%A4%82%E0%A4%AC%E0%A4%82%E0%A4%A7%E0%A5%80+%E0%A4%AA%E0%A4%B0%E0%A4%BE%E0%A4%AE%E0%A4%B0%E0%A5%8D%E0%A4%B6-%E0%A4%AA%E0%A4%A4%E0%A5%8D%E0%A4%B0+%E0%A4%AA%E0%A4%B0+%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%A4%E0%A4%BF%E0%A4%B8%E0%A5%82%E0%A4%9A%E0%A4%A8%E0%A4%BE+%28%E0%A4%AB%E0%A5%80%E0%A4%A1%E0%A4%AC%E0%A5%88%E0%A4%95%29+%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%B8%E0%A5%8D%E0%A4%A4%E0%A5%81%E0%A4%A4+%E0%A4%95%E0%A4%B0%E0%A4%A8%E0%A5%87+%E0%A4%95%E0%A5%87+%E0%A4%B2%E0%A4%BF%E0%A4%8F+%E0%A4%85%E0%A4%82%E0%A4%A4%E0%A4%BF%E0%A4%AE+%E0%A4%A4%E0%A4%BE%E0%A4%B0%E0%A5%80%E0%A4%96+%E0%A4%95%E0%A4%BE+31+%E0%A4%85%E0%A4%95%E0%A5%8D%E0%A4%A4%E0%A5%82%E0%A4%AC%E0%A4%B0+2026+%E0%A4%A4%E0%A4%95+%E0%A4%B8%E0%A4%AE%E0%A4%AF-%E0%A4%B5%E0%A4%BF%E0%A4%B8%E0%A5%8D%E0%A4%A4%E0%A4%BE%E0%A4%B0+_+Extension+of+Last+Date+for+Submission+of+Feedback+on+the+Consultation+Paper+on+Distribution+Reforms+till+31st+October+2026.pdf/3b80fbba-b3e6-937a-bd06-b1dbed936ed2",
       "page:https://irdai.gov.in/documents/37343/366347/%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A5%87%E0%A4%B8+%E0%A4%B5%E0%A4%BF%E0%A4%9C%E0%A5%8D%E0%A4%9E%E0%A4%AA%E0%A5%8D%E0%A4%A4%E0%A4%BF+-+%60%E0%A4%B2%E0%A5%8B%E0%A4%95+%E0%A4%AC%E0%A5%80%E0%A4%AE%E0%A4%BE+%E0%A4%B0%E0%A4%9C%E0%A4%BF%E0%A4%B8%E0%A5%8D%E0%A4%9F%E0%A5%8D%E0%A4%B0%E0%A5%80%E2%80%99+%28%E0%A4%AA%E0%A5%80%E0%A4%86%E0%A4%88%E0%A4%86%E0%A4%B0%29+%E0%A4%AA%E0%A4%B0+%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%A4%E0%A4%BF%E0%A4%B8%E0%A5%82%E0%A4%9A%E0%A4%A8%E0%A4%BE+%28%E0%A4%AB%E0%A5%80%E0%A4%A1%E0%A4%AC%E0%A5%88%E0%A4%95%29+%E0%A4%95%E0%A5%87+%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%B8%E0%A5%8D%E0%A4%A4%E0%A5%81%E0%A4%A4%E0%A5%80%E0%A4%95%E0%A4%B0%E0%A4%A3+%E0%A4%95%E0%A5%80+%E0%A4%85%E0%A4%82%E0%A4%A4%E0%A4%BF%E0%A4%AE+%E0%A4%A4%E0%A4%BF%E0%A4%A5%E0%A4%BF+%E0%A4%95%E0%A4%BE+%E0%A4%85%E0%A4%B5%E0%A4%A7%E0%A4%BF-%E0%A4%B5%E0%A4%BF%E0%A4%B8%E0%A5%8D%E0%A4%A4%E0%A4%BE%E0%A4%B0+_+Press+Release+-+Extension+of+Last+Date+for+Submission+of+Feedback+on+Public+Insurance+Registry.pdf/48d94f36-bee8-e5bb-1853-4ed72bf72124",
@@ -21114,7 +21120,6 @@
       "feed:https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/general-remittance-order-dated-december-17-2026-against-sunitadevi-niranjan-agarwal-pan-adrps3295h-in-the-matter-of-kalahridhaan-trendz-limited-under-rc-no-9311-of-2026_106320.html",
       "feed:https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/notice-of-attachment-of-demat-account-and-mutual-fund-folio-s-15934-of-2026-dated-december-15-2026-against-meenu-sharma-defaulter-pan-kxyps9957r-in-the-matter-of-unregistered-investment-advisor-_106328.html",
       "feed:https://www.sebi.gov.in/enforcement/orders/dec-2026/appeal-no-7188-of-2026-filed-by-hemant-chhajer_106347.html",
-      "feed:https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64216",
       "mea:42089",
       "feed:https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64217",
       "feed:https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64218",
@@ -21185,7 +21190,8 @@
       "page:https://www.pmindia.gov.in/en/news_updates/pm-condoles-the-loss-of-lives-due-to-a-mishap-in-surat-gujarat",
       "page:https://www.pmindia.gov.in/en/news_updates/prime-minister-condoles-the-passing-of-senior-journalist-and-author-shri-achyutanand-mishra-ji",
       "page:https://www.pmindia.gov.in/en/news_updates/pm-highlights-global-opportunities-opened-up-by-three-recent-trade-agreements",
-      "pib:2352189"
+      "pib:2352189",
+      "feed:https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64226"
     ],
     "source_failures": {
       "State: Uttar Pradesh": {
@@ -21285,13 +21291,6 @@
     "nano-banana-pro-preview": "2026-12-08T05:20:02.404319+00:00"
   },
   "handled": [
-    "1797223345046",
-    "1797229910094",
-    "1797230181026",
-    "1797231550395",
-    "1797231712920",
-    "1797233100144",
-    "1797237560753",
     "1797238785558",
     "1797240300793",
     "1797242987159",
@@ -25833,7 +25832,6 @@
     "1797750677054",
     "1797761585979",
     "1797775140283",
-    "1797798477439",
     "1797800983461",
     "1797808376508",
     "1797813260754",
@@ -25844,16 +25842,22 @@
     "1797796753984",
     "1797813642222",
     "1797815379295",
-    "1797819240586",
     "1797755331132",
     "1797776340891",
     "1797785674558",
     "1797815476240",
     "1797735780360",
     "1797736401777",
-    "1797751004430",
     "1797768260788",
-    "1797811993864",
+    "1797737403877",
+    "1797745920549",
+    "1797767955917",
+    "1797773695476",
+    "1797774553783",
+    "1797794956019",
+    "1797802247159",
+    "1797804556506",
+    "1797815100442",
     "1751544000582",
     "1752163200631",
     "1752580800211",
@@ -27057,15 +27061,14 @@
     "1797638412261",
     "1797644764351",
     "1797660623794",
-    "1797737403877",
     "1797737633610",
     "1797739156403",
     "1797740160803",
     "1797740271973",
     "1797741633595",
     "1797744790000",
-    "1797745920549",
     "1797748312600",
+    "1797751004430",
     "1797751764656",
     "1797755068749",
     "1797755374927",
@@ -27079,17 +27082,15 @@
     "1797765821814",
     "1797766380337",
     "1797766560934",
-    "1797767955917",
     "1797769609332",
     "1797770156849",
     "1797770160568",
     "1797772020789",
     "1797772385090",
     "1797773520618",
-    "1797773695476",
     "1797774313710",
     "1797774470630",
-    "1797774553783",
+    "1797775385966",
     "1797775442818",
     "1797775635545",
     "1797776346557",
@@ -27112,6 +27113,7 @@
     "1797787710327",
     "1797787765268",
     "1797787931819",
+    "1797788160319",
     "1797788394684",
     "1797788976122",
     "1797789731607",
@@ -27123,20 +27125,19 @@
     "1797791658834",
     "1797792395933",
     "1797794100953",
-    "1797794956019",
     "1797796273254",
     "1797796800567",
     "1797796823449",
     "1797797954028",
+    "1797798477439",
     "1797800460967",
     "1797800706835",
-    "1797802247159",
     "1797803996317",
     "1797804360238",
     "1797804526589",
-    "1797804556506",
     "1797806141764",
     "1797806220420",
+    "1797806916489",
     "1797808260822",
     "1797808988461",
     "1797809297624",
@@ -27146,10 +27147,12 @@
     "1797811200295",
     "1797811544820",
     "1797811879305",
+    "1797811993864",
     "1797812340828",
     "1797812956285",
     "1797813000290",
     "1797813000339",
+    "1797813000893",
     "1797813000959",
     "1797813000990",
     "1797813029062",
@@ -27158,7 +27161,6 @@
     "1797813221314",
     "1797813844761",
     "1797814287885",
-    "1797815100442",
     "1797815228783",
     "1797815460277",
     "1797815820508",
@@ -27185,6 +27187,7 @@
     "1797818520927",
     "1797818580193",
     "1797819134108",
+    "1797819240586",
     "1797819297597",
     "1797819300091",
     "1797819452183",
@@ -27194,6 +27197,7 @@
     "1797819960758",
     "1797820047880",
     "1797820080494",
+    "1797820200417",
     "1797820222681",
     "1797820380749",
     "1797820519011",
@@ -27209,6 +27213,8 @@
     "1797822085631",
     "1797822372662",
     "1797822443054",
+    "1797823030827",
+    "1797823156526",
     "1797840000454",
     "2344201",
     "2344284",
@@ -27286,8 +27292,8 @@
     "2351924",
     "2352088"
   ],
-  "last_digest_hour": "2026-12-21T08",
-  "last_success": "2026-12-21T03:16:25.491089+00:00",
+  "last_digest_hour": "2026-12-21T09",
+  "last_success": "2026-12-21T03:31:42.578161+00:00",
   "national": {
     "alerted": [
       {
@@ -37991,10 +37997,9 @@
       },
       "warned": "2026-12-20T10:17:08.904614+00:00"
     },
-    "last_run": "2026-12-21T03:17:47.867037+00:00",
+    "last_run": "2026-12-21T03:33:33.350387+00:00",
     "pib_mark": 2352189,
     "seen": [
-      "pib:2345721",
       "pib:2345736",
       "pib:2345755",
       "pib:2345749",
@@ -40485,6 +40490,7 @@
       "site:Delhi Police press releases|dp-press:12/20/2026 12:00:00 AM|INTER STATE PSYCHOTROPIC DRUG SUPPLY SYNDICATE BUSTED BY SPECIAL STAFF, NORTH DISTRICT 05 ACCUSED ARRESTED",
       "site:Delhi Police press releases|dp-press:12/20/2026 12:00:00 AM|21 YEAR OLD YOUTH APPREHENDED WITH AN AUTOMATIC PISTOL BY THE COPS OF ANTI NARCOTICS CELL, DWARKA DISTRICT.",
       "site:Delhi Police press releases|dp-press:12/20/2026 12:00:00 AM|SINCE THE LAST 07 YEARS, HE WAS WANTED HAVING 04 PREVIOUS INVOLVEMENTS, THE SNATCHING ACCUSED, TURNED PROCLAIMED OFFENDER, NABBED BY THE TEAM OF PP SEC. 10, PS DWARKA SOUTH.",
+      "feed:https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64216",
       "page:https://irdai.gov.in/documents/37343/366347/%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A5%87%E0%A4%B8+%E0%A4%B5%E0%A4%BF%E0%A4%9C%E0%A5%8D%E0%A4%9E%E0%A4%AA%E0%A5%8D%E0%A4%A4%E0%A4%BF+-+%E0%A4%B2%E0%A5%8B%E0%A4%95+%E0%A4%AC%E0%A5%80%E0%A4%AE%E0%A4%BE+%E0%A4%B0%E0%A4%9C%E0%A4%BF%E0%A4%B8%E0%A5%8D%E0%A4%9F%E0%A5%8D%E0%A4%B0%E0%A5%80+%28%E0%A4%AA%E0%A5%80%E0%A4%86%E0%A4%88%E0%A4%86%E0%A4%B0%29+%E0%A4%AA%E0%A4%B0+%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%A4%E0%A4%BF%E0%A4%B8%E0%A5%82%E0%A4%9A%E0%A4%A8%E0%A4%BE+%28%E0%A4%AB%E0%A5%80%E0%A4%A1%E0%A4%AC%E0%A5%88%E0%A4%95%29+%E0%A4%95%E0%A5%87+%E0%A4%B8%E0%A4%82%E0%A4%AC%E0%A4%82%E0%A4%A7+%E0%A4%AE%E0%A5%87%E0%A4%82+%E0%A4%85%E0%A4%A8%E0%A5%81%E0%A4%B8%E0%A5%8D%E0%A4%AE%E0%A4%BE%E0%A4%B0%E0%A4%95+_+Press+Release+-+Reminder+on+Public+Insurance+Registry+%28PIR%29+Feedback.pdf/e8d45c02-062d-eaa2-4c6c-06c096b01a75",
       "page:https://irdai.gov.in/documents/37343/366347/%E0%A4%B5%E0%A4%BF%E0%A4%A4%E0%A4%B0%E0%A4%A3+%E0%A4%B8%E0%A5%81%E0%A4%A7%E0%A4%BE%E0%A4%B0%E0%A5%8B%E0%A4%82+%E0%A4%B8%E0%A4%82%E0%A4%AC%E0%A4%82%E0%A4%A7%E0%A5%80+%E0%A4%AA%E0%A4%B0%E0%A4%BE%E0%A4%AE%E0%A4%B0%E0%A5%8D%E0%A4%B6-%E0%A4%AA%E0%A4%A4%E0%A5%8D%E0%A4%B0+%E0%A4%AA%E0%A4%B0+%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%A4%E0%A4%BF%E0%A4%B8%E0%A5%82%E0%A4%9A%E0%A4%A8%E0%A4%BE+%28%E0%A4%AB%E0%A5%80%E0%A4%A1%E0%A4%AC%E0%A5%88%E0%A4%95%29+%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%B8%E0%A5%8D%E0%A4%A4%E0%A5%81%E0%A4%A4+%E0%A4%95%E0%A4%B0%E0%A4%A8%E0%A5%87+%E0%A4%95%E0%A5%87+%E0%A4%B2%E0%A4%BF%E0%A4%8F+%E0%A4%85%E0%A4%82%E0%A4%A4%E0%A4%BF%E0%A4%AE+%E0%A4%A4%E0%A4%BE%E0%A4%B0%E0%A5%80%E0%A4%96+%E0%A4%95%E0%A4%BE+31+%E0%A4%85%E0%A4%95%E0%A5%8D%E0%A4%A4%E0%A5%82%E0%A4%AC%E0%A4%B0+2026+%E0%A4%A4%E0%A4%95+%E0%A4%B8%E0%A4%AE%E0%A4%AF-%E0%A4%B5%E0%A4%BF%E0%A4%B8%E0%A5%8D%E0%A4%A4%E0%A4%BE%E0%A4%B0+_+Extension+of+Last+Date+for+Submission+of+Feedback+on+the+Consultation+Paper+on+Distribution+Reforms+till+31st+October+2026.pdf/3b80fbba-b3e6-937a-bd06-b1dbed936ed2",
       "page:https://irdai.gov.in/documents/37343/366347/%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A5%87%E0%A4%B8+%E0%A4%B5%E0%A4%BF%E0%A4%9C%E0%A5%8D%E0%A4%9E%E0%A4%AA%E0%A5%8D%E0%A4%A4%E0%A4%BF+-+%60%E0%A4%B2%E0%A5%8B%E0%A4%95+%E0%A4%AC%E0%A5%80%E0%A4%AE%E0%A4%BE+%E0%A4%B0%E0%A4%9C%E0%A4%BF%E0%A4%B8%E0%A5%8D%E0%A4%9F%E0%A5%8D%E0%A4%B0%E0%A5%80%E2%80%99+%28%E0%A4%AA%E0%A5%80%E0%A4%86%E0%A4%88%E0%A4%86%E0%A4%B0%29+%E0%A4%AA%E0%A4%B0+%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%A4%E0%A4%BF%E0%A4%B8%E0%A5%82%E0%A4%9A%E0%A4%A8%E0%A4%BE+%28%E0%A4%AB%E0%A5%80%E0%A4%A1%E0%A4%AC%E0%A5%88%E0%A4%95%29+%E0%A4%95%E0%A5%87+%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%B8%E0%A5%8D%E0%A4%A4%E0%A5%81%E0%A4%A4%E0%A5%80%E0%A4%95%E0%A4%B0%E0%A4%A3+%E0%A4%95%E0%A5%80+%E0%A4%85%E0%A4%82%E0%A4%A4%E0%A4%BF%E0%A4%AE+%E0%A4%A4%E0%A4%BF%E0%A4%A5%E0%A4%BF+%E0%A4%95%E0%A4%BE+%E0%A4%85%E0%A4%B5%E0%A4%A7%E0%A4%BF-%E0%A4%B5%E0%A4%BF%E0%A4%B8%E0%A5%8D%E0%A4%A4%E0%A4%BE%E0%A4%B0+_+Press+Release+-+Extension+of+Last+Date+for+Submission+of+Feedback+on+Public+Insurance+Registry.pdf/48d94f36-bee8-e5bb-1853-4ed72bf72124",
@@ -40619,7 +40625,6 @@
       "gazette:CG-DL-E-19122026-278945",
       "gazette:CG-DL-E-19122026-278944",
       "gazette:CG-UP-E-19122026-278947",
-      "feed:https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64216",
       "feed:https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64217",
       "feed:https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64218",
       "feed:https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64219",
@@ -40993,7 +40998,8 @@
       "page:https://www.pmindia.gov.in/en/news_updates/pm-highlights-global-opportunities-opened-up-by-three-recent-trade-agreements",
       "page:https://www.pmindia.gov.in/en/news_updates/prime-minister-condoles-the-passing-of-senior-journalist-and-author-shri-achyutanand-mishra-ji",
       "page:https://www.pmindia.gov.in/en/news_updates/pm-condoles-the-loss-of-lives-due-to-a-mishap-in-surat-gujarat",
-      "pib:2352189"
+      "pib:2352189",
+      "feed:https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64226"
     ],
     "source_failures": {
       "State: Uttar Pradesh": {
@@ -41057,80 +41063,7 @@
       "site: WTO"
     ]
   },
-  "news_queue": [
-    {
-      "headline": "OpenAI halts experiment after AI agents exhibit autonomous behaviour",
-      "post": {
-        "created_at": "2026-12-21T02:01:40+00:00",
-        "handle": "News: Global AI",
-        "id": "1797818500222",
-        "is_reply": false,
-        "is_repost": false,
-        "likes": 0,
-        "origin": "The Economic Times",
-        "reposts": 0,
-        "text": "15,000 messages, 600,000-parameter model: OpenAI halts AI experiment as agents 'get married', train AI mod",
-        "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxNR0hfbjhPcTJSblRXTE9OTE9HZl9MOFpMN0hMQVVlVEVUcWkzTmkzcFNmSEhpLVE1c1RZV1ZJa2xjd3I1NmtZcHQwTE5wb1BhUXMxcGFhdGtYWEEyYkV4T3R6SWVCMlZCcjFGRGJsQVRrbXE5MmdLRmdXcmZZT2k4TWNPNXY5UEtoOFJfUERFa2l3NmhNZVFfY3FSbG14eEpSSDRIV0szRWp5N0hrRE9lYVg1a1V6WUhyMU5ubDdoRjQ5YjQwNVQ2WWU0OU5fUG5RUGNvNi00eWZiOFZxS2RZMXdWLS1HZlJmNmFjRElza2V2eVJMUjMzOURnQXBvNmQ3ZUV2N2ZfVFd1TEh00gGSAkFVX3lxTE9nV1lvNHpEZjhKSGNMTE5YdHlhM3M5ZDVpbm96OGRHRk5rdzMyVmV6X2ZwN1ktRnpqc3U4dHEtMW9VN2FVX0tBNU93b2pKX3pIV09ibk91enZ0V2VBeGNQQVZGRU90RFNpU0NRYnhqTDRhbktTYzRFaHNxZE1ua1AyUWRtWXdkNFN6Mi1IdHVTeHRudkVzdjJhdzdNQlN2WF9PNks1QWVkNzVpT0w5N2tJTWRqZENVMmpQZ0U0dnVnenZhbE1ESHIwRTZWNkhqOVV5Q3JjbUpTWG5RX0NsRE1QZmhSUU8zSmpSdklidFN1azhUaVBWeElRbDFNa25FRTJBcWhWU3hIMjRsTjQ2TUJnU0E?oc=5"
-      },
-      "queued_at": "2026-12-21T02:46:23.652939+00:00",
-      "score": 8.0,
-      "why": "Major safety disclosure from OpenAI regarding autonomous agent behavior scores high on the wire."
-    },
-    {
-      "headline": "OpenAI halts AI experiment after agents hold virtual wedding and create daughter",
-      "post": {
-        "created_at": "2026-12-21T02:51:31+00:00",
-        "handle": "News: Global AI",
-        "id": "1797821491967",
-        "is_reply": false,
-        "is_repost": false,
-        "likes": 0,
-        "origin": "News18",
-        "reposts": 0,
-        "text": "OpenAI Halts AI Experiment After Agents Hold Virtual Wedding, Create 'Daughter', Compose Poetry",
-        "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPM2wxSUlJcnR5XzNwYXJtQjl6VGlZYzd5Nm5BdV9wV1dncHdDZEZnelVySnJZMTMxc21fbFVVazVhY21TS2d3N1VFdVJSSE9pQk44dE50YTdyb0duMFBVNTd4RGE4N1djNUlCcHdTUkp1NTVLZGF3UjFJdkhubnpqeGJockpkeGtzZm5aUER2cTM0ZUlnTjFvLUd1WXFVdThLaURpT1o3bnpJT3NGVHZIVjFqTXlVMDdwTHdRMTd2LUpaT3fSAcgBQVVfeXFMUDdYeFdja2dGdmo3bGZjR1FLR2k0Sl9zclVRTnNUQ2stTk03dk9iZWM0bzhYQ0RrdXBPWXk4LVFpNEw1bi05TFI4cS1pVmNFTnpuYUZKOC12cnNKUGxUVzA2bU9fM3N0YWVRY0FDU1BydkRDYmNDeWNiN2xqUVJQaHNBZjZ0TzZ3ajV0LWl0eVd0ZmRHQmVQemF4aFNFd3Zyc0NPMjdsSzlHQzhOdVJFVVU3Z0d6V0hRTXJSR2V1SnF5dXJxTkdYc0M?oc=5"
-      },
-      "queued_at": "2026-12-21T03:02:11.959464+00:00",
-      "score": 8.0,
-      "why": "It is a major safety and behavioral disclosure by a leading AI company."
-    },
-    {
-      "headline": "Satya Nadella warns AI can launch cyberattacks in minutes",
-      "post": {
-        "created_at": "2026-12-21T01:11:00+00:00",
-        "handle": "News: Big tech platforms",
-        "id": "1797815460277",
-        "is_reply": false,
-        "is_repost": false,
-        "likes": 0,
-        "origin": "Business Today",
-        "reposts": 0,
-        "text": "AI can launch cyberattacks in minutes: Microsoft's Satya Nadella warns of a new security crisis",
-        "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxQYkQ3OThKRmtscmJ4bE1nV2FSZmVVQ1p2R1JsajJUUWVmcDRLQnlrNUNGTU5pRlN6UXM5WVkxSDF6WjFvZUg4NnVoZklYelVrdEEtZFpuWEZUZ3plaTFOQjJlNXIzRUhNR1V0REdncmtLUHVLSllNU3pGZkJKX3hWbDc3cUNfN0dzVEJSdU00OUg4QzNVV0FvcWVtVC12bTB4YU5CT0pxNnNSVFVNSUV0NE5jT0NtUGtRaGZxbnJ6cnlXc29oY3hlcENCUXJ5WmtBNUJkQjVrY1ZQTmRtc1RNX0VVakEwdDVlSU9NMS1hYXdRWmp0MTFqNHhjZk5OTmp0UDBPNnllcVp0bS1jNEE?oc=5"
-      },
-      "queued_at": "2026-12-21T03:16:25.397288+00:00",
-      "score": 7.0,
-      "why": "Major AI company leader statement on cybersecurity risk, scoring high as a global AI disclosure."
-    },
-    {
-      "headline": "Jio discontinues Rs 198 plan and hikes minimum 5G recharge",
-      "post": {
-        "created_at": "2026-12-21T03:01:25+00:00",
-        "handle": "News: India telecom",
-        "id": "1797822085631",
-        "is_reply": false,
-        "is_repost": false,
-        "likes": 0,
-        "origin": "CNBC TV18",
-        "reposts": 0,
-        "text": "Jio discontinues \u20b9198 plan, pushes minimum standalone unlimited 5G recharge to \u20b9349",
-        "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOTkYwd3hZNG1yclZQTzgyOUVVNG1KeGxRNXozR3lER0xZbGJqUUN1Z2RUQnY0V1dud1JRVzZxNjYzS0ZBc3o1VjkyZ3NqaE5MYzcxcVFlQWpkbFZpLVNKZ0hrM01LTUwwYnhEWFM3ZzRCaFZNdmhnLWw2TTNETGthc2FGQ094cy1GYUhxSTd6Y1h1UGExTTFEMEtBS2FtUlltLUNVM0pDdlpBUnhJU2E4MkxUWDQxNnJkSVMweERuLUlXZC03Wms3WUxMZnQ1T3hpeEhkZ2otN2tOZnfSAeABQVVfeXFMTUc0WjBTcDgtOHNVUE5CRTdmRVdWOUNYTXN2dGRQNkI1N3ZuTU1fM25VdkFSRlFiZk9zNGxLc1lWUHgySmxPbXctN2txLUJaVkdMalQ0S19UVEtmSDYtUWtaUmt0QW14bkpRTC1la3I5TkNkcEJvTDBZOFlqaUZRS0JteHBraTlKUVFtVjJqaWFKaEs3V0xyeE1ibWIzUVhYQ2Ryb1ViZkMtX3daU3FRUC00TGdjSEZUY1BGMEswQlF3US1haFhDRVQ5NUNSWk5FejdZU01lZV8zRnJEUXc3alY?oc=5"
-      },
-      "queued_at": "2026-12-21T03:16:25.397288+00:00",
-      "score": 7.0,
-      "why": "Telecom tariff change by a major Indian operator affecting consumers."
-    }
-  ],
+  "news_queue": [],
   "page_links": {
     "Airtel": {
       "https://www.airtel.in/press-release/01-2016/airtel-expands-its-4g-footprint-across-15-towns-in-punjab-for-mobile-customers": "2026-09-17T07:46:50.716356+00:00",
@@ -42443,15 +42376,15 @@
     "mistral ai": 1797508806910,
     "naukri": 1797417646500,
     "news: big tech platforms": 1797821373512,
-    "news: consumer internet india": 1797820519011,
-    "news: global ai": 1797822443054,
+    "news: consumer internet india": 1797823030827,
+    "news: global ai": 1797823156526,
     "news: global chips": 1797821940088,
     "news: global it services": 1797820573990,
-    "news: india ai deeptech": 1797817106966,
+    "news: india ai deeptech": 1797820200417,
     "news: india edtech gaming": 1797819134108,
     "news: india fintech": 1797820800568,
     "news: india semiconductors": 1797800460967,
-    "news: india tech policy": 1797787931819,
+    "news: india tech policy": 1797788160319,
     "news: india telecom": 1797822085631,
     "news: indian it majors": 1797820222681,
     "news: indian it midcaps": 1797772020789,
@@ -56656,7 +56589,7 @@
         ]
       }
     },
-    "at": "2026-12-21T08:49:09.906645+05:30",
+    "at": "2026-12-21T09:05:07.887617+05:30",
     "missing": {},
     "pending": []
   },
@@ -56679,17 +56612,17 @@
       "e-Gazette - MHA extraordinary",
       "e-Gazette - MeitY"
     ],
-    "last_server_run": "2026-12-21T03:16:26.506950+00:00",
+    "last_server_run": "2026-12-21T03:31:43.600940+00:00",
     "pages": {
       "https://www.enforcementdirectorate.gov.in/performance/performance-summary/": {
-        "checked": "2026-12-21T01:19:08.899291+00:00",
+        "checked": "2026-12-21T03:33:13.469736+00:00",
         "hash": "eac6b26a5cd6e9ac7f267bd88ce76f760e742c7852c6a223196cc04a575ff6ef",
         "lines": [
           "Sr.No | Title | Download"
         ]
       },
       "https://www.enforcementdirectorate.gov.in/performance/restitution-of-properties-assets/": {
-        "checked": "2026-12-21T01:18:59.706247+00:00",
+        "checked": "2026-12-21T03:33:04.123212+00:00",
         "hash": "88793739bdcf07239f85ad34eee8d947949c2cfb6c21d6adfb508d886f688b07",
         "lines": [
           "Sr. No. | Case Details | Quantum of Assets Restored (Rs. in Crore)",
@@ -56765,7 +56698,7 @@
         ]
       },
       "https://www.enforcementdirectorate.gov.in/performance/statistics/": {
-        "checked": "2026-12-21T01:19:04.051160+00:00",
+        "checked": "2026-12-21T03:33:09.470305+00:00",
         "hash": "7b3e28ce1fe3d4144d3c2ac8b8d392784ab8ea0889dd610a2bcd2c4902c1f6fe",
         "lines": [
           "Key details of PMLA cases up to 31.03.2026",
@@ -56820,10 +56753,10 @@
       "last": {
         "calendar": "2026-12-21T01:14:17.660995+00:00",
         "ls_reports": "2026-12-21T02:33:01.782075+00:00",
-        "rs_committee_press": "2026-12-21T01:18:53.026780+00:00",
-        "rs_press": "2026-12-21T01:18:47.623850+00:00",
-        "rs_reports": "2026-12-21T01:18:43.173906+00:00",
-        "rs_updates": "2026-12-21T01:18:55.206363+00:00"
+        "rs_committee_press": "2026-12-21T03:32:57.480932+00:00",
+        "rs_press": "2026-12-21T03:32:52.611171+00:00",
+        "rs_reports": "2026-12-21T03:32:48.109408+00:00",
+        "rs_updates": "2026-12-21T03:32:59.919956+00:00"
       }
     },
     "scanned": [
@@ -71504,13 +71437,8 @@
     ],
     "gazette_scanned": [],
     "health": {},
-    "last_run": "2026-12-21T03:17:54.185590+00:00",
+    "last_run": "2026-12-21T03:33:45.228848+00:00",
     "seen": [
-      "x:2133530276118860015",
-      "x:2133530363913961875",
-      "x:2133530511851270568",
-      "x:2133530596731392491",
-      "x:2133530841879920839",
       "x:2133530849761173979",
       "x:2133531008247194065",
       "x:2133531527120396358",
@@ -74505,7 +74433,12 @@
       "x:2134848561322021130",
       "x:2134848884665176278",
       "x:2134849179788910901",
-      "x:2134849381765656647"
+      "x:2134849381765656647",
+      "x:2134850094583468482",
+      "x:2134851247824044075",
+      "x:2134852157673460024",
+      "x:2134853951468261635",
+      "x:2134854034913923581"
     ],
     "source_failures": {},
     "sources": []
