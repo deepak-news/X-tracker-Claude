@@ -1,6 +1,6 @@
 {
   "ai_last_fail": "2026-12-21T16:38:56.305432+00:00",
-  "ai_last_ok": "2026-12-22T21:16:30.468693+00:00",
+  "ai_last_ok": "2026-12-22T21:37:45.244000+00:00",
   "alerted": [
     {
       "at": "2026-12-15T10:31:50.906788+00:00",
@@ -18085,7 +18085,7 @@
     "health": {
       "down": {}
     },
-    "last_run": "2026-12-22T21:20:20.545566+00:00",
+    "last_run": "2026-12-22T21:36:28.807830+00:00",
     "pib_mark": 2353557,
     "seen": [
       "gazette:CG-DL-E-03122026-278407",
@@ -21182,12 +21182,6 @@
     "nano-banana-pro-preview": "2026-12-08T05:20:02.404319+00:00"
   },
   "handled": [
-    "1797401430494",
-    "1797402421296",
-    "1797402752106",
-    "1797403765363",
-    "1797408799143",
-    "1797416946250",
     "1797243666547",
     "1797334962101",
     "1797338895664",
@@ -25540,7 +25534,6 @@
     "1797953580541",
     "1797877801718",
     "1797914960251",
-    "1797929779408",
     "1797939366717",
     "1797943367431",
     "1797947089960",
@@ -25631,7 +25624,6 @@
     "1797941984874",
     "1797959542975",
     "1797963180541",
-    "1797963187642",
     "1797966106776",
     "1797966570717",
     "1797967025232",
@@ -25655,6 +25647,11 @@
     "1797962382020",
     "1797966000607",
     "1797970107801",
+    "1797888602784",
+    "1797899400353",
+    "1797921985987",
+    "1797939371328",
+    "1797961372002",
     "1752163200631",
     "1752580800211",
     "1752753600530",
@@ -26842,7 +26839,6 @@
     "1797878753383",
     "1797882358239",
     "1797884458611",
-    "1797888602784",
     "1797889020943",
     "1797890533398",
     "1797896799136",
@@ -26852,7 +26848,6 @@
     "1797897600334",
     "1797897600466",
     "1797897688230",
-    "1797899400353",
     "1797899400425",
     "1797900710186",
     "1797901980969",
@@ -26894,7 +26889,6 @@
     "1797921533782",
     "1797921596913",
     "1797921696010",
-    "1797921985987",
     "1797922047302",
     "1797922107425",
     "1797922465635",
@@ -26920,6 +26914,7 @@
     "1797929100706",
     "1797929161795",
     "1797929436754",
+    "1797929779408",
     "1797930841069",
     "1797931430500",
     "1797932155655",
@@ -26951,7 +26946,6 @@
     "1797938598983",
     "1797938993761",
     "1797939120472",
-    "1797939371328",
     "1797939446751",
     "1797939748935",
     "1797939881014",
@@ -27045,7 +27039,7 @@
     "1797960912597",
     "1797961151760",
     "1797961342975",
-    "1797961372002",
+    "1797961410002",
     "1797961952588",
     "1797961987463",
     "1797962053140",
@@ -27054,6 +27048,7 @@
     "1797962452272",
     "1797962520836",
     "1797962993354",
+    "1797963187642",
     "1797963298439",
     "1797963319536",
     "1797963660580",
@@ -27093,13 +27088,18 @@
     "1797969366133",
     "1797969368602",
     "1797969480935",
+    "1797969600600",
     "1797970500423",
     "1797970884776",
+    "1797971062092",
     "1797971820630",
     "1797971852832",
     "1797972986664",
     "1797973386735",
     "1797973388462",
+    "1797973537270",
+    "1797974124042",
+    "1797975016210",
     "2344201",
     "2344284",
     "2344307",
@@ -27183,8 +27183,8 @@
     "2353309",
     "2353332"
   ],
-  "last_digest_hour": "2026-12-23T02",
-  "last_success": "2026-12-22T21:16:31.450937+00:00",
+  "last_digest_hour": "2026-12-23T03",
+  "last_success": "2026-12-22T21:32:11.487368+00:00",
   "national": {
     "alerted": [
       {
@@ -37874,7 +37874,7 @@
     "health": {
       "down": {}
     },
-    "last_run": "2026-12-22T21:20:10.190579+00:00",
+    "last_run": "2026-12-22T21:36:17.702025+00:00",
     "pib_mark": 2353557,
     "seen": [
       "site:Delhi Police press releases|dp-press:12/8/2026 12:00:00 AM|SWIFT POLICE RESPONSE FOILED GETAWAY OF MOBILE PHONE SNATCHER ALERT BEAT STAFF OF PS RAJINDER NAGAR, CENTRAL DISTRICT, APPREHENDED ACCUSED ON THE SPOT, SNATCHED MOBILE PHONE RECOVERED.",
@@ -42239,9 +42239,9 @@
     "mistral ai": 1797940842600,
     "naukri": 1797417646500,
     "news: big tech platforms": 1797973386735,
-    "news: consumer internet india": 1797958544601,
-    "news: global ai": 1797970107801,
-    "news: global chips": 1797973388462,
+    "news: consumer internet india": 1797969600600,
+    "news: global ai": 1797973537270,
+    "news: global chips": 1797975016210,
     "news: global it services": 1797963848443,
     "news: india ai deeptech": 1797943260806,
     "news: india edtech gaming": 1797955440382,
@@ -56460,18 +56460,9 @@
         ]
       }
     },
-    "at": "2026-12-23T02:51:10.478243+05:30",
+    "at": "2026-12-23T03:07:29.623709+05:30",
     "missing": {},
-    "pending": [
-      {
-        "date": "2026-12-22",
-        "detail": "In Setup & Install > Installers. Now says: \u201cPole mount installations are available in the US only.\u201d \u201cOutside the US, installers do not perform pole mount installations.\u201d \u201cDeinstallation services are not supported by Starlink if you are cancelling your service.\u201d \u201cIf you are moving, see \"Will Starlink cover removing and reinstalling my Starlink if I move?\" below.\u201d \u201cWill Starlink cover removing and reinstalling my Starlink if I move?\u201d \u201cYes, if you are moving to a new property and you previously had a professional installation, or you are eligible for a free installation based on Starlink.\u201d \u201cStarlink covers removing your Starlink from your current property and installing it at your new property.\u201d \u201cTo schedule, reach out to Starlink Support.\u201d \u201cStarlink does not cover removal if you are cancelling your service.\u201d | No longer says: \u201cPole mount installations are not included and cannot be performed by installers.\u201d \u201cDeinstallation services are not supported by Starlink.\u201d",
-        "key": "starlink-faq:886d1f4a163b00c6",
-        "title": "Starlink changed a Help Centre answer: Does Starlink provide installers?",
-        "until": "2026-12-23T03:04:14.454452+05:30",
-        "url": "https://starlink.com/support/article/8900d5b8-8c20-3731-8406-a43af529d6e0"
-      }
-    ]
+    "pending": []
   },
   "watch": {
     "health_server": {
@@ -56492,7 +56483,7 @@
       "e-Gazette - MHA extraordinary",
       "e-Gazette - MeitY"
     ],
-    "last_server_run": "2026-12-22T21:16:32.708853+00:00",
+    "last_server_run": "2026-12-22T21:32:12.697640+00:00",
     "pages": {
       "https://www.enforcementdirectorate.gov.in/performance/performance-summary/": {
         "checked": "2026-12-22T20:50:57.115443+00:00",
@@ -71136,7 +71127,7 @@
     ],
     "gazette_scanned": [],
     "health": {},
-    "last_run": "2026-12-22T21:20:13.365400+00:00",
+    "last_run": "2026-12-22T21:36:20.911596+00:00",
     "seen": [
       "x:2134266757066211713",
       "x:2134266834539135330",
