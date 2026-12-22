@@ -564,20 +564,20 @@ watch:
       url: "https://doptcirculars.nic.in/EODivisionReport.aspx?Report=3"
       home_only: true
       mail_to: ORDERS_MAIL_TO
-      mail_name: "DoPT, Lokpal & NIA"
+      mail_name: "DoPT, Lokpal, NIA, CVC, UPSC & SSC"
 
     - name: DoPT all orders - Extensions
       url: "https://doptcirculars.nic.in/EODivisionReport.aspx?Report=4"
       choose: rb_ExtensionBoth
       home_only: true
       mail_to: ORDERS_MAIL_TO
-      mail_name: "DoPT, Lokpal & NIA"
+      mail_name: "DoPT, Lokpal, NIA, CVC, UPSC & SSC"
 
     - name: DoPT all orders - Other orders
       url: "https://doptcirculars.nic.in/EODivisionReport.aspx?Report=6"
       home_only: true
       mail_to: ORDERS_MAIL_TO
-      mail_name: "DoPT, Lokpal & NIA"
+      mail_name: "DoPT, Lokpal, NIA, CVC, UPSC & SSC"
 
     # e-Gazette Category 6 is "Extra Ordinary", and lists every ministry
     # together, so it is filtered down to one. The text below need only be
@@ -672,7 +672,7 @@ watch:
       kind: final order
       home_only: true
       mail_to: ORDERS_MAIL_TO
-      mail_name: "DoPT, Lokpal & NIA"
+      mail_name: "DoPT, Lokpal, NIA, CVC, UPSC & SSC"
 
     - name: Lokpal orders - Conditional orders
       url: "https://lokpal.gov.in/orders/conditional-orders"
@@ -680,7 +680,7 @@ watch:
       kind: conditional order
       home_only: true
       mail_to: ORDERS_MAIL_TO
-      mail_name: "DoPT, Lokpal & NIA"
+      mail_name: "DoPT, Lokpal, NIA, CVC, UPSC & SSC"
 
     - name: Lokpal orders - Notable orders
       url: "https://lokpal.gov.in/orders/notable-orders"
@@ -688,7 +688,7 @@ watch:
       kind: notable order
       home_only: true
       mail_to: ORDERS_MAIL_TO
-      mail_name: "DoPT, Lokpal & NIA"
+      mail_name: "DoPT, Lokpal, NIA, CVC, UPSC & SSC"
 
     - name: Lokpal orders - Other orders
       url: "https://lokpal.gov.in/orders/other-orders"
@@ -696,7 +696,7 @@ watch:
       kind: order
       home_only: true
       mail_to: ORDERS_MAIL_TO
-      mail_name: "DoPT, Lokpal & NIA"
+      mail_name: "DoPT, Lokpal, NIA, CVC, UPSC & SSC"
 
     # ---------------------------------------------------------------
     #  NIA CASES -- every case on the NIA's "View FIR" list, each linked
@@ -709,7 +709,34 @@ watch:
       nia: true
       home_only: true
       mail_to: ORDERS_MAIL_TO
-      mail_name: "DoPT, Lokpal & NIA"
+      mail_name: "DoPT, Lokpal, NIA, CVC, UPSC & SSC"
+
+    # ---------------------------------------------------------------
+    #  CVC, UPSC AND SSC -- every new entry on the CVC's What's New, UPSC's
+    #  What's New and Highlights, and SSC's notice board, unscored (added
+    #  2026-12-22). To the same mail, and to the website as "CVC", "UPSC all
+    #  notices" (beside "UPSC", the big examinations only) and "SSC".
+    # ---------------------------------------------------------------
+    - name: CVC - What's New
+      url: "https://www.cvc.gov.in/whatsnew"
+      cvc: true
+      home_only: true
+      mail_to: ORDERS_MAIL_TO
+      mail_name: "DoPT, Lokpal, NIA, CVC, UPSC & SSC"
+
+    - name: UPSC all notices - What's New
+      url: "https://www.upsc.gov.in/home/"
+      upsc: true
+      home_only: true
+      mail_to: ORDERS_MAIL_TO
+      mail_name: "DoPT, Lokpal, NIA, CVC, UPSC & SSC"
+
+    - name: SSC - Notice board
+      url: "https://ssc.gov.in/home/notice-board"
+      ssc: true
+      home_only: true
+      mail_to: ORDERS_MAIL_TO
+      mail_name: "DoPT, Lokpal, NIA, CVC, UPSC & SSC"
 
     # MeitY gazettes, straight to the Tech Desk inbox (MAIL_TO) under the
     # Tech Desk's own name. Every one is sent -- no AI in between -- since
@@ -1266,7 +1293,7 @@ site:
     - {source: CEO Uttar Pradesh, url: "https://ceouttarpradesh.nic.in/", match: "/ImportantIntruction/", home_only: true}   # refuses GitHub and Cloudflare
     # Exams and data bodies (added 2026-11-02, the user's choice). UPSC: results and schedules of
     # the big examinations only, not single-post recruitment. NTA: every notice (JEE, NEET, CUET, UGC-NET).
-    - {source: UPSC, reader: upsc, settle_before: "2026-11-23", only: "Civil Services|Engineering Services|Defence|Naval Academy|Forest Service|Medical Services|Economic Service|Statistical Service|Geo-Scientist|CAPF|Central Armed Police", exclude: "Posts? of|Interview Details|Time Table|Admit", home_only: true}   # refuses GitHub and Cloudflare (Nov 5); site rebuilt Nov 19, read from its home page
+    - {source: UPSC, reader: upsc, settle_before: "2026-12-22", only: "Civil Services|Engineering Services|Defence|Naval Academy|Forest Service|Medical Services|Economic Service|Statistical Service|Geo-Scientist|CAPF|Central Armed Police", exclude: "Posts? of|Interview Details|Time Table|Admit", home_only: true}   # refuses GitHub and Cloudflare (Nov 5); site rebuilt Nov 19, read from its home page
     - {source: NTA, url: "https://nta.ac.in/", match: "/Download/Notice/Notice_\\d+\\.pdf", title: parent, ai: true}
     - {source: NIA, sub: Press releases, url: "https://nia.mha.gov.in/en/press-releases", match: ".", within: ".view-content", title: row, cells: "{1}", min: 10}   # every one counts
     - {source: FADA, url: "https://www.fada.in/", match: "/images/press-release/", title: slug, strip: "^\\d[0-9a-z]{9,}?(?=FADA)", ai: true}   # vehicle retail sales, monthly

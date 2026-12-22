@@ -25,6 +25,7 @@ Alerts go to their own recipient list (WATCH_MAIL_TO), not to the news list.
 """
 
 import argparse
+from concurrent.futures import ThreadPoolExecutor
 import datetime as dt
 import os
 import hashlib
@@ -365,6 +366,165 @@ def _nia_cases(entry: dict) -> list:
             break
     if not items:
         raise RuntimeError("no cases in the NIA's list (the site may have changed)")
+    return items
+
+
+# ------------------------------------------ CVC, UPSC and SSC: every new entry (2026-12-22)
+
+def _json(url: str):
+    """A public data address one of these pages reads its own list from."""
+    if relay.routed(url):
+        return json.loads(relay.fetch(url))
+    response = requests.get(url, headers=BROWSER, timeout=TIMEOUT, verify=tls.bundle())
+    response.raise_for_status()
+    return response.json()
+
+
+def _on(day) -> str:
+    return f"{day:%b} {day.day}, {day.year}"
+
+
+def _day_of(value):
+    """The day in "2026-12-22 18:08:09", "2026-12-22" or '{"$date": "2025-05-21T09:38:46.668Z"}'; None if none."""
+    found = re.search(r"20\d\d-\d\d-\d\d|19\d\d-\d\d-\d\d", str(value or ""))
+    try:
+        return dt.date.fromisoformat(found.group()) if found else None
+    except ValueError:
+        return None
+
+
+CVC_SITE = "https://cvc.gov.in/"
+# The lists the CVC's What's New page is put together from (its own script asks for these), and what each holds
+CVC_LISTS = {
+    "appellate": "RTI, appellate authorities", "booklets": "Booklets", "cvcact": "CVC Act",
+    "cvoappointment": "Appointment of chief vigilance officers", "datareports": "Data reports",
+    "iem": "Independent external monitors", "iemlist": "List of independent external monitors",
+    "rti-information": "RTI", "inquirymatters": "Inquiry matters", "masterclass-circular": "Master circulars",
+    "pidpi": "PIDPI (whistleblower complaints)", "preventive-vigilance-initiatives": "Preventive vigilance",
+    "publicpro": "Public procurement", "psus": "Public sector undertakings", "pbs": "Public sector banks",
+    "TraningReletedCircular": "Training circulars", "tenders": "Tenders", "vacancies": "Vacancies",
+    "vaw": "Vigilance Awareness Week", "vigilenceclearence": "Vigilance clearance",
+    "vigilence": "Vigilance administration", "vigeyevani": "Vigeye Vani (newsletter)",
+}
+CVC_DAYS = 60      # the page itself drops an entry dated more than 60 days back
+
+
+def _cvc_whats_new(entry: dict) -> list:
+    """The CVC's What's New (cvc.gov.in/whatsnew): the page is drawn from 22 lists, read here the same way.
+    An entry counts by its own date or, for one with no date or put up late under an old date, by the day
+    it was put up. A list that does not answer fails the whole reading, so that nothing goes missing
+    unnoticed: the next run, fifteen minutes later, picks everything up."""
+    since = dt.date.today() - dt.timedelta(days=CVC_DAYS)
+    items = []
+    with ThreadPoolExecutor(max_workers=4) as pool:
+        lists = list(pool.map(lambda name: _json(f"{CVC_SITE}api/get-all-{name}").get("data"), CVC_LISTS))
+    for (name, label), rows in zip(CVC_LISTS.items(), lists):
+        if not isinstance(rows, list):
+            raise RuntimeError(f"the CVC's list '{name}' was not where it usually is")
+        for row in rows:
+            # the site writes its numbers three ways: abc, "abc" and {"$oid": "abc"}
+            number = re.search(r"[0-9a-f]{8}-[0-9a-f-]{27}|[0-9a-f]{24}", str(row.get("_id") or ""))
+            title, path = _tidy(row.get("title")), str(row.get("filePath") or "").strip().lstrip("/")
+            if not number or not title or not path:
+                continue
+            dated, put_up = _day_of(row.get("date")), _day_of(row.get("createdAt"))
+            if (dated or put_up) and max(d for d in (dated, put_up) if d) < since:
+                continue
+            last = _day_of(row.get("expiryDate"))
+            items.append((put_up or dated or dt.date.min, Item(
+                key=f"cvc:{number.group()}", source=entry["name"], title=title,
+                detail=". ".join(x for x in (label, f"Dated {_on(dated)}" if dated else f"Put up on {_on(put_up)}" if put_up else "",
+                                             f"Last date {_on(last)}" if last else "",
+                                             f"No. {_tidy(row['file_number'])}" if row.get("file_number") else "") if x),
+                url=CVC_SITE + quote(path, safe="/%"), mail_to=entry.get("mail_to") or RECIPIENT_ENV)))
+    if not items:
+        raise RuntimeError("nothing in the CVC's lists (the site may have changed)")
+    return [item for _, item in sorted(items, key=lambda x: x[0], reverse=True)]
+
+
+def upsc_listed(page: str) -> list:
+    """The "latest updates" (What's New and Highlights) that UPSC's home page carries as data."""
+    # it comes in pieces, each a quoted string; joined, they are the page's own JSON
+    data = "".join(json.loads(f'"{piece}"') for piece in
+                   re.findall(r'self\.__next_f\.push\(\[1,"((?:[^"\\]|\\.)*)"\]\)', page))
+    start = data.find('"latestUpdates":')
+    if start < 0:
+        raise RuntimeError("no latest updates on UPSC's home page (it may have changed)")
+    found, _ = json.JSONDecoder().raw_decode(data, start + len('"latestUpdates":'))
+    return [x for x in found if isinstance(x, dict)] if isinstance(found, list) else []
+
+
+def _upsc_whats_new(entry: dict) -> list:
+    """Every entry in the What's New and Highlights boxes on UPSC's home page. Some link to a page of
+    UPSC's own, not a PDF. An entry's number can pass to another entry when one before it is taken down
+    ("flagged-vac-5771-4" is the post's fifth paper), so the title is part of the key."""
+    if relay.routed(entry["url"]):
+        page = relay.fetch(entry["url"])
+    else:
+        response = requests.get(entry["url"], headers=BROWSER, timeout=TIMEOUT, verify=tls.bundle())
+        response.raise_for_status()
+        response.encoding = "utf-8"
+        page = response.text
+    items = []
+    for row in upsc_listed(page):
+        number, title, link = str(row.get("id") or ""), _tidy(html.unescape(str(row.get("title") or ""))), str(row.get("link") or "")
+        if not number or not title:
+            continue
+        day = _day_of(row.get("date"))
+        items.append(Item(
+            key=f"upscall:{number}|{hashlib.sha256(title.lower().encode()).hexdigest()[:10]}",
+            source=entry["name"], title=title,
+            detail=". ".join(x for x in ("Highlights" if "highlights" in (row.get("category") or []) else "",
+                                         f"Put up on {_on(day)}" if day else "") if x),
+            url=urljoin(entry["url"], quote(link, safe=":/?=&%#")) if re.match(r"https?://|/", link) else entry["url"],
+            mail_to=entry.get("mail_to") or RECIPIENT_ENV))
+    if not items:
+        raise RuntimeError("no entries in UPSC's latest updates (it may have changed)")
+    return items
+
+
+SSC_API = ("https://ssc.gov.in/api/general-website/portal/records?page={page}&limit=10&contentType=notice-boards"
+           "&key=createdAt&order=DESC&pageType=filter&isAttachment=true"
+           "&attributes=id,headline,examId,contentType,redirectUrl,startDate,endDate,language,createdAt"
+           # as the notice board itself asks; without the rest, a page is sometimes the whole board
+           "&queryKey=startDate,endDate&queryValue=undefined,undefined&customKey=createdAt&exams=false&date=false&language=english")
+SSC_PAGES = 5      # ten a page, whatever "limit" asks; its busiest day so far had nine
+
+
+def _ssc_notices(entry: dict) -> list:
+    """SSC's notice board, every examination together: the newest 50 (about two months), in English;
+    the Hindi list repeats the same notices."""
+    items, met = [], set()
+    rows = []
+    for page in range(1, SSC_PAGES + 1):
+        part = _json(SSC_API.format(page=page)).get("data") or []
+        if not part:
+            if page <= 2:       # 753 notices on Dec 22, 2026: an empty first page or two is a fault, not the end
+                raise RuntimeError("no notices on SSC's notice board (the site may have changed)")
+            break
+        rows += part
+        if len(part) > 10:      # the whole board (753) in one go
+            break
+    for row in sorted(rows, key=lambda r: str(r.get("createdAt") or ""), reverse=True):
+        if len(items) == SSC_PAGES * 10:
+            break
+        title = _tidy(html.unescape(str(row.get("headline") or "")))
+        if not row.get("id") or not title or row["id"] in met:
+            continue
+        met.add(row["id"])
+        paths = [str(a.get("path") or "").replace("\\", "/") for a in row.get("attachments") or []]
+        link = str(row.get("redirectUrl") or "")
+        try:       # the site's clock is UTC
+            put_up = dt.datetime.fromisoformat(str(row.get("createdAt")).replace("Z", "+00:00")) + dt.timedelta(hours=5, minutes=30)
+        except ValueError:
+            put_up = None
+        items.append(Item(key=f"ssc:{row['id']}", source=entry["name"], title=title,
+                          detail=f"Put up on {_on(put_up)}" if put_up else "",
+                          url=("https://ssc.gov.in/api/attachment/" + quote(paths[0], safe="/") if paths and paths[0]
+                               else link if link.startswith("http") else entry["url"]),
+                          mail_to=entry.get("mail_to") or RECIPIENT_ENV))
+    if not items:
+        raise RuntimeError("no notices on SSC's notice board (the site may have changed)")
     return items
 
 
@@ -738,7 +898,10 @@ BADGE = {"dopt": ("#1d4ed8", "DoPT ORDER"),
          "notice": ("#b45309", "NOTICE"),
          "cbi": ("#7f1d1d", "CBI FIR"),
          "lokpal": ("#7c2d12", "LOKPAL ORDER"),
-         "nia": ("#7f1d1d", "NIA CASE")}
+         "nia": ("#7f1d1d", "NIA CASE"),
+         "cvc": ("#7c2d12", "CVC"),
+         "upscall": ("#1e3a8a", "UPSC"),
+         "ssc": ("#0f766e", "SSC")}
 
 
 CBI_LIST = "https://cbi.gov.in/view-fir"
@@ -768,7 +931,7 @@ def build_email(items: list, gap_note: str = "", name: str = "") -> tuple:
                  "bill": "bills", "report": "committee reports",
                  "meeting": "committee meetings", "pr": "press releases",
                  "notice": "notices", "cbi": "CBI FIRs", "lokpal": "Lokpal orders",
-                 "nia": "NIA cases"}
+                 "nia": "NIA cases", "cvc": "CVC", "upscall": "UPSC", "ssc": "SSC"}
         subject = (f"{len(items)} government updates: "
                    + ", ".join(sorted(names.get(k, k) for k in kinds)))
 
@@ -936,6 +1099,9 @@ def run(dry_run: bool) -> int:
                          else _cbi_fir(entry) if entry.get("cbi")
                          else _lokpal_orders(entry) if entry.get("lokpal")
                          else _nia_cases(entry) if entry.get("nia")
+                         else _cvc_whats_new(entry) if entry.get("cvc")
+                         else _upsc_whats_new(entry) if entry.get("upsc")
+                         else _ssc_notices(entry) if entry.get("ssc")
                          else _dopt(entry))
             print(f"  {entry['name']}: {len(items)} row(s) on the page")
             if entry.get("home_only"):

@@ -1092,6 +1092,10 @@ def upsc_updates() -> list:
     rows, seen = [], set()
     for item in found if isinstance(found, list) else []:
         title, link, post = _clean(item.get("title")), str(item.get("link") or "").strip(), str(item.get("id") or "")
+        # some notices link to a page of UPSC's own ("/latest-updates/exam-documents/28637"): dropped until
+        # Dec 22, 2026, the Indian Economic Service's final result among them
+        if link.startswith("/"):
+            link = urljoin(UPSC_HOME, link)
         # keyed by the notice's own id: a corrected PDF is uploaded under a new name ("-1.pdf")
         if not title or not post or not link.startswith("http") or post in seen:
             continue

@@ -21,7 +21,7 @@ from urllib.parse import urlparse
 import requests
 
 STALE_MINUTES = 40          # the Mac runs every 15 minutes; two missed runs and a bit
-HOSTS = ("doptcirculars.nic.in", "lokpal.gov.in", "nia.mha.gov.in", "cbi.gov.in",
+HOSTS = ("doptcirculars.nic.in", "lokpal.gov.in", "nia.mha.gov.in", "cbi.gov.in", "cvc.gov.in", "ssc.gov.in",
          # the website-only pages the Mac reads (site_sources.py); the relay allows these too
          "mahasamvad.in", "pressrelease.kerala.gov.in", "cm.karnataka.gov.in", "cmogujarat.gov.in",
          "ceouttarpradesh.nic.in", "upsc.gov.in", "www.upsc.gov.in", "ncdc.mohfw.gov.in", "cisce.org",
