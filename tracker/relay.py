@@ -27,6 +27,9 @@ HOSTS = ("doptcirculars.nic.in", "lokpal.gov.in", "nia.mha.gov.in", "cbi.gov.in"
          "ceouttarpradesh.nic.in", "upsc.gov.in", "www.upsc.gov.in", "ncdc.mohfw.gov.in", "cisce.org",
          "ceodelhi.gov.in", "www.du.ac.in", "www.eci.gov.in", "www.epfindia.gov.in", "www.epfo.gov.in", "www.aicte.gov.in",
          "ncert.nic.in", "ndma.gov.in", "news.un.org")
+# Read through the relay in every run, Mac on or off (2026-12-22): these stopped answering GitHub (IRDAI
+# on Dec 21, Uttar Pradesh about Dec 15) but answer Mumbai. Without the relay's address they are read directly
+ALWAYS = ("irdai.gov.in", "information.up.gov.in")
 # Website-only pages left to the Mac even when it is off: these refused Mumbai too (2026-12-15)
 MAC_ONLY_READERS = ("mp_news", "ncb")
 TIMEOUT = 60
@@ -58,6 +61,11 @@ def _call(method: str, path: str, **kwargs) -> requests.Response:
 def routed(url: str) -> bool:
     """Whether this page is read through the relay in this run."""
     return ACTIVE and (urlparse(url).hostname or "") in HOSTS
+
+
+def always(url: str) -> bool:
+    """Whether this page is read through the relay whether or not the Mac is on (sources.py)."""
+    return (urlparse(url).hostname or "") in ALWAYS and configured()
 
 
 def fetch(url: str) -> str:

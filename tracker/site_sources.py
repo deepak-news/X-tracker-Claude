@@ -1352,6 +1352,30 @@ def gst_advisories() -> list:
     return rows
 
 
+OFAC_LIST = "https://ofac.treasury.gov/recent-actions/index.json"
+
+
+def ofac_actions() -> list:
+    """The US Treasury's sanctions actions. Since about Dec 19 2026 its page fills its list by script,
+    from this file (every action since 2002); the newest PAGE_LINKS are kept. The key is the action's
+    address, as it was when the page itself was read."""
+    rows, seen = [], set()
+    for doc in sorted(_get(OFAC_LIST).json(), key=lambda d: str(d.get("date") or ""), reverse=True):
+        title, path = _clean(doc.get("title")), str(doc.get("url") or "").rstrip("/")
+        if not title or not re.match(r"/recent-actions/\d{8}", path):
+            continue
+        url = urljoin(OFAC_LIST, path)
+        if url in seen:
+            continue
+        seen.add(url)
+        rows.append({"key": url, "title": title, "detail": "", "url": url, "date": _day(str(doc.get("date") or "")[:10], "%Y-%m-%d")})
+        if len(rows) >= PAGE_LINKS:
+            break
+    if not rows:
+        raise RuntimeError("nothing in OFAC's list of recent actions (it may have changed)")
+    return rows
+
+
 # ---------------------------------------------------------------- Delhi-NCR (added 2026-11-18, the user's choice)
 
 CAQM_API = "https://caqm.nic.in/website/api/Home/"
@@ -1751,7 +1775,7 @@ def _civis(central: bool):
     return read
 
 
-HOME_READERS = {"civis_central": _civis(True), "civis_states": _civis(False), "eci": eci, "ncb": ncb, "lokpal": lokpal, "nse_filings": nse_filings, "mp_news": mp_news, "upsc": upsc_updates, "dgca_traffic": dgca_traffic, "dp_standing": dp_standing, "dp_circulars": dp_circulars,
+HOME_READERS = {"ofac_actions": ofac_actions, "civis_central": _civis(True), "civis_states": _civis(False), "eci": eci, "ncb": ncb, "lokpal": lokpal, "nse_filings": nse_filings, "mp_news": mp_news, "upsc": upsc_updates, "dgca_traffic": dgca_traffic, "dp_standing": dp_standing, "dp_circulars": dp_circulars,
                 "dp_notifications": dp_notifications, "dp_gazette": dp_gazette, "dp_press": dp_press, "dp_whatsnew": dp_whatsnew,
                 "cbic_gst": _cbic_reader(1000001), "cbic_customs": _cbic_reader(1000002), "cbic_excise": _cbic_reader(1000003),
                 "dipam_circulars": dipam_circulars, "starlink_faq": starlink_faq, "kerala_prd": kerala_prd, "cpcb_latest": cpcb_latest, "starlink_updates": starlink_updates, "income_tax_news": income_tax_news, "gst_advisories": gst_advisories,

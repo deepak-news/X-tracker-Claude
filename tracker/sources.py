@@ -32,7 +32,7 @@ import requests
 from pypdf import PdfReader
 from bs4 import BeautifulSoup
 
-from . import krutidev, parallel, regulators
+from . import krutidev, parallel, regulators, relay
 
 
 @dataclass
@@ -502,6 +502,8 @@ def _page(entry: dict, memory: dict) -> list[Post]:
     # links are then worked out from the page's own address, not the relay's
     if entry.get("relay"):
         response = requests.get(RELAY, params={"u": entry["url"]}, timeout=70, headers=PAGE_HEADERS)
+    elif relay.always(entry["url"]):                                  # IRDAI and Uttar Pradesh: through Mumbai
+        response = relay.response(entry["url"])
     else:
         response = requests.get(entry["url"], timeout=TIMEOUT, headers=PAGE_HEADERS)
     response.raise_for_status()
@@ -618,8 +620,9 @@ def _published(soup: BeautifulSoup, url: str):
 
 def _article(url: str) -> tuple[str, object]:
     """(opening text, published date or None) for one company post."""
-    response = requests.get(url, timeout=TIMEOUT, headers=PAGE_HEADERS)
-    if response.status_code in (403, 429):
+    through = relay.always(url)
+    response = relay.response(url) if through else requests.get(url, timeout=TIMEOUT, headers=PAGE_HEADERS)
+    if not through and response.status_code in (403, 429):
         # Some sites' bot protection turns away about half of all visits at
         # random (OpenAI's does); a second knock a moment later often works.
         time.sleep(3)

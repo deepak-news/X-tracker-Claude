@@ -120,6 +120,8 @@ jobs:
           GMAIL_USER: ${{ secrets.GMAIL_USER }}
           GMAIL_APP_PASSWORD: ${{ secrets.GMAIL_APP_PASSWORD }}
           SOCIAL_MAIL_TO: ${{ secrets.SOCIAL_MAIL_TO }}
+          RELAY_URL: ${{ secrets.RELAY_URL }}   # IRDAI and Uttar Pradesh, read through Mumbai (tracker/relay.py)
+          RELAY_TOKEN: ${{ secrets.RELAY_TOKEN }}
         run: |
           case "${{ inputs.mode }}" in
             test-email) python -m tracker.national --test-email ;;
@@ -159,6 +161,8 @@ jobs:
           GMAIL_USER: ${{ secrets.GMAIL_USER }}
           GMAIL_APP_PASSWORD: ${{ secrets.GMAIL_APP_PASSWORD }}
           BUREAU_MAIL_TO: ${{ secrets.BUREAU_MAIL_TO }}
+          RELAY_URL: ${{ secrets.RELAY_URL }}   # IRDAI and Uttar Pradesh, read through Mumbai (tracker/relay.py)
+          RELAY_TOKEN: ${{ secrets.RELAY_TOKEN }}
         run: |
           case "${{ inputs.mode }}" in
             test-email) python -m tracker.national --bureau --test-email ;;

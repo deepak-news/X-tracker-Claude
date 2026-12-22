@@ -1306,7 +1306,7 @@ site:
     - {source: US Federal Reserve, feed: "https://www.federalreserve.gov/feeds/press_all.xml"}
     - {source: USTR, url: "https://ustr.gov/about-us/policy-offices/press-office/press-releases", match: "/press-releases/20\\d\\d/[a-z]+/.", ai: true}
     - {source: US export controls, feed: "https://www.federalregister.gov/api/v1/documents.rss?conditions%5Bagencies%5D%5B%5D=industry-and-security-bureau"}
-    - {source: OFAC sanctions, url: "https://ofac.treasury.gov/recent-actions", match: "/recent-actions/\\d{8}", ai: true}
+    - {source: OFAC sanctions, reader: ofac_actions, ai: true, settle_before: "2026-12-22"}   # its page fills its list by script since about Dec 19: read from the data file behind it
     - {source: US State Department, feed: "https://www.state.gov/rss-feed/press-releases/feed/", relay: true, ai: true}
     - {source: UK CMA, feed: "https://www.gov.uk/government/organisations/competition-and-markets-authority.atom", ai: true}
     - {source: European Commission, feed: "https://ec.europa.eu/commission/presscorner/api/rss?language=en", ai: true}
