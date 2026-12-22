@@ -21129,16 +21129,7 @@
       "pib:2352837",
       "pib:2352851"
     ],
-    "source_failures": {
-      "IRDAI": {
-        "count": 5,
-        "until": "2026-12-22T06:36:28.663050+00:00"
-      },
-      "State: Uttar Pradesh": {
-        "count": 25,
-        "until": "2026-12-22T07:19:38.768924+00:00"
-      }
-    },
+    "source_failures": {},
     "sources": [
       "CCI",
       "CERT-In",
@@ -40941,16 +40932,7 @@
       "watch:meeting:RS|2442",
       "pib:2352837"
     ],
-    "source_failures": {
-      "IRDAI": {
-        "count": 5,
-        "until": "2026-12-22T06:36:06.450154+00:00"
-      },
-      "State: Uttar Pradesh": {
-        "count": 25,
-        "until": "2026-12-22T07:18:04.293930+00:00"
-      }
-    },
+    "source_failures": {},
     "sources": [
       "CBSE",
       "CCI",
