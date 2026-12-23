@@ -1,6 +1,6 @@
 {
   "ai_last_fail": "2026-12-23T09:13:55.681767+00:00",
-  "ai_last_ok": "2026-12-23T21:34:44.243166+00:00",
+  "ai_last_ok": "2026-12-23T21:49:03.312269+00:00",
   "alerted": [
     {
       "at": "2026-12-16T05:31:51.732404+00:00",
@@ -18040,11 +18040,9 @@
     "health": {
       "down": {}
     },
-    "last_run": "2026-12-23T21:33:41.107631+00:00",
+    "last_run": "2026-12-23T21:49:04.229377+00:00",
     "pib_mark": 2354311,
     "seen": [
-      "pib:2347584",
-      "pib:2347565",
       "pib:2347608",
       "pib:2347655",
       "pib:2347651",
@@ -20532,6 +20530,7 @@
       "site:Delhi Police press releases|dp-press:12/23/2026 12:00:00 AM|TWO ACCUSED PERSONS APPREHENDED BY ALERT STAFF OF PS MAURYA ENCLAVE. STOLEN IPHONE 17 PRO MAX RECOVERED",
       "site:Delhi Police press releases|dp-press:12/23/2026 12:00:00 AM|EARLY MORNING SNATCHING SPREE BUSTED PS KESHAV PURAM POLICE ARREST SNATCHER AND APPREHEND A CCL",
       "site:Delhi Police press releases|dp-press:12/23/2026 12:00:00 AM|CASO OPERATION OUTER NORTH DISTRICT POLICE STRIKES AGAINST NARCOTICS SUPPLY NETWORK THREE PERSONS APPREHENDED WITH 4.29 KG OF GANJA IN THREE SEPARATE CASES",
+      "site:Delhi Police press releases|dp-press:12/23/2026 12:00:00 AM|FAKE BRANDS, BIG HAUL COUNTERFEIT GOODS WORTH 15 LAKH UNEARTHED TWO GODOWNS BUSTED IN SANGAM VIHAR",
       "page:https://www.mha.gov.in/files/whats_new_documents/EGazetteID_23122026.pdf",
       "gazette:CG-DL-E-22122026-279010",
       "gazette:CG-DL-E-22122026-279011",
@@ -20976,7 +20975,6 @@
       "page:https://www.pmindia.gov.in/en/news_updates/pm-meets-secretary-general-of-the-muslim-world-league-dr-mohammed-bin-abdulkarim-al-issa",
       "page:https://www.pmindia.gov.in/en/news_updates/pm-condoles-loss-of-lives-in-a-mishap-in-kandhamal-district-odisha",
       "feed:https://www.telangana.gov.in/videos/2026/12/%e0%b0%b9%e0%b1%88%e0%b0%a6%e0%b0%b0%e0%b0%be%e0%b0%ac%e0%b0%be%e0%b0%a6%e0%b1%8d%e0%b0%b2%e0%b1%8b%e0%b0%a8%e0%b0%bf-%e0%b0%97%e0%b0%9a%e0%b1%8d%e0%b0%9a%e0%b0%bf%e0%b0%ac%e0%b1%8c%e0%b0%b2-2/",
-      "site:Delhi Police press releases|dp-press:12/23/2026 12:00:00 AM|FAKE BRANDS, BIG HAUL COUNTERFEIT GOODS WORTH 15 LAKH UNEARTHED TWO GODOWNS BUSTED IN SANGAM VIHAR",
       "site:Delhi Police press releases|dp-press:12/23/2026 12:00:00 AM|ONE CHILD REUNITED WITH HIS FAMILY UNDER OPERATION MILAP",
       "feed:https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64246",
       "watch:report:L|18|Business Advisory Committee|21",
@@ -21042,7 +21040,9 @@
       "watch:lob:LS|2026-12-24|Revised List of Business",
       "watch:lob:RS|2026-12-24|Revised List of Business",
       "watch:synopsis:LS|2026-12-23|Synopsis",
-      "watch:notice:RS|10816"
+      "watch:notice:RS|10816",
+      "site:ai:UN News|https://news.un.org/feed/view/en/story/2026/12/1169065",
+      "site:ai:UN News|https://news.un.org/feed/view/en/story/2026/12/1169052"
     ],
     "source_failures": {},
     "sources": [
@@ -21137,11 +21137,6 @@
     "nano-banana-pro-preview": "2026-12-08T05:20:02.404319+00:00"
   },
   "handled": [
-    "1797401280331",
-    "1797457650700",
-    "1797473680820",
-    "1797477857106",
-    "1797483697748",
     "1797401801794",
     "1797401801917",
     "1797402345862",
@@ -25530,7 +25525,6 @@
     "1798042599010",
     "1797984000257",
     "1797993059944",
-    "1798020076470",
     "1798038540835",
     "1798040700277",
     "1798041755558",
@@ -25565,7 +25559,6 @@
     "1798040526017",
     "1798051585680",
     "1798007950137",
-    "1798020183605",
     "1798031544401",
     "1798049068935",
     "1798053448192",
@@ -25576,9 +25569,6 @@
     "1789631218389",
     "1789631218714",
     "1789631218862",
-    "1791286740039",
-    "1791350040946",
-    "1791371280590",
     "1797992232056",
     "1797994125436",
     "1797998717942",
@@ -25587,7 +25577,6 @@
     "1798019853028",
     "1798021800939",
     "1798030779538",
-    "1798035786001",
     "1798037493248",
     "1798042057354",
     "1798046075154",
@@ -25595,11 +25584,25 @@
     "1798047131219",
     "1798056374608",
     "1798004165062",
-    "1798024047985",
     "1798027220995",
     "1798035786095",
     "1798041906813",
     "1798047780619",
+    "1796104140765",
+    "1797975360265",
+    "1797985833139",
+    "1798005420615",
+    "1798017000592",
+    "1798017054482",
+    "1798025525721",
+    "1798035613085",
+    "1798035786467",
+    "1798043393041",
+    "1798052460032",
+    "1798054560942",
+    "1798056840250",
+    "1798059756065",
+    "1798059988943",
     "1752163200631",
     "1752580800211",
     "1752753600530",
@@ -26190,13 +26193,16 @@
     "1791183711776",
     "1791196301343",
     "1791277321282",
+    "1791286740039",
     "1791288027050",
     "1791316624176",
     "1791316860168",
     "1791317700444",
     "1791349318784",
+    "1791350040946",
     "1791353787219",
     "1791359171671",
+    "1791371280590",
     "1791544947234",
     "1791551784486",
     "1791810000950",
@@ -26449,7 +26455,6 @@
     "1796098020282",
     "1796101533233",
     "1796102640576",
-    "1796104140765",
     "1796112000162",
     "1796117433638",
     "1796119208720",
@@ -26797,13 +26802,11 @@
     "1797966000060",
     "1797967200333",
     "1797972831739",
-    "1797975360265",
     "1797976172695",
     "1797977100122",
     "1797982203221",
     "1797984000435",
     "1797985800812",
-    "1797985833139",
     "1797986880122",
     "1797990007411",
     "1797990479320",
@@ -26841,7 +26844,6 @@
     "1798004520298",
     "1798004992875",
     "1798005262154",
-    "1798005420615",
     "1798005593043",
     "1798005601722",
     "1798005923825",
@@ -26891,8 +26893,6 @@
     "1798016052915",
     "1798016089880",
     "1798016228321",
-    "1798017000592",
-    "1798017054482",
     "1798017195898",
     "1798017269629",
     "1798017917697",
@@ -26906,8 +26906,10 @@
     "1798019887611",
     "1798020000537",
     "1798020032746",
+    "1798020076470",
     "1798020120259",
     "1798020161041",
+    "1798020183605",
     "1798020535476",
     "1798020561637",
     "1798020994300",
@@ -26924,6 +26926,7 @@
     "1798023136898",
     "1798023602431",
     "1798023689203",
+    "1798024047985",
     "1798024140135",
     "1798024173850",
     "1798024192430",
@@ -26932,7 +26935,6 @@
     "1798024503469",
     "1798024952094",
     "1798025439437",
-    "1798025525721",
     "1798025671234",
     "1798025744237",
     "1798025950718",
@@ -26970,9 +26972,9 @@
     "1798034495759",
     "1798034694869",
     "1798035000235",
-    "1798035613085",
-    "1798035786467",
+    "1798035786001",
     "1798036442435",
+    "1798037114085",
     "1798037720967",
     "1798037874554",
     "1798038102734",
@@ -26994,7 +26996,6 @@
     "1798042386596",
     "1798043001784",
     "1798043043851",
-    "1798043393041",
     "1798043635937",
     "1798044333663",
     "1798044681491",
@@ -27028,7 +27029,6 @@
     "1798052003940",
     "1798052340295",
     "1798052401227",
-    "1798052460032",
     "1798052498584",
     "1798052596611",
     "1798052698320",
@@ -27037,16 +27037,16 @@
     "1798053430010",
     "1798054169491",
     "1798054260835",
-    "1798054560942",
     "1798054928399",
     "1798054944935",
     "1798055422276",
     "1798055460190",
     "1798056149982",
-    "1798056840250",
     "1798058746448",
-    "1798059756065",
-    "1798059988943",
+    "1798059775065",
+    "1798059988867",
+    "1798062001411",
+    "1798062219850",
     "2344201",
     "2344284",
     "2344307",
@@ -27139,7 +27139,7 @@
     "2354311"
   ],
   "last_digest_hour": "2026-12-24T03",
-  "last_success": "2026-12-23T21:31:51.615383+00:00",
+  "last_success": "2026-12-23T21:46:24.622769+00:00",
   "national": {
     "alerted": [
       {
@@ -37823,11 +37823,9 @@
     "health": {
       "down": {}
     },
-    "last_run": "2026-12-23T21:33:30.878322+00:00",
+    "last_run": "2026-12-23T21:48:51.168307+00:00",
     "pib_mark": 2354311,
     "seen": [
-      "feed:https://www.sebi.gov.in/media-and-notifications/press-releases/dec-2026/initiation-of-prosecution-and-cognizance-of-offence-punishable-under-section-24-2-of-the-sebi-act-1992-by-the-special-court-mumbai-in-the-matter-of-sebi-v-avadhut-sathe-trading-academy-pvt-ltd-_106060.html",
-      "feed:https://www.sebi.gov.in/https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/exemption_order_centrum.pdf",
       "feed:https://www.sebi.gov.in/media-and-notifications/press-releases/dec-2026/conviction-by-the-special-court-in-the-prosecution-case-sebi-vs-four-season-farms-ltd-and-others-sebi-spl-case-no-428-2014-_106061.html",
       "feed:https://www.sebi.gov.in/https://www.sebi.gov.in/sebi_data/commondocs/dec-2026/Appeal%20No.%207171%20of%202026_p.pdf",
       "feed:https://www.sebi.gov.in/https://www.sebi.gov.in/sebi_data/commondocs/dec-2026/order%20Appeal%20No.%207174%20of%202026_p.pdf",
@@ -40271,6 +40269,7 @@
       "site:Delhi Police press releases|dp-press:12/23/2026 12:00:00 AM|EMPOWERING YOUNG MINDS SOUTH DISTRICT POLICE ORGANISES SELF DEFENCE TECHNIQUE CLASS AND NAJUK AWARENESS PROGRAMME AT MCD SCHOOL, ANDREWS GANJ",
       "site:Delhi Police press releases|dp-press:12/23/2026 12:00:00 AM|TWO ACCUSED PERSONS APPREHENDED BY ALERT STAFF OF PS MAURYA ENCLAVE. STOLEN IPHONE 17 PRO MAX RECOVERED",
       "site:Delhi Police press releases|dp-press:12/23/2026 12:00:00 AM|CASO OPERATION OUTER NORTH DISTRICT POLICE STRIKES AGAINST NARCOTICS SUPPLY NETWORK THREE PERSONS APPREHENDED WITH 4.29 KG OF GANJA IN THREE SEPARATE CASES",
+      "site:Delhi Police press releases|dp-press:12/23/2026 12:00:00 AM|FAKE BRANDS, BIG HAUL COUNTERFEIT GOODS WORTH 15 LAKH UNEARTHED TWO GODOWNS BUSTED IN SANGAM VIHAR",
       "gazette:CG-DL-E-22122026-279010",
       "gazette:CG-DL-E-22122026-279011",
       "gazette:CG-WB-E-22122026-279016",
@@ -40738,7 +40737,6 @@
       "page:https://www.pmindia.gov.in/en/news_updates/pm-condoles-loss-of-lives-in-a-mishap-in-kandhamal-district-odisha",
       "feed:https://www.telangana.gov.in/videos/2026/12/%e0%b0%b9%e0%b1%88%e0%b0%a6%e0%b0%b0%e0%b0%be%e0%b0%ac%e0%b0%be%e0%b0%a6%e0%b1%8d%e0%b0%b2%e0%b1%8b%e0%b0%a8%e0%b0%bf-%e0%b0%97%e0%b0%9a%e0%b1%8d%e0%b0%9a%e0%b0%bf%e0%b0%ac%e0%b1%8c%e0%b0%b2-2/",
       "page:https://www.pmindia.gov.in/en/news_updates/pm-meets-secretary-general-of-the-muslim-world-league-dr-mohammed-bin-abdulkarim-al-issa",
-      "site:Delhi Police press releases|dp-press:12/23/2026 12:00:00 AM|FAKE BRANDS, BIG HAUL COUNTERFEIT GOODS WORTH 15 LAKH UNEARTHED TWO GODOWNS BUSTED IN SANGAM VIHAR",
       "site:Delhi Police press releases|dp-press:12/23/2026 12:00:00 AM|ONE CHILD REUNITED WITH HIS FAMILY UNDER OPERATION MILAP",
       "feed:https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64246",
       "watch:report:L|18|Business Advisory Committee|21",
@@ -40825,7 +40823,9 @@
       "watch:papers:RS|2026-12-24|Papers To Be Laid",
       "watch:synopsis:LS|2026-12-23|Synopsis",
       "watch:notice:RS|10816",
-      "page:https://www.mha.gov.in/files/whats_new_documents/EGazetteID_23122026.pdf"
+      "page:https://www.mha.gov.in/files/whats_new_documents/EGazetteID_23122026.pdf",
+      "site:ai:UN News|https://news.un.org/feed/view/en/story/2026/12/1169065",
+      "site:ai:UN News|https://news.un.org/feed/view/en/story/2026/12/1169052"
     ],
     "source_failures": {},
     "sources": [
@@ -42193,9 +42193,9 @@
     "naukri": 1798017000592,
     "news: big tech platforms": 1798055460190,
     "news: consumer internet india": 1798047756256,
-    "news: global ai": 1798056374608,
-    "news: global chips": 1798059988943,
-    "news: global it services": 1798035613085,
+    "news: global ai": 1798062001411,
+    "news: global chips": 1798062219850,
+    "news: global it services": 1798037114085,
     "news: india ai deeptech": 1798052498584,
     "news: india edtech gaming": 1798034694869,
     "news: india fintech": 1798058746448,
@@ -56419,7 +56419,7 @@
         ]
       }
     },
-    "at": "2026-12-24T03:04:24.319090+05:30",
+    "at": "2026-12-24T03:20:00.166798+05:30",
     "missing": {},
     "pending": [
       {
@@ -56451,17 +56451,17 @@
       "e-Gazette - MHA extraordinary",
       "e-Gazette - MeitY"
     ],
-    "last_server_run": "2026-12-23T21:31:52.886918+00:00",
+    "last_server_run": "2026-12-23T21:46:25.911196+00:00",
     "pages": {
       "https://www.enforcementdirectorate.gov.in/performance/performance-summary/": {
-        "checked": "2026-12-23T19:33:59.554833+00:00",
+        "checked": "2026-12-23T21:48:37.235166+00:00",
         "hash": "eac6b26a5cd6e9ac7f267bd88ce76f760e742c7852c6a223196cc04a575ff6ef",
         "lines": [
           "Sr.No | Title | Download"
         ]
       },
       "https://www.enforcementdirectorate.gov.in/performance/restitution-of-properties-assets/": {
-        "checked": "2026-12-23T19:33:50.912814+00:00",
+        "checked": "2026-12-23T21:48:29.242550+00:00",
         "hash": "88793739bdcf07239f85ad34eee8d947949c2cfb6c21d6adfb508d886f688b07",
         "lines": [
           "Sr. No. | Case Details | Quantum of Assets Restored (Rs. in Crore)",
@@ -56537,7 +56537,7 @@
         ]
       },
       "https://www.enforcementdirectorate.gov.in/performance/statistics/": {
-        "checked": "2026-12-23T19:33:55.409616+00:00",
+        "checked": "2026-12-23T21:48:33.238361+00:00",
         "hash": "7b3e28ce1fe3d4144d3c2ac8b8d392784ab8ea0889dd610a2bcd2c4902c1f6fe",
         "lines": [
           "Key details of PMLA cases up to 31.03.2026",
@@ -56591,11 +56591,11 @@
       },
       "last": {
         "calendar": "2026-12-23T20:32:15.188001+00:00",
-        "ls_reports": "2026-12-23T19:33:30.918014+00:00",
-        "rs_committee_press": "2026-12-23T19:33:44.342102+00:00",
-        "rs_press": "2026-12-23T19:33:38.855070+00:00",
-        "rs_reports": "2026-12-23T19:33:34.219299+00:00",
-        "rs_updates": "2026-12-23T19:33:46.574210+00:00"
+        "ls_reports": "2026-12-23T21:48:09.799583+00:00",
+        "rs_committee_press": "2026-12-23T21:48:22.727040+00:00",
+        "rs_press": "2026-12-23T21:48:17.987644+00:00",
+        "rs_reports": "2026-12-23T21:48:13.726909+00:00",
+        "rs_updates": "2026-12-23T21:48:24.989462+00:00"
       }
     },
     "scanned": [
@@ -70998,7 +70998,7 @@
     ],
     "gazette_scanned": [],
     "health": {},
-    "last_run": "2026-12-23T21:33:34.027222+00:00",
+    "last_run": "2026-12-23T21:48:54.661499+00:00",
     "seen": [
       "x:2134716797341536274",
       "x:2134717354303189373",
