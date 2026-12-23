@@ -18,7 +18,8 @@ jobs:
         with:
           python-version: "3.11"
           cache: pip
-      - run: pip install -r requirements.txt
+          cache-dependency-path: "requirements*.lock"
+      - run: pip install --require-hashes --only-binary :all: -r requirements.lock
       - timeout-minutes: 5
         env:
           X_FEED_URL: ${{ secrets.X_FEED_URL }}

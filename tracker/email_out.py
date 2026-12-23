@@ -230,7 +230,7 @@ def send(subject: str, body_html: str, recipient_env: str = RECIPIENT_ENV,
                          f"24 hours; holding this email to stay clear of Gmail's limit")
 
     message = EmailMessage()
-    message["Subject"] = subject
+    message["Subject"] = " ".join(str(subject).split())      # a line break in a headline would stop the mail
     # formataddr quotes the name when it needs it: "DoPT, MHA & ED Watch" has
     # a comma, which an unquoted header would read as two separate senders.
     shown_as = formataddr((sender_name or mail_name("tech_desk"), sender))

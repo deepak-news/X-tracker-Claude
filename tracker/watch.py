@@ -150,7 +150,7 @@ def _one_email(items: list) -> tuple:
 # missing link themselves. Nothing is sent to these hosts -- no login, no
 # secret, only a plain GET of a public page -- so the check is turned off for
 # them by name rather than globally.
-UNVERIFIED_HOSTS = ("doptcirculars.nic.in", "egazette.gov.in", "egazette.nic.in")
+UNVERIFIED_HOSTS = ("egazette.gov.in", "egazette.nic.in")      # DoPT is checked since Dec 23 (tls.bundle)
 urllib3.disable_warnings(urllib3.exceptions.InsecureRequestWarning)
 
 
@@ -165,8 +165,8 @@ class Item:
     mail_to: str = "WATCH_MAIL_TO"              # which recipient list it goes to
 
 
-def _verify(url: str) -> bool:
-    return not any(host in url for host in UNVERIFIED_HOSTS)
+def _verify(url: str) -> bool | str:
+    return False if any(host in url for host in UNVERIFIED_HOSTS) else tls.bundle() or True
 
 
 def _fetch(url: str, session=None, referer: str = "") -> BeautifulSoup:

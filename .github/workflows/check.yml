@@ -51,11 +51,12 @@ jobs:
         with:
           python-version: "3.11"
           cache: pip
+          cache-dependency-path: "requirements*.lock"
 
-      - run: pip install -r requirements.txt
+      - run: pip install --require-hashes --only-binary :all: -r requirements.lock
       # NPCI and MCA refuse anything but a browser; curl_cffi connects the way Chrome does.
       # Installed on its own line, so a problem installing it skips only those two.
-      - run: pip install --quiet "curl_cffi>=0.7" || echo "curl_cffi did not install; NPCI and MCA are skipped this run"
+      - run: pip install --quiet --require-hashes --only-binary :all: -r requirements-curl.lock || echo "curl_cffi did not install; NPCI and MCA are skipped this run"
 
       - name: Check the news sources and send any alerts
         # A hang here (a slow source, an AI request that never returns)
@@ -203,7 +204,7 @@ jobs:
           RELAY_URL: ${{ secrets.RELAY_URL }}
           RELAY_TOKEN: ${{ secrets.RELAY_TOKEN }}
         run: |
-          pip install --quiet "curl_cffi>=0.7" || echo "curl_cffi did not install; MCA is skipped this run"
+          pip install --quiet --require-hashes --only-binary :all: -r requirements-curl.lock || echo "curl_cffi did not install; MCA is skipped this run"
           if [ "${{ inputs.mode }}" = "dry-run" ]; then
             python -m tracker.site_sources --dry-run
           else

@@ -759,7 +759,7 @@ def fill_general(dry_run: bool) -> None:
     for n in range(0, len(waiting), judge.CHUNK):
         batch = waiting[n:n + judge.CHUNK]
         listing = "\n\n".join(f"[{i}] {it.get('source', '')}{' - ' + it['sub'] if it.get('sub') else ''}: "
-                               f"{it.get('title', '')}. {it.get('body', '')}"[:judge.MAX_POST_CHARS]
+                               f"{judge.outside(it.get('title', ''))}. {judge.outside(it.get('body', ''))}"[:judge.MAX_POST_CHARS]
                                for i, it in enumerate(batch))
         try:
             entries, newly_dead = judge.ask_json(judge.GENERAL_PROMPT.format(items=listing), dead)

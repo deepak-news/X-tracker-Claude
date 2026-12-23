@@ -73,3 +73,11 @@ GitHub's own schedule is a fallback only — it drops most scheduled runs.
 
 Three failed runs in a row trigger an email. One source failing does not:
 the run continues on the others, and the log names whichever one failed.
+
+## Package versions
+
+GitHub installs exactly what `requirements.lock` and `requirements-curl.lock` list, each file checked by its fingerprint, so a poisoned new release of a package can't run here by itself. Renew them about once a month, never with anything newer than a week:
+
+    uv pip compile requirements.txt --generate-hashes --python-version 3.11 --python-platform x86_64-manylinux_2_28 --exclude-newer <date a week ago> --no-header -o requirements.lock
+
+(`requirements-curl.lock` the same way from `curl_cffi>=0.7`; `tracker/fetch.py`, no longer used by any workflow, needs `twscrape`, which is left out on purpose.)
