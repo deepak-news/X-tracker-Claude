@@ -1,6 +1,6 @@
 {
   "ai_last_fail": "2026-12-21T16:38:56.305432+00:00",
-  "ai_last_ok": "2026-12-23T03:35:45.715776+00:00",
+  "ai_last_ok": "2026-12-23T03:48:43.856672+00:00",
   "alerted": [
     {
       "at": "2026-12-15T13:02:29.788396+00:00",
@@ -7454,29 +7454,6 @@
   ],
   "bureau": {
     "alerted": [
-      {
-        "at": "2026-12-08T14:58:55.288897+00:00",
-        "handle": "Gazette Ministry of Home Affairs",
-        "headline": "President empowers Lieutenant Governor of Ladakh to exercise state forest act powers",
-        "tier": 1,
-        "url": "https://egazette.gov.in/WriteReadData/2026/278527.pdf",
-        "words": [
-          "1927",
-          "2026",
-          "act",
-          "affairs",
-          "dec",
-          "division",
-          "extraordinary",
-          "forest",
-          "gazette",
-          "home",
-          "issued",
-          "ministry",
-          "part",
-          "pub"
-        ]
-      },
       {
         "at": "2026-12-08T14:58:55.288897+00:00",
         "handle": "Gazette Ministry of Textiles",
@@ -16068,6 +16045,29 @@
           "proceedings",
           "publication"
         ]
+      },
+      {
+        "at": "2026-12-23T03:48:46.927021+00:00",
+        "handle": "BCCI",
+        "headline": "BCCI announces India squad for upcoming ODI series against Zimbabwe",
+        "tier": 1,
+        "url": "https://www.bcci.tv/news/article/indias-squad-for-zimbabwe-odi-series-is-announced",
+        "words": [
+          "announced",
+          "article",
+          "bcci",
+          "committee",
+          "men",
+          "met",
+          "odi",
+          "online",
+          "pick",
+          "selection",
+          "series",
+          "squad",
+          "upcoming",
+          "zimbabwe"
+        ]
       }
     ],
     "gazette_mark": 279016,
@@ -18076,10 +18076,9 @@
     "health": {
       "down": {}
     },
-    "last_run": "2026-12-23T03:34:34.975790+00:00",
+    "last_run": "2026-12-23T03:48:46.936349+00:00",
     "pib_mark": 2353557,
     "seen": [
-      "feed:https://www.telangana.gov.in/news/press-releases/2026/11/%e0%b0%8e%e0%b0%82%e0%b0%b8%e0%b1%80%e0%b0%86%e0%b0%b0%e0%b1%8d%e0%b0%b9%e0%b1%86%e0%b0%9a%e0%b1%8d%e0%b0%86%e0%b0%b0%e0%b1%8d%e0%b0%a1%e0%b1%80%e0%b0%b2%e0%b1%8b%e0%b0%a8/",
       "feed:https://www.sebi.gov.in/enforcement/orders/dec-2026/settlement-order-in-the-matter-of-irregularities-in-the-ipo-of-v-marc-india-limited_106043.html",
       "feed:https://www.sebi.gov.in/legal/circulars/dec-2026/review-of-framework-related-to-exit-offer-in-case-of-change-in-sponsor-for-reits-_84390.html",
       "mea:41987",
@@ -21078,7 +21077,8 @@
       "site:ai:UN News|https://news.un.org/feed/view/en/story/2026/12/1169054",
       "site:ai:UN News|https://news.un.org/feed/view/en/story/2026/12/1169057",
       "site:ai:UN News|https://news.un.org/feed/view/en/story/2026/12/1169058",
-      "feed:https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64240"
+      "feed:https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64240",
+      "site:BCCI|https://www.bcci.tv/news/article/indias-squad-for-zimbabwe-odi-series-is-announced"
     ],
     "source_failures": {},
     "sources": [
@@ -21173,10 +21173,6 @@
     "nano-banana-pro-preview": "2026-12-08T05:20:02.404319+00:00"
   },
   "handled": [
-    "1797407202811",
-    "1797412921309",
-    "1797421969944",
-    "1797424740858",
     "1797425150421",
     "1797427380065",
     "1797429175197",
@@ -25574,7 +25570,6 @@
     "1797901980969",
     "1797932155655",
     "1797961080002",
-    "1797986703040",
     "1797902413022",
     "1797902971052",
     "1797974862628",
@@ -25618,23 +25613,28 @@
     "1797980408798",
     "1797980586522",
     "1797983983553",
-    "1797992610232",
     "1797857431199",
     "1797937995382",
     "1797939132911",
-    "1797952852716",
     "1797955249654",
-    "1797914346699",
     "1797916196772",
-    "1797930204512",
-    "1797937704247",
-    "1797956448258",
     "1797968590071",
     "1797974100729",
     "1797978744599",
     "1797979595538",
     "1797979800344",
     "1797995106622",
+    "1797924900391",
+    "1797948066384",
+    "1797951437705",
+    "1797962382020",
+    "1797963187642",
+    "1797964454281",
+    "1797976440894",
+    "1797977795538",
+    "1797983623238",
+    "1797986703387",
+    "1797992232056",
     "1752163200631",
     "1752580800211",
     "1752753600530",
@@ -26833,6 +26833,7 @@
     "1797913800595",
     "1797914063107",
     "1797914264361",
+    "1797914346699",
     "1797916078443",
     "1797916740652",
     "1797917354272",
@@ -26854,7 +26855,6 @@
     "1797922107425",
     "1797924365256",
     "1797924865442",
-    "1797924900391",
     "1797924967083",
     "1797925080686",
     "1797925282178",
@@ -26873,6 +26873,7 @@
     "1797928994328",
     "1797929100706",
     "1797929161795",
+    "1797930204512",
     "1797930841069",
     "1797931430500",
     "1797932509380",
@@ -26899,6 +26900,7 @@
     "1797936509260",
     "1797936889887",
     "1797937200773",
+    "1797937704247",
     "1797938067782",
     "1797938598983",
     "1797938993761",
@@ -26938,7 +26940,6 @@
     "1797947880296",
     "1797947912494",
     "1797947938816",
-    "1797948066384",
     "1797948166401",
     "1797948397677",
     "1797948486135",
@@ -26949,10 +26950,10 @@
     "1797950927017",
     "1797950942655",
     "1797951196466",
-    "1797951437705",
     "1797951962425",
     "1797952611075",
     "1797952660820",
+    "1797952852716",
     "1797953264170",
     "1797953640222",
     "1797953743942",
@@ -26963,6 +26964,7 @@
     "1797955398186",
     "1797955440382",
     "1797956033848",
+    "1797956448258",
     "1797956701562",
     "1797956938269",
     "1797957108546",
@@ -26980,16 +26982,13 @@
     "1797961987463",
     "1797962053140",
     "1797962280186",
-    "1797962382020",
     "1797962993354",
-    "1797963187642",
     "1797963298439",
     "1797963660580",
     "1797963701031",
     "1797963848443",
     "1797964140457",
     "1797964201765",
-    "1797964454281",
     "1797964786567",
     "1797965156910",
     "1797965196436",
@@ -27016,18 +27015,15 @@
     "1797975441222",
     "1797975900137",
     "1797976078791",
-    "1797976440894",
     "1797976800709",
     "1797977046393",
     "1797977100122",
     "1797977700847",
-    "1797977795538",
     "1797978364905",
     "1797979350831",
     "1797980940684",
     "1797981478997",
     "1797982203221",
-    "1797983623238",
     "1797984000257",
     "1797984540251",
     "1797985260213",
@@ -27035,10 +27031,11 @@
     "1797985740974",
     "1797985800462",
     "1797985800527",
+    "1797985800812",
     "1797985825979",
     "1797985833139",
     "1797986580440",
-    "1797986703387",
+    "1797986703040",
     "1797986880122",
     "1797987021321",
     "1797987468226",
@@ -27065,9 +27062,9 @@
     "1797991676012",
     "1797991771591",
     "1797991906258",
-    "1797992232056",
     "1797992296933",
     "1797992460931",
+    "1797992610232",
     "1797992778273",
     "1797993059349",
     "1797993059944",
@@ -27090,6 +27087,9 @@
     "1797995443054",
     "1797995475334",
     "1797996113868",
+    "1797996315368",
+    "1797996713999",
+    "1797996720988",
     "1798012800137",
     "2344201",
     "2344284",
@@ -27175,7 +27175,7 @@
     "2353332"
   ],
   "last_digest_hour": "2026-12-23T09",
-  "last_success": "2026-12-23T03:31:53.812306+00:00",
+  "last_success": "2026-12-23T03:46:25.664943+00:00",
   "national": {
     "alerted": [
       {
@@ -37865,10 +37865,9 @@
     "health": {
       "down": {}
     },
-    "last_run": "2026-12-23T03:33:53.197960+00:00",
+    "last_run": "2026-12-23T03:48:24.409403+00:00",
     "pib_mark": 2353557,
     "seen": [
-      "watch:pr:LS|3310",
       "site:Delhi Police press releases|dp-press:12/8/2026 12:00:00 AM|NORTH WEST DISTRICT POLICE CRACKS DOWN ON ILLICIT LIQUOR TRADE 08 PERSONS APPREHENDED IN SEVEN EXCISE ACT CASES",
       "site:Delhi Police press releases|dp-press:12/8/2026 12:00:00 AM|SNATCHER CAUGHT RED HANDED WHILE DISPOSING OF STOLEN MOBILE PHONE",
       "site:Delhi Police press releases|dp-press:12/7/2026 12:00:00 AM|CYBER FRAUD CASE INVOLVING RS 3,92,983 SOLVED THREE ACCUSED PERSONS ARRESTED WITH THE RECOVERY OF MOBILE PHONE USED IN THE COMMISSION OF CRIME",
@@ -40867,7 +40866,8 @@
       "site:ai:UN News|https://news.un.org/feed/view/en/story/2026/12/1169057",
       "site:ai:UN News|https://news.un.org/feed/view/en/story/2026/12/1169054",
       "site:ai:UN News|https://news.un.org/feed/view/en/story/2026/12/1169058",
-      "feed:https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64240"
+      "feed:https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64240",
+      "site:BCCI|https://www.bcci.tv/news/article/indias-squad-for-zimbabwe-odi-series-is-announced"
     ],
     "source_failures": {},
     "sources": [
@@ -40926,7 +40926,26 @@
       "site: WTO"
     ]
   },
-  "news_queue": [],
+  "news_queue": [
+    {
+      "headline": "Government considers incentives to run artificial intelligence at scale",
+      "post": {
+        "created_at": "2026-12-23T00:30:00+00:00",
+        "handle": "News: India AI deeptech",
+        "id": "1797985800812",
+        "is_reply": false,
+        "is_repost": false,
+        "likes": 0,
+        "origin": "The Economic Times",
+        "reposts": 0,
+        "text": "Govt weighs sops to run AI at scale",
+        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOVTFON1dNRFZ6NVBrUzNCUDJReVR1QkZwc241WUZPV0lReER0alVsSEEzZjNXUTFpTjhGTHZvVEliVW54U3NtNmJyWExENGpGbjBtcHBKZTViY0txWmZFbWRnampIYXNtbWpEazBwVk1LSll6TGZzY3FCNEZ5UV8tR3pWclZQWWZHYjBuSmszTFMtYzNjM1VKRFdkal9NVXRxYlJLOTF4VEHSAa4BQVVfeXFMT2o4TjlJaU5ka0dqU3FnRUdEUEJSOHpJNmlURTU4TkZXTVZ5X25ic3hGS0dzaUJwaEpUU2czWDRqRy1uaUpBMGlOUWNHWVNkaEpxbHFrY3VWTk1fa05iTWl1S1ZYVHpfNllEYmRCYnZRV2hrUWE4QW15UkdvZUFKS3FTWEdXRy1qeElIZUw5R2F2Ul9yZWJnUnNMbm5HSW9hM19rOWN5MEM0NkRiY2pR?oc=5"
+      },
+      "queued_at": "2026-12-23T03:46:25.557368+00:00",
+      "score": 7.0,
+      "why": "Government policy move on AI infrastructure and incentives fits the IT beat."
+    }
+  ],
   "page_links": {
     "Airtel": {
       "https://www.airtel.in/press-release/01-2016/airtel-expands-its-4g-footprint-across-15-towns-in-punjab-for-mobile-customers": "2026-09-17T07:46:50.716356+00:00",
@@ -42231,10 +42250,10 @@
     "naukri": 1797417646500,
     "news: big tech platforms": 1797995443054,
     "news: consumer internet india": 1797993059349,
-    "news: global ai": 1797996113868,
-    "news: global chips": 1797995288654,
+    "news: global ai": 1797996720988,
+    "news: global chips": 1797996720988,
     "news: global it services": 1797977100122,
-    "news: india ai deeptech": 1797943260806,
+    "news: india ai deeptech": 1797985800812,
     "news: india edtech gaming": 1797982203221,
     "news: india fintech": 1797994080970,
     "news: india semiconductors": 1797863891651,
@@ -56457,7 +56476,7 @@
         ]
       }
     },
-    "at": "2026-12-23T09:05:21.308426+05:30",
+    "at": "2026-12-23T09:19:36.131721+05:30",
     "missing": {},
     "pending": [
       {
@@ -56489,10 +56508,10 @@
       "e-Gazette - MHA extraordinary",
       "e-Gazette - MeitY"
     ],
-    "last_server_run": "2026-12-23T03:31:55.230035+00:00",
+    "last_server_run": "2026-12-23T03:46:26.967141+00:00",
     "pages": {
       "https://www.enforcementdirectorate.gov.in/performance/performance-summary/": {
-        "checked": "2026-12-23T01:47:58.772817+00:00",
+        "checked": "2026-12-23T03:48:08.102146+00:00",
         "hash": "eac6b26a5cd6e9ac7f267bd88ce76f760e742c7852c6a223196cc04a575ff6ef",
         "lines": [
           "Sr.No | Title | Download"
@@ -56575,7 +56594,7 @@
         ]
       },
       "https://www.enforcementdirectorate.gov.in/performance/statistics/": {
-        "checked": "2026-12-23T01:47:55.077336+00:00",
+        "checked": "2026-12-23T03:48:03.604451+00:00",
         "hash": "7b3e28ce1fe3d4144d3c2ac8b8d392784ab8ea0889dd610a2bcd2c4902c1f6fe",
         "lines": [
           "Key details of PMLA cases up to 31.03.2026",
@@ -71133,17 +71152,8 @@
     ],
     "gazette_scanned": [],
     "health": {},
-    "last_run": "2026-12-23T03:34:18.666771+00:00",
+    "last_run": "2026-12-23T03:48:33.503280+00:00",
     "seen": [
-      "x:2134295479295119461",
-      "x:2134295620513108250",
-      "x:2134295812511535149",
-      "x:2134295835999719714",
-      "x:2134295902307361185",
-      "x:2134296007915851864",
-      "x:2134296094624620659",
-      "x:2134296599333568900",
-      "x:2134296599610405361",
       "x:2134296667168158063",
       "x:2134296775158591717",
       "x:2134296818012045765",
@@ -74134,7 +74144,16 @@
       "x:2135578645108334606",
       "x:2135578649709699217",
       "x:2135579187776020948",
-      "x:2135579229513560109"
+      "x:2135579229513560109",
+      "x:2135580036141064453",
+      "x:2135580111403667517",
+      "x:2135580184699166761",
+      "x:2135580436260933641",
+      "x:2135580542896877926",
+      "x:2135581160159728124",
+      "x:2135581435503485412",
+      "x:2135581464804909296",
+      "x:2135581839683428704"
     ],
     "source_failures": {},
     "sources": []
