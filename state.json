@@ -1,6 +1,6 @@
 {
   "ai_last_fail": "2026-12-23T09:13:55.681767+00:00",
-  "ai_last_ok": "2026-12-23T23:02:01.832564+00:00",
+  "ai_last_ok": "2026-12-23T23:34:38.128533+00:00",
   "alerted": [
     {
       "at": "2026-12-16T05:46:27.185946+00:00",
@@ -18040,7 +18040,7 @@
     "health": {
       "down": {}
     },
-    "last_run": "2026-12-23T23:18:30.241074+00:00",
+    "last_run": "2026-12-23T23:33:33.590272+00:00",
     "pib_mark": 2354311,
     "seen": [
       "pib:2347608",
@@ -20534,6 +20534,7 @@
       "site:Delhi Police press releases|dp-press:12/23/2026 12:00:00 AM|ONE CHILD REUNITED WITH HIS FAMILY UNDER OPERATION MILAP",
       "watch:report:L|18|Business Advisory Committee|21",
       "site:Delhi Police press releases|dp-press:12/23/2026 12:00:00 AM|ALERT POLICE PERSONNEL OF PS BARAKHAMBA ROAD REVIVE UNCONSCIOUS 60 YEAR OLD MAN THROUGH CPR AT MINTO ROAD PICKET",
+      "site:Delhi Police press releases|dp-press:12/23/2026 12:00:00 AM|\u2022 08 FOREIGN NATIONALS DEPORTED AFTER COMPLETION OF LEGAL FORMALITIES.",
       "page:https://www.mha.gov.in/files/whats_new_documents/EGazetteID_23122026.pdf",
       "gazette:CG-DL-E-22122026-279010",
       "gazette:CG-DL-E-22122026-279011",
@@ -20979,7 +20980,6 @@
       "page:https://www.pmindia.gov.in/en/news_updates/pm-condoles-loss-of-lives-in-a-mishap-in-kandhamal-district-odisha",
       "feed:https://www.telangana.gov.in/videos/2026/12/%e0%b0%b9%e0%b1%88%e0%b0%a6%e0%b0%b0%e0%b0%be%e0%b0%ac%e0%b0%be%e0%b0%a6%e0%b1%8d%e0%b0%b2%e0%b1%8b%e0%b0%a8%e0%b0%bf-%e0%b0%97%e0%b0%9a%e0%b1%8d%e0%b0%9a%e0%b0%bf%e0%b0%ac%e0%b1%8c%e0%b0%b2-2/",
       "feed:https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64246",
-      "site:Delhi Police press releases|dp-press:12/23/2026 12:00:00 AM|\u2022 08 FOREIGN NATIONALS DEPORTED AFTER COMPLETION OF LEGAL FORMALITIES.",
       "watch:pr:LS|3334",
       "watch:meeting:LS|22795",
       "watch:meeting:LS|22793",
@@ -21137,9 +21137,6 @@
     "nano-banana-pro-preview": "2026-12-08T05:20:02.404319+00:00"
   },
   "handled": [
-    "1797450919409",
-    "1797403674324",
-    "1797403893547",
     "1797404340491",
     "1797404350709",
     "1797405352000",
@@ -25543,7 +25540,6 @@
     "1798047780619",
     "1797975360265",
     "1797985833139",
-    "1798025525721",
     "1798043393041",
     "1798056840250",
     "1798059756065",
@@ -25567,7 +25563,6 @@
     "1797852564287",
     "1797977100122",
     "1797998717942",
-    "1798012851808",
     "1798027613644",
     "1798035613085",
     "1791286740039",
@@ -25584,7 +25579,6 @@
     "1797995288654",
     "1798004520298",
     "1798021800939",
-    "1798020076470",
     "1798059775065",
     "1789631218001",
     "1789631218188",
@@ -25599,10 +25593,16 @@
     "1798021411545",
     "1798021806095",
     "1798030779538",
-    "1798031338096",
     "1798042041113",
     "1798046075154",
     "1798056149982",
+    "1797982203221",
+    "1797999639413",
+    "1798017054482",
+    "1798024047985",
+    "1798053000719",
+    "1798054560942",
+    "1798055422276",
     "1752163200631",
     "1752580800211",
     "1752753600530",
@@ -26801,7 +26801,6 @@
     "1797967200333",
     "1797972831739",
     "1797976172695",
-    "1797982203221",
     "1797984000435",
     "1797985800812",
     "1797990479320",
@@ -26821,7 +26820,6 @@
     "1797999167879",
     "1797999313480",
     "1797999480295",
-    "1797999639413",
     "1798000018878",
     "1798000792842",
     "1798001314823",
@@ -26877,6 +26875,7 @@
     "1798012676829",
     "1798012689955",
     "1798012800137",
+    "1798012851808",
     "1798013388248",
     "1798013460519",
     "1798013640714",
@@ -26889,7 +26888,6 @@
     "1798016089880",
     "1798016228321",
     "1798017000592",
-    "1798017054482",
     "1798017195898",
     "1798017269629",
     "1798017917697",
@@ -26903,6 +26901,7 @@
     "1798019887611",
     "1798020000537",
     "1798020032746",
+    "1798020076470",
     "1798020120259",
     "1798020161041",
     "1798020535476",
@@ -26919,7 +26918,6 @@
     "1798023136898",
     "1798023602431",
     "1798023689203",
-    "1798024047985",
     "1798024140135",
     "1798024173850",
     "1798024192430",
@@ -26928,6 +26926,7 @@
     "1798024503469",
     "1798024952094",
     "1798025439437",
+    "1798025525721",
     "1798025671234",
     "1798025744237",
     "1798025950718",
@@ -26951,6 +26950,7 @@
     "1798029728005",
     "1798030460919",
     "1798030575179",
+    "1798031338096",
     "1798031872333",
     "1798031922422",
     "1798031926957",
@@ -27024,12 +27024,10 @@
     "1798052498584",
     "1798052596611",
     "1798052698320",
-    "1798053000719",
+    "1798054137276",
     "1798054169491",
     "1798054260835",
-    "1798054560942",
     "1798054928399",
-    "1798055422276",
     "1798056196982",
     "1798056374608",
     "1798056750001",
@@ -27040,6 +27038,7 @@
     "1798062001411",
     "1798062219850",
     "1798062240152",
+    "1798062256378",
     "1798062696935",
     "1798063606810",
     "1798063994400",
@@ -27047,6 +27046,7 @@
     "1798064324010",
     "1798064378036",
     "1798064700430",
+    "1798068420529",
     "2344201",
     "2344284",
     "2344307",
@@ -27138,8 +27138,8 @@
     "2354304",
     "2354311"
   ],
-  "last_digest_hour": "2026-12-24T04",
-  "last_success": "2026-12-23T23:16:24.671073+00:00",
+  "last_digest_hour": "2026-12-24T05",
+  "last_success": "2026-12-23T23:31:35.136285+00:00",
   "national": {
     "alerted": [
       {
@@ -37823,7 +37823,7 @@
     "health": {
       "down": {}
     },
-    "last_run": "2026-12-23T23:18:15.779142+00:00",
+    "last_run": "2026-12-23T23:33:23.230487+00:00",
     "pib_mark": 2354311,
     "seen": [
       "feed:https://www.sebi.gov.in/media-and-notifications/press-releases/dec-2026/conviction-by-the-special-court-in-the-prosecution-case-sebi-vs-four-season-farms-ltd-and-others-sebi-spl-case-no-428-2014-_106061.html",
@@ -40273,6 +40273,7 @@
       "site:Delhi Police press releases|dp-press:12/23/2026 12:00:00 AM|ONE CHILD REUNITED WITH HIS FAMILY UNDER OPERATION MILAP",
       "watch:report:L|18|Business Advisory Committee|21",
       "site:Delhi Police press releases|dp-press:12/23/2026 12:00:00 AM|ALERT POLICE PERSONNEL OF PS BARAKHAMBA ROAD REVIVE UNCONSCIOUS 60 YEAR OLD MAN THROUGH CPR AT MINTO ROAD PICKET",
+      "site:Delhi Police press releases|dp-press:12/23/2026 12:00:00 AM|\u2022 08 FOREIGN NATIONALS DEPORTED AFTER COMPLETION OF LEGAL FORMALITIES.",
       "gazette:CG-DL-E-22122026-279010",
       "gazette:CG-DL-E-22122026-279011",
       "gazette:CG-WB-E-22122026-279016",
@@ -40761,7 +40762,6 @@
       "page:https://www.cbse.gov.in/cbsenew/documents/PUBLIC NOTICE on unscrupulous.pdf",
       "page:https://www.cbse.gov.in/cbsenew/documents/Anamoly in qp.pdf",
       "page:https://www.cbse.gov.in/cbsenew/documents/FAQs_DATED 17.07.2020.pdf",
-      "site:Delhi Police press releases|dp-press:12/23/2026 12:00:00 AM|\u2022 08 FOREIGN NATIONALS DEPORTED AFTER COMPLETION OF LEGAL FORMALITIES.",
       "watch:meeting:LS|22793",
       "watch:pr:LS|3334",
       "watch:meeting:LS|22795",
@@ -42193,7 +42193,7 @@
     "naukri": 1798017000592,
     "news: big tech platforms": 1798063994400,
     "news: consumer internet india": 1798047756256,
-    "news: global ai": 1798062240152,
+    "news: global ai": 1798068420529,
     "news: global chips": 1798063606810,
     "news: global it services": 1798037114085,
     "news: india ai deeptech": 1798052498584,
@@ -56419,7 +56419,7 @@
         ]
       }
     },
-    "at": "2026-12-24T04:49:18.554082+05:30",
+    "at": "2026-12-24T05:04:19.299748+05:30",
     "missing": {},
     "pending": []
   },
@@ -56442,7 +56442,7 @@
       "e-Gazette - MHA extraordinary",
       "e-Gazette - MeitY"
     ],
-    "last_server_run": "2026-12-23T23:16:26.511176+00:00",
+    "last_server_run": "2026-12-23T23:31:36.296834+00:00",
     "pages": {
       "https://www.enforcementdirectorate.gov.in/performance/performance-summary/": {
         "checked": "2026-12-23T21:48:37.235166+00:00",
@@ -70989,7 +70989,7 @@
     ],
     "gazette_scanned": [],
     "health": {},
-    "last_run": "2026-12-23T23:18:20.057893+00:00",
+    "last_run": "2026-12-23T23:33:26.319665+00:00",
     "seen": [
       "x:2134716797341536274",
       "x:2134717354303189373",
