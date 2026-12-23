@@ -26,7 +26,8 @@ jobs:
           cache: pip
           cache-dependency-path: "requirements*.lock"
 
-      - run: pip install --require-hashes --only-binary :all: -r requirements.lock
+      - run: |
+          pip install --require-hashes --only-binary :all: -r requirements.lock
 
       - name: Check the tracker is still being started
         env:

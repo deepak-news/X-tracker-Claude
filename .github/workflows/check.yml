@@ -53,10 +53,12 @@ jobs:
           cache: pip
           cache-dependency-path: "requirements*.lock"
 
-      - run: pip install --require-hashes --only-binary :all: -r requirements.lock
+      - run: |
+          pip install --require-hashes --only-binary :all: -r requirements.lock
       # NPCI and MCA refuse anything but a browser; curl_cffi connects the way Chrome does.
       # Installed on its own line, so a problem installing it skips only those two.
-      - run: pip install --quiet --require-hashes --only-binary :all: -r requirements-curl.lock || echo "curl_cffi did not install; NPCI and MCA are skipped this run"
+      - run: |
+          pip install --quiet --require-hashes --only-binary :all: -r requirements-curl.lock || echo "curl_cffi did not install; NPCI and MCA are skipped this run"
 
       - name: Check the news sources and send any alerts
         # A hang here (a slow source, an AI request that never returns)

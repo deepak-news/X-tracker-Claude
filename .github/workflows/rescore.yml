@@ -42,7 +42,8 @@ jobs:
           python-version: "3.11"
           cache: pip
           cache-dependency-path: "requirements*.lock"
-      - run: pip install --require-hashes --only-binary :all: -r requirements.lock
+      - run: |
+          pip install --require-hashes --only-binary :all: -r requirements.lock
       - if: inputs.try_sites != ''
         timeout-minutes: 10
         env:
