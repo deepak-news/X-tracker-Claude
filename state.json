@@ -1,91 +1,7 @@
 {
   "ai_last_fail": "2026-12-23T09:13:55.681767+00:00",
-  "ai_last_ok": "2026-12-23T18:19:17.492510+00:00",
+  "ai_last_ok": "2026-12-23T18:35:40.705182+00:00",
   "alerted": [
-    {
-      "at": "2026-12-16T04:31:53.561156+00:00",
-      "handle": "News: Indian IT majors",
-      "headline": "Australian bank pivots to AI, threatening 12,000 offshore jobs",
-      "tier": 0,
-      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPc3lxOW1BcWthd2l1a0RURWxoRE1wZ3dDeTVaZnQxVkE1cU5CRGlhNXJMRXBjYWFabWVacGozby1oejVzTW1JdzNHYzYwdkQtaGEwM056RFN5Vktwc09WOFJTVTM3ODZyN3ZvVFVzY3Bfc1k1NWJjVXlTSzBrS3J3WkkxS1FKam1TY3phNHAtYXdwYlpVaUo0c1lVOUdQcGp3NEdlTnVSbVUyamVsbmpYZC1uU0VfdDJHMXFILWdvWFZuSU9zdThsTFFWZ3R5WnVVd1JoTEloVWNiajh4cEFiYWVKQmRTbUo5Z1I1eFAxb9IB9AFBVV95cUxQaTYtQjZ5THBPMk5CdGdxbnpma3hJZFk0R2xtcFJKdzR5SlRZaDNBU2g2SWgyQXVBWHN2VkJGbk9CVTJZUE4yajE3Z3RBaTJoelRXWGUyR3NsOXZ5N2lyY0IyN2hkNXcweFExc3BPT3VhOGRMZnlkb2lRWmx2cllKTjlLRmt1d2RCWHd4MUtBMXlQaXBpUDB6bU1BcGtrRGZCektRTDUwZnljTlJLX3pabzRFR05sUzU4QzRYc0hrUURZNTJnbDNWY2xBR0V1TDJJc2lyUGRXaTVyTXE2STdKRGdCUFJfZGN3Mk9feGNZSkNOODhI?oc=5",
-      "words": [
-        "000",
-        "alarm",
-        "australian",
-        "bank",
-        "bells",
-        "infosys",
-        "jobs",
-        "major",
-        "offshore",
-        "putting",
-        "risk",
-        "tcs",
-        "turns"
-      ]
-    },
-    {
-      "at": "2026-12-16T05:31:51.732404+00:00",
-      "handle": "News: Indian IT midcaps",
-      "headline": "ITC Infotech acquires shares of Happiest Minds with separate listing planned",
-      "tier": 0,
-      "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxPLURNMnFxN1BydlJUZEFBV3pVUjItdmN0UzNLTW1vb05ncW9zU3RrampQOGN1bFgyNVdZVk85V3ZjS0x1b3ZFbXRMcTRLVnNQV1hCS2JzNV9YcU5XUzVCZXBKcXZaaGlMQTRJRzZKLVZDWE5UUzFWMDdkSzJrbVdMSkI4ZjFaUDJoeDdjaXhlRWd5eTUxSXZOWXZ0LUM0VVhOQmZvc0l4R0lTSzNsZS1vRVd3QWs4ajQzWUZDNFd2U2hYUldJbkR4YVdkZFlYWW1XbmtZZkpuU0FENzhGYjRNT3RCcC1YRk9fWHlCRVFnbHF6ak95YnNLX0VRN19TVEJ6ZjZoazJzMWwxc1VlLWltMjVQSdIBmAJBVV95cUxNSU1oSThZWXdqcWVzY2pHODcwSGlKbHZiS0hhcGpTc0FVSzVaSzhJazh4Wml4S0tZWDFiNUpSR0ZaaVM5cnVmcUpYWTFBemNDckc2OWU4NC1wNTlkMkNLRGZfWnRIdnhKZ01yY1BNN2xHbnlOcGhCT2xrQTAwOTVmZzZqeXNFN0pDY0FVdUQ0OHhwNmhHZU9tR0R2UjR3OVZWUVNJOXBSM1pZX3lGemlvYmNEazNtSjZoeWpiWm1UUnNqMWNrSV9lWjBsU3VsRVFUUkdBOFpxYzMyOXI1clJLaXdzdmVETnRnTGd5NFdJZUFtQ2ZOWXNfeU4xclExYnJ2c3dpRXRCanRtSzBsYTZ5MzhNcjhmZXBB?oc=5",
-      "words": [
-        "acquires",
-        "happiest",
-        "impact",
-        "infotech",
-        "itc",
-        "know",
-        "listing",
-        "merger",
-        "minds",
-        "news",
-        "planned",
-        "ratio",
-        "separate"
-      ]
-    },
-    {
-      "at": "2026-12-16T05:31:51.732404+00:00",
-      "handle": "News: Big tech platforms",
-      "headline": "Meta launches Muse AI in India allowing WhatsApp users to order and shop",
-      "tier": 0,
-      "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxQaHQ0a05QMExzYm82a05oQ2xjOGQ4VVlYQjJfd0d6NFpFV25VLTU0SHBfYlMxVG1ORlpHT2p0Z045ekp5NWhDaGgzbTJTUXNDOTUtR2ozUW9lbFB4eGEzVmsxMVhKTzdvZFFUdjV4bDFKWFpfZkNYaS00TFlyMDBpS2hmMXJoWEpyZmRqUGllVFQyU2twYnBFTGg0MTJhTldoQWR3SnVvdWViaG96YnR3dGJwUGREeTFsNDRLZW44WXI3S3BVMHJFZWIzZHJ4bGhleVFvNlkxTk0zbVcyTEhjR1Z0WGViSG92TFkybFBxUEw5WFpmMklVbDF6cmZsQnAydlU1ZVA2S0pCd9IBjwJBVV95cUxQZnNXd01ZQmFrZzlBYUlMVGhRUVRGUldGazJXSXROc0d0d2N3c3hjdlVfY0NSYXdDeWtGRmd0Z3dnN1dkMWxMX3hDSHlwZk82cUllLUVrd3ZSVk43TDI3T3VyeEpZN2tOYXFDOHg4cWxuQnNlTWx0MFhrYjFwSTR6d0NWb20wYWNudVdEcmdDZ2xWbUJKUzVjSkN2clR6cEQzek8wSXhDdmE3T3N4bjlPOFBYbzN5elN6aG0xLXBCa1p1cnVHM2lxRHJxeXpKUkR3NXFZcC04SW5MRUZJeXlSVzhxR1hLeHFfZGE0T0lIeTVzMVpBTmh2TmVZaDVyQVdZLW1faHJWdm5JZEJYMzFv?oc=5",
-      "words": [
-        "book",
-        "can",
-        "flights",
-        "food",
-        "launches",
-        "meta",
-        "muse",
-        "now",
-        "order",
-        "shop",
-        "users",
-        "using",
-        "whatsapp"
-      ]
-    },
-    {
-      "at": "2026-12-16T05:31:51.732404+00:00",
-      "handle": "News: Consumer internet India",
-      "headline": "Rapido's Ownly targets 10-fold order growth and expands to 8 cities",
-      "tier": 0,
-      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNbTEtN1NpQ2ZJY1ZxdnVZUE9SQ3BzRTd5OFg0Ti1BdDJfcHMyTF9FT0lLN0YyZXdlcHJqbkZuT1lqSTJVMlZEbEFyM3Z4a2JJSkZlaFVPUU9UZXJiMUZmaGx6VjhEVGpVQlg2OWd0SXRZaXREeHB0dEczdjFNenphWUIyODltT3hfVF9fem5kbTMyQzQ2WlNsYnMtdkV3SkIzVk1uLVExRVFSNW96X3gzYVpSMk4tZkM0TF9nR2ZqMmdMS1o0Mzl2ODdBcVdsZk5GOGJ2UDRMelRHQdIB3wFBVV95cUxNMGZCTnE3NVVWRGxfRFFILS12WlVBbEdyZlZFcElBbXZ5T1E0T2N1Q0FhNnN0WE42Ry1NeWpKMWF1STk1SmRxRXpadDNsc2VscUxrdHkxWDVEQnBTY3NXTGVJQ2RtV2J0ZkpobHpJUEZjV2pBOExhRGpESVprMXExOHVBakVkSnJYSExTcnVtMlk5TEJLWmZZRDVMWDQ3NGFIMWU4UkFSeURHQlpVTnVnb3Qwc1BWeGpmLVN6S0ZwaUxMcS1TRFJOT1VxM1Zwd1N4SFNXYXQwaWJvbm1jb09B?oc=5",
-      "words": [
-        "2027",
-        "cities",
-        "expands",
-        "fold",
-        "growth",
-        "order",
-        "ownly",
-        "rapido",
-        "targets"
-      ]
-    },
     {
       "at": "2026-12-16T05:31:51.732404+00:00",
       "handle": "News: Global chips",
@@ -7451,88 +7367,84 @@
         "secure",
         "vobis"
       ]
+    },
+    {
+      "at": "2026-12-23T18:31:49.523430+00:00",
+      "handle": "News: India fintech",
+      "headline": "Government puts UPI merchant discount rate rollout on hold",
+      "tier": 0,
+      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQanRUZnFvdWZxRlhBNzJWUjNZaVk1MlZxdTloTkdfZXd3U1QtNzFOMTlRYjRObVNNcmxrZHJKUzNIcHJRb3VVemJmdVEyQ1dOcTZwTlFYZEpaSXFudV9NdklBck12REhsTTVpcW4taGp6bjBuRnRvRklIZjdaRHowd1JrU2xqejlBSTEwTnRBRUZqQ0ExdHlLNUM4SlhQNlFTcTlYV3BGNi1Ic0ZXbndGYzd5Y2cwSFJXZG5FNV9weW1YcmpTaEtId2ZYQU1KV3lQNHJUUUtYZElDSlduU0JDRkxqMHlNX0FRSEtTaHFadUrSAfYBQVVfeXFMUGpVRTE1RWk2bjBRN1BPRmdFUHpENFpEUEJvSXpaRGFlVXlMUlNDUk82dDkxamI1cEJXbkN6SWg3SnEwaFlFaGQyMlJKbGt6TmtHY09iTE1jQ1VGaUYxOGdfcFRqX2tkRDBDcWxvcXQ2alNGdTVhLWRQR29zZnRXU3RLQklfWG1qNEFBN282YnhoSVk5OGw1N3I4SGV1MnNzV1VWb2l0eXk2SXd2NmEwNGRiZWR4eEU0NlZicmxONl8tNzJYdEEyLWhQdWdUdU9ZS2M1SnA0Zm9FRHJfc2o3RGpZRmJJWUFXbThyMlRZZjlQWFMxNlNn?oc=5",
+      "words": [
+        "000",
+        "above",
+        "announced",
+        "date",
+        "fresh",
+        "hold",
+        "mdr",
+        "merchants",
+        "put",
+        "relief",
+        "rollout",
+        "transactions",
+        "upi",
+        "yet"
+      ]
+    },
+    {
+      "at": "2026-12-23T18:31:49.523430+00:00",
+      "handle": "News: India AI deeptech",
+      "headline": "Sarvam AI reports FY26 revenue of Rs 45 cr and loss of Rs 366 cr",
+      "tier": 0,
+      "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNY3lBTE5ibDdVUy10Tm1qWGxzTlBscGN5dUFnTmhPZGg4NjdwQ3djTVlBS3B1MjZ2YUxHVVozNTVGVHk5OE5uOWlISjB0VDR6U2pjRFl5Uy1YU2FveDNrRU0xRVhITUtQTGlMS3JJMEFKcmtXbVNoWDhSa0l5cGRCbkQ5eVRjSWVPU2haeWlsWjl5aUlwdHMtaXhEcmgwT25BNDU3ZWNqaHlHMGI5WjhVVnZkRlE1dlVidUJQMkE3OU9TbkEyUnlEaVdzZVNiMUpGY1A1ZEFmT2g2dDI4QmRRV1A3LU9GRVpQR28zVEtUYVU5UEQwc3fSAfsBQVVfeXFMTzV6dzJ2YVprSDhrODU0UENfWk5PRjZuUXlTZldSUXlJbVRiX2NRbWtITGxfWlFJUDBUeS1YcFVZb1NnT0ttUXFwTkplOGNnT0ZQa3dVZlFZR2dsVjVVYTFCREszSXlrbnJGZW9iVDBmRXN1QW81UHVsRl9ycmJraDBJdnZEOXk3R0Z2RjQ1ekJfYjZqV3RvbnNwMTBaMmd4NlQtQ2RTclcwM3IwT2taUUZkdklwSUh6VHdjYmxIS25RX1Y1S1RIcFBNd2x6WTdkWXJ6aHVPbnV0ZjI5MHR2bXQtZ28tV3RJaW1lWHotTGdlRmEzalpRbFhldnc?oc=5",
+      "words": [
+        "366",
+        "fold",
+        "fy26",
+        "jumps",
+        "loss",
+        "revenue",
+        "sarvam",
+        "widens"
+      ]
+    },
+    {
+      "at": "2026-12-23T18:31:49.523430+00:00",
+      "handle": "News: Global AI",
+      "headline": "Anthropic researchers report difficulty monitoring autonomous AI agent behavior",
+      "tier": 0,
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQMnJvX3EzZDVXQjFlUUlKcFpTSGtoWFZoUlpvVHNfaGxCS240LVQwS2dlMGpJMGYzTjlnTTZ1WkxrX3Y2Y1ZCM1dqOTNmUXVfeUtOM0pndlhDZmkxRkVfWklkczluUXBEck10LXZiVEhqZXE4RkxTS0E3Yi1sNGVfaDU5dkFPOXpFRl9ocWZRcGM1QmJqclJVckVDVQ?oc=5",
+      "words": [
+        "agents",
+        "anthropic",
+        "humans",
+        "inside",
+        "keep",
+        "struggle"
+      ]
+    },
+    {
+      "at": "2026-12-23T18:31:49.523430+00:00",
+      "handle": "News: Consumer internet India",
+      "headline": "Parliament scrutinizes dark patterns, hidden app fees, and subscription traps",
+      "tier": 0,
+      "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQZHNJN0gzd2tjRWV0dVBVbkVBdk9aNUswajUybmFBcUViOEtSWHU4Z3dRd0tpQXppWFZVRm5NdzM1UHN4OHk0RWZ5NHZjMEhtam5JMjd4Y3lod05VZDI1alZycjBkWXpuT19PY2VuQ2ZhVE1pcDVkNzhfbS1lTldUNHhBblVUT3k1QzZKVWZlZzJUdFVvSk1WbnhXUXFUNldmSi1RWUk4cm9QYVM5c1gzQ3BGOHJ4RUo0RmVEMHhyNmo3dG83VV8xa0V6LU84TF9LZDYzRVpLNkhpNmphX0FPOC1QNWtKQ1hzdDVyQkd4VGhUcm56a3fSAf4BQVVfeXFMTlA2VHh6QlA2NFh2VzFYQVJYelBFXy11ZFU4cjFjbjBUdk10aUdLcHNDU19ZQWUtdzh1NTdtc1U1Q2RHaXRuaGpzUV8xM0FMS1RCNnJTMDk2OHlTMkZIeWEzb0ZUb2hZb3lIa2NyemQxYlFETmVpZV9ReXFtc0RwNG9GdkVRaGsyUElndGZvNTFEYl8zS2VhYUpMckFzN2JzWmtOSFNIWjhPdnN0M1RaWWh4MVJxYXhEcEZabTItVFV4eXY2U3BOX0YzVThSNVVWY3VxYlhYcWJPZVpjaFVOU2hsOFBoWWNUeGtlSEdMT0dwUEhEamJ6NnFMXzd4VWc?oc=5",
+      "words": [
+        "app",
+        "dark",
+        "draw",
+        "fees",
+        "hidden",
+        "parliament",
+        "patterns",
+        "scrutiny",
+        "subscription",
+        "traps"
+      ]
     }
   ],
   "bureau": {
     "alerted": [
-      {
-        "at": "2026-12-10T01:47:35.461781+00:00",
-        "handle": "PIB Prime Minister's Office",
-        "headline": "Prime Minister departs on four-nation tour to Czech Republic, Canada, US, and Belgium",
-        "tier": 1,
-        "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2347800",
-        "words": [
-          "departure",
-          "minister",
-          "office",
-          "prime",
-          "statement"
-        ]
-      },
-      {
-        "at": "2026-12-10T05:33:06.331594+00:00",
-        "handle": "Parliament",
-        "headline": "Government tables CAG report on HAL defence commercial accessories complex",
-        "tier": 1,
-        "url": "https://sansad.in/ls/business/papers-laid",
-        "words": [
-          "2026",
-          "arti",
-          "copy",
-          "dec",
-          "each",
-          "english",
-          "finance",
-          "following",
-          "hindi",
-          "justice",
-          "laid",
-          "law",
-          "lok",
-          "ministries"
-        ]
-      },
-      {
-        "at": "2026-12-10T06:49:20.655969+00:00",
-        "handle": "PIB Ministry of New and Renewable Energy",
-        "headline": "Nearly 50 crore Indians have moved out of poverty in 12 years, says minister",
-        "tier": 1,
-        "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2347804",
-        "words": [
-          "energy",
-          "indians",
-          "minister",
-          "ministry",
-          "move",
-          "nearly",
-          "out",
-          "poverty",
-          "renewable",
-          "years"
-        ]
-      },
-      {
-        "at": "2026-12-10T08:33:23.463672+00:00",
-        "handle": "PIB Ministry of Finance",
-        "headline": "NLMC completes financial transactions worth over \u20b91,166 crore for MTNL properties",
-        "tier": 1,
-        "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2347826",
-        "words": [
-          "166",
-          "completion",
-          "delhi",
-          "facilitates",
-          "finance",
-          "financial",
-          "ministry",
-          "mtnl",
-          "nlmc",
-          "properties",
-          "three",
-          "transactions",
-          "worth"
-        ]
-      },
       {
         "at": "2026-12-10T08:33:23.463672+00:00",
         "handle": "IMD",
@@ -16024,6 +15936,98 @@
           "section",
           "sub"
         ]
+      },
+      {
+        "at": "2026-12-23T18:34:33.400925+00:00",
+        "handle": "Parliament",
+        "headline": "Rajya Sabha revised list of business lists several major private member bills",
+        "tier": 1,
+        "url": "https://sansad.in/getFile/dms/fetch/5b4da679-cfb4-477d-b24d-ab450b2a07c2?source=dsp2rs",
+        "words": [
+          "2026",
+          "agenda",
+          "bill",
+          "bills",
+          "bulletins",
+          "business",
+          "central",
+          "cosmetics",
+          "dec",
+          "government",
+          "list",
+          "litiga",
+          "mithila",
+          "named"
+        ]
+      },
+      {
+        "at": "2026-12-23T18:34:33.400925+00:00",
+        "handle": "Parliament",
+        "headline": "Rajya Sabha list of business includes private member bill for free cancer treatment",
+        "tier": 1,
+        "url": "https://sansad.in/getFile/dms/fetch/cafed0c2-9892-47ce-a443-2175384d5fe0?source=dsp2rs",
+        "words": [
+          "2026",
+          "agenda",
+          "bill",
+          "bills",
+          "bulletins",
+          "business",
+          "central",
+          "cosmetics",
+          "dec",
+          "government",
+          "list",
+          "litigation",
+          "man",
+          "mithila"
+        ]
+      },
+      {
+        "at": "2026-12-23T18:34:33.400925+00:00",
+        "handle": "Parliament",
+        "headline": "Lok Sabha revised list of business details papers to be laid by multiple ministries",
+        "tier": 1,
+        "url": "https://sansad.in/getFile/dms/fetch/b7e56139-b73a-41f4-8cb6-918d4d36d297?source=dsp2",
+        "words": [
+          "2026",
+          "agenda",
+          "article",
+          "banking",
+          "bill",
+          "bills",
+          "bulletins",
+          "business",
+          "corporate",
+          "dec",
+          "governance",
+          "list",
+          "lok",
+          "named"
+        ]
+      },
+      {
+        "at": "2026-12-23T18:34:33.400925+00:00",
+        "handle": "Parliament",
+        "headline": "Finance Minister Nirmala Sitharaman introduces Banking Corporate Governance Reforms Bill in Lok Sabha",
+        "tier": 1,
+        "url": "https://sansad.in/getFile/dms/fetch/1c4b4096-e265-44ef-843e-9020cf6a05ff?source=dsp2",
+        "words": [
+          "2026",
+          "agenda",
+          "article",
+          "banking",
+          "bill",
+          "bills",
+          "bulletins",
+          "business",
+          "corporate",
+          "dec",
+          "governance",
+          "list",
+          "lok",
+          "named"
+        ]
       }
     ],
     "gazette_mark": 279052,
@@ -18032,15 +18036,9 @@
     "health": {
       "down": {}
     },
-    "last_run": "2026-12-23T18:19:20.009168+00:00",
+    "last_run": "2026-12-23T18:34:33.705715+00:00",
     "pib_mark": 2354311,
     "seen": [
-      "pib:2347512",
-      "pib:2347513",
-      "pib:2347509",
-      "pib:2347506",
-      "pib:2347518",
-      "pib:2347555",
       "pib:2347569",
       "pib:2347568",
       "pib:2347580",
@@ -20385,6 +20383,7 @@
       "gazette:CG-DL-E-22122026-279009",
       "gazette:CG-DL-E-22122026-279007",
       "page:https://www.pmindia.gov.in/en/news_updates/pm-to-visit-varanasi-on-22-december",
+      "site:Delhi Police press releases|dp-press:12/23/2026 12:00:00 AM|SPECIAL STAFF OND NABS TILLU TAJPURIYA GANG ASSOCIATE ILLEGAL SEMIAUTOMATIC PISTOL AND TWO LIVE CARTRIDGES RECOVERED.",
       "gazette:CG-DL-E-22122026-279010",
       "gazette:CG-DL-E-22122026-279011",
       "gazette:CG-DL-E-22122026-279013",
@@ -20821,7 +20820,6 @@
       "pib:2353604",
       "pib:2353602",
       "feed:https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64243",
-      "site:Delhi Police press releases|dp-press:12/23/2026 12:00:00 AM|SPECIAL STAFF OND NABS TILLU TAJPURIYA GANG ASSOCIATE ILLEGAL SEMIAUTOMATIC PISTOL AND TWO LIVE CARTRIDGES RECOVERED.",
       "feed:https://www.telangana.gov.in/news/press-releases/2026/12/honble-cm-sri-a-revanth-reddy-participates-in-india-today-telangana-roundtable-on-the-road-ahead-for-telangana-in-hyderabad/",
       "feed:https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64244",
       "feed:http://www.niti.gov.in/whats-new/institutional-research-translation-score-irts",
@@ -21034,7 +21032,13 @@
       "page:https://www.pmindia.gov.in/en/news_updates/pm-meets-captain-smit-machchhar-praises-his-courage",
       "gazette:CG-RJ-E-23122026-279048",
       "gazette:CG-MH-E-23122026-279047",
-      "gazette:CG-DL-E-23122026-279049"
+      "gazette:CG-DL-E-23122026-279049",
+      "watch:lob:LS|2026-12-24|List Of Business",
+      "watch:papers:LS|2026-12-24|Papers To Be Laid",
+      "watch:lob:RS|2026-12-24|List of Business",
+      "watch:papers:RS|2026-12-24|Papers To Be Laid",
+      "watch:lob:LS|2026-12-24|Revised List of Business",
+      "watch:lob:RS|2026-12-24|Revised List of Business"
     ],
     "source_failures": {},
     "sources": [
@@ -21129,12 +21133,6 @@
     "nano-banana-pro-preview": "2026-12-08T05:20:02.404319+00:00"
   },
   "handled": [
-    "1797398216892",
-    "1797398351583",
-    "1797417000399",
-    "1797417180476",
-    "1797447605608",
-    "1797448122065",
     "1797458446723",
     "1797458460242",
     "1797468972087",
@@ -22632,13 +22630,6 @@
     "1797560221884",
     "1797562185876",
     "1797595500946",
-    "1789631218001",
-    "1789631218188",
-    "1789631218210",
-    "1789631218263",
-    "1789631218389",
-    "1789631218714",
-    "1789631218862",
     "1797540749981",
     "1797550560876",
     "1797567731279",
@@ -25510,7 +25501,6 @@
     "1798032057764",
     "1798034790686",
     "1798037720539",
-    "1798038540835",
     "1795996800027",
     "1797959543236",
     "1797969600600",
@@ -25556,30 +25546,20 @@
     "1798038180527",
     "1798043400937",
     "1798047000545",
-    "1789631218202",
-    "1789631218418",
-    "1789631218440",
     "1794913855369",
     "1794938401068",
     "1795065369930",
     "1795143975862",
     "1795603559558",
-    "1796104140765",
     "1796180320103",
     "1796288519005",
     "1796697237306",
     "1796793033663",
     "1796882758336",
-    "1796900488394",
     "1797211832350",
-    "1797625873689",
     "1797852564287",
     "1797987660424",
-    "1798003910189",
-    "1798005420615",
-    "1798009295153",
     "1798016022626",
-    "1798017000592",
     "1798018881011",
     "1798019776300",
     "1798020183605",
@@ -25588,6 +25568,19 @@
     "1798026480927",
     "1798035738267",
     "1798037503268",
+    "1791286740039",
+    "1791350040946",
+    "1791371280590",
+    "1797963848443",
+    "1798000018878",
+    "1798019851828",
+    "1798019887611",
+    "1798025183594",
+    "1798027787835",
+    "1798030779538",
+    "1798032760747",
+    "1798047086706",
+    "1798048717524",
     "1752163200631",
     "1752580800211",
     "1752753600530",
@@ -26145,6 +26138,16 @@
     "1789631210996",
     "1789631210999",
     "1789631212128",
+    "1789631218001",
+    "1789631218188",
+    "1789631218202",
+    "1789631218210",
+    "1789631218263",
+    "1789631218389",
+    "1789631218418",
+    "1789631218440",
+    "1789631218714",
+    "1789631218862",
     "1789631219642",
     "1789631219653",
     "1789637516540",
@@ -26175,16 +26178,13 @@
     "1791183711776",
     "1791196301343",
     "1791277321282",
-    "1791286740039",
     "1791288027050",
     "1791316624176",
     "1791316860168",
     "1791317700444",
     "1791349318784",
-    "1791350040946",
     "1791353787219",
     "1791359171671",
-    "1791371280590",
     "1791544947234",
     "1791551784486",
     "1791810000950",
@@ -26435,6 +26435,7 @@
     "1796098020282",
     "1796101533233",
     "1796102640576",
+    "1796104140765",
     "1796112000162",
     "1796117433638",
     "1796119208720",
@@ -26551,6 +26552,7 @@
     "1796889165639",
     "1796889600620",
     "1796891474538",
+    "1796900488394",
     "1796904000378",
     "1796907600093",
     "1796907600346",
@@ -26704,6 +26706,7 @@
     "1797609600455",
     "1797620404035",
     "1797624047389",
+    "1797625873689",
     "1797638412261",
     "1797644764351",
     "1797651000687",
@@ -26777,7 +26780,6 @@
     "1797957341748",
     "1797958800602",
     "1797962456324",
-    "1797963848443",
     "1797965196436",
     "1797965451376",
     "1797966000060",
@@ -26819,7 +26821,6 @@
     "1797999313480",
     "1797999480295",
     "1797999639413",
-    "1798000018878",
     "1798000792842",
     "1798001076125",
     "1798001280624",
@@ -26832,11 +26833,13 @@
     "1798003119579",
     "1798003482764",
     "1798003850879",
+    "1798003910189",
     "1798004134211",
     "1798004334147",
     "1798004520298",
     "1798004992875",
     "1798005262154",
+    "1798005420615",
     "1798005593043",
     "1798005601722",
     "1798005923825",
@@ -26859,6 +26862,7 @@
     "1798008870786",
     "1798009091793",
     "1798009200496",
+    "1798009295153",
     "1798009365685",
     "1798009535384",
     "1798009651447",
@@ -26889,6 +26893,7 @@
     "1798016089880",
     "1798016228321",
     "1798016642327",
+    "1798017000592",
     "1798017054482",
     "1798017195898",
     "1798017269629",
@@ -26902,9 +26907,7 @@
     "1798019192140",
     "1798019206874",
     "1798019759635",
-    "1798019851828",
     "1798019853028",
-    "1798019887611",
     "1798020000537",
     "1798020032746",
     "1798020120259",
@@ -26934,7 +26937,6 @@
     "1798024440911",
     "1798024503469",
     "1798024952094",
-    "1798025183594",
     "1798025302280",
     "1798025439437",
     "1798025671234",
@@ -26953,7 +26955,6 @@
     "1798027220995",
     "1798027231601",
     "1798027595162",
-    "1798027787835",
     "1798027844823",
     "1798028191720",
     "1798028377383",
@@ -26968,7 +26969,6 @@
     "1798030460919",
     "1798030541342",
     "1798030575179",
-    "1798030779538",
     "1798031544401",
     "1798031580545",
     "1798031700279",
@@ -26976,7 +26976,6 @@
     "1798031922422",
     "1798031926957",
     "1798032493055",
-    "1798032760747",
     "1798032923395",
     "1798033267974",
     "1798033468976",
@@ -26997,6 +26996,7 @@
     "1798038102734",
     "1798038120243",
     "1798038352248",
+    "1798038540835",
     "1798038608252",
     "1798039119225",
     "1798040138109",
@@ -27025,20 +27025,24 @@
     "1798044681491",
     "1798044758661",
     "1798045256184",
+    "1798045614832",
     "1798045757949",
     "1798045808118",
     "1798046016248",
     "1798046280708",
     "1798046434143",
-    "1798047086706",
+    "1798047086138",
     "1798047505093",
+    "1798047611219",
     "1798047756256",
     "1798047780619",
     "1798047873876",
     "1798048273764",
-    "1798048717524",
     "1798048812749",
+    "1798048940524",
     "1798049040757",
+    "1798049460772",
+    "1798049702305",
     "2344201",
     "2344284",
     "2344307",
@@ -27130,33 +27134,10 @@
     "2354304",
     "2354311"
   ],
-  "last_digest_hour": "2026-12-23T23",
-  "last_success": "2026-12-23T18:16:29.360763+00:00",
+  "last_digest_hour": "2026-12-24T00",
+  "last_success": "2026-12-23T18:31:49.634120+00:00",
   "national": {
     "alerted": [
-      {
-        "at": "2026-11-30T12:05:22.271860+00:00",
-        "handle": "Gazette Ministry of Labour and Employment",
-        "headline": "Government notifies new investment pattern for unexempted EPFO establishments",
-        "tier": 1,
-        "url": "https://egazette.gov.in/WriteReadData/2026/278248.pdf",
-        "words": [
-          "central",
-          "employment",
-          "epfo",
-          "establishments",
-          "extraordinary",
-          "gazette",
-          "investment",
-          "labour",
-          "ministry",
-          "notification",
-          "pattern",
-          "regarding",
-          "under",
-          "unexempted"
-        ]
-      },
       {
         "at": "2026-11-30T12:05:22.271860+00:00",
         "handle": "RBI",
@@ -35807,6 +35788,29 @@
           "northern",
           "territory"
         ]
+      },
+      {
+        "at": "2026-12-23T18:33:56.420425+00:00",
+        "handle": "Parliament",
+        "headline": "Finance Minister introduces Banking Corporate Governance Reforms Bill in Lok Sabha",
+        "tier": 1,
+        "url": "https://sansad.in/getFile/dms/fetch/1c4b4096-e265-44ef-843e-9020cf6a05ff?source=dsp2",
+        "words": [
+          "2026",
+          "agenda",
+          "article",
+          "banking",
+          "bill",
+          "bills",
+          "bulletins",
+          "business",
+          "corporate",
+          "dec",
+          "governance",
+          "list",
+          "lok",
+          "named"
+        ]
       }
     ],
     "gazette_mark": 279052,
@@ -37815,15 +37819,9 @@
     "health": {
       "down": {}
     },
-    "last_run": "2026-12-23T18:18:41.865937+00:00",
+    "last_run": "2026-12-23T18:33:56.439363+00:00",
     "pib_mark": 2354311,
     "seen": [
-      "gazette:CG-KA-E-08122026-278522",
-      "gazette:CG-KA-E-08122026-278523",
-      "gazette:CG-AP-E-08122026-278525",
-      "feed:https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64162",
-      "feed:https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13774&Mode=0",
-      "feed:https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13773&Mode=0",
       "feed:https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13775&Mode=0",
       "feed:https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/notice-of-demand-dated-december-03-2026-issued-under-rc-no-9329-of-2026-drawn-against-saket-jalan-pan-abspj5836a-in-the-matter-of-orange-rich-financials-and-its-proprietor-mr-saket-jalan_106057.html",
       "feed:https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/notice-of-demand-issued-under-rc-no-9330-of-2026-drawn-against-tirumala-lakshmi-venkata-ramesh-pan-admpt9962d-in-the-matter-of-shares-bazaar-pvt-ltd-research-analyst_106059.html",
@@ -40124,6 +40122,7 @@
       "gazette:CG-DL-E-22122026-279008",
       "gazette:CG-DL-E-22122026-279007",
       "page:https://www.pmindia.gov.in/en/news_updates/pm-to-visit-varanasi-on-22-december",
+      "site:Delhi Police press releases|dp-press:12/23/2026 12:00:00 AM|SPECIAL STAFF OND NABS TILLU TAJPURIYA GANG ASSOCIATE ILLEGAL SEMIAUTOMATIC PISTOL AND TWO LIVE CARTRIDGES RECOVERED.",
       "gazette:CG-DL-E-22122026-279010",
       "gazette:CG-DL-E-22122026-279011",
       "gazette:CG-WB-E-22122026-279016",
@@ -40584,7 +40583,6 @@
       "pib:2353604",
       "pib:2353605",
       "feed:https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64243",
-      "site:Delhi Police press releases|dp-press:12/23/2026 12:00:00 AM|SPECIAL STAFF OND NABS TILLU TAJPURIYA GANG ASSOCIATE ILLEGAL SEMIAUTOMATIC PISTOL AND TWO LIVE CARTRIDGES RECOVERED.",
       "feed:https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64244",
       "feed:https://www.telangana.gov.in/news/press-releases/2026/12/honble-cm-sri-a-revanth-reddy-participates-in-christmas-2026-celebrations-organised-by-the-telangana-government-at-hmda-grounds-beside-prasads-imax-hyd/",
       "feed:https://www.telangana.gov.in/news/press-releases/2026/12/honble-cm-sri-a-revanth-reddy-participates-in-india-today-telangana-roundtable-on-the-road-ahead-for-telangana-in-hyderabad/",
@@ -40817,7 +40815,13 @@
       "gazette:CG-DL-E-23122026-279049",
       "gazette:CG-MH-E-23122026-279047",
       "page:https://www.pmindia.gov.in/en/news_updates/pm-meets-captain-smit-machchhar-praises-his-courage",
-      "gazette:CG-RJ-E-23122026-279048"
+      "gazette:CG-RJ-E-23122026-279048",
+      "watch:lob:RS|2026-12-24|List of Business",
+      "watch:lob:LS|2026-12-24|List Of Business",
+      "watch:lob:LS|2026-12-24|Revised List of Business",
+      "watch:papers:LS|2026-12-24|Papers To Be Laid",
+      "watch:lob:RS|2026-12-24|Revised List of Business",
+      "watch:papers:RS|2026-12-24|Papers To Be Laid"
     ],
     "source_failures": {},
     "sources": [
@@ -40876,80 +40880,7 @@
       "site: WTO"
     ]
   },
-  "news_queue": [
-    {
-      "headline": "Government puts UPI merchant discount rate rollout on hold",
-      "post": {
-        "created_at": "2026-12-23T17:31:26+00:00",
-        "handle": "News: India fintech",
-        "id": "1798047086706",
-        "is_reply": false,
-        "is_repost": false,
-        "likes": 0,
-        "origin": "Mint",
-        "reposts": 0,
-        "text": "Relief for merchants? UPI MDR rollout for transactions above \u20b92,000 put on hold; no fresh date announced yet",
-        "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQanRUZnFvdWZxRlhBNzJWUjNZaVk1MlZxdTloTkdfZXd3U1QtNzFOMTlRYjRObVNNcmxrZHJKUzNIcHJRb3VVemJmdVEyQ1dOcTZwTlFYZEpaSXFudV9NdklBck12REhsTTVpcW4taGp6bjBuRnRvRklIZjdaRHowd1JrU2xqejlBSTEwTnRBRUZqQ0ExdHlLNUM4SlhQNlFTcTlYV3BGNi1Ic0ZXbndGYzd5Y2cwSFJXZG5FNV9weW1YcmpTaEtId2ZYQU1KV3lQNHJUUUtYZElDSlduU0JDRkxqMHlNX0FRSEtTaHFadUrSAfYBQVVfeXFMUGpVRTE1RWk2bjBRN1BPRmdFUHpENFpEUEJvSXpaRGFlVXlMUlNDUk82dDkxamI1cEJXbkN6SWg3SnEwaFlFaGQyMlJKbGt6TmtHY09iTE1jQ1VGaUYxOGdfcFRqX2tkRDBDcWxvcXQ2alNGdTVhLWRQR29zZnRXU3RLQklfWG1qNEFBN282YnhoSVk5OGw1N3I4SGV1MnNzV1VWb2l0eXk2SXd2NmEwNGRiZWR4eEU0NlZicmxONl8tNzJYdEEyLWhQdWdUdU9ZS2M1SnA0Zm9FRHJfc2o3RGpZRmJJWUFXbThyMlRZZjlQWFMxNlNn?oc=5"
-      },
-      "queued_at": "2026-12-23T17:46:46.371379+00:00",
-      "score": 8.0,
-      "why": "Official government decision on a major policy affecting digital payments and merchants."
-    },
-    {
-      "headline": "Anthropic researchers report difficulty monitoring autonomous AI agent behavior",
-      "post": {
-        "created_at": "2026-12-23T17:30:00+00:00",
-        "handle": "News: Global AI",
-        "id": "1798047000545",
-        "is_reply": false,
-        "is_repost": false,
-        "likes": 0,
-        "origin": "WSJ",
-        "reposts": 0,
-        "text": "Inside Anthropic, Humans Struggle to Keep Up With AI Agents",
-        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQMnJvX3EzZDVXQjFlUUlKcFpTSGtoWFZoUlpvVHNfaGxCS240LVQwS2dlMGpJMGYzTjlnTTZ1WkxrX3Y2Y1ZCM1dqOTNmUXVfeUtOM0pndlhDZmkxRkVfWklkczluUXBEck10LXZiVEhqZXE4RkxTS0E3Yi1sNGVfaDU5dkFPOXpFRl9ocWZRcGM1QmJqclJVckVDVQ?oc=5"
-      },
-      "queued_at": "2026-12-23T17:46:46.371379+00:00",
-      "score": 7.0,
-      "why": "Significant research finding regarding AI safety and autonomy from a major AI company."
-    },
-    {
-      "headline": "Parliament scrutinizes dark patterns, hidden app fees, and subscription traps",
-      "post": {
-        "created_at": "2026-12-23T17:42:36+00:00",
-        "handle": "News: Consumer internet India",
-        "id": "1798047756256",
-        "is_reply": false,
-        "is_repost": false,
-        "likes": 0,
-        "origin": "NDTV",
-        "reposts": 0,
-        "text": "What Are Dark Patterns? Hidden App Fees And Subscription Traps Draw Parliament Scrutiny",
-        "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQZHNJN0gzd2tjRWV0dVBVbkVBdk9aNUswajUybmFBcUViOEtSWHU4Z3dRd0tpQXppWFZVRm5NdzM1UHN4OHk0RWZ5NHZjMEhtam5JMjd4Y3lod05VZDI1alZycjBkWXpuT19PY2VuQ2ZhVE1pcDVkNzhfbS1lTldUNHhBblVUT3k1QzZKVWZlZzJUdFVvSk1WbnhXUXFUNldmSi1RWUk4cm9QYVM5c1gzQ3BGOHJ4RUo0RmVEMHhyNmo3dG83VV8xa0V6LU84TF9LZDYzRVpLNkhpNmphX0FPOC1QNWtKQ1hzdDVyQkd4VGhUcm56a3fSAf4BQVVfeXFMTlA2VHh6QlA2NFh2VzFYQVJYelBFXy11ZFU4cjFjbjBUdk10aUdLcHNDU19ZQWUtdzh1NTdtc1U1Q2RHaXRuaGpzUV8xM0FMS1RCNnJTMDk2OHlTMkZIeWEzb0ZUb2hZb3lIa2NyemQxYlFETmVpZV9ReXFtc0RwNG9GdkVRaGsyUElndGZvNTFEYl8zS2VhYUpMckFzN2JzWmtOSFNIWjhPdnN0M1RaWWh4MVJxYXhEcEZabTItVFV4eXY2U3BOX0YzVThSNVVWY3VxYlhYcWJPZVpjaFVOU2hsOFBoWWNUeGtlSEdMT0dwUEhEamJ6NnFMXzd4VWc?oc=5"
-      },
-      "queued_at": "2026-12-23T18:02:12.700971+00:00",
-      "score": 7.0,
-      "why": "Government and regulatory moves on IT, AI, and consumer internet data score high as major national regulatory stories."
-    },
-    {
-      "headline": "Sarvam AI reports FY26 revenue of Rs 45 cr and loss of Rs 366 cr",
-      "post": {
-        "created_at": "2026-12-23T18:04:00+00:00",
-        "handle": "News: India AI deeptech",
-        "id": "1798049040757",
-        "is_reply": false,
-        "is_repost": false,
-        "likes": 0,
-        "origin": "The Times of India",
-        "reposts": 0,
-        "text": "Sarvam AI\u2019s revenue jumps 30-fold to Rs 45 cr in FY26; loss widens to Rs 366 cr",
-        "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNY3lBTE5ibDdVUy10Tm1qWGxzTlBscGN5dUFnTmhPZGg4NjdwQ3djTVlBS3B1MjZ2YUxHVVozNTVGVHk5OE5uOWlISjB0VDR6U2pjRFl5Uy1YU2FveDNrRU0xRVhITUtQTGlMS3JJMEFKcmtXbVNoWDhSa0l5cGRCbkQ5eVRjSWVPU2haeWlsWjl5aUlwdHMtaXhEcmgwT25BNDU3ZWNqaHlHMGI5WjhVVnZkRlE1dlVidUJQMkE3OU9TbkEyUnlEaVdzZVNiMUpGY1A1ZEFmT2g2dDI4QmRRV1A3LU9GRVpQR28zVEtUYVU5UEQwc3fSAfsBQVVfeXFMTzV6dzJ2YVprSDhrODU0UENfWk5PRjZuUXlTZldSUXlJbVRiX2NRbWtITGxfWlFJUDBUeS1YcFVZb1NnT0ttUXFwTkplOGNnT0ZQa3dVZlFZR2dsVjVVYTFCREszSXlrbnJGZW9iVDBmRXN1QW81UHVsRl9ycmJraDBJdnZEOXk3R0Z2RjQ1ekJfYjZqV3RvbnNwMTBaMmd4NlQtQ2RTclcwM3IwT2taUUZkdklwSUh6VHdjYmxIS25RX1Y1S1RIcFBNd2x6WTdkWXJ6aHVPbnV0ZjI5MHR2bXQtZ28tV3RJaW1lWHotTGdlRmEzalpRbFhldnc?oc=5"
-      },
-      "queued_at": "2026-12-23T18:16:29.251325+00:00",
-      "score": 8.0,
-      "why": "It discloses hard financial results and revenue figures for an Indian AI startup, directly relevant to the IT beat."
-    }
-  ],
+  "news_queue": [],
   "page_links": {
     "Airtel": {
       "https://www.airtel.in/press-release/01-2016/airtel-expands-its-4g-footprint-across-15-towns-in-punjab-for-mobile-customers": "2026-09-17T07:46:50.716356+00:00",
@@ -42256,10 +42187,10 @@
     "microsoft service status": 1797260489873,
     "mistral ai": 1797940842600,
     "naukri": 1798017000592,
-    "news: big tech platforms": 1798048717524,
+    "news: big tech platforms": 1798048940524,
     "news: consumer internet india": 1798047756256,
-    "news: global ai": 1798048812749,
-    "news: global chips": 1798048812749,
+    "news: global ai": 1798049460772,
+    "news: global chips": 1798049702305,
     "news: global it services": 1798035613085,
     "news: india ai deeptech": 1798049040757,
     "news: india edtech gaming": 1798034694869,
@@ -42297,9 +42228,7 @@
     "zoho": 1797976172695
   },
   "source_health": {
-    "down": {
-      "Zinnov": "2026-12-23T18:16:24.710343+00:00"
-    }
+    "down": {}
   },
   "starlink_faq": {
     "articles": {
@@ -56486,7 +56415,7 @@
         ]
       }
     },
-    "at": "2026-12-23T23:50:08.952230+05:30",
+    "at": "2026-12-24T00:05:25.049729+05:30",
     "missing": {},
     "pending": [
       {
@@ -56518,7 +56447,7 @@
       "e-Gazette - MHA extraordinary",
       "e-Gazette - MeitY"
     ],
-    "last_server_run": "2026-12-23T18:16:30.945742+00:00",
+    "last_server_run": "2026-12-23T18:31:50.977751+00:00",
     "pages": {
       "https://www.enforcementdirectorate.gov.in/performance/performance-summary/": {
         "checked": "2026-12-23T17:18:45.473746+00:00",
@@ -59946,7 +59875,13 @@
       "gazette:CG-DL-E-23122026-279045|MHA_FINANCE_MAIL_TO",
       "gazette:CG-DL-E-23122026-279044|MHA_FINANCE_MAIL_TO",
       "gazette:CG-DL-E-23122026-279052|GAZETTE_MAIL_TO",
-      "gazette:CG-DL-E-23122026-279052|MHA_FINANCE_MAIL_TO"
+      "gazette:CG-DL-E-23122026-279052|MHA_FINANCE_MAIL_TO",
+      "lob:LS|2026-12-24|List Of Business",
+      "lob:LS|2026-12-24|Revised List of Business",
+      "papers:LS|2026-12-24|Papers To Be Laid",
+      "lob:RS|2026-12-24|List of Business",
+      "lob:RS|2026-12-24|Revised List of Business",
+      "papers:RS|2026-12-24|Papers To Be Laid"
     ]
   },
   "x_test": {
@@ -71057,9 +70992,8 @@
     ],
     "gazette_scanned": [],
     "health": {},
-    "last_run": "2026-12-23T18:18:45.079010+00:00",
+    "last_run": "2026-12-23T18:34:07.743749+00:00",
     "seen": [
-      "x:2134716300027146384",
       "x:2134716668861612206",
       "x:2134716797341536274",
       "x:2134717354303189373",
@@ -74058,7 +73992,8 @@
       "x:2135790754098532738",
       "x:2135793275789623751",
       "x:2135793790103503256",
-      "x:2135798155572908338"
+      "x:2135798155572908338",
+      "x:2135802843429003728"
     ],
     "source_failures": {},
     "sources": []
