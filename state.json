@@ -1,22 +1,7 @@
 {
   "ai_last_fail": "2026-12-21T16:38:56.305432+00:00",
-  "ai_last_ok": "2026-12-23T02:21:29.701806+00:00",
+  "ai_last_ok": "2026-12-23T02:38:22.884231+00:00",
   "alerted": [
-    {
-      "at": "2026-12-15T12:31:46.180117+00:00",
-      "handle": "News: Global AI",
-      "headline": "OpenAI pitches new federal and global AI regulatory agencies",
-      "tier": 0,
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQWk8waWNmbU5SaUVDdkdnNWRqcHlSNkIwSDJ4T1EwNUhJV3ZNdEw2NVBSdUFMekE2WlNmRFlzV3BCeHdadjRhY0RJWVVCcEZEbnUtS3lFbEphNFpkOVA3WXA4b1k4S1RaQklQWEVMYzhwdjJYbEhDNThIdWM3eEJvNndveE9kR0gyenloWF9PYjN2dw?oc=5",
-      "words": [
-        "agencies",
-        "exclusive",
-        "federal",
-        "global",
-        "openai",
-        "pitches"
-      ]
-    },
     {
       "at": "2026-12-15T12:54:09.715217+00:00",
       "handle": "REG CCI",
@@ -7455,6 +7440,25 @@
         "rogue",
         "stop",
         "study"
+      ]
+    },
+    {
+      "at": "2026-12-23T02:31:45.555874+00:00",
+      "handle": "News: Global AI",
+      "headline": "CIA shares intelligence with OpenAI and Anthropic",
+      "tier": 0,
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNbkRsc05JSlFNdWlxa203VzRDT0txOXVEVUxIeFFWSWNZT0tkal9mUUpXVnpzZ3lkQ3FQNkJCbDJtMGRNeDNlRFRBcXdsZzlmN1k2WnQ0TnU4dmc5OVQySmZuNlFjcnl0aFdDTFFsT3diUXFaSEtZZ2FjdXNuYmE5VzdfVklZN185MjEwRkxnd3R5RXlwdi13N2FXWURNakM4VTdhcFZB0gGrAUFVX3lxTE9TNXE4VVgtVjdlYWJzQVhLVTFjVUJvMHA0UXhqMkRjdWRMVVBjNzJQVzBzcjd2TFByMWNtREFmekI2b0JJcE1IRGpubE5NZjF4UENTak1hdlJqeVpxdWNHd0ZqYmhlZGpJMVFjdmF3ZzVfSmtnU3BfOTM5cHdEa2VjRDNFZHY4SWpqdFAwYUUxOHlMSjZkOThZQ1ZxMThuTl82c0cwYy02WjB6cw?oc=5",
+      "words": [
+        "ahead",
+        "anthropic",
+        "china",
+        "cia",
+        "help",
+        "intelligence",
+        "openai",
+        "race",
+        "report",
+        "stay"
       ]
     }
   ],
@@ -18082,7 +18086,7 @@
     "health": {
       "down": {}
     },
-    "last_run": "2026-12-23T02:23:40.005806+00:00",
+    "last_run": "2026-12-23T02:36:27.579716+00:00",
     "pib_mark": 2353557,
     "seen": [
       "feed:https://www.telangana.gov.in/news/press-releases/2026/11/%e0%b0%ad%e0%b0%be%e0%b0%b0%e0%b0%a4%e0%b1%8d-%e0%b0%ab%e0%b1%8d%e0%b0%af%e0%b1%82%e0%b0%9a%e0%b0%b0%e0%b1%8d-%e0%b0%b8%e0%b0%bf%e0%b0%9f%e0%b1%80%e0%b0%b2%e0%b1%8b%e0%b0%a8%e0%b0%bf-%e0%b0%af/",
@@ -21179,8 +21183,6 @@
     "nano-banana-pro-preview": "2026-12-08T05:20:02.404319+00:00"
   },
   "handled": [
-    "1797380430941",
-    "1797382800815",
     "1797384670670",
     "1797385327339",
     "1797402762428",
@@ -25572,7 +25574,6 @@
     "1797852564287",
     "1797946217792",
     "1797948552707",
-    "1797951437705",
     "1797963744898",
     "1797970500423",
     "1797978732362",
@@ -25631,7 +25632,6 @@
     "1797904754040",
     "1797904790763",
     "1797916310830",
-    "1797927527616",
     "1797956807276",
     "1797983983553",
     "1797989978024",
@@ -25640,9 +25640,19 @@
     "1797963840964",
     "1797969368602",
     "1797974161540",
-    "1797975900894",
     "1797980520577",
     "1797985879461",
+    "1797906420671",
+    "1797906602914",
+    "1797906639377",
+    "1797910201952",
+    "1797920909783",
+    "1797927480131",
+    "1797935170106",
+    "1797935280207",
+    "1797940525739",
+    "1797943260806",
+    "1797968802258",
     "1752163200631",
     "1752580800211",
     "1752753600530",
@@ -26835,13 +26845,9 @@
     "1797897600334",
     "1797897600466",
     "1797897688230",
-    "1797906420671",
-    "1797906602914",
-    "1797906639377",
     "1797906807466",
     "1797906953381",
     "1797907117004",
-    "1797910201952",
     "1797911247911",
     "1797912419787",
     "1797913689512",
@@ -26863,7 +26869,6 @@
     "1797920159652",
     "1797920549065",
     "1797920623136",
-    "1797920909783",
     "1797921087052",
     "1797921533782",
     "1797921596913",
@@ -26882,7 +26887,7 @@
     "1797926400417",
     "1797926607345",
     "1797927282266",
-    "1797927480131",
+    "1797927527616",
     "1797927831918",
     "1797928396192",
     "1797928853182",
@@ -26898,9 +26903,7 @@
     "1797934156199",
     "1797934654449",
     "1797934731890",
-    "1797935170106",
     "1797935220088",
-    "1797935280207",
     "1797935280540",
     "1797935391959",
     "1797935400556",
@@ -26926,7 +26929,6 @@
     "1797939748935",
     "1797939881014",
     "1797940362678",
-    "1797940525739",
     "1797940560146",
     "1797940620356",
     "1797940795544",
@@ -26941,7 +26943,6 @@
     "1797942877768",
     "1797943073161",
     "1797943200696",
-    "1797943260806",
     "1797943375873",
     "1797943620618",
     "1797943645097",
@@ -26970,6 +26971,7 @@
     "1797950942655",
     "1797951196466",
     "1797951320313",
+    "1797951437705",
     "1797951962425",
     "1797952611075",
     "1797952660820",
@@ -27029,7 +27031,6 @@
     "1797968137644",
     "1797968153895",
     "1797968590071",
-    "1797968802258",
     "1797969366133",
     "1797969600600",
     "1797970884776",
@@ -27046,6 +27047,7 @@
     "1797975016210",
     "1797975441222",
     "1797975900137",
+    "1797975900894",
     "1797976078791",
     "1797976440894",
     "1797976800709",
@@ -27096,6 +27098,8 @@
     "1797991205468",
     "1797991263736",
     "1797991676012",
+    "1797991906258",
+    "1797992460931",
     "1798012800137",
     "2344201",
     "2344284",
@@ -27180,8 +27184,8 @@
     "2353309",
     "2353332"
   ],
-  "last_digest_hour": "2026-12-23T07",
-  "last_success": "2026-12-23T02:16:32.972684+00:00",
+  "last_digest_hour": "2026-12-23T08",
+  "last_success": "2026-12-23T02:31:45.672138+00:00",
   "national": {
     "alerted": [
       {
@@ -37869,11 +37873,9 @@
       "CG-DL-E-22122026-279015"
     ],
     "health": {
-      "down": {
-        "Gazette of India (Extraordinary)": "2026-12-23T02:21:22.730258+00:00"
-      }
+      "down": {}
     },
-    "last_run": "2026-12-23T02:21:23.545828+00:00",
+    "last_run": "2026-12-23T02:36:05.892045+00:00",
     "pib_mark": 2353557,
     "seen": [
       "site:CAG|https://cag.gov.in/en/audit-report/details/125863",
@@ -40877,11 +40879,7 @@
       "site:ai:UN News|https://news.un.org/feed/view/en/story/2026/12/1169054",
       "site:ai:UN News|https://news.un.org/feed/view/en/story/2026/12/1169058"
     ],
-    "source_failures": {
-      "Gazette of India (Extraordinary)": {
-        "count": 1
-      }
-    },
+    "source_failures": {},
     "sources": [
       "CBSE",
       "CCI",
@@ -40938,26 +40936,7 @@
       "site: WTO"
     ]
   },
-  "news_queue": [
-    {
-      "headline": "CIA shares intelligence with OpenAI and Anthropic",
-      "post": {
-        "created_at": "2026-12-23T01:51:07+00:00",
-        "handle": "News: Global AI",
-        "id": "1797990667659",
-        "is_reply": false,
-        "is_repost": false,
-        "likes": 0,
-        "origin": "Firstpost",
-        "reposts": 0,
-        "text": "CIA shares intelligence with OpenAI, Anthropic to help US stay ahead of China in AI race: Report",
-        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNbkRsc05JSlFNdWlxa203VzRDT0txOXVEVUxIeFFWSWNZT0tkal9mUUpXVnpzZ3lkQ3FQNkJCbDJtMGRNeDNlRFRBcXdsZzlmN1k2WnQ0TnU4dmc5OVQySmZuNlFjcnl0aFdDTFFsT3diUXFaSEtZZ2FjdXNuYmE5VzdfVklZN185MjEwRkxnd3R5RXlwdi13N2FXWURNakM4VTdhcFZB0gGrAUFVX3lxTE9TNXE4VVgtVjdlYWJzQVhLVTFjVUJvMHA0UXhqMkRjdWRMVVBjNzJQVzBzcjd2TFByMWNtREFmekI2b0JJcE1IRGpubE5NZjF4UENTak1hdlJqeVpxdWNHd0ZqYmhlZGpJMVFjdmF3ZzVfSmtnU3BfOTM5cHdEa2VjRDNFZHY4SWpqdFAwYUUxOHlMSjZkOThZQ1ZxMThuTl82c0cwYy02WjB6cw?oc=5"
-      },
-      "queued_at": "2026-12-23T02:02:10.948767+00:00",
-      "score": 7.0,
-      "why": "Major AI company disclosure involving intelligence sharing and national security."
-    }
-  ],
+  "news_queue": [],
   "page_links": {
     "Airtel": {
       "https://www.airtel.in/press-release/01-2016/airtel-expands-its-4g-footprint-across-15-towns-in-punjab-for-mobile-customers": "2026-09-17T07:46:50.716356+00:00",
@@ -42260,10 +42239,10 @@
     "microsoft service status": 1797260489873,
     "mistral ai": 1797940842600,
     "naukri": 1797417646500,
-    "news: big tech platforms": 1797991205468,
+    "news: big tech platforms": 1797991906258,
     "news: consumer internet india": 1797986703387,
     "news: global ai": 1797991263736,
-    "news: global chips": 1797991676012,
+    "news: global chips": 1797992460931,
     "news: global it services": 1797977100122,
     "news: india ai deeptech": 1797943260806,
     "news: india edtech gaming": 1797982203221,
@@ -42301,7 +42280,9 @@
     "zoho": 1797872502702
   },
   "source_health": {
-    "down": {}
+    "down": {
+      "News: India AI deeptech": "2026-12-23T02:31:38.992340+00:00"
+    }
   },
   "starlink_faq": {
     "articles": {
@@ -56488,7 +56469,7 @@
         ]
       }
     },
-    "at": "2026-12-23T07:54:37.427256+05:30",
+    "at": "2026-12-23T08:07:22.887201+05:30",
     "missing": {},
     "pending": [
       {
@@ -56503,14 +56484,7 @@
   },
   "watch": {
     "health_server": {
-      "down": {
-        "e-Gazette - Home, Finance, Defence, Law, I&B": "2026-12-23T02:19:44.545866+00:00",
-        "e-Gazette - Law for MHA and Finance": "2026-12-23T02:19:44.545866+00:00",
-        "e-Gazette - Law ministry": "2026-12-23T02:19:44.545866+00:00",
-        "e-Gazette - MHA and Finance": "2026-12-23T02:19:44.545866+00:00",
-        "e-Gazette - MHA extraordinary": "2026-12-23T02:19:44.545866+00:00",
-        "e-Gazette - MeitY": "2026-12-23T02:19:44.545866+00:00"
-      }
+      "down": {}
     },
     "introduced": [
       "DoPT EO - appointments and extensions (30 days)",
@@ -56527,7 +56501,7 @@
       "e-Gazette - MHA extraordinary",
       "e-Gazette - MeitY"
     ],
-    "last_server_run": "2026-12-23T02:16:34.267616+00:00",
+    "last_server_run": "2026-12-23T02:31:46.991354+00:00",
     "pages": {
       "https://www.enforcementdirectorate.gov.in/performance/performance-summary/": {
         "checked": "2026-12-23T01:47:58.772817+00:00",
@@ -71171,18 +71145,8 @@
     ],
     "gazette_scanned": [],
     "health": {},
-    "last_run": "2026-12-23T02:21:30.727909+00:00",
+    "last_run": "2026-12-23T02:36:16.628686+00:00",
     "seen": [
-      "x:2134275683463619057",
-      "x:2134276155868094924",
-      "x:2134276438438433029",
-      "x:2134278152243564562",
-      "x:2134278277145690260",
-      "x:2134278427071119830",
-      "x:2134278714775286096",
-      "x:2134278955809267827",
-      "x:2134279080958972037",
-      "x:2134279143672164555",
       "x:2134279282797220126",
       "x:2134280093585264949",
       "x:2134280158282727911",
@@ -74172,7 +74136,17 @@
       "x:2135555998920183876",
       "x:2135557180422242403",
       "x:2135559509217337844",
-      "x:2135559796199976960"
+      "x:2135559796199976960",
+      "x:2135561486785565025",
+      "x:2135562079201566831",
+      "x:2135562426309578839",
+      "x:2135563038602473477",
+      "x:2135563543109910696",
+      "x:2135563544578166994",
+      "x:2135563544804356223",
+      "x:2135563545458651496",
+      "x:2135563620683845987",
+      "x:2135564245698048083"
     ],
     "source_failures": {},
     "sources": []
