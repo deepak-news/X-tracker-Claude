@@ -1,23 +1,7 @@
 {
   "ai_last_fail": "2026-12-23T09:13:55.681767+00:00",
-  "ai_last_ok": "2026-12-23T21:16:32.286161+00:00",
+  "ai_last_ok": "2026-12-23T21:34:44.243166+00:00",
   "alerted": [
-    {
-      "at": "2026-12-16T05:31:51.732404+00:00",
-      "handle": "News: Global chips",
-      "headline": "TSMC to build $22.6 billion chip campus in Texas",
-      "tier": 0,
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQTWhDQ0lzWEVKbF9GejJNQ1hCVEFzRk5HbWp5cDByVzFac3p4ejExWGdzSmJvbXdyVS1idnlnM2g5ODE2bWR2b2NoMzFQelBWV2huNGpMTDV5QXJ3UEl1M1Z1VjhUczd2ODZIeVI3WGdnWi1SeTByVFdhYTVoaXkzQ01vb2ZqbWp6ZUVBNHdqS3FIYVJGSTMxaUJzU09ta2lDdkpKbEt2SlRNd2lpNmx3X0RuNA?oc=5",
-      "words": [
-        "billion",
-        "campus",
-        "chip",
-        "governor",
-        "picks",
-        "texas",
-        "tsmc"
-      ]
-    },
     {
       "at": "2026-12-16T05:31:51.732404+00:00",
       "handle": "News: Global AI",
@@ -7440,6 +7424,26 @@
         "scrutiny",
         "subscription",
         "traps"
+      ]
+    },
+    {
+      "at": "2026-12-23T21:31:51.533177+00:00",
+      "handle": "News: Global AI",
+      "headline": "Researcher reports Anthropic operates shadow company of AI agents",
+      "tier": 0,
+      "url": "https://news.google.com/rss/articles/CBMitgJBVV95cUxOWnNSaEdpMzdSZG8yOTI0WEV6VWFJLTRvQmRfc1RWcE5DZEVYRkNla25hRDNiaGZwZGY2bW44dktudDUxaDBWRHZFNFFJT2ZGRWsydktvdE9jVTRKa18xS1ZKQUtlSVdaem5EbEl0WHMxaE4xVm1CMFBJc00tZXduNjZsWUpZWDJxaS1WUHN6U0d2cjBsckZfczBPV2NIa3FGOGZzVzVZam5EZkFCOGhQbkZzdEZoTFFTbmthdkcwOWY4ZU14VUExUnJkZ3cwWDVFdVBXN0dlUzN4LWduRDNKRXo4b3prUk9qcjdIRFNSZ19WOTNNb3NfWFZYU2hYQmFWdXZtZkN3RzEyWVgtZ3pKXzNZcTJOTUNvWG92VEI2ZEQ2ZGJUWHdoYlhzUHY0WWpNOEJSUUtn0gG7AkFVX3lxTE1sSmJ4dmt0VE9XNG1Za0t4bU5Ya0pNVTA1NFJfMC1JUUdRYnpWZ29iZWJxMjd1NzZIblZQRjRXVmlraUxUX09pbjdVbmxyRzNIOGVtYzBZODRIRFItc2tORnBVaXJ3YXBXa1FUMTdHLWRKYXJONng1RU9tejQtbXRKakQwV0JNazFFaGVLaTN3bWk4VUxLb0Q3MTlyNG04YkV4MnJkV09qVUlTdm16UU5tUWNuVHVndzYwZDN1R2FmTFNpV3dadEY4UkVUd01sQ2RMNTQtdlB6QjVBVm1Sa29SOEZSZndGZ1ZhRmNOeFowVVpNNEpOWER4Y2luaDVYOTBlYVR6M1dEY2s4cmc1YnRlWGN2WHhrQVFISmFQd1JUcE5BNFQ5M2VacmJLeGE3am9wYmtGdDk5QU1oSQ?oc=5",
+      "words": [
+        "10x",
+        "agents",
+        "anthropic",
+        "code",
+        "company",
+        "larger",
+        "researcher",
+        "shadow",
+        "staff",
+        "than",
+        "writing"
       ]
     }
   ],
@@ -18036,7 +18040,7 @@
     "health": {
       "down": {}
     },
-    "last_run": "2026-12-23T21:18:28.942435+00:00",
+    "last_run": "2026-12-23T21:33:41.107631+00:00",
     "pib_mark": 2354311,
     "seen": [
       "pib:2347584",
@@ -21133,11 +21137,6 @@
     "nano-banana-pro-preview": "2026-12-08T05:20:02.404319+00:00"
   },
   "handled": [
-    "1797400860104",
-    "1797427735870",
-    "1797469200759",
-    "1797470721415",
-    "1797473479269",
     "1797401280331",
     "1797457650700",
     "1797473680820",
@@ -25568,7 +25567,6 @@
     "1798007950137",
     "1798020183605",
     "1798031544401",
-    "1798048273764",
     "1798049068935",
     "1798053448192",
     "1789631218001",
@@ -25587,9 +25585,7 @@
     "1798012851808",
     "1798016022626",
     "1798019853028",
-    "1798020994300",
     "1798021800939",
-    "1798021806095",
     "1798030779538",
     "1798035786001",
     "1798037493248",
@@ -25598,6 +25594,12 @@
     "1798047086138",
     "1798047131219",
     "1798056374608",
+    "1798004165062",
+    "1798024047985",
+    "1798027220995",
+    "1798035786095",
+    "1798041906813",
+    "1798047780619",
     "1752163200631",
     "1752580800211",
     "1752753600530",
@@ -26835,7 +26837,6 @@
     "1798003482764",
     "1798003850879",
     "1798004134211",
-    "1798004165062",
     "1798004334147",
     "1798004520298",
     "1798004992875",
@@ -26909,8 +26910,10 @@
     "1798020161041",
     "1798020535476",
     "1798020561637",
+    "1798020994300",
     "1798021252677",
     "1798021800790",
+    "1798021806095",
     "1798021920283",
     "1798021980216",
     "1798021980661",
@@ -26921,7 +26924,6 @@
     "1798023136898",
     "1798023602431",
     "1798023689203",
-    "1798024047985",
     "1798024140135",
     "1798024173850",
     "1798024192430",
@@ -26943,7 +26945,6 @@
     "1798026975545",
     "1798027006611",
     "1798027201419",
-    "1798027220995",
     "1798027231601",
     "1798027595162",
     "1798027844823",
@@ -26970,7 +26971,7 @@
     "1798034694869",
     "1798035000235",
     "1798035613085",
-    "1798035786095",
+    "1798035786467",
     "1798036442435",
     "1798037720967",
     "1798037874554",
@@ -26989,7 +26990,6 @@
     "1798041293071",
     "1798041332684",
     "1798041490243",
-    "1798041906813",
     "1798042041113",
     "1798042386596",
     "1798043001784",
@@ -27011,8 +27011,9 @@
     "1798047086706",
     "1798047505093",
     "1798047756256",
-    "1798047780619",
+    "1798047780852",
     "1798047873876",
+    "1798048273764",
     "1798048812688",
     "1798049040757",
     "1798049460772",
@@ -27027,6 +27028,7 @@
     "1798052003940",
     "1798052340295",
     "1798052401227",
+    "1798052460032",
     "1798052498584",
     "1798052596611",
     "1798052698320",
@@ -27035,6 +27037,7 @@
     "1798053430010",
     "1798054169491",
     "1798054260835",
+    "1798054560942",
     "1798054928399",
     "1798054944935",
     "1798055422276",
@@ -27043,6 +27046,7 @@
     "1798056840250",
     "1798058746448",
     "1798059756065",
+    "1798059988943",
     "2344201",
     "2344284",
     "2344307",
@@ -27134,8 +27138,8 @@
     "2354304",
     "2354311"
   ],
-  "last_digest_hour": "2026-12-24T02",
-  "last_success": "2026-12-23T21:16:33.333093+00:00",
+  "last_digest_hour": "2026-12-24T03",
+  "last_success": "2026-12-23T21:31:51.615383+00:00",
   "national": {
     "alerted": [
       {
@@ -37819,7 +37823,7 @@
     "health": {
       "down": {}
     },
-    "last_run": "2026-12-23T21:18:18.354439+00:00",
+    "last_run": "2026-12-23T21:33:30.878322+00:00",
     "pib_mark": 2354311,
     "seen": [
       "feed:https://www.sebi.gov.in/media-and-notifications/press-releases/dec-2026/initiation-of-prosecution-and-cognizance-of-offence-punishable-under-section-24-2-of-the-sebi-act-1992-by-the-special-court-mumbai-in-the-matter-of-sebi-v-avadhut-sathe-trading-academy-pvt-ltd-_106060.html",
@@ -42190,7 +42194,7 @@
     "news: big tech platforms": 1798055460190,
     "news: consumer internet india": 1798047756256,
     "news: global ai": 1798056374608,
-    "news: global chips": 1798059756065,
+    "news: global chips": 1798059988943,
     "news: global it services": 1798035613085,
     "news: india ai deeptech": 1798052498584,
     "news: india edtech gaming": 1798034694869,
@@ -42199,7 +42203,7 @@
     "news: india tech policy": 1798053430010,
     "news: india telecom": 1798054928399,
     "news: indian it majors": 1798046016248,
-    "news: indian it midcaps": 1798039980056,
+    "news: indian it midcaps": 1798052460032,
     "news: pib releases": 1790159940641,
     "news: tech leaders": 1798056149982,
     "nvidia": 1797267657467,
@@ -56415,7 +56419,7 @@
         ]
       }
     },
-    "at": "2026-12-24T02:49:16.397858+05:30",
+    "at": "2026-12-24T03:04:24.319090+05:30",
     "missing": {},
     "pending": [
       {
@@ -56447,7 +56451,7 @@
       "e-Gazette - MHA extraordinary",
       "e-Gazette - MeitY"
     ],
-    "last_server_run": "2026-12-23T21:16:34.594053+00:00",
+    "last_server_run": "2026-12-23T21:31:52.886918+00:00",
     "pages": {
       "https://www.enforcementdirectorate.gov.in/performance/performance-summary/": {
         "checked": "2026-12-23T19:33:59.554833+00:00",
@@ -70994,7 +70998,7 @@
     ],
     "gazette_scanned": [],
     "health": {},
-    "last_run": "2026-12-23T21:18:22.066310+00:00",
+    "last_run": "2026-12-23T21:33:34.027222+00:00",
     "seen": [
       "x:2134716797341536274",
       "x:2134717354303189373",
