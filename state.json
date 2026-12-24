@@ -1,48 +1,7 @@
 {
   "ai_last_fail": "2026-12-23T09:13:55.681767+00:00",
-  "ai_last_ok": "2026-12-24T06:22:52.867172+00:00",
+  "ai_last_ok": "2026-12-24T06:35:36.223816+00:00",
   "alerted": [
-    {
-      "at": "2026-12-16T11:16:39.643642+00:00",
-      "handle": "Meta",
-      "headline": "Meta and international agencies disrupt Myanmar-based online scam centers",
-      "tier": 1,
-      "url": "https://about.fb.com/news/2026/12/disrupting-the-connectivity-behind-myanmar-based-scam-center/",
-      "words": [
-        "across",
-        "around",
-        "article",
-        "asia",
-        "based",
-        "behind",
-        "borders",
-        "centers",
-        "connectivity",
-        "criminal",
-        "disrupting",
-        "exploi",
-        "myanmar",
-        "online"
-      ]
-    },
-    {
-      "at": "2026-12-16T11:31:54.291230+00:00",
-      "handle": "News: Global AI",
-      "headline": "OpenAI appoints Nitin Nair to lead agency partnerships for ChatGPT Ads in India",
-      "tier": 0,
-      "url": "https://news.google.com/rss/articles/CBMisAJBVV95cUxQM2ZJMUY4WEgzMlJiekVOejYwTi1FUEZQd1A2SGNVZ3k5WWh4cVhxRk9Tc3dYTDNXMHdsZzZPZlMwdDVjdDJJc2R1akdqMDEwbFg1UVpJcUhJVGNZa2hJa0VOMno1TF9WLV9RczVfRno4QW9YWG1VQUdTNnZTRWlZMml0ZWl6Ynh4YlQwQlkzbjB6WDhZZmJVTjJoTHcwdTFBQTVJbmd4d2V2QXhldFdPNnVSa2hZaW50NUwxUGFMcVF6azFxekQ0YWszbk5LS2ZqMmFFbXRSQVlBNE54RjJWd2xOU0lEWlJiUkl0YTRvejJxcG1ucFJGRXFRV3JqQVFfckZHTm9JVzlwd1UwR0Nmc1pIQW9yNzFyV3E5ZmtIcjJWN3diM3B6VzRTZk5oRlVz0gH4AUFVX3lxTFBBcVFyMUJyU29OaFRrZE1kNVNsWlctOGd1dHd3eVdod0p4VEdqYXM4OHYzWkp4QktTcFJaeVFYSlJ0S1ZzRGZvRTdBajBkb3ZRWmhUd1ZIb3FGSkFpUkswUnFEaW9WakRCeEQycnNNckZDMF9QaDNrTWlKZWszVlIybDVqcTlvZW54QTc1MGRkLVBOeTYxLUZOaEYzMkhRenFKZ214X0ZEd1V0alpMSUw5Q01rMngxQ2hSeFpYQmJ4SlRoVWZ0NEppR29haWgyVGtpUnIwUmdaS2g0aFluNnJQOHp3VDdQY2tLY0N4c3hKZFQweXBqMENI?oc=5",
-      "words": [
-        "ads",
-        "agency",
-        "appoints",
-        "chatgpt",
-        "lead",
-        "nair",
-        "nitin",
-        "openai",
-        "partnerships"
-      ]
-    },
     {
       "at": "2026-12-16T11:31:54.291230+00:00",
       "handle": "News: Big tech platforms",
@@ -7462,33 +7421,45 @@
         "than",
         "warning"
       ]
+    },
+    {
+      "at": "2026-12-24T06:32:04.366054+00:00",
+      "handle": "News: India tech policy",
+      "headline": "Government has no immediate plan to introduce comprehensive AI law, says MoS MeitY",
+      "tier": 0,
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPUGZXc3FER0ZwWTNfeHdwNFJ4THdWbHVaWHdnZWxOdDNRLWN6WURpMUZDUlJiY1M5Y0g0Zl9XT0ZMOHlNcUxmUUxXWVhYd2ZLSWRCRGlpQjJCVzVUZmxUVXlvU1lhMWVOUkltRm80dlAtS0wxTzBJTlBqRnc2VFEyLV9mYm94b09xb2xOM1dadVJCR20zenowUnRBUnktYV82czBhR1F2SU1IWE1XVW9yZTBGcFRobEkyb2std29LbW9FWE1fT3dYcE1sOA?oc=5",
+      "words": [
+        "comprehensive",
+        "govt",
+        "immediate",
+        "introduce",
+        "law",
+        "meity",
+        "mos",
+        "plan"
+      ]
+    },
+    {
+      "at": "2026-12-24T06:32:04.366054+00:00",
+      "handle": "News: Global chips",
+      "headline": "Singapore to bring charges against Megaspeed in chip-smuggling probe",
+      "tier": 0,
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPeV9UUFQtbzF5NzVUWFg3QldhQjc1akNsbFYwOVBXSUZjcWJrYjlScjI5MERSSnNVX1FlZHlXa3lYeTBXWGd4NUJTVVpHX2l0aDNXaWRfdEF4TFFacHllUm5QSThIdUNQdE8zbHhWQ2kyX0pmc3lVY3BwQ0NqUjFJZ2UyQkt6cHZGMVZRWFl6SHpzbHpDYWxhaVdwb3JRbnJyRUplVUhVMzJ5b01ORGJoSHhCRFVhSzlJYTdjTXgwR1I0eFYtWGtSZnJMR3d5SGhXWC1ZWjFDb9IB3AFBVV95cUxPVTc1Vm9KOWtOMmFMZENsRExtTWVVZk1NVUxXZVdpVGtmVlRGeDlGcEFDcDF0UW16ZWN0OUk0VUpfSFFEcXpSdGxYdTJzTVR4R1BWRVEtWmJPSW9LSTRYaUxqOTYtaGY1NnFxcVVldEh4VVNkdi1iaTc4VXhVSzJNRkdrdGFjaEwybzNkMnEtcGRXaVl2S3NPWTA2LUYzZHAwV19JLV9ZbmRpSzduOEh1VHFLOVRuN3loUTY3Y3AtdGYxTm5GVUgwZDV4UEZKRUcwTEthYjBqZVM5cU9N?oc=5",
+      "words": [
+        "against",
+        "bring",
+        "charges",
+        "chip",
+        "megaspeed",
+        "nvidia",
+        "probe",
+        "singapore",
+        "smuggling"
+      ]
     }
   ],
   "bureau": {
     "alerted": [
-      {
-        "at": "2026-12-10T12:47:36.591036+00:00",
-        "handle": "PIB Ministry of Labour & Employment",
-        "headline": "EPFO launches online portal for employers to respond to non-compliance alerts",
-        "tier": 1,
-        "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2347883",
-        "words": [
-          "alert",
-          "can",
-          "compliance",
-          "employers",
-          "employment",
-          "epfo",
-          "labour",
-          "launches",
-          "ministry",
-          "non",
-          "now",
-          "nudges",
-          "online",
-          "portal"
-        ]
-      },
       {
         "at": "2026-12-10T13:22:50.444627+00:00",
         "handle": "PIB Ministry of Finance",
@@ -16055,6 +16026,27 @@
           "police",
           "press"
         ]
+      },
+      {
+        "at": "2026-12-24T06:34:24.154257+00:00",
+        "handle": "PIB Ministry of Labour & Employment",
+        "headline": "Labour Ministry extends amnesty scheme for provident fund trusts by six months",
+        "tier": 1,
+        "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2354405",
+        "words": [
+          "2026",
+          "amnesty",
+          "employment",
+          "extended",
+          "fund",
+          "labour",
+          "ministry",
+          "months",
+          "provident",
+          "scheme",
+          "six",
+          "trusts"
+        ]
       }
     ],
     "gazette_mark": 279052,
@@ -18063,12 +18055,9 @@
     "health": {
       "down": {}
     },
-    "last_run": "2026-12-24T06:21:38.062730+00:00",
-    "pib_mark": 2354384,
+    "last_run": "2026-12-24T06:34:24.155358+00:00",
+    "pib_mark": 2354405,
     "seen": [
-      "pib:2347740",
-      "pib:2347773",
-      "site:ICC|release|marsh-attains-career-best-in-icc-men-s-t20i-batting-rankings",
       "site:Delhi Police press releases|dp-press:12/9/2026 12:00:00 AM|TWO ACCUSED PERSONS ARRESTED AND ONE JUVENILE APPREHENDED, IN AN ASSAULT CASE BY PS BEGUMPUR OF ROHINI DISTRICT.",
       "site:ai:UN News|https://news.un.org/feed/view/en/story/2026/12/1168963",
       "site:NHRC|https://nhrc.nic.in/media/press-release/message-of-the-nhrc,-india-chairperson,-justice-v.-ramasubramanian-on-the-eve-of-human-rights-day",
@@ -20568,6 +20557,15 @@
       "feed:https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64238",
       "site:ai:UN News|https://news.un.org/feed/view/en/story/2026/12/1169064",
       "page:https://www.pmindia.gov.in/en/news_updates/pm-condoles-the-loss-of-lives-in-sangam-vihar-delhi",
+      "watch:lob:LS|2026-12-24|List Of Business",
+      "watch:papers:LS|2026-12-24|Papers To Be Laid",
+      "watch:lob:RS|2026-12-24|List of Business",
+      "watch:papers:RS|2026-12-24|Papers To Be Laid",
+      "watch:lob:LS|2026-12-24|Revised List of Business",
+      "watch:lob:RS|2026-12-24|Revised List of Business",
+      "pib:2354362",
+      "pib:2354358",
+      "pib:2354360",
       "feed:https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13799&Mode=0",
       "feed:https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13798&Mode=0",
       "feed:https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13802&Mode=0",
@@ -21038,12 +21036,6 @@
       "gazette:CG-RJ-E-23122026-279048",
       "gazette:CG-MH-E-23122026-279047",
       "gazette:CG-DL-E-23122026-279049",
-      "watch:lob:LS|2026-12-24|List Of Business",
-      "watch:papers:LS|2026-12-24|Papers To Be Laid",
-      "watch:lob:RS|2026-12-24|List of Business",
-      "watch:papers:RS|2026-12-24|Papers To Be Laid",
-      "watch:lob:LS|2026-12-24|Revised List of Business",
-      "watch:lob:RS|2026-12-24|Revised List of Business",
       "watch:synopsis:LS|2026-12-23|Synopsis",
       "watch:notice:RS|10816",
       "site:ai:UN News|https://news.un.org/feed/view/en/story/2026/12/1169065",
@@ -21054,9 +21046,6 @@
       "pib:2354351",
       "feed:https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64248",
       "pib:2354355",
-      "pib:2354362",
-      "pib:2354358",
-      "pib:2354360",
       "site:NHRC|https://nhrc.nic.in/media/press-release/nhrc,-india-takes-suo-motu-cognizance-of-the-reported-negligence-of-mcd-and-other-authorities-found-in-a-magisterial-enquiry-into-a-fire-incident-claiming-nine-lives-in-delhi-in-may-2026",
       "watch:meeting:LS|22800",
       "site:Delhi Police press releases|dp-press:12/23/2026 12:00:00 AM|Harvard University Alumni Acquaintance Exploited to Induce Rs. 4 Crore Investment on False Promises of High Returns",
@@ -21065,7 +21054,10 @@
       "watch:meeting:LS|22798",
       "site:Delhi Police press releases|dp-press:12/24/2026 12:00:00 AM|MOBILE PHONE ROBBERY CASE CRACKED WITHIN 24 HOURS BY PS NARELA INDUSTRIAL AREA AREA BC WITH MULTIPLE CRIMINAL INVOLVEMENTS ARRESTED, ROBBED MOBILE PHONE RECOVERED",
       "pib:2354384",
-      "page:https://www.pmindia.gov.in/en/news_updates/pm-shares-a-sanskrit-subhashitam-inspiring-truth-simplicity-and-righteousness-for-societal-welfare"
+      "page:https://www.pmindia.gov.in/en/news_updates/pm-shares-a-sanskrit-subhashitam-inspiring-truth-simplicity-and-righteousness-for-societal-welfare",
+      "site:Delhi Police press releases|dp-press:12/24/2026 12:00:00 AM|NORTHERN RANGE TRAFFIC TEAM INTERCEPTS HIT AND RUN VEHICLE, RUSHES INJURED RIDER TO HOSPITAL.",
+      "pib:2354405",
+      "site:Delhi Police press releases|dp-press:12/24/2026 12:00:00 AM|UNDER OPERATION KAVACH, INTER STATE DRUG SYNDICATE BUSTED BY ANTI NARCOTICS SQUAD EAST DISTRICT"
     ],
     "source_failures": {},
     "sources": [
@@ -21160,19 +21152,6 @@
     "nano-banana-pro-preview": "2026-12-08T05:20:02.404319+00:00"
   },
   "handled": [
-    "1797484668247",
-    "1797488078915",
-    "1797500700336",
-    "1797506038713",
-    "1797429060409",
-    "1797429520794",
-    "1797458220224",
-    "1797458460762",
-    "1797477166647",
-    "1797480170966",
-    "1797481080331",
-    "1797497444577",
-    "1797497768776",
     "1797502202726",
     "1797503174434",
     "1797422935543",
@@ -25551,7 +25530,6 @@
     "1798003482764",
     "1798003850879",
     "1798024503469",
-    "1798041583074",
     "1798073252969",
     "1798087943109",
     "1798088465988",
@@ -25600,19 +25578,21 @@
     "1797941089014",
     "1798006323042",
     "1798006899906",
-    "1798008527003",
-    "1798013640714",
     "1798017054482",
     "1798021800790",
-    "1798030575179",
-    "1798039980056",
-    "1798052460032",
     "1798079232941",
-    "1798079930821",
-    "1798080840027",
     "1798089668535",
     "1798090036685",
     "1798091263020",
+    "1798007167622",
+    "1798046434143",
+    "1798052498584",
+    "1798083091246",
+    "1798090100174",
+    "1798092420026",
+    "2354358",
+    "2354360",
+    "2354362",
     "1752163200631",
     "1752580800211",
     "1752753600530",
@@ -26808,11 +26788,11 @@
     "1797999167879",
     "1798000792842",
     "1798005420615",
-    "1798007167622",
     "1798007502746",
     "1798007754185",
     "1798007827332",
     "1798007926448",
+    "1798008527003",
     "1798008567513",
     "1798008725486",
     "1798008870786",
@@ -26834,6 +26814,7 @@
     "1798013388248",
     "1798013460519",
     "1798013499520",
+    "1798013640714",
     "1798013680198",
     "1798013896396",
     "1798014654616",
@@ -26890,6 +26871,7 @@
     "1798029588256",
     "1798029728005",
     "1798030460919",
+    "1798030575179",
     "1798030779538",
     "1798031078043",
     "1798031872333",
@@ -26911,6 +26893,7 @@
     "1798037874554",
     "1798038608252",
     "1798039119225",
+    "1798039980056",
     "1798040819823",
     "1798040879668",
     "1798041024687",
@@ -26918,6 +26901,7 @@
     "1798041293071",
     "1798041332684",
     "1798041490243",
+    "1798041583074",
     "1798042386596",
     "1798043001784",
     "1798043043851",
@@ -26927,7 +26911,6 @@
     "1798045256184",
     "1798046016248",
     "1798046280708",
-    "1798046434143",
     "1798047086706",
     "1798047505093",
     "1798047756256",
@@ -26939,7 +26922,7 @@
     "1798050840405",
     "1798051801909",
     "1798051870859",
-    "1798052498584",
+    "1798052460032",
     "1798052596611",
     "1798054169491",
     "1798054260835",
@@ -27002,19 +26985,22 @@
     "1798079048691",
     "1798079232870",
     "1798079340272",
+    "1798079930821",
     "1798080034842",
     "1798080570677",
     "1798080600933",
     "1798080650026",
     "1798080720759",
+    "1798080840027",
     "1798080862847",
+    "1798081053891",
     "1798081151199",
     "1798081181249",
     "1798081191488",
     "1798082007434",
     "1798082059140",
     "1798082314467",
-    "1798083091246",
+    "1798083091011",
     "1798083093474",
     "1798083098202",
     "1798083855988",
@@ -27033,6 +27019,7 @@
     "1798085474846",
     "1798085685971",
     "1798085928010",
+    "1798085933588",
     "1798085940869",
     "1798086015278",
     "1798086051870",
@@ -27047,9 +27034,10 @@
     "1798088605045",
     "1798088774036",
     "1798088891127",
+    "1798089668301",
     "1798089715332",
     "1798090036772",
-    "1798090100174",
+    "1798090100437",
     "1798090117735",
     "1798090138565",
     "1798090140669",
@@ -27065,7 +27053,14 @@
     "1798091877715",
     "1798092125509",
     "1798092405238",
-    "1798092420026",
+    "1798092476130",
+    "1798092490012",
+    "1798092534947",
+    "1798092584927",
+    "1798092600647",
+    "1798093161252",
+    "1798093377776",
+    "1798093449534",
     "1798099200005",
     "2344201",
     "2344284",
@@ -27156,61 +27151,12 @@
     "2353961",
     "2353983",
     "2354304",
-    "2354311",
-    "2354358",
-    "2354360",
-    "2354362"
+    "2354311"
   ],
-  "last_digest_hour": "2026-12-24T11",
-  "last_success": "2026-12-24T06:16:32.512275+00:00",
+  "last_digest_hour": "2026-12-24T12",
+  "last_success": "2026-12-24T06:32:04.440612+00:00",
   "national": {
     "alerted": [
-      {
-        "at": "2026-11-30T12:48:00.432213+00:00",
-        "handle": "NHRC",
-        "headline": "NHRC seeks reports over alleged severe ragging of Ghaziabad MBA student",
-        "tier": 1,
-        "url": "https://nhrc.nic.in/media/press-release/nhrc,-india-takes-suo-motu-cognizance-of-the-reported-hospitalisation-of-an-mba-student-to-a-hospital-icu-for-four-days-following-ragging-and-torture-by-fellow-students-in-ghaziabad,-uttar-pradesh",
-        "words": [
-          "cognizance",
-          "days",
-          "fellow",
-          "following",
-          "four",
-          "ghaziabad",
-          "hospital",
-          "hospitalisation",
-          "icu",
-          "mba",
-          "motu",
-          "nhrc",
-          "prade",
-          "ragging"
-        ]
-      },
-      {
-        "at": "2026-11-30T13:17:25.442565+00:00",
-        "handle": "Delhi Police press releases",
-        "headline": "Delhi Police Crime Branch arrests international fugitive wanted in India and Nepal",
-        "tier": 1,
-        "url": "https://delhipolice.gov.in/Images/newpressrelease/99684_30%2011%2026%20CRIME%20BRANCH%20WR%20II%20PO.pdf",
-        "words": [
-          "accused",
-          "also",
-          "arrests",
-          "branch",
-          "cases",
-          "crime",
-          "delhi",
-          "fugitive",
-          "international",
-          "jailbre",
-          "linked",
-          "multiple",
-          "narcotics",
-          "nepal"
-        ]
-      },
       {
         "at": "2026-11-30T13:47:34.738381+00:00",
         "handle": "Quake USGS",
@@ -35847,6 +35793,50 @@
           "police",
           "press"
         ]
+      },
+      {
+        "at": "2026-12-24T06:33:59.816101+00:00",
+        "handle": "PIB Ministry of Labour & Employment",
+        "headline": "Provident fund amnesty extended",
+        "tier": 1,
+        "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2354405",
+        "words": [
+          "2026",
+          "amnesty",
+          "employment",
+          "extended",
+          "fund",
+          "labour",
+          "ministry",
+          "months",
+          "provident",
+          "scheme",
+          "six",
+          "trusts"
+        ]
+      },
+      {
+        "at": "2026-12-24T06:33:59.816101+00:00",
+        "handle": "Delhi Police press releases",
+        "headline": "Inter-state drug syndicate busted in Delhi",
+        "tier": 1,
+        "url": "https://delhipolice.gov.in/Images/newpressrelease/59857_24%2012%202026%20ED%20ANS%20DRUG%20PEDDLERS.pdf",
+        "words": [
+          "anti",
+          "article",
+          "busted",
+          "delhi",
+          "district",
+          "drug",
+          "east",
+          "inter",
+          "kavach",
+          "narcotics",
+          "operation",
+          "peddlers",
+          "police",
+          "press"
+        ]
       }
     ],
     "gazette_mark": 279052,
@@ -37853,16 +37843,11 @@
       "CG-RJ-E-23122026-279048"
     ],
     "health": {
-      "down": {
-        "IMD": "2026-12-24T06:20:19.759943+00:00"
-      }
+      "down": {}
     },
-    "last_run": "2026-12-24T06:20:23.116840+00:00",
-    "pib_mark": 2354384,
+    "last_run": "2026-12-24T06:33:59.873424+00:00",
+    "pib_mark": 2354405,
     "seen": [
-      "site:Delhi Police press releases|dp-press:12/9/2026 12:00:00 AM|SOUTH EAST DISTRICT POLICE STRENGTHENS WOMEN\u2019S SAFETY THROUGH SELF DEFENCE TRAINING, CYBER AWARENESS, SHISHTACHAR SQUAD OUTREACH, PINK FORCE SCOOTY PATROLLING AND FOOT PATROLLING.",
-      "site:ai:UN News|https://news.un.org/feed/view/en/story/2026/12/1168969",
-      "site:ai:UN News|https://news.un.org/feed/view/en/story/2026/12/1168971",
       "page:https://internal.imd.gov.in/press_release/20261210_pr_5567.pdf",
       "gazette:CG-DL-E-08122026-278526",
       "gazette:CG-DL-E-08122026-278527",
@@ -40316,6 +40301,16 @@
       "watch:bulletin:LS|2026-12-23|Bulletin-I",
       "feed:https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64238",
       "site:ai:UN News|https://news.un.org/feed/view/en/story/2026/12/1169064",
+      "page:https://www.pmindia.gov.in/en/news_updates/pm-condoles-the-loss-of-lives-in-sangam-vihar-delhi",
+      "watch:lob:RS|2026-12-24|List of Business",
+      "watch:lob:LS|2026-12-24|List Of Business",
+      "watch:lob:LS|2026-12-24|Revised List of Business",
+      "watch:papers:LS|2026-12-24|Papers To Be Laid",
+      "watch:lob:RS|2026-12-24|Revised List of Business",
+      "watch:papers:RS|2026-12-24|Papers To Be Laid",
+      "pib:2354362",
+      "pib:2354360",
+      "pib:2354358",
       "page:https://internal.imd.gov.in/press_release/20261112_pr_5483.pdf",
       "page:https://internal.imd.gov.in/press_release/20261112_pr_5485.pdf",
       "page:https://internal.imd.gov.in/press_release/20261113_pr_5488.pdf",
@@ -40376,7 +40371,6 @@
       "page:https://internal.imd.gov.in/press_release/20261217_pr_5590.pdf",
       "page:https://internal.imd.gov.in/press_release/20261217_pr_5591.pdf",
       "page:https://internal.imd.gov.in/press_release/20261218_pr_5627.pdf",
-      "page:https://www.pmindia.gov.in/en/news_updates/pm-condoles-the-loss-of-lives-in-sangam-vihar-delhi",
       "feed:https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13801&Mode=0",
       "feed:https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13796&Mode=0",
       "feed:https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13799&Mode=0",
@@ -40831,12 +40825,6 @@
       "feed:https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/notice-of-completion-of-recovery-certificate-dated-22-12-2026-issued-in-rc-no-9324-of-2026-against-rushabh-shroff-pan-atzps8741c-_106442.html",
       "mea:42103",
       "page:https://www.pmindia.gov.in/en/news_updates/pm-meets-captain-smit-machchhar-praises-his-courage",
-      "watch:lob:RS|2026-12-24|List of Business",
-      "watch:lob:LS|2026-12-24|List Of Business",
-      "watch:lob:LS|2026-12-24|Revised List of Business",
-      "watch:papers:LS|2026-12-24|Papers To Be Laid",
-      "watch:lob:RS|2026-12-24|Revised List of Business",
-      "watch:papers:RS|2026-12-24|Papers To Be Laid",
       "watch:synopsis:LS|2026-12-23|Synopsis",
       "watch:notice:RS|10816",
       "page:https://www.mha.gov.in/files/whats_new_documents/EGazetteID_23122026.pdf",
@@ -40847,11 +40835,8 @@
       "pib:2354351",
       "feed:https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64248",
       "pib:2354355",
-      "pib:2354362",
       "quake:ncs:MmVtc09kY0tWTmROcFhsSjZoaWJzUT09",
-      "pib:2354360",
       "site:NHRC|https://nhrc.nic.in/media/press-release/nhrc,-india-takes-suo-motu-cognizance-of-the-reported-negligence-of-mcd-and-other-authorities-found-in-a-magisterial-enquiry-into-a-fire-incident-claiming-nine-lives-in-delhi-in-may-2026",
-      "pib:2354358",
       "watch:meeting:LS|22800",
       "pib:2354384",
       "site:Delhi Police press releases|dp-press:12/24/2026 12:00:00 AM|MOBILE PHONE ROBBERY CASE CRACKED WITHIN 24 HOURS BY PS NARELA INDUSTRIAL AREA AREA BC WITH MULTIPLE CRIMINAL INVOLVEMENTS ARRESTED, ROBBED MOBILE PHONE RECOVERED",
@@ -40859,13 +40844,12 @@
       "site:Delhi Police press releases|dp-press:12/23/2026 12:00:00 AM|Harvard University Alumni Acquaintance Exploited to Induce Rs. 4 Crore Investment on False Promises of High Returns",
       "watch:meeting:LS|22798",
       "pib:2354373",
-      "page:https://www.pmindia.gov.in/en/news_updates/pm-shares-a-sanskrit-subhashitam-inspiring-truth-simplicity-and-righteousness-for-societal-welfare"
+      "page:https://www.pmindia.gov.in/en/news_updates/pm-shares-a-sanskrit-subhashitam-inspiring-truth-simplicity-and-righteousness-for-societal-welfare",
+      "site:Delhi Police press releases|dp-press:12/24/2026 12:00:00 AM|UNDER OPERATION KAVACH, INTER STATE DRUG SYNDICATE BUSTED BY ANTI NARCOTICS SQUAD EAST DISTRICT",
+      "pib:2354405",
+      "site:Delhi Police press releases|dp-press:12/24/2026 12:00:00 AM|NORTHERN RANGE TRAFFIC TEAM INTERCEPTS HIT AND RUN VEHICLE, RUSHES INJURED RIDER TO HOSPITAL."
     ],
-    "source_failures": {
-      "IMD": {
-        "count": 1
-      }
-    },
+    "source_failures": {},
     "sources": [
       "CBSE",
       "CCI",
@@ -40922,26 +40906,7 @@
       "site: WTO"
     ]
   },
-  "news_queue": [
-    {
-      "headline": "Government has no immediate plan to introduce comprehensive AI law, says MoS MeitY",
-      "post": {
-        "created_at": "2026-12-24T06:07:00+00:00",
-        "handle": "News: India tech policy",
-        "id": "1798092420026",
-        "is_reply": false,
-        "is_repost": false,
-        "likes": 0,
-        "origin": "ANI News",
-        "reposts": 0,
-        "text": "Govt has no immediate plan to introduce comprehensive AI law in India: MoS Meity",
-        "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPUGZXc3FER0ZwWTNfeHdwNFJ4THdWbHVaWHdnZWxOdDNRLWN6WURpMUZDUlJiY1M5Y0g0Zl9XT0ZMOHlNcUxmUUxXWVhYd2ZLSWRCRGlpQjJCVzVUZmxUVXlvU1lhMWVOUkltRm80dlAtS0wxTzBJTlBqRnc2VFEyLV9mYm94b09xb2xOM1dadVJCR20zenowUnRBUnktYV82czBhR1F2SU1IWE1XVW9yZTBGcFRobEkyb2std29LbW9FWE1fT3dYcE1sOA?oc=5"
-      },
-      "queued_at": "2026-12-24T06:16:32.422871+00:00",
-      "score": 8.0,
-      "why": "This is a direct statement by a government minister on national policy direction."
-    }
-  ],
+  "news_queue": [],
   "page_links": {
     "Airtel": {
       "https://www.airtel.in/press-release/01-2016/airtel-expands-its-4g-footprint-across-15-towns-in-punjab-for-mobile-customers": "2026-09-17T07:46:50.716356+00:00",
@@ -42249,21 +42214,21 @@
     "microsoft service status": 1797260489873,
     "mistral ai": 1797940842600,
     "naukri": 1798017000592,
-    "news: big tech platforms": 1798088605045,
+    "news: big tech platforms": 1798092600647,
     "news: consumer internet india": 1798091576830,
     "news: global ai": 1798091263020,
-    "news: global chips": 1798091877715,
-    "news: global it services": 1798037114085,
+    "news: global chips": 1798093161252,
+    "news: global it services": 1798092534947,
     "news: india ai deeptech": 1798090312288,
     "news: india edtech gaming": 1798071480381,
     "news: india fintech": 1798090926800,
-    "news: india semiconductors": 1798008586567,
-    "news: india tech policy": 1798092420026,
+    "news: india semiconductors": 1798093377776,
+    "news: india tech policy": 1798092490012,
     "news: india telecom": 1798092125509,
     "news: indian it majors": 1798084508899,
-    "news: indian it midcaps": 1798084058917,
+    "news: indian it midcaps": 1798092584927,
     "news: pib releases": 1790159940641,
-    "news: tech leaders": 1798090560866,
+    "news: tech leaders": 1798093449534,
     "nvidia": 1797267657467,
     "nvidia blog": 1797526835953,
     "openai": 1797984000913,
@@ -42290,9 +42255,7 @@
     "zoho": 1798043689134
   },
   "source_health": {
-    "down": {
-      "News: Indian IT midcaps": "2026-12-24T06:16:28.311518+00:00"
-    }
+    "down": {}
   },
   "starlink_faq": {
     "articles": {
@@ -56479,7 +56442,7 @@
         ]
       }
     },
-    "at": "2026-12-24T11:52:28.578898+05:30",
+    "at": "2026-12-24T12:05:12.118665+05:30",
     "missing": {},
     "pending": []
   },
@@ -56502,7 +56465,7 @@
       "e-Gazette - MHA extraordinary",
       "e-Gazette - MeitY"
     ],
-    "last_server_run": "2026-12-24T06:16:33.839496+00:00",
+    "last_server_run": "2026-12-24T06:32:05.595524+00:00",
     "pages": {
       "https://www.enforcementdirectorate.gov.in/performance/performance-summary/": {
         "checked": "2026-12-24T06:18:47.982746+00:00",
@@ -71023,20 +70986,8 @@
     ],
     "gazette_scanned": [],
     "health": {},
-    "last_run": "2026-12-24T06:20:36.010253+00:00",
+    "last_run": "2026-12-24T06:34:09.021734+00:00",
     "seen": [
-      "x:2134889887191204292",
-      "x:2134889966056677498",
-      "x:2134892395200430313",
-      "x:2134892527807582413",
-      "x:2134892701632090154",
-      "x:2134892716962308544",
-      "x:2134893218512744955",
-      "x:2134893602476343441",
-      "x:2134894263389524237",
-      "x:2134894806098919430",
-      "x:2134895231275610449",
-      "x:2134895320639373681",
       "x:2134895564575920311",
       "x:2134896012561105143",
       "x:2134896157918933124",
@@ -74024,7 +73975,19 @@
       "x:2135982423641121194",
       "x:2135982448244932715",
       "x:2135982452082614310",
-      "x:2135982926605246524"
+      "x:2135982926605246524",
+      "x:2135983653578768432",
+      "x:2135983774102147512",
+      "x:2135983875155534170",
+      "x:2135983912145027270",
+      "x:2135984691748782420",
+      "x:2135984776821838059",
+      "x:2135985119009935755",
+      "x:2135985698981445768",
+      "x:2135985925939429852",
+      "x:2135986411056861367",
+      "x:2135986427460821046",
+      "x:2135986611129393384"
     ],
     "source_failures": {},
     "sources": []
