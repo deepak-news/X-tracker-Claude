@@ -1,6 +1,6 @@
 {
   "ai_last_fail": "2026-12-23T09:13:55.681767+00:00",
-  "ai_last_ok": "2026-12-24T20:04:26.823744+00:00",
+  "ai_last_ok": "2026-12-24T20:16:39.337573+00:00",
   "alerted": [
     {
       "at": "2026-12-17T04:31:45.483030+00:00",
@@ -18039,7 +18039,7 @@
     "health": {
       "down": {}
     },
-    "last_run": "2026-12-24T20:04:38.866558+00:00",
+    "last_run": "2026-12-24T20:18:23.249497+00:00",
     "pib_mark": 2355101,
     "seen": [
       "pib:2348112",
@@ -20435,6 +20435,7 @@
       "gazette:CG-DL-E-24122026-279054",
       "gazette:CG-RJ-E-24122026-279056",
       "gazette:CG-DL-E-24122026-279057",
+      "site:Delhi Police press releases|dp-press:12/24/2026 12:00:00 AM|MURDER CASE SOLVED BY PS SONIA VIHAR, NORTH EAST DISTRICT",
       "page:https://www.mha.gov.in/files/whats_new_documents/DraftHDSMPCIE_24122026.pdf",
       "mea:42063",
       "feed:https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13799&Mode=0",
@@ -20837,7 +20838,6 @@
       "feed:https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64247",
       "feed:https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64248",
       "page:https://www.pmindia.gov.in/en/news_updates/pm-shares-a-sanskrit-subhashitam-inspiring-truth-simplicity-and-righteousness-for-societal-welfare",
-      "site:Delhi Police press releases|dp-press:12/24/2026 12:00:00 AM|MURDER CASE SOLVED BY PS SONIA VIHAR, NORTH EAST DISTRICT",
       "watch:report:L|18|Labour, Textiles and Skill Development|22",
       "watch:report:L|18|Labour, Textiles and Skill Development|21",
       "watch:report:L|18|Labour, Textiles and Skill Development|23",
@@ -21136,10 +21136,6 @@
     "nano-banana-pro-preview": "2026-12-08T05:20:02.404319+00:00"
   },
   "handled": [
-    "1797532406191",
-    "1797539046434",
-    "1797544844687",
-    "1797461550838",
     "1797511890884",
     "1797516089136",
     "1797522318218",
@@ -25577,10 +25573,17 @@
     "1798080650026",
     "1798098780869",
     "1798113960804",
-    "1798115969351",
     "1798124937722",
     "1798134755484",
     "1798136031098",
+    "1798075673834",
+    "1798115695916",
+    "1798117683546",
+    "1798119780994",
+    "1798126140330",
+    "1798126941186",
+    "1798133485998",
+    "1798137055570",
     "1752163200631",
     "1752580800211",
     "1752753600530",
@@ -26784,7 +26787,6 @@
     "1798074651654",
     "1798074960119",
     "1798074994415",
-    "1798075673834",
     "1798076906288",
     "1798077070880",
     "1798077360331",
@@ -26921,10 +26923,10 @@
     "1798115273619",
     "1798115289506",
     "1798115422286",
-    "1798115695916",
     "1798115776040",
     "1798115780246",
     "1798115880598",
+    "1798115969351",
     "1798116052471",
     "1798116128320",
     "1798116354918",
@@ -26935,7 +26937,6 @@
     "1798117052764",
     "1798117500759",
     "1798117538816",
-    "1798117683546",
     "1798118235073",
     "1798118379637",
     "1798118555291",
@@ -26951,7 +26952,6 @@
     "1798119225193",
     "1798119250192",
     "1798119492473",
-    "1798119780994",
     "1798119800874",
     "1798119833675",
     "1798119926099",
@@ -26979,12 +26979,10 @@
     "1798125000683",
     "1798125100388",
     "1798126120716",
-    "1798126140330",
     "1798126260658",
     "1798126292804",
     "1798126414000",
     "1798126752269",
-    "1798126941186",
     "1798127094555",
     "1798127529894",
     "1798128240592",
@@ -27012,7 +27010,6 @@
     "1798132008224",
     "1798132014968",
     "1798132440628",
-    "1798133485998",
     "1798133946651",
     "1798134004082",
     "1798134276167",
@@ -27023,15 +27020,18 @@
     "1798135666254",
     "1798135680182",
     "1798136770471",
-    "1798137055570",
     "1798137179459",
     "1798138881355",
     "1798139013647",
+    "1798139386570",
     "1798140660687",
     "1798140973218",
     "1798141260468",
+    "1798141481834",
     "1798141508837",
     "1798141920932",
+    "1798142192298",
+    "1798142548711",
     "2344201",
     "2344284",
     "2344307",
@@ -27138,7 +27138,7 @@
     "2354961"
   ],
   "last_digest_hour": "2026-12-25T01",
-  "last_success": "2026-12-24T20:02:00.464273+00:00",
+  "last_success": "2026-12-24T20:16:40.443423+00:00",
   "national": {
     "alerted": [
       {
@@ -37833,7 +37833,7 @@
     "health": {
       "down": {}
     },
-    "last_run": "2026-12-24T20:04:21.377318+00:00",
+    "last_run": "2026-12-24T20:18:12.771625+00:00",
     "pib_mark": 2355101,
     "seen": [
       "gazette:CG-DL-E-10122026-278578",
@@ -40182,6 +40182,7 @@
       "gazette:CG-DL-E-24122026-279054",
       "gazette:CG-RJ-E-24122026-279056",
       "gazette:CG-DL-E-24122026-279057",
+      "site:Delhi Police press releases|dp-press:12/24/2026 12:00:00 AM|MURDER CASE SOLVED BY PS SONIA VIHAR, NORTH EAST DISTRICT",
       "page:https://www.mha.gov.in/files/whats_new_documents/DraftHDSMPCIE_24122026.pdf",
       "mea:42063",
       "page:https://internal.imd.gov.in/press_release/20261112_pr_5483.pdf",
@@ -40628,7 +40629,6 @@
       "page:https://www.mha.gov.in/files/whats_new_documents/EGazetteID_23122026.pdf",
       "feed:https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64248",
       "page:https://www.pmindia.gov.in/en/news_updates/pm-shares-a-sanskrit-subhashitam-inspiring-truth-simplicity-and-righteousness-for-societal-welfare",
-      "site:Delhi Police press releases|dp-press:12/24/2026 12:00:00 AM|MURDER CASE SOLVED BY PS SONIA VIHAR, NORTH EAST DISTRICT",
       "watch:report:L|18|Labour, Textiles and Skill Development|21",
       "watch:report:L|18|Labour, Textiles and Skill Development|23",
       "watch:report:L|18|Labour, Textiles and Skill Development|22",
@@ -42224,10 +42224,10 @@
     "microsoft service status": 1797260489873,
     "mistral ai": 1797940842600,
     "naukri": 1798017000592,
-    "news: big tech platforms": 1798137179459,
+    "news: big tech platforms": 1798142548711,
     "news: consumer internet india": 1798136770471,
     "news: global ai": 1798141508837,
-    "news: global chips": 1798141920932,
+    "news: global chips": 1798142192298,
     "news: global it services": 1798120680474,
     "news: india ai deeptech": 1798131000929,
     "news: india edtech gaming": 1798100681786,
@@ -56452,7 +56452,7 @@
         ]
       }
     },
-    "at": "2026-12-25T01:35:24.203397+05:30",
+    "at": "2026-12-25T01:49:06.544979+05:30",
     "missing": {},
     "pending": []
   },
@@ -56475,7 +56475,7 @@
       "e-Gazette - MHA extraordinary",
       "e-Gazette - MeitY"
     ],
-    "last_server_run": "2026-12-24T20:02:01.911977+00:00",
+    "last_server_run": "2026-12-24T20:16:41.630613+00:00",
     "pages": {
       "https://www.enforcementdirectorate.gov.in/performance/performance-summary/": {
         "checked": "2026-12-24T19:18:11.270650+00:00",
@@ -71375,7 +71375,7 @@
     ],
     "gazette_scanned": [],
     "health": {},
-    "last_run": "2026-12-24T20:04:27.964696+00:00",
+    "last_run": "2026-12-24T20:18:15.742843+00:00",
     "seen": [
       "x:2135227541577486509",
       "x:2135228017458966903",
