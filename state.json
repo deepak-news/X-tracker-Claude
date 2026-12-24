@@ -1,6 +1,6 @@
 {
   "ai_last_fail": "2026-12-23T09:13:55.681767+00:00",
-  "ai_last_ok": "2026-12-24T00:34:58.925468+00:00",
+  "ai_last_ok": "2026-12-24T00:48:21.029839+00:00",
   "alerted": [
     {
       "at": "2026-12-16T05:46:27.185946+00:00",
@@ -18040,7 +18040,7 @@
     "health": {
       "down": {}
     },
-    "last_run": "2026-12-24T00:33:57.764920+00:00",
+    "last_run": "2026-12-24T00:48:32.985458+00:00",
     "pib_mark": 2354311,
     "seen": [
       "pib:2347655",
@@ -20541,6 +20541,10 @@
       "site:Delhi Police press releases|dp-press:12/23/2026 12:00:00 AM|2 ACCUSED APPREHENDED 01 AMONGST THEM HAS 7 PREVIOUS CRIMINAL INVOLVEMENTS FIVE COPPER AC GRILLS DOOR GRILL COMPONENTS STOLEN FROM HOSPITAL, RECOVERED BY THE SLEUTHS OF PS SECTOR 23, DWARKA DISTRIC",
       "site:Delhi Police press releases|dp-press:12/23/2026 12:00:00 AM|MAJOR BREAKTHROUGH AGAINST DRUG TRAFFICKING BY PS JANAKPURI THREE ACCUSED, INCLUDING A NIGERIAN NATIONAL, ARRESTED WITH COMMERCIAL QUANTITY OF SUSPECTED AMPHETAMINE",
       "site:ICC|release|dhir-fined-for-breaching-icc-code-of-conduct",
+      "watch:meeting:LS|22797",
+      "site:ai:UN News|https://news.un.org/feed/view/en/story/2026/12/1169060",
+      "watch:meeting:LS|22796",
+      "watch:meeting:RS|2454",
       "page:https://www.mha.gov.in/files/whats_new_documents/EGazetteID_23122026.pdf",
       "gazette:CG-DL-E-22122026-279010",
       "gazette:CG-DL-E-22122026-279011",
@@ -20988,14 +20992,10 @@
       "feed:https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64246",
       "feed:https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/release-order-dated-22-12-2026-issued-in-rc-no-9324-of-2026-against-rushabh-shroff-pan-atzps8741c-_106444.html",
       "feed:https://www.sebi.gov.in/enforcement/orders/dec-2026/order-in-the-matter-of-certain-investment-advisers-and-research-analysts_106451.html",
-      "watch:meeting:LS|22797",
-      "site:ai:UN News|https://news.un.org/feed/view/en/story/2026/12/1169060",
       "feed:https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/notice-of-attachment-of-bank-accounts-and-demat-accounts-with-ap-no-15937-and-15938-of-2026-dated-december-21-2026-against-tirumala-lakshmi-venkata-ramesh-pan-admpt9962d-defaulter-in-the-matter-_106453.html",
       "feed:https://www.sebi.gov.in/legal/circulars/dec-2026/framework-for-deployment-of-funds-by-clearing-corporations_106454.html",
       "feed:https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/notice-of-completion-of-recovery-certificate-dated-22-12-2026-issued-in-rc-no-9324-of-2026-against-rushabh-shroff-pan-atzps8741c-_106442.html",
-      "watch:meeting:LS|22796",
       "feed:https://www.sebi.gov.in/enforcement/orders/dec-2026/exemption-order-in-the-matter-of-naga-dhunseri-group-limited_106458.html",
-      "watch:meeting:RS|2454",
       "feed:https://www.sebi.gov.in/enforcement/orders/dec-2026/ex-parte-interim-order-in-the-matter-of-infinity-software-solution-and-others_106449.html",
       "watch:meeting:RS|2457",
       "watch:report:L|18|Public Accounts|58",
@@ -21137,15 +21137,6 @@
     "nano-banana-pro-preview": "2026-12-08T05:20:02.404319+00:00"
   },
   "handled": [
-    "1797483826391",
-    "1797485701867",
-    "1797487179390",
-    "2346874",
-    "1797404688425",
-    "1797405619794",
-    "1797435465030",
-    "1797448551892",
-    "1797465960612",
     "1797479791068",
     "1797484812182",
     "1797405900395",
@@ -25580,7 +25571,6 @@
     "1798035786467",
     "1798046075154",
     "1798016022626",
-    "1798034495759",
     "1798047131219",
     "1798068420529",
     "1794913855369",
@@ -25596,10 +25586,14 @@
     "1797985800812",
     "1798002060449",
     "1798027613644",
-    "1798029000573",
     "1798052340295",
     "1798052401227",
     "1798067514565",
+    "1797991676012",
+    "1798015980417",
+    "1798021806095",
+    "1798040511305",
+    "1798071584565",
     "1752163200631",
     "1752580800211",
     "1752753600530",
@@ -26801,7 +26795,6 @@
     "1797984000435",
     "1797990479320",
     "1797991200856",
-    "1797991676012",
     "1797992778273",
     "1797993059349",
     "1797993307621",
@@ -26817,6 +26810,7 @@
     "1797999480295",
     "1798000018878",
     "1798000792842",
+    "1798001306119",
     "1798001314823",
     "1798001326880",
     "1798001329331",
@@ -26878,7 +26872,6 @@
     "1798014654616",
     "1798015516529",
     "1798015595509",
-    "1798015980417",
     "1798016052915",
     "1798016089880",
     "1798016228321",
@@ -26905,7 +26898,6 @@
     "1798021252677",
     "1798021411545",
     "1798021800790",
-    "1798021806095",
     "1798021920283",
     "1798021980216",
     "1798021980661",
@@ -26942,6 +26934,7 @@
     "1798027844823",
     "1798028191720",
     "1798028775028",
+    "1798029000573",
     "1798029377432",
     "1798029588256",
     "1798029728005",
@@ -26959,6 +26952,7 @@
     "1798034242254",
     "1798034296607",
     "1798034406320",
+    "1798034495759",
     "1798034694869",
     "1798035000235",
     "1798036442435",
@@ -26971,7 +26965,6 @@
     "1798039119225",
     "1798039980056",
     "1798040431258",
-    "1798040511305",
     "1798040879668",
     "1798041024687",
     "1798041072111",
@@ -27046,7 +27039,14 @@
     "1798071097827",
     "1798071287140",
     "1798071480381",
-    "1798071584565",
+    "1798071660105",
+    "1798071957957",
+    "1798072200044",
+    "1798072200333",
+    "1798072200596",
+    "1798072369969",
+    "1798072502213",
+    "1798072978565",
     "2344201",
     "2344284",
     "2344307",
@@ -27139,7 +27139,7 @@
     "2354311"
   ],
   "last_digest_hour": "2026-12-24T06",
-  "last_success": "2026-12-24T00:31:58.084187+00:00",
+  "last_success": "2026-12-24T00:46:31.507362+00:00",
   "national": {
     "alerted": [
       {
@@ -37823,7 +37823,7 @@
     "health": {
       "down": {}
     },
-    "last_run": "2026-12-24T00:33:48.108896+00:00",
+    "last_run": "2026-12-24T00:48:15.317620+00:00",
     "pib_mark": 2354311,
     "seen": [
       "feed:https://www.sebi.gov.in/https://www.sebi.gov.in/sebi_data/commondocs/dec-2026/Appeal%20No.%207171%20of%202026_p.pdf",
@@ -40280,6 +40280,10 @@
       "site:Delhi Police press releases|dp-press:12/23/2026 12:00:00 AM|2 ACCUSED APPREHENDED 01 AMONGST THEM HAS 7 PREVIOUS CRIMINAL INVOLVEMENTS FIVE COPPER AC GRILLS DOOR GRILL COMPONENTS STOLEN FROM HOSPITAL, RECOVERED BY THE SLEUTHS OF PS SECTOR 23, DWARKA DISTRIC",
       "site:Delhi Police press releases|dp-press:12/23/2026 12:00:00 AM|MAJOR BREAKTHROUGH AGAINST DRUG TRAFFICKING BY PS JANAKPURI THREE ACCUSED, INCLUDING A NIGERIAN NATIONAL, ARRESTED WITH COMMERCIAL QUANTITY OF SUSPECTED AMPHETAMINE",
       "site:ICC|release|dhir-fined-for-breaching-icc-code-of-conduct",
+      "watch:meeting:RS|2454",
+      "watch:meeting:LS|22797",
+      "watch:meeting:LS|22796",
+      "site:ai:UN News|https://news.un.org/feed/view/en/story/2026/12/1169060",
       "gazette:CG-DL-E-22122026-279010",
       "gazette:CG-DL-E-22122026-279011",
       "gazette:CG-WB-E-22122026-279016",
@@ -40768,20 +40772,16 @@
       "page:https://www.cbse.gov.in/cbsenew/documents/PUBLIC NOTICE on unscrupulous.pdf",
       "page:https://www.cbse.gov.in/cbsenew/documents/Anamoly in qp.pdf",
       "page:https://www.cbse.gov.in/cbsenew/documents/FAQs_DATED 17.07.2020.pdf",
-      "watch:meeting:RS|2454",
       "feed:https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/release-order-dated-22-12-2026-issued-in-rc-no-9324-of-2026-against-rushabh-shroff-pan-atzps8741c-_106444.html",
-      "watch:meeting:LS|22797",
       "feed:https://www.sebi.gov.in/enforcement/orders/dec-2026/order-in-the-matter-of-certain-investment-advisers-and-research-analysts_106451.html",
       "feed:https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/notice-of-attachment-of-bank-accounts-and-demat-accounts-with-ap-no-15937-and-15938-of-2026-dated-december-21-2026-against-tirumala-lakshmi-venkata-ramesh-pan-admpt9962d-defaulter-in-the-matter-_106453.html",
       "feed:https://www.sebi.gov.in/legal/circulars/dec-2026/framework-for-deployment-of-funds-by-clearing-corporations_106454.html",
       "feed:https://www.sebi.gov.in/enforcement/orders/dec-2026/exemption-order-in-the-matter-of-naga-dhunseri-group-limited_106458.html",
-      "watch:meeting:LS|22796",
       "feed:https://www.sebi.gov.in/enforcement/orders/dec-2026/ex-parte-interim-order-in-the-matter-of-infinity-software-solution-and-others_106449.html",
       "feed:https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/notice-of-completion-of-recovery-certificate-dated-22-12-2026-issued-in-rc-no-9324-of-2026-against-rushabh-shroff-pan-atzps8741c-_106442.html",
       "watch:report:L|18|Public Accounts|59",
       "watch:meeting:RS|2457",
       "watch:report:L|18|Public Accounts|58",
-      "site:ai:UN News|https://news.un.org/feed/view/en/story/2026/12/1169060",
       "site:Delhi Police press releases|dp-press:12/23/2026 12:00:00 AM|SPECIAL CELL FOILS A PLANNED ATTACK ON PROMINENT BUILDERS OF JAMIA NAGAR WITH THE ARREST OF THREE SHOOTERS",
       "site:Delhi Police press releases|dp-press:12/23/2026 12:00:00 AM|FROM MISSING PERSON TO MURDER BREAKTHROUGH PS MEHRAULI ARRESTS TWO ACCUSED WITHIN 12 HOURS",
       "watch:bulletin:LS|2026-12-23|Bulletin-II",
@@ -40884,7 +40884,80 @@
       "site: WTO"
     ]
   },
-  "news_queue": [],
+  "news_queue": [
+    {
+      "headline": "AI regulation must balance safeguards with adoption, says MeitY Secretary",
+      "post": {
+        "created_at": "2026-12-24T00:30:00+00:00",
+        "handle": "News: India tech policy",
+        "id": "1798072200333",
+        "is_reply": false,
+        "is_repost": false,
+        "likes": 0,
+        "origin": "BusinessLine",
+        "reposts": 0,
+        "text": "AI regulation must balance safeguards with greater adoption, says MeitY Secretary",
+        "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNZlBKSUFlT2c3Zkp0TnJfcE9UcnJyQUpVb2Zib29OdzNqal9aVjRNNlRKRHNiMlNWaUppWFJCYVh5NGMwdkpHSjRmRVpPdFpzeW40S2hUOTRFR0l2X0poeHlDY1FyQ3F5dVlNX21UTzM5UXE3TXlseGpxQ01YbXYyU0trTUs5Q1pRVVNsQ3B5QldZTkVvTmYycFk4UTY1UDE3X0NIQTd0OGdlUW10TXpfbVRFOExUT0FyX0RTcjZFX0hpU0QybFY5amlNMzZTTjFENFpubjZORklsUdIB4AFBVV95cUxQa183MXN0el9CMXVLVk0zMXR6WU5xblRXWUc5UmhDZjEzQUp5akR1TGhnQksyejNXTGJzbFRhaVRTTFFzYVNyX3c0V2loN0NXSmx0MlhCY0VxRk9na3JabUFTVzIxRGctcXJ0ZkU1M0VrNzNrUGgzUnVlZ00zSi1vdE5ZcFFOX0dCcGxiRUdVejZjaVpEVURPNlc1ZmlQR3FGWmk1ZGVYd0lPQUJSUWptTUxBTWlSdGVoVEpWSGlCcHNoeGRXZmpqdEhjaGdlQ3ZJa20wNXdIMnRVSjM2Qm5kSg?oc=5"
+      },
+      "queued_at": "2026-12-24T00:46:31.396857+00:00",
+      "score": 7.0,
+      "why": "A statement by a key ministry official on national AI policy direction."
+    },
+    {
+      "headline": "India data centre capacity tops 1,800 MW, uses under 1% power",
+      "post": {
+        "created_at": "2026-12-24T00:30:00+00:00",
+        "handle": "News: India tech policy",
+        "id": "1798072200596",
+        "is_reply": false,
+        "is_repost": false,
+        "likes": 0,
+        "origin": "The Economic Times",
+        "reposts": 0,
+        "text": "Data centre capacity tops 1,800 MW, uses just under 1% power",
+        "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOTERveTdYNlpfcTZuaXdLYlVES1ZWZm5UOTRsZmlDOURJMnFnNGNHRzZ2VXpMUElhU2pUUVlFbjA2SGo3NjdMelNtVzZuaTIzUERfVEl6QVY2enJVMmVvQURQa3BlOFU4SmUyYXk0MFNLWTMtdmFEYzFybmN6aFFHSUU5Z0lOeUFCSnBUR29hY2w4NG05MW1YU2dYNXk1UDhwYVNVcHRVQW1ENnQ1ams1Z0tSUzlET0NFT2h4VHY4bFl2WlRtRFHSAcsBQVVfeXFMTVJ3ZWcwZm4tR0RzUFI4TUd3Q0ladXJMREJvNjRkVzQ2czRRaHpudmxNVWpUTmhsQVNIUHJzVzQyMWwwSzhfdkV5ZUtBOTlObVl6bFlxWkZHRnB0ci1Bd25MdWtKUEY3alBESWZOdEEyRVFSMkpXQkFKTkRheW5Qa1Utc05kTk5kZm03UFlkVVBJVVNUdllWUGhCcVBORVNSTUljWTZtZ1JNSjZXakhGTHNKSUZyUFd0b090SDd2STd0c0JwWmdkMjNDczA?oc=5"
+      },
+      "queued_at": "2026-12-24T00:46:31.396857+00:00",
+      "score": 7.0,
+      "why": "Hard numbers on Indian infrastructure growth within the IT sector."
+    },
+    {
+      "headline": "India\u2019s sovereign AI ambitions hit a chip supply wall",
+      "post": {
+        "created_at": "2026-12-24T00:35:02+00:00",
+        "handle": "News: India AI deeptech",
+        "id": "1798072502213",
+        "is_reply": false,
+        "is_repost": false,
+        "likes": 0,
+        "origin": "Mint",
+        "reposts": 0,
+        "text": "India\u2019s sovereign AI ambitions hit a chip supply wall",
+        "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNbnQyTVJNT3YzcGROVkNZcnVFOG1yWFhDUzhHYXY3S28waXZpZTdFNkFOUF9WalVJNXpqRUdOLUhzdk5YcHg4WFMwOG1kRnl5ZF8yTms1WU04THF3RUpuYVZDakV4cHlxMnpYdk1lckxXdWVWNDRvZi1lWnc2UjI5OFFnTll4M1VTNWZyX2xYQ0FrTFVScFQyWlZmazJIV05QQ3U5dEtrSGd6TndxXzRtM0t3VE9IMHJSZC1zT2lod0E1c01vZjZpMkthLXBhT3BZNThSaHdIUy1EZjlKYnRuUnpOdUs3M2lLd25LYWVnbUw?oc=5"
+      },
+      "queued_at": "2026-12-24T00:46:31.396857+00:00",
+      "score": 7.0,
+      "why": "Significant report on infrastructure limitations affecting national AI goals."
+    },
+    {
+      "headline": "SEC pressed Anthropic to comply with Trump\u2019s order renaming AI",
+      "post": {
+        "created_at": "2026-12-24T00:42:58+00:00",
+        "handle": "News: Global AI",
+        "id": "1798072978565",
+        "is_reply": false,
+        "is_repost": false,
+        "likes": 0,
+        "origin": "The Washington Post",
+        "reposts": 0,
+        "text": "SEC pressed Anthropic to comply with Trump\u2019s order renaming AI to super intelligence",
+        "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOSVVoWEhQcUxaSHotNFJjMVlLM09fUnRBQUU2WkYyS0hJRzlGQ21rS29JTnBGWEtRbl84LW51NHE2MThRMlVKNXdrVjNBYlAwbUlTeVBPQzY4RWxfVUhnQ3BYZm50VmN5Y0pyLTZ0TnZWQjcyeVg5dGxHQ2lSTDIwNF93S2RzZWdBTE91RVg5bk82eVZ5S29TV09uN0xyUmhFUVVzbDNfMU5FSzE5MzFFSzVjZjFvalBvZjJZbzJjZ05XVHhQdnRVeWhlYw?oc=5"
+      },
+      "queued_at": "2026-12-24T00:46:31.396857+00:00",
+      "score": 7.0,
+      "why": "Involves a major AI company disclosure and regulatory pressure."
+    }
+  ],
   "page_links": {
     "Airtel": {
       "https://www.airtel.in/press-release/01-2016/airtel-expands-its-4g-footprint-across-15-towns-in-punjab-for-mobile-customers": "2026-09-17T07:46:50.716356+00:00",
@@ -42193,19 +42266,19 @@
     "naukri": 1798017000592,
     "news: big tech platforms": 1798063994400,
     "news: consumer internet india": 1798047756256,
-    "news: global ai": 1798071584565,
+    "news: global ai": 1798072978565,
     "news: global chips": 1798063606810,
     "news: global it services": 1798037114085,
-    "news: india ai deeptech": 1798052498584,
+    "news: india ai deeptech": 1798072502213,
     "news: india edtech gaming": 1798071480381,
     "news: india fintech": 1798058746448,
     "news: india semiconductors": 1798008586567,
-    "news: india tech policy": 1798064324010,
+    "news: india tech policy": 1798072200596,
     "news: india telecom": 1798057322393,
-    "news: indian it majors": 1798071287140,
+    "news: indian it majors": 1798072200044,
     "news: indian it midcaps": 1798052460032,
     "news: pib releases": 1790159940641,
-    "news: tech leaders": 1798071097827,
+    "news: tech leaders": 1798072369969,
     "nvidia": 1797267657467,
     "nvidia blog": 1797526835953,
     "openai": 1797984000435,
@@ -56419,7 +56492,7 @@
         ]
       }
     },
-    "at": "2026-12-24T06:04:47.285127+05:30",
+    "at": "2026-12-24T06:19:20.675124+05:30",
     "missing": {},
     "pending": []
   },
@@ -56442,7 +56515,7 @@
       "e-Gazette - MHA extraordinary",
       "e-Gazette - MeitY"
     ],
-    "last_server_run": "2026-12-24T00:31:59.289716+00:00",
+    "last_server_run": "2026-12-24T00:46:32.964835+00:00",
     "pages": {
       "https://www.enforcementdirectorate.gov.in/performance/performance-summary/": {
         "checked": "2026-12-24T00:03:57.550447+00:00",
@@ -70989,9 +71062,8 @@
     ],
     "gazette_scanned": [],
     "health": {},
-    "last_run": "2026-12-24T00:33:50.429084+00:00",
+    "last_run": "2026-12-24T00:48:22.238960+00:00",
     "seen": [
-      "x:2134717526596866306",
       "x:2134717603432255761",
       "x:2134717684571144505",
       "x:2134718352723755210",
@@ -73990,7 +74062,8 @@
       "x:2135802843429003728",
       "x:2135828262354087993",
       "x:2135887198734229777",
-      "x:2135895762953203797"
+      "x:2135895762953203797",
+      "x:2135898256756408462"
     ],
     "source_failures": {},
     "sources": []
