@@ -1,26 +1,7 @@
 {
   "ai_last_fail": "2026-12-23T09:13:55.681767+00:00",
-  "ai_last_ok": "2026-12-24T12:40:11.272462+00:00",
+  "ai_last_ok": "2026-12-24T12:52:01.899932+00:00",
   "alerted": [
-    {
-      "at": "2026-12-16T16:31:53.407316+00:00",
-      "handle": "News: India fintech",
-      "headline": "BHIM to integrate UPI into bank apps for small payments",
-      "tier": 0,
-      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxORlF1YVZKSlBkTFVhNnBRX3U0ckpDWFV3NGpiU3k5amNaamY2VU1nU3ZqSGN2UldsVW5MdmRDT0Q4Slh0RFpUdlRIcWJucktEdTgxTE9ZTkNzeFBXOE93RGtXM1JLcWVLQUxleWVNWE9QNW03VXFaaE5PWFdLTzlIeXJackZ6aVkwMnV0NmY3QmY4cVdTalhKM1JsLTJWdy0zMndiYVBZX2t2ckROYjFQMFlsUFZ6VjhLQS1IaEVVb1Q3YkVEOER0NFlyZkExOGcySjZiMnF5SExrTHI3cjYxSG9iSU1xUdIB7AFBVV95cUxOUU1JWkVBaDd2LTh4czNVUWdJaktFWi10UGRhS2Y2R09lYjFrR2tuX1pxaWwxYWlwM21JanhkX2NNSVBWVTQ2ejZRTWdTOVNkc1RQLTFqekhWMjdyNEhCOG9qSV9zTlJ0MG5aSDg2WElFOGIxc3FGdVMwYmF1bDhHUnNhOGRJNld4TjJmZFF2MzV4aWlXSmJaMWFtbWFlY0dzWnozZXEtOXdMLUlhM0doVlhOMS16U3BlNG43MHZEQjh6S1dQdnpETzM0b0lGVnZxRVMxelRJdHR5X2sxNXVMZ3BQVThRRm4wSTV0Tg?oc=5",
-      "words": [
-        "apps",
-        "banks",
-        "bhim",
-        "looks",
-        "payments",
-        "power",
-        "small",
-        "target",
-        "upi",
-        "value"
-      ]
-    },
     {
       "at": "2026-12-16T16:31:53.407316+00:00",
       "handle": "News: India fintech",
@@ -7445,6 +7426,28 @@
         "payments",
         "routes",
         "upi"
+      ]
+    },
+    {
+      "at": "2026-12-24T12:46:39.585126+00:00",
+      "handle": "Flipkart",
+      "headline": "Flipkart releases Fliptrends 2026 showing growth in smaller cities",
+      "tier": 1,
+      "url": "https://stories.flipkart.com/announcement/fliptrends-2026-smaller-cities-drive-conversational-shopping-and-seller-growth-on-flipkart",
+      "words": [
+        "2026",
+        "article",
+        "cities",
+        "conversational",
+        "drive",
+        "flipkart",
+        "fliptrends",
+        "fliptrends2026",
+        "growth",
+        "published",
+        "seller",
+        "shopping",
+        "smaller"
       ]
     }
   ],
@@ -18022,13 +18025,9 @@
     "health": {
       "down": {}
     },
-    "last_run": "2026-12-24T12:38:02.690124+00:00",
+    "last_run": "2026-12-24T12:49:59.503167+00:00",
     "pib_mark": 2354818,
     "seen": [
-      "gazette:CG-DL-E-09122026-278548",
-      "gazette:CG-DL-E-09122026-278545",
-      "gazette:CG-DL-E-09122026-278544",
-      "gazette:CG-DL-E-09122026-278551",
       "gazette:CG-OR-E-09122026-278553",
       "gazette:CG-DL-E-09122026-278552",
       "gazette:CG-DL-E-09122026-278556",
@@ -20441,6 +20440,7 @@
       "feed:https://www.sebi.gov.in/enforcement/orders/dec-2026/appeal-no-7190-of-2026-filed-by-praveen-kumar-jain_106363.html",
       "feed:https://www.sebi.gov.in/enforcement/orders/dec-2026/appeal-no-7196-of-2026-filed-by-pulkit-prashant_106367.html",
       "page:https://www.pmindia.gov.in/en/news_updates/pm-inaugurates-sadguru-netra-chikitsalaya-in-varanasi-dedicates-it-to-the-people-of-varanasi-purvanchal-and-uttar-pradesh",
+      "page:https://www.mha.gov.in/files/whats_new_documents/DraftHDSMPCIE_24122026.pdf",
       "mea:42063",
       "feed:https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13799&Mode=0",
       "feed:https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13802&Mode=0",
@@ -21010,7 +21010,6 @@
       "mea:42109",
       "mea:42104",
       "mea:42106",
-      "page:https://www.mha.gov.in/files/whats_new_documents/DraftHDSMPCIE_24122026.pdf",
       "watch:bill:25|2026|The Maintenance and Welfare of Parents and Senior Citizens A|introduced",
       "site:ai:UN News|https://news.un.org/feed/view/en/story/2026/12/1169069",
       "mea:42116",
@@ -21024,7 +21023,11 @@
       "mea:42111",
       "mea:42115",
       "page:https://www.pmindia.gov.in/en/news_updates/pm-holds-conversation-with-nepal-prime-minister-balendra-shah-to-review-bilateral-cooperation",
-      "site:ai:UN News|https://news.un.org/feed/view/en/story/2026/12/1169070"
+      "site:ai:UN News|https://news.un.org/feed/view/en/story/2026/12/1169070",
+      "watch:pr:RSC|1025",
+      "watch:bill:12|2025|The Environment (Protection) Amendment Bill, 2025 (Amendment|introduced",
+      "watch:pr:LS|3336",
+      "watch:bill:138|2026|Minimum Support Price Guarantee Bill, 2026.|introduced"
     ],
     "source_failures": {},
     "sources": [
@@ -21119,20 +21122,6 @@
     "nano-banana-pro-preview": "2026-12-08T05:20:02.404319+00:00"
   },
   "handled": [
-    "1797519771655",
-    "1797524191645",
-    "1797267600717",
-    "1797343200584",
-    "1797343200880",
-    "1797479565193",
-    "1797485100307",
-    "1797490531471",
-    "1797494520151",
-    "1797496192230",
-    "1797497094984",
-    "1797497174062",
-    "1797505804764",
-    "1797508200947",
     "1797519600874",
     "1797520101071",
     "1797521925670",
@@ -25548,12 +25537,6 @@
     "1798090926800",
     "1798109588269",
     "1798112102507",
-    "1789652816738",
-    "1789737438332",
-    "1789737438476",
-    "1789737438503",
-    "1789737438931",
-    "1789738328115",
     "1798028191720",
     "1798062256378",
     "1798075484733",
@@ -25563,6 +25546,25 @@
     "1798111862467",
     "1798112379070",
     "1798114033158",
+    "1790573498706",
+    "1795170338390",
+    "1796038726679",
+    "1798031338096",
+    "1798034694869",
+    "1798072246341",
+    "1798075663188",
+    "1798076220241",
+    "1798076906288",
+    "1798077115367",
+    "1798078916174",
+    "1798095617747",
+    "1798105210442",
+    "1798110943658",
+    "1798111575467",
+    "1798112969492",
+    "1798113335242",
+    "1798114871437",
+    "1798114949185",
     "1750840795868",
     "1752163200631",
     "1752580800211",
@@ -26143,6 +26145,12 @@
     "1789631219642",
     "1789631219653",
     "1789637516540",
+    "1789652816738",
+    "1789737438332",
+    "1789737438476",
+    "1789737438503",
+    "1789737438931",
+    "1789738328115",
     "1790056002703",
     "1790177114820",
     "1790179257868",
@@ -26152,7 +26160,6 @@
     "1790400700263",
     "1790525772381",
     "1790525772942",
-    "1790573498706",
     "1790611079525",
     "1790663502453",
     "1790721986391",
@@ -26359,7 +26366,6 @@
     "1795103947594",
     "1795115096324",
     "1795165260241",
-    "1795170338390",
     "1795178755776",
     "1795232752123",
     "1795258800773",
@@ -26394,7 +26400,6 @@
     "1795778583364",
     "1796018486824",
     "1796025600772",
-    "1796038726679",
     "1796040018835",
     "1796043551975",
     "1796047142585",
@@ -26760,14 +26765,12 @@
     "1798028941186",
     "1798030575179",
     "1798030779538",
-    "1798031338096",
     "1798031872333",
     "1798031922422",
     "1798032493055",
     "1798033267974",
     "1798033468976",
     "1798034242254",
-    "1798034694869",
     "1798035000235",
     "1798035539211",
     "1798035616969",
@@ -26809,20 +26812,15 @@
     "1798072200097",
     "1798072200333",
     "1798072200596",
-    "1798072246341",
     "1798072320969",
     "1798072404065",
     "1798074352557",
     "1798074651654",
     "1798074960119",
     "1798074994415",
-    "1798075663188",
     "1798075673834",
-    "1798076220241",
     "1798076580689",
-    "1798076906288",
     "1798077070880",
-    "1798077115367",
     "1798077360331",
     "1798077732717",
     "1798077999096",
@@ -26830,7 +26828,6 @@
     "1798078649921",
     "1798078681014",
     "1798078832664",
-    "1798078916174",
     "1798079034903",
     "1798079048691",
     "1798079232870",
@@ -26908,7 +26905,6 @@
     "1798095168381",
     "1798095396794",
     "1798095417108",
-    "1798095617747",
     "1798095682468",
     "1798095959219",
     "1798096189222",
@@ -26963,7 +26959,6 @@
     "1798104699393",
     "1798105103476",
     "1798105180033",
-    "1798105210442",
     "1798105298391",
     "1798105431940",
     "1798105435968",
@@ -26983,7 +26978,9 @@
     "1798108057909",
     "1798108128645",
     "1798108148012",
+    "1798108200771",
     "1798108260837",
+    "1798108380588",
     "1798108780320",
     "1798108849304",
     "1798108974254",
@@ -26997,11 +26994,9 @@
     "1798110540302",
     "1798110835608",
     "1798110875879",
-    "1798110943658",
     "1798111069439",
     "1798111140071",
     "1798111532652",
-    "1798111575467",
     "1798111680178",
     "1798111711469",
     "1798111759696",
@@ -27011,10 +27006,10 @@
     "1798112379030",
     "1798112408382",
     "1798112506726",
+    "1798112716102",
     "1798112791210",
-    "1798112969492",
+    "1798112825926",
     "1798113240674",
-    "1798113335242",
     "1798113553067",
     "1798113641349",
     "1798113937749",
@@ -27022,8 +27017,16 @@
     "1798114098816",
     "1798114446384",
     "1798114555643",
-    "1798114871437",
-    "1798114949185",
+    "1798114949330",
+    "1798114968437",
+    "1798115289506",
+    "1798115424595",
+    "1798115509103",
+    "1798115776040",
+    "1798115780246",
+    "1798115880598",
+    "1798116002073",
+    "1798116354918",
     "2344201",
     "2344284",
     "2344307",
@@ -27121,7 +27124,7 @@
     "2354715"
   ],
   "last_digest_hour": "2026-12-24T18",
-  "last_success": "2026-12-24T12:34:01.938484+00:00",
+  "last_success": "2026-12-24T12:46:39.706858+00:00",
   "national": {
     "alerted": [
       {
@@ -37819,13 +37822,9 @@
     "health": {
       "down": {}
     },
-    "last_run": "2026-12-24T12:36:47.384591+00:00",
+    "last_run": "2026-12-24T12:49:24.438645+00:00",
     "pib_mark": 2354818,
     "seen": [
-      "feed:http://www.niti.gov.in/node/2470",
-      "feed:https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64172",
-      "feed:https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64171",
-      "feed:https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64173",
       "feed:https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64174",
       "feed:https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64175",
       "feed:https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64176",
@@ -40192,6 +40191,7 @@
       "feed:https://www.sebi.gov.in/enforcement/orders/dec-2026/appeal-no-7196-of-2026-filed-by-pulkit-prashant_106367.html",
       "feed:https://www.sebi.gov.in/enforcement/orders/dec-2026/appeal-no-7190-of-2026-filed-by-praveen-kumar-jain_106363.html",
       "page:https://www.pmindia.gov.in/en/news_updates/pm-inaugurates-sadguru-netra-chikitsalaya-in-varanasi-dedicates-it-to-the-people-of-varanasi-purvanchal-and-uttar-pradesh",
+      "page:https://www.mha.gov.in/files/whats_new_documents/DraftHDSMPCIE_24122026.pdf",
       "mea:42063",
       "page:https://internal.imd.gov.in/press_release/20261112_pr_5483.pdf",
       "page:https://internal.imd.gov.in/press_release/20261112_pr_5485.pdf",
@@ -40817,11 +40817,14 @@
       "mea:42115",
       "mea:42111",
       "mea:42113",
-      "page:https://www.mha.gov.in/files/whats_new_documents/DraftHDSMPCIE_24122026.pdf",
       "mea:42106",
       "mea:42116",
       "site:ai:UN News|https://news.un.org/feed/view/en/story/2026/12/1169070",
-      "mea:42109"
+      "mea:42109",
+      "watch:pr:LS|3336",
+      "watch:pr:RSC|1025",
+      "watch:bill:12|2025|The Environment (Protection) Amendment Bill, 2025 (Amendment|introduced",
+      "watch:bill:138|2026|Minimum Support Price Guarantee Bill, 2026.|introduced"
     ],
     "source_failures": {},
     "sources": [
@@ -40880,7 +40883,26 @@
       "site: WTO"
     ]
   },
-  "news_queue": [],
+  "news_queue": [
+    {
+      "headline": "Microsoft warns AI-powered cyberattacks can now cost just $30",
+      "post": {
+        "created_at": "2026-12-24T12:40:02+00:00",
+        "handle": "News: Big tech platforms",
+        "id": "1798116002073",
+        "is_reply": false,
+        "is_repost": false,
+        "likes": 0,
+        "origin": "YourStory",
+        "reposts": 0,
+        "text": "AI-powered attacks can now cost just $30, Microsoft warns",
+        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOWmFBaDJVcS1Kc09uOEdNTGdfNWRDeFNJcmIya1U4LXg3dWpTV2xfSWVmMDZPS2VqWTJUMVpYM0lnRlkzMDJvcVdqM08tVDBVanBMaFQ0cWs5ckdLdXBfbUk5eUM5eXU3Sm9mSkhxdEdwRGsweWUwa2RhNmQ3SnlPS2U2bnBfSThL?oc=5"
+      },
+      "queued_at": "2026-12-24T12:46:39.630329+00:00",
+      "score": 8.0,
+      "why": "Major disclosure by a major AI company on threat intelligence and AI misuse."
+    }
+  ],
   "page_links": {
     "Airtel": {
       "https://www.airtel.in/press-release/01-2016/airtel-expands-its-4g-footprint-across-15-towns-in-punjab-for-mobile-customers": "2026-09-17T07:46:50.716356+00:00",
@@ -41681,6 +41703,7 @@
       "https://stories.flipkart.com/announcement/flipkart-ventures-backs-alive-and-keploy-supporting-ai-led-innovation-in-india": "2026-09-28T05:31:38.900084+00:00",
       "https://stories.flipkart.com/announcement/flipkarts-big-billion-days-brings-in-more-users-across-categories": "2026-10-21T13:01:34.075751+00:00",
       "https://stories.flipkart.com/announcement/flipkarts-big-billion-days-returns-for-its-13th-edition": "2026-10-06T09:02:01.775676+00:00",
+      "https://stories.flipkart.com/announcement/fliptrends-2026-smaller-cities-drive-conversational-shopping-and-seller-growth-on-flipkart": "2026-12-24T12:45:54.648159+00:00",
       "https://stories.flipkart.com/announcement/india-logs-on-for-the-big-billion-days-flipkart-records-63-million-concurrent-users-as-the-festive-season-opens": "2026-10-09T13:16:24.807424+00:00",
       "https://stories.flipkart.com/announcement/kalyan-krishnamurthy-to-leave-flipkart-after-more-than-eleven-years-with-the-company": "2026-11-25T08:45:52.474595+00:00",
       "https://stories.flipkart.com/announcement/rohit-bhagat-named-executive-chair-and-ceo-of-flipkart-group": "2026-12-03T05:01:27.846317+00:00",
@@ -42170,9 +42193,9 @@
     "bse vodafone idea": 1790014934582,
     "bse wipro": 1789752283470,
     "bse zaggle": 1789743436158,
-    "capgemini": 1797831550845,
+    "capgemini": 1798115780246,
     "cognizant": 1797532269908,
-    "flipkart": 1796886092669,
+    "flipkart": 1798116354918,
     "google": 1797991200856,
     "google cloud": 1798009200496,
     "google deepmind": 1797948166401,
@@ -42188,21 +42211,21 @@
     "microsoft service status": 1797260489873,
     "mistral ai": 1797940842600,
     "naukri": 1798017000592,
-    "news: big tech platforms": 1798114446384,
-    "news: consumer internet india": 1798114871437,
-    "news: global ai": 1798114555643,
+    "news: big tech platforms": 1798116002073,
+    "news: consumer internet india": 1798114968437,
+    "news: global ai": 1798115880598,
     "news: global chips": 1798111980722,
     "news: global it services": 1798108260837,
     "news: india ai deeptech": 1798111069439,
     "news: india edtech gaming": 1798100681786,
-    "news: india fintech": 1798113553067,
+    "news: india fintech": 1798115289506,
     "news: india semiconductors": 1798093377776,
-    "news: india tech policy": 1798114949185,
+    "news: india tech policy": 1798114949330,
     "news: india telecom": 1798113937749,
     "news: indian it majors": 1798112969492,
     "news: indian it midcaps": 1798110875879,
     "news: pib releases": 1790159940641,
-    "news: tech leaders": 1798112506726,
+    "news: tech leaders": 1798115880598,
     "nvidia": 1797267657467,
     "nvidia blog": 1797526835953,
     "openai": 1797984000913,
@@ -42229,9 +42252,7 @@
     "zoho": 1798043689134
   },
   "source_health": {
-    "down": {
-      "Tata Electronics": "2026-12-24T12:31:53.175885+00:00"
-    }
+    "down": {}
   },
   "starlink_faq": {
     "articles": {
@@ -56418,7 +56439,7 @@
         ]
       }
     },
-    "at": "2026-12-24T18:08:58.933436+05:30",
+    "at": "2026-12-24T18:20:54.195167+05:30",
     "missing": {},
     "pending": []
   },
@@ -56441,17 +56462,17 @@
       "e-Gazette - MHA extraordinary",
       "e-Gazette - MeitY"
     ],
-    "last_server_run": "2026-12-24T12:34:03.422704+00:00",
+    "last_server_run": "2026-12-24T12:46:41.393687+00:00",
     "pages": {
       "https://www.enforcementdirectorate.gov.in/performance/performance-summary/": {
-        "checked": "2026-12-24T10:48:36.890321+00:00",
+        "checked": "2026-12-24T12:48:58.548600+00:00",
         "hash": "eac6b26a5cd6e9ac7f267bd88ce76f760e742c7852c6a223196cc04a575ff6ef",
         "lines": [
           "Sr.No | Title | Download"
         ]
       },
       "https://www.enforcementdirectorate.gov.in/performance/restitution-of-properties-assets/": {
-        "checked": "2026-12-24T10:48:26.740507+00:00",
+        "checked": "2026-12-24T12:48:50.224815+00:00",
         "hash": "88793739bdcf07239f85ad34eee8d947949c2cfb6c21d6adfb508d886f688b07",
         "lines": [
           "Sr. No. | Case Details | Quantum of Assets Restored (Rs. in Crore)",
@@ -56527,7 +56548,7 @@
         ]
       },
       "https://www.enforcementdirectorate.gov.in/performance/statistics/": {
-        "checked": "2026-12-24T10:48:31.656146+00:00",
+        "checked": "2026-12-24T12:48:54.086337+00:00",
         "hash": "7b3e28ce1fe3d4144d3c2ac8b8d392784ab8ea0889dd610a2bcd2c4902c1f6fe",
         "lines": [
           "Key details of PMLA cases up to 31.03.2026",
@@ -56581,11 +56602,11 @@
       },
       "last": {
         "calendar": "2026-12-24T08:46:49.149123+00:00",
-        "ls_reports": "2026-12-24T10:48:07.540311+00:00",
-        "rs_committee_press": "2026-12-24T10:48:20.644935+00:00",
-        "rs_press": "2026-12-24T10:48:14.895178+00:00",
-        "rs_reports": "2026-12-24T10:48:11.301574+00:00",
-        "rs_updates": "2026-12-24T10:48:21.992690+00:00"
+        "ls_reports": "2026-12-24T12:48:30.865866+00:00",
+        "rs_committee_press": "2026-12-24T12:48:44.227177+00:00",
+        "rs_press": "2026-12-24T12:48:39.018634+00:00",
+        "rs_reports": "2026-12-24T12:48:34.078524+00:00",
+        "rs_updates": "2026-12-24T12:48:45.826653+00:00"
       }
     },
     "scanned": [
@@ -59892,49 +59913,15 @@
       "bill:164|2026|THE INTEGRATED GOODS AND SERVICES TAX (AMENDMENT) BILL, 2026|passed-ls",
       "bill:165|2026|THE UNION TERRITORY GOODS AND SERVICES TAX (AMENDMENT) BILL,|passed-ls",
       "bill:C|2026|The National Capital Territory of Delhi Laws (Special Provis|passed-ls",
-      "bill:25|2026|The Maintenance and Welfare of Parents and Senior Citizens A|introduced"
+      "bill:25|2026|The Maintenance and Welfare of Parents and Senior Citizens A|introduced",
+      "bill:138|2026|Minimum Support Price Guarantee Bill, 2026.|introduced",
+      "bill:12|2025|The Environment (Protection) Amendment Bill, 2025 (Amendment|introduced",
+      "pr:LS|3336",
+      "pr:RSC|1025"
     ]
   },
   "x_test": {
     "alerted": [
-      {
-        "at": "2026-12-19T08:32:56.375389+00:00",
-        "headline": "Madras High Court opens family waqf graveyard to all Muslims",
-        "url": "https://x.com/barandbench/status/2134202798535577674",
-        "words": [
-          "8gz0hrmhwi",
-          "all",
-          "barandbench",
-          "burial",
-          "court",
-          "family",
-          "familys",
-          "graveyard",
-          "here",
-          "high",
-          "https",
-          "litigation",
-          "madras",
-          "muslims",
-          "news",
-          "opens",
-          "read",
-          "shortage",
-          "space",
-          "waqf",
-          "www"
-        ]
-      },
-      {
-        "at": "2026-12-19T08:32:56.375389+00:00",
-        "headline": "CAG report exposes massive tender irregularities in Uttar Pradesh",
-        "url": "https://x.com/Jairam_Ramesh/status/2134203360131923981",
-        "words": [
-          "2018",
-          "2023",
-          "cag"
-        ]
-      },
       {
         "at": "2026-12-19T08:47:38.470763+00:00",
         "headline": "Delhi court orders police to register FIR regarding Sonia Gandhi's electoral roll entry",
@@ -71167,30 +71154,66 @@
           "under",
           "worth"
         ]
+      },
+      {
+        "at": "2026-12-24T12:49:42.494012+00:00",
+        "headline": "Income Tax Appellate Tribunal cancels 12,057 crore tax addition for Tata Sons",
+        "url": "https://x.com/barandbench/status/2136079739005882448",
+        "words": [
+          "057",
+          "12057",
+          "additions",
+          "aside",
+          "barandbench",
+          "dispute",
+          "dividend",
+          "here",
+          "https",
+          "income",
+          "itat",
+          "litigation",
+          "news",
+          "read",
+          "sets",
+          "sons",
+          "tata",
+          "tax",
+          "www",
+          "yokkwl8bzp"
+        ]
+      },
+      {
+        "at": "2026-12-24T12:49:42.494012+00:00",
+        "headline": "CBI files chargesheets against 12 individuals and four companies for housing fraud",
+        "url": "https://x.com/CBIHeadquarters/status/2136078403648585966",
+        "words": [
+          "against",
+          "cbi",
+          "chargesheets",
+          "cheating",
+          "companies",
+          "crackdown",
+          "files",
+          "four",
+          "fraud",
+          "homebuyers",
+          "housing",
+          "https",
+          "individuals",
+          "intensifies",
+          "lenders",
+          "more",
+          "nerta4yde6",
+          "punjab",
+          "rajasthan",
+          "two"
+        ]
       }
     ],
     "gazette_scanned": [],
     "health": {},
-    "last_run": "2026-12-24T12:37:14.341645+00:00",
+    "last_run": "2026-12-24T12:49:42.494265+00:00",
     "seen": [
-      "x:2134986516493672479",
-      "x:2134986911424901267",
-      "x:2134987035467510118",
-      "x:2134987118946779576",
-      "x:2134987134394421475",
-      "x:2134987479057158289",
-      "x:2134987587937013789",
-      "x:2134987671064002749",
-      "x:2134987843026268168",
-      "x:2134987851876237534",
-      "x:2134988097456931154",
-      "x:2134988244500750596",
-      "x:2134988754129723624",
-      "x:2134989230304887107",
-      "x:2134989426271129981",
-      "x:2134989540482039927",
-      "x:2134989542969254299",
-      "x:2134989736897110512",
       "x:2134989765053133285",
       "x:2134989769184776250",
       "x:2134989817490690438",
@@ -74172,7 +74195,25 @@
       "x:2136077342468645178",
       "x:2136077416405803366",
       "x:2136077547477815718",
-      "x:2136077784397308135"
+      "x:2136077784397308135",
+      "x:2136078003147092208",
+      "x:2136078403648585966",
+      "x:2136078605432308024",
+      "x:2136078666715299894",
+      "x:2136078786676555819",
+      "x:2136078918071488888",
+      "x:2136079024074154435",
+      "x:2136079104256647458",
+      "x:2136079251724230860",
+      "x:2136079348801392777",
+      "x:2136079621431128344",
+      "x:2136079739005882448",
+      "x:2136080175481888964",
+      "x:2136081328865251693",
+      "x:2136081334166777986",
+      "x:2136081387040170347",
+      "x:2136081474818347322",
+      "x:2136081533148823803"
     ],
     "source_failures": {},
     "sources": []
