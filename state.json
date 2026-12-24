@@ -1,139 +1,7 @@
 {
   "ai_last_fail": "2026-12-23T09:13:55.681767+00:00",
-  "ai_last_ok": "2026-12-24T04:19:14.244277+00:00",
+  "ai_last_ok": "2026-12-24T04:36:22.263952+00:00",
   "alerted": [
-    {
-      "at": "2026-12-16T07:31:56.500080+00:00",
-      "handle": "News: India fintech",
-      "headline": "NPCI integrates MyUPI with 12 payment apps",
-      "tier": 0,
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNVkJDdGNYTzk1b1RGMnZLazB1QlpIT3U1enBOTjRyVlFUOFpOaDFZeDZMaU83YTJ5RktwZUEzU1M0ZFgwTDN1dDlmWUpGNG41dUYwNHBDS1hyYk5QaDEyMTZnbG9nOE83S2JiSTJwamxPcHBmS3BPTTRpeTQ2bnBKR3ZCVXhLd00wTWlHeQ?oc=5",
-      "words": [
-        "absent",
-        "amazon",
-        "apps",
-        "cred",
-        "google",
-        "integrates",
-        "myupi",
-        "npci",
-        "pay",
-        "payment"
-      ]
-    },
-    {
-      "at": "2026-12-16T07:31:56.500080+00:00",
-      "handle": "News: India tech policy",
-      "headline": "MeitY-backed centre in Dehradun to help startups",
-      "tier": 0,
-      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQTkdtdWVTMEV2TVZxRk8tTjdianMtWHZ4Y0ZIbWpBV0FCR0tuV1VtTjJ1dmtFN1MwRUEyV2dmV0sxR2pibHlheTNoQTZZNFI3ZmtuTkotN3JqNW90YzRkMDBLYWlwYXF4NG9WUDQtYkppVVplNjlkcnNMbFMyTXVNUnY5U3Q1Tml4Vng0V3d3ZU9kakVRbF9hUjQ0aTFNNGJ4d2ZBQ1Z4VnZyZm5JREVCQkktOHVnNi1QNDhEZ2todnE2NG10MC1GZnRYNE1qVHhlUDhCNGFtMUJudmcwaVZZ0gHkAUFVX3lxTE5vTXRXdXBOTXBOQkNERkhXdFNKNlpfeUJka3BnVzhkZDItLU5fREM5Skp4UGVQdWo4UlFiZnVndzBhNGRGbElxV2pVX245WEpnR0FTVC1kZEl0S1ZGVG5ORkJqZ0hwWU1QbXpyM1NhcmVuVzBpZC1PdEFXN3dCR1Noam0yN2w3aE50QTgyelFFYUh6T040WXM4b2Vud1FhTWJLOFNWS2twR0NrbHRKSFFMRTItVUFWSHMwZDc5cV9RV0d0ZGJVVndKQXFCUjJNVXZTbExqLWVzeDRDc0lGc0lFYlJmLQ?oc=5",
-      "words": [
-        "backed",
-        "build",
-        "centre",
-        "dehradun",
-        "help",
-        "indigenous",
-        "industry",
-        "meity",
-        "startups",
-        "technologies"
-      ]
-    },
-    {
-      "at": "2026-12-16T07:31:56.500080+00:00",
-      "handle": "News: India edtech gaming",
-      "headline": "Assam govt partners with PhysicsWallah for exam coaching",
-      "tier": 0,
-      "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPT2l0T2RPaS1ZVk1jSUJxUmY0c3dRLUxBYzFJemwtWTcwX2l4QWRvMkw5b21YNnkzLVJaWFgzbVVzY2VfSWdMeWdrM3M2VndtTjhqLXpaMHlVanpyVmdCcEZzMzVsT2pDaGJxZ29rMjhmb2JxMDc2NElNdzBDMTVXTjYzR3JxamY4WnhiWFhMUFUtZ2E5UnAwb2ZGOUFlRHRLdWtpSkRRVkZCZ0hZa0RNbXZSNVQ0bDR4N3RjSWl1QnA4bk1wMXg3TXdyakE4ZWJUZE5YMHBiNWY3d3ZaZWhMU2xVV1Y3VnVGNlViRmJld2JEakJEWHRLd1Z2MFh5QjlPaFVGTg?oc=5",
-      "words": [
-        "assam",
-        "board",
-        "classes",
-        "coaching",
-        "exam",
-        "govt",
-        "jee",
-        "neet",
-        "partners",
-        "physicswallah",
-        "provide",
-        "students"
-      ]
-    },
-    {
-      "at": "2026-12-16T09:31:42.717700+00:00",
-      "handle": "News: Global AI",
-      "headline": "Anthropic reports AI agents outnumber employees by 8 to 1",
-      "tier": 0,
-      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNTW95ZllGSlBpTUFKQkc2TEJOS3ZDSU9CdjZLcWxsM1FMX2lVcjY5QTBjUnZWc3VnMFN3NmdCX1NPeW85YmwzVWRuYl9BTy15OUxFNFkta1E1ZWlLN0ZCSUZKZmp2WEQ5VEJKSlNBdGdQd2dQbWVrUWxTY0xMOEhwYkRlYzdtRkNfMG1KU0ktSjNFUTQzbzd5bDlkLXhSakFKNGlEc2RoY2JwRXMtX2htWDI1LVVvdUZDU1BVWXRqTkUwelFHOGRxX2hnNE9tWUlqcUxINHN4RDfSAd4BQVVfeXFMUDd3WDlER0RFSmlXSy1kLXBicjVHN2NibTVKc3NPUjlyS0s4RHlRaEpkV1FfbVUwRm1Qd2lCazVweHFMWVkzT2NBUUZUSDUxb25pdjV1WE41alllakgycHJERW1iUzhNNFVuWEljcll2YXVZdXVtSktKQ3BRTHk5YUVnc0JWYkk2MjdGXzJFQVdGUExSaHMxMjJOeXpPdEx1N25aUGtkbk8tNmEtb2J1NTRIWGNEbUstWV9ZOUY2bS0yaDFNR2Zaa1k5Y0g1SG1hOXdTZVFyX1ZXOFlWQkV3?oc=5",
-      "words": [
-        "agents",
-        "anthropic",
-        "employees",
-        "more",
-        "now",
-        "outnumbering",
-        "work"
-      ]
-    },
-    {
-      "at": "2026-12-16T09:31:42.717700+00:00",
-      "handle": "News: Consumer internet India",
-      "headline": "Nykaa targets \u20b95,500 crore beauty portfolio with expansion into fragrances",
-      "tier": 0,
-      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPVTdHY0hRX2pOOHljUHU4NjlGN3Rva2JqM2l6dXh1c3lUdDBxZzJyTTIwNHZOMndneEQzV1lvX2ozQWE4RzJBbDFyMzlQSkM2eWRMclVtZkRVSTNzWXBoWTlJN2NXdEU2THVzU3dTbnEzMmwwUFpYcVpzY0VDMUxaeE5ENUdMbzlMc0N4U3ctenJibld3Y2xXN0JNem9pMUt5Y0l6S25FSl9XUlJWS3pPN0Q0UkNwektzMWh6NzV3c2gtTUh1enJwN2pOR3VCZGNtYmpqV3hEQ2xZR1A1b0dfdNIB4AFBVV95cUxPVTdHY0hRX2pOOHljUHU4NjlGN3Rva2JqM2l6dXh1c3lUdDBxZzJyTTIwNHZOMndneEQzV1lvX2ozQWE4RzJBbDFyMzlQSkM2eWRMclVtZkRVSTNzWXBoWTlJN2NXdEU2THVzU3dTbnEzMmwwUFpYcVpzY0VDMUxaeE5ENUdMbzlMc0N4U3ctenJibld3Y2xXN0JNem9pMUt5Y0l6S25FSl9XUlJWS3pPN0Q0UkNwektzMWh6NzV3c2gtTUh1enJwN2pOR3VCZGNtYmpqV3hEQ2xZR1A1b0dfdA?oc=5",
-      "words": [
-        "500",
-        "beauty",
-        "bet",
-        "big",
-        "emerge",
-        "eyes",
-        "fragrances",
-        "next",
-        "nykaa",
-        "portfolio"
-      ]
-    },
-    {
-      "at": "2026-12-16T10:31:56.556310+00:00",
-      "handle": "News: Indian IT majors",
-      "headline": "TCS-AMD study finds 86% of AI-using manufacturers see margin improvement",
-      "tier": 0,
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxORFhUNnVPLVF2T0VIZFp2VnZxM3VjMkhYRTVZTG5vb1ZJNWpjUXpKXzdHbGlCUm4wZ0FoNmM4S25zakgyVlZkeWZaZ09MVWZTTU9VQVgxa1N2VHRHNHRBS0dQdEllTDJoZzdnUVY3b3ZCeksxekhYVm1md2tIMjFUaXJBQUlXLWZMeWRRZEcxeGRNZ2FLbnpJNzltUDlXSGdBaC1kYkEwMVduWDNObDBDcS05bE43QUd0Um4wZE9DUFFsU3dzTk1ER3E4cWNXbUNXdVBDU3J30gHbAUFVX3lxTE9qbVlUcGgwdVVJaVNHT0NEVjhNLU9nM1IxcE51UTc4aURBQUQzdUMzTEJReVpWcFhfMG1lc0VOVWczTE14RUJjQTB5U3VVZm82cUNFSHpLRWNLa0Q3RDVFdEY2WHhORE1xMGZWMWJ3eUJjZHduTGp0ZU9kSUIxZVc4QktQWXJsOTdBUGpodGw4cEVITWZDaU1xMVJPa1g5Y0NROXpMam1uNjZfRVdaNWU5UzlycE1YUThEWnlaNVNCemdVTGlDNnM5eVUzQlVpcWxHcUo3QXNGUGdjYw?oc=5",
-      "words": [
-        "amd",
-        "improvement",
-        "manufacturers",
-        "margin",
-        "see",
-        "study",
-        "tcs",
-        "using"
-      ]
-    },
-    {
-      "at": "2026-12-16T10:31:56.556310+00:00",
-      "handle": "News: Indian IT majors",
-      "headline": "BITS Pilani WILP partners with HCLTech for B.Tech programs",
-      "tier": 0,
-      "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNTlVuaHNsYUlnZ0ZWQlhCTXVCa1E1R056eTB1eE1icXVDa1RtNXVXa0dfRnhYN1RCZElWZV93WmZuSDR2RkhSbW1OSW44VXBwRGlQaE1obHJLekl1d2xySzQtdmYwckVQM2d1dXc2OXpHa2ZXUGxOak9BM2g2ang1VmROcW83aWdVWWNYMVN6MDRZal9Nb3lqTmRTNUxPRVVSWkl2Ync5cnl6Mm5mdmJkYVpEdG4xUmJWanlZdHNMbXZYalJnWUphSUFscS0wNEVmTndBcFBoUlNZS3o0U2kyZTBsMk0tczdhT3hjenVnOHZsRkxtQW44UGhsRENMaG9o0gGGAkFVX3lxTE5sYTBqY003T0h4ZjBCNk9PaHhuMWgyNTVhendINnBUWWpwOERuTVB5Q3Y5NndBUXRaa0dUdElvX1pQakMyZlo1cGZ3OF9LY0dQaGxPVm5DS1U1RWRpcElLRnB5MlJjZUdTX2lETXNUNDVUVkJHc0I1ZEpmNjJ0UnUxa0N3MlQ0SHhOREFkdlhrTkthU2VMOHo5MmhXcTRVMGZVY2o4YjBySzByY3dVaC1QeTdoOXdKWWdIYmhlc0c5YVFzZlpwWUtMVWJTOEJoYkZhMmlOUVB3VUprblppVjFvSjV1X2xteHZReWF2THZLZzA0UmlrMHFLODg5X2ZXcHllMXh4aGc?oc=5",
-      "words": [
-        "bits",
-        "collaborates",
-        "hcltech",
-        "hindustan",
-        "intelligent",
-        "launch",
-        "pilani",
-        "programs",
-        "systems",
-        "tech",
-        "times",
-        "wilp"
-      ]
-    },
     {
       "at": "2026-12-16T10:31:56.556310+00:00",
       "handle": "News: India semiconductors",
@@ -7438,6 +7306,138 @@
         "sam",
         "systems",
         "wants"
+      ]
+    },
+    {
+      "at": "2026-12-24T04:31:48.792854+00:00",
+      "handle": "News: Big tech platforms",
+      "headline": "Microsoft reveals how hackers use AI agents in cyberattacks",
+      "tier": 0,
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOSlh1OW1pQ1FMcmVQdWxvb3hiREU0czg5TFB3RXhBSV9raWluUHdyalpwY1ZEX1UtTDhXbXFuX3ctWFl2NEtZdllzcEJyMHR1azBka0Q2bktUNkRJX2dTcHltSXNDNUdEbW5IcnJxNkdaWmFOOFZOWXdjTTFLQmk4Z3BYSWwzVmZZX25JWUdSemE3a2x2dVpZMUJaZWdQbGQ1bEZULS02M3RaVUJ6ZlZTbVRtVE1aeDRUUmkyNG52NnBONkFvbXZETzdn?oc=5",
+      "words": [
+        "agents",
+        "behind",
+        "cyberattack",
+        "hackers",
+        "microsoft",
+        "prompts",
+        "reveals",
+        "using"
+      ]
+    },
+    {
+      "at": "2026-12-24T04:31:48.792854+00:00",
+      "handle": "News: India fintech",
+      "headline": "Paytm and Pine Labs fall as UPI MDR rollout deferred",
+      "tier": 0,
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOelpYc3hYb25veEJPNmZGYnpSalBlcDFrSTVTUDBoSHU0ejJwR3BPNE5taHpsZVNYcnNiUG1WWkc5M0lLNE42STJzLU1lR2dYRXloQkJCUVJUbHlVZmh4aVE5bFlGUjdKWlIyZHdhakVob0tQUnF5TDVoRExkUU50QWVVMlpXNnp6X042SFVDb1kxMXlRWjdPb3U3V1UybXJkUFRRc3RwVkpScEdrVFRVUVJULXd2dW1kajdWTWw0T0ZRRlF5NW00dzJ3NE54OXVFc3hWUTlBSdIB3AFBVV95cUxNNzNSQWRLM2dTRjh2aXI5cldvN3loSFZwN2dGNmJDck9PV0lJME5ackM0V3VGRFJtNG5IT3NfczdwOUg1R0laVWswOS1BTE55STZzakMxWXRoMTVFLXFuX0lka0pSWmlfVkZXS3lNYzUyeGo4dTlSTWdoZm1wVWZ1V2xSSnpXcEhYby03NFQ1NVFmNVJyUXUtRFVpNDFlMzRxOVdKeHNqdlpIT3lyZ1U4b29WY1FMQVE1SE8zX29jTC04UVZla3lYVWtIWU5PeEc2azd4bXczZzRhX0NZ?oc=5",
+      "words": [
+        "centre",
+        "confirms",
+        "deferred",
+        "fall",
+        "labs",
+        "mdr",
+        "paytm",
+        "pine",
+        "rollout",
+        "upi"
+      ]
+    },
+    {
+      "at": "2026-12-24T04:31:48.792854+00:00",
+      "handle": "News: Big tech platforms",
+      "headline": "Microsoft warns AI reduces cyberattack costs for hackers",
+      "tier": 0,
+      "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQMjRFQXA5VXZPWlVjZy1oV2ZQMkFnQWI3NkFlcVdvMXVwQWh6UkpZOFpzMEhEdFV0SkxzdHkyM29aYnVraFpoYmFUZy0wV3cxUlJFWE81MzVsZTFLS1RaWnd1UTF5N3k5VFZKODFfX1VlWm9xeTc5SXBjNE9oQWFLZk5rN09jWnVhbU5vNmZpaEg1cTVzUGlHcmJMcldsN2xSRl9SQ3U1ZFZjc291bmFQa3ZwcUJYQ2FyVEh5bUZERTNQMTJhYi1sVV9kWHJGMG9GYW5HTGlhSS12cUthazZRWDY0TkNsdnluT2xVeHBUc0FRdnJ3MlFycVo2ME00c1Aw0gGGAkFVX3lxTFBfeVhNaVJsWTc1d0QwMXlxdGlmazJPcWd5ajc5SkxJRXpCaFF5cGZOaHJFdjNZQ1piczdWTVNuVE15V3Q2Y0g1ZlQya3NLdzBodlNFekVKUmMzaS1RU1oybmRkSGJZeWpMdjU4Ujl3aXB5UG5nZmQwVVMtYUZ6WTlXUDltTkNuSnkzeFpRckFhblc5MEtpUHhKd1dMSUktMTBEcnVCZjl0NjRrS3owTFBRSUctVHp3VlVVd2V4NGE2QkxEMFdFbWJzS2tyR1BrZzBEY0ZCdUFMNW5RQnNCNm5fSUd3VXdwWjk2TUgtbXdEQXRvR1l5dkFDRVZUa1NYRjgyZnJkUWc?oc=5",
+      "words": [
+        "allows",
+        "cost",
+        "cuts",
+        "cyberattacks",
+        "hackers",
+        "institutions",
+        "just",
+        "microsoft",
+        "multiple",
+        "target"
+      ]
+    },
+    {
+      "at": "2026-12-24T04:31:48.792854+00:00",
+      "handle": "News: India fintech",
+      "headline": "RBI, DFS, and NPCI hold cyber workshops and set March deadline",
+      "tier": 0,
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQRmV2c0drNDVtYS04Yk02c2M4bGhUcmw3QmVwT21vSHhhVW50VTdYZTZuR0xkcGtwS01LUDhEZDhkVlhlcktqMzljdGZzZkF6Z003YnJ6cVhLNDVja2FaYjc5NkVMa0EwekhxYXc3OE5ZWGlmOGl6NjVYX2Z4ZjJLamNEYVdtNTgxSEVZUHF3OG1vdThUS1lhU0I3VjdBOUhmcXRrSXdrZ1BhdXVHZ1ZYRldSRURzZGJkTU5qOFNhc0JRYU82aXdMcFRTY2bSAdIBQVVfeXFMTTV5c3FyZzhBbHZhNXNzZUtrWGR3YVJyaUYyak5fbnNOVko0N05LeDNfZ0RnVWlRczBZY1BOV1g2UWpnSlZ3Nm5OR1NvSzBkNW9jZ25LSU1DLUJXbmtrYU12T1FiVzVrNW9hVENsXzNPeWJUTUdvWndZbGZ4Qi1JWno4UzQ0Ri0zNWpxdkx3OFBCVWpuaXdUdDZrcDYyd3B3d0xiZENWNXVNSnZNclVmNWlqTUluYUdZaVdLaUpoZG5ZejdZTEhRNk1WUVRTQTZWZ2dR?oc=5",
+      "words": [
+        "asked",
+        "banks",
+        "cyber",
+        "dfs",
+        "exclusive",
+        "hold",
+        "march",
+        "non",
+        "npci",
+        "rbi",
+        "sources",
+        "steps",
+        "take",
+        "workshops"
+      ]
+    },
+    {
+      "at": "2026-12-24T04:31:48.792854+00:00",
+      "handle": "News: Global AI",
+      "headline": "OpenAI Resumes Use of Experimental AI Under Stronger Controls",
+      "tier": 0,
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPc1ZOd2RnUzM4VVpqOHNweHlVcEdvV1lFVENHSU85U2VzdU5QMHVBMnF3STNlVDBrZm9KWUdEQV9KdzNIRkUwbjBpVXBWZld6cWNjT1YyMDJDZGRJMl9SQ2doTUhGb0tZV3hMSlNudFhLS3NlcGFuMkZrMzgtWFZ0QUJCMXF4RVI0SVF6d2VkN1F1QzRMV2J4dUxPTTV4S0ZRdTlNcDZEeUxKZ1lHWW9SZjZB?oc=5",
+      "words": [
+        "controls",
+        "experimental",
+        "openai",
+        "resumes",
+        "stronger",
+        "under",
+        "use"
+      ]
+    },
+    {
+      "at": "2026-12-24T04:31:48.792854+00:00",
+      "handle": "News: India AI deeptech",
+      "headline": "Vishal Sikka warns India IT services and SaaS models over AI",
+      "tier": 0,
+      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQWXNXcWJmdXFfS2JNcElfN1NlUWg3U2g3d2NPakVKd1c2TmVaVk43VjhXWlFycXNKaVltamRsb0s0eXN1R3NBRVNhQlM2Uzg3WnVoMTE0WU41aU10UWYtR2ZZWjhLa25acXpYZUdjZENMWUlzVElibVRQWjFaM0xfNjhTWXdRblpqNlNmZ0FvdmZzcEtYNEppanZOWXhEWFJpYm4tR2Q2ME5UZEZHajZGZDFtZVpNd04tdUxzT2tNTzJIY2xLcFlWeDVkWnpGaktDWFh5Ri1yNDRjcmFSNV9OdWtLcDhyLTE2U1Mw0gHwAUFVX3lxTE9MUE0zYWVKY2QxVGVqaG1qRnRTRFREbnhMTWg2ak9OUmNtZ0pvTGR2ajB0TkY5c3JHY2FUMzhnbl8zcWdKZTJJZEV6aDl1ZEtMdTI0NkNRX2dxTEgyVWdJQ0JlMmJTOFQ0N19IbGdYN3l6Y0d5ekNSTGtnZU1EcmpKNTVZSjAtb2o3elRTbGt2eVotX19MMzNEZ2hZdXhibkhsZTNZTXVUMlhMdDJ5NFV2REwwNi1RMlk3djNldDlZRGN3OHpnMDNNZWwtSmNyWktJUmdKVnVCSlNnbVVMR1Eza1RUd2NoZnB2MjZUVTktOA?oc=5",
+      "words": [
+        "chief",
+        "infosys",
+        "models",
+        "notice",
+        "puts",
+        "saas",
+        "services",
+        "sikka",
+        "vishal"
+      ]
+    },
+    {
+      "at": "2026-12-24T04:31:48.792854+00:00",
+      "handle": "News: Big tech platforms",
+      "headline": "Apple issues security update for iPhones, iPads, and Macs",
+      "tier": 0,
+      "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxOMHhXbmQzSzlkRDhDSW9zMkFYVFdWRzFLbHpaTmNkR3d2ZDlDMUItdXhNLVhHRWdBS0FObDI2cEhXMmVBVGpDRnM0M0JIUVdVY2g5RnQ2Wmx5Z0FvM3pKY0tTUmg3c1RYVFlwSEV3Q0lDMjBrbGZsdmVESWV1MGFxNmhfbU0yT1VBWE9kdlp2MmxKNU5IUDN5cVg0Q2FZOElMQ0t4clhEcnBOYklrMVdRMUh5NzJSRDU5TEdOeHE4ZVhZTFNYRWx0UHVBUW9nUGZ3c2NxRWx5dGZIdHhPLXVQT2I2RkNYcm1DaWpOMUdIS1g5TWFDc2JPQmRqTjZoeWhQcXdlTzl3RmZUWTJITUNXVHNNa2V1QdIBmwJBVV95cUxQRlFyT3RLcXdnWWluTnVmQy0xaDhFUVVNM2tYMzYyTDNiX1BTaHNvR3I4dHg1dG10SkFRWS0xSVFtN2p1STlzRzAzNFBiZGdiTUhkamVjdUYwd1VONW5JYXNITnBaUGcwZTE0NEprb2FJUWNLc08xVXVoU2JMczVRZ1dIS1pKN2VQRGRMLUdyb2FMQTZGQzZBWkQ0RmlkZlpMdTFDclBuaUtXWDh1WjRYOV8zemV5RWtFWGVaSElzVlFJa1pnNEs0Yk5tU1BMTGEwVnBwMVhzTWlNNmhnZG9hcUVSdFNIem94NF9UdFRVaHhSVW96cUVWOU5TMm51T0FMb0twbWRFX0RHSXY2TDQwZWlPVjBVVldxemVz?oc=5",
+      "words": [
+        "apple",
+        "download",
+        "here",
+        "ios",
+        "ipads",
+        "iphones",
+        "macs",
+        "older",
+        "releases",
+        "security",
+        "update"
       ]
     }
   ],
@@ -18031,11 +18031,9 @@
       "CG-RJ-E-23122026-279048"
     ],
     "health": {
-      "down": {
-        "RBI notifications": "2026-12-24T04:19:12.343816+00:00"
-      }
+      "down": {}
     },
-    "last_run": "2026-12-24T04:19:15.387522+00:00",
+    "last_run": "2026-12-24T04:34:33.967671+00:00",
     "pib_mark": 2354351,
     "seen": [
       "pib:2347672",
@@ -20549,6 +20547,8 @@
       "site:ai:UN News|https://news.un.org/feed/view/en/story/2026/12/1169061",
       "watch:bulletin:RS|2026-12-23|Bulletin Part-II",
       "feed:https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64237",
+      "watch:bulletin:RS|2026-12-23|Bulletin Part-I",
+      "watch:bulletin:LS|2026-12-23|Bulletin-I",
       "feed:https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13799&Mode=0",
       "feed:https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13798&Mode=0",
       "feed:https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13802&Mode=0",
@@ -20559,7 +20559,6 @@
       "feed:https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13804&Mode=0",
       "feed:https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13805&Mode=0",
       "feed:https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13800&Mode=0",
-      "watch:bulletin:RS|2026-12-23|Bulletin Part-I",
       "gazette:CG-DL-E-22122026-279010",
       "gazette:CG-DL-E-22122026-279011",
       "gazette:CG-DL-E-22122026-279013",
@@ -21005,7 +21004,6 @@
       "mea:42103",
       "gazette:CG-DL-E-23122026-279036",
       "gazette:CG-DL-E-23122026-279035",
-      "watch:bulletin:LS|2026-12-23|Bulletin-I",
       "gazette:CG-MH-E-23122026-279038",
       "gazette:CG-DL-E-23122026-279039",
       "gazette:CG-DL-E-23122026-279042",
@@ -21039,11 +21037,7 @@
       "pib:2354347",
       "pib:2354351"
     ],
-    "source_failures": {
-      "RBI notifications": {
-        "count": 1
-      }
-    },
+    "source_failures": {},
     "sources": [
       "CCI",
       "CERT-In",
@@ -21136,16 +21130,6 @@
     "nano-banana-pro-preview": "2026-12-08T05:20:02.404319+00:00"
   },
   "handled": [
-    "1797458368224",
-    "1797474011302",
-    "1797491307950",
-    "1797494455213",
-    "1797416589528",
-    "1797417000681",
-    "1797417180269",
-    "1797450120404",
-    "1797477157077",
-    "1797486066055",
     "1797488118624",
     "1797490690552",
     "1797401766435",
@@ -24922,7 +24906,6 @@
     "1795001477794",
     "1796734800116",
     "1797952852716",
-    "1798005601151",
     "1798007926122",
     "1797929100706",
     "1797944732935",
@@ -25459,7 +25442,6 @@
     "1798055422276",
     "1797993720166",
     "1798001921312",
-    "1798021800939",
     "1798022322222",
     "1798035786467",
     "1798046075154",
@@ -25528,7 +25510,6 @@
     "1798021806095",
     "1798044333663",
     "1798054928399",
-    "1798058042433",
     "1798078598432",
     "1797995679657",
     "1798021252677",
@@ -25563,7 +25544,6 @@
     "1791371280590",
     "1798012851808",
     "1798016052915",
-    "1798017054482",
     "1798021980820",
     "1798027595162",
     "1798027613644",
@@ -25580,13 +25560,25 @@
     "1798004134211",
     "1798016022626",
     "1798038120243",
-    "1798049460772",
     "1798051136653",
-    "1798062219850",
-    "1798062240152",
     "1798070243240",
-    "1798078708949",
-    "1798079930821",
+    "1798000018878",
+    "1798004198602",
+    "1798005601722",
+    "1798006570823",
+    "1798009535384",
+    "1798009938810",
+    "1798012865205",
+    "1798020000537",
+    "1798020076470",
+    "1798021800790",
+    "1798027006611",
+    "1798048069305",
+    "1798052659844",
+    "1798075100010",
+    "1798077732075",
+    "1798082007434",
+    "1798084001900",
     "1752163200631",
     "1752580800211",
     "1752753600530",
@@ -26787,7 +26779,6 @@
     "1797984000913",
     "1797991200856",
     "1797999167879",
-    "1798000018878",
     "1798000792842",
     "1798001314823",
     "1798001326880",
@@ -26797,14 +26788,12 @@
     "1798003482764",
     "1798003850879",
     "1798004165062",
-    "1798004198602",
     "1798004992875",
     "1798005262154",
     "1798005420615",
-    "1798005601722",
+    "1798005601151",
     "1798005923825",
     "1798006323042",
-    "1798006570823",
     "1798006899906",
     "1798007167622",
     "1798007502746",
@@ -26819,10 +26808,8 @@
     "1798009200496",
     "1798009295153",
     "1798009365685",
-    "1798009535384",
     "1798009651447",
     "1798009860232",
-    "1798009938810",
     "1798010085288",
     "1798010412235",
     "1798010460716",
@@ -26833,7 +26820,6 @@
     "1798012468115",
     "1798012689955",
     "1798012800137",
-    "1798012865205",
     "1798013388248",
     "1798013460519",
     "1798013499520",
@@ -26846,6 +26832,7 @@
     "1798016089880",
     "1798016228321",
     "1798017000592",
+    "1798017054482",
     "1798017195898",
     "1798017269629",
     "1798017917697",
@@ -26855,14 +26842,12 @@
     "1798018717372",
     "1798019759635",
     "1798019887611",
-    "1798020000537",
     "1798020032746",
-    "1798020076470",
     "1798020161041",
     "1798020183605",
     "1798020561637",
     "1798021411545",
-    "1798021800790",
+    "1798021800939",
     "1798021920283",
     "1798021980216",
     "1798021980661",
@@ -26891,7 +26876,6 @@
     "1798026426131",
     "1798026948846",
     "1798026975545",
-    "1798027006611",
     "1798027201419",
     "1798027231601",
     "1798027844823",
@@ -26947,9 +26931,9 @@
     "1798047505093",
     "1798047756256",
     "1798047780852",
-    "1798048069305",
     "1798048273764",
     "1798049040757",
+    "1798049460772",
     "1798050365133",
     "1798050480784",
     "1798050840405",
@@ -26958,15 +26942,17 @@
     "1798052460032",
     "1798052498584",
     "1798052596611",
-    "1798052659844",
     "1798054169491",
     "1798054260835",
     "1798055400276",
     "1798056196982",
     "1798056750001",
     "1798057322393",
+    "1798058042433",
     "1798058746448",
     "1798059988867",
+    "1798062219850",
+    "1798062240152",
     "1798062256378",
     "1798062696935",
     "1798063994400",
@@ -26993,7 +26979,6 @@
     "1798074651654",
     "1798074960119",
     "1798074994415",
-    "1798075100010",
     "1798075484733",
     "1798075663188",
     "1798075673834",
@@ -27008,28 +26993,31 @@
     "1798077120987",
     "1798077320724",
     "1798077360331",
-    "1798077732075",
+    "1798077732717",
     "1798077999096",
     "1798078598971",
     "1798078649921",
     "1798078681014",
+    "1798078708949",
     "1798078832664",
     "1798078916174",
     "1798079039903",
     "1798079048691",
     "1798079232941",
     "1798079340272",
+    "1798079930821",
     "1798080034842",
     "1798080570677",
     "1798080600933",
     "1798080650026",
     "1798080720759",
+    "1798080840027",
     "1798080862847",
     "1798081151199",
     "1798081181249",
     "1798081191488",
     "1798081920869",
-    "1798082007434",
+    "1798082007587",
     "1798082059140",
     "1798082314467",
     "1798082976162",
@@ -27038,13 +27026,19 @@
     "1798083778565",
     "1798083855988",
     "1798083963975",
-    "1798084001900",
     "1798084058917",
+    "1798084181601",
     "1798084200013",
     "1798084214108",
     "1798084375127",
+    "1798084890405",
     "1798084928733",
     "1798085220739",
+    "1798085460759",
+    "1798085474846",
+    "1798085928010",
+    "1798086015278",
+    "1798086051870",
     "1798099200005",
     "2344201",
     "2344284",
@@ -27137,8 +27131,8 @@
     "2354304",
     "2354311"
   ],
-  "last_digest_hour": "2026-12-24T09",
-  "last_success": "2026-12-24T04:16:31.046589+00:00",
+  "last_digest_hour": "2026-12-24T10",
+  "last_success": "2026-12-24T04:31:48.892238+00:00",
   "national": {
     "alerted": [
       {
@@ -37819,12 +37813,9 @@
       "CG-RJ-E-23122026-279048"
     ],
     "health": {
-      "down": {
-        "RBI": "2026-12-24T04:18:43.735979+00:00",
-        "RBI notifications": "2026-12-24T04:18:43.735979+00:00"
-      }
+      "down": {}
     },
-    "last_run": "2026-12-24T04:18:54.135705+00:00",
+    "last_run": "2026-12-24T04:34:14.046504+00:00",
     "pib_mark": 2354351,
     "seen": [
       "feed:https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/sebi-order-for-compliance-notice-of-attachment-of-demat-account-and-mutual-fund-folios-for-recovery-certificate-no-5455-of-2022-against-mr-ravikumar-parmar-in-the-matter-of-gala-global-products-ltd-_106110.html",
@@ -40294,6 +40285,8 @@
       "site:NHRC|https://nhrc.nic.in/media/press-release/nhrc,-india-takes-cognizance-of-a-complaint-alleging-negligence-by-ecl-and-dgms-resulting-in-the-deaths-of-42-coal-mine-workers-in-a-mine-in-bardhaman-district,-west-bengal-6469",
       "watch:bulletin:RS|2026-12-23|Bulletin Part-II",
       "feed:https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64237",
+      "watch:bulletin:RS|2026-12-23|Bulletin Part-I",
+      "watch:bulletin:LS|2026-12-23|Bulletin-I",
       "feed:https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13801&Mode=0",
       "feed:https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13796&Mode=0",
       "feed:https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13799&Mode=0",
@@ -40809,8 +40802,6 @@
       "feed:https://www.sebi.gov.in/enforcement/orders/dec-2026/ex-parte-interim-order-in-the-matter-of-infinity-software-solution-and-others_106449.html",
       "feed:https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/notice-of-completion-of-recovery-certificate-dated-22-12-2026-issued-in-rc-no-9324-of-2026-against-rushabh-shroff-pan-atzps8741c-_106442.html",
       "mea:42103",
-      "watch:bulletin:RS|2026-12-23|Bulletin Part-I",
-      "watch:bulletin:LS|2026-12-23|Bulletin-I",
       "site:ai:UN News|https://news.un.org/feed/view/en/story/2026/12/1169064",
       "page:https://www.pmindia.gov.in/en/news_updates/pm-meets-captain-smit-machchhar-praises-his-courage",
       "watch:lob:RS|2026-12-24|List of Business",
@@ -40828,14 +40819,7 @@
       "pib:2354347",
       "pib:2354351"
     ],
-    "source_failures": {
-      "RBI": {
-        "count": 1
-      },
-      "RBI notifications": {
-        "count": 1
-      }
-    },
+    "source_failures": {},
     "sources": [
       "CBSE",
       "CCI",
@@ -40892,62 +40876,7 @@
       "site: WTO"
     ]
   },
-  "news_queue": [
-    {
-      "headline": "Microsoft reveals how hackers use AI agents in cyberattacks",
-      "post": {
-        "created_at": "2026-12-24T03:31:31+00:00",
-        "handle": "News: Big tech platforms",
-        "id": "1798083091246",
-        "is_reply": false,
-        "is_repost": false,
-        "likes": 0,
-        "origin": "Firstpost",
-        "reposts": 0,
-        "text": "How are hackers using AI agents? Microsoft reveals behind the prompts of a cyberattack",
-        "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOSlh1OW1pQ1FMcmVQdWxvb3hiREU0czg5TFB3RXhBSV9raWluUHdyalpwY1ZEX1UtTDhXbXFuX3ctWFl2NEtZdllzcEJyMHR1azBka0Q2bktUNkRJX2dTcHltSXNDNUdEbW5IcnJxNkdaWmFOOFZOWXdjTTFLQmk4Z3BYSWwzVmZZX25JWUdSemE3a2x2dVpZMUJaZWdQbGQ1bEZULS02M3RaVUJ6ZlZTbVRtVE1aeDRUUmkyNG52NnBONkFvbXZETzdn?oc=5"
-      },
-      "queued_at": "2026-12-24T03:46:22.439987+00:00",
-      "score": 8.0,
-      "why": "Major AI company disclosures on threat intelligence and AI misuse score high."
-    },
-    {
-      "headline": "OpenAI Resumes Use of Experimental AI Under Stronger Controls",
-      "post": {
-        "created_at": "2026-12-24T03:12:00+00:00",
-        "handle": "News: Global AI",
-        "id": "1798081920869",
-        "is_reply": false,
-        "is_repost": false,
-        "likes": 0,
-        "origin": "Bloomberg",
-        "reposts": 0,
-        "text": "OpenAI Resumes Use of Experimental AI Under Stronger Controls",
-        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPc1ZOd2RnUzM4VVpqOHNweHlVcEdvV1lFVENHSU85U2VzdU5QMHVBMnF3STNlVDBrZm9KWUdEQV9KdzNIRkUwbjBpVXBWZld6cWNjT1YyMDJDZGRJMl9SQ2doTUhGb0tZV3hMSlNudFhLS3NlcGFuMkZrMzgtWFZ0QUJCMXF4RVI0SVF6d2VkN1F1QzRMV2J4dUxPTTV4S0ZRdTlNcDZEeUxKZ1lHWW9SZjZB?oc=5"
-      },
-      "queued_at": "2026-12-24T04:02:06.794380+00:00",
-      "score": 7.0,
-      "why": "Major AI company disclosure on experimental model deployment with enhanced safety controls."
-    },
-    {
-      "headline": "Paytm and Pine Labs fall as UPI MDR rollout deferred",
-      "post": {
-        "created_at": "2026-12-24T04:07:00+00:00",
-        "handle": "News: India fintech",
-        "id": "1798085220739",
-        "is_reply": false,
-        "is_repost": false,
-        "likes": 0,
-        "origin": "Business Standard",
-        "reposts": 0,
-        "text": "Paytm, Pine Labs fall up to 5% as Centre confirms UPI MDR rollout deferred",
-        "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOelpYc3hYb25veEJPNmZGYnpSalBlcDFrSTVTUDBoSHU0ejJwR3BPNE5taHpsZVNYcnNiUG1WWkc5M0lLNE42STJzLU1lR2dYRXloQkJCUVJUbHlVZmh4aVE5bFlGUjdKWlIyZHdhakVob0tQUnF5TDVoRExkUU50QWVVMlpXNnp6X042SFVDb1kxMXlRWjdPb3U3V1UybXJkUFRRc3RwVkpScEdrVFRVUVJULXd2dW1kajdWTWw0T0ZRRlF5NW00dzJ3NE54OXVFc3hWUTlBSdIB3AFBVV95cUxNNzNSQWRLM2dTRjh2aXI5cldvN3loSFZwN2dGNmJDck9PV0lJME5ackM0V3VGRFJtNG5IT3NfczdwOUg1R0laVWswOS1BTE55STZzakMxWXRoMTVFLXFuX0lka0pSWmlfVkZXS3lNYzUyeGo4dTlSTWdoZm1wVWZ1V2xSSnpXcEhYby03NFQ1NVFmNVJyUXUtRFVpNDFlMzRxOVdKeHNqdlpIT3lyZ1U4b29WY1FMQVE1SE8zX29jTC04UVZla3lYVWtIWU5PeEc2azd4bXczZzRhX0NZ?oc=5"
-      },
-      "queued_at": "2026-12-24T04:16:30.951516+00:00",
-      "score": 8.0,
-      "why": "Development confirming the deferral of the UPI merchant discount rate rollout."
-    }
-  ],
+  "news_queue": [],
   "page_links": {
     "Airtel": {
       "https://www.airtel.in/press-release/01-2016/airtel-expands-its-4g-footprint-across-15-towns-in-punjab-for-mobile-customers": "2026-09-17T07:46:50.716356+00:00",
@@ -42254,17 +42183,17 @@
     "microsoft service status": 1797260489873,
     "mistral ai": 1797940842600,
     "naukri": 1798017000592,
-    "news: big tech platforms": 1798083091246,
+    "news: big tech platforms": 1798085474846,
     "news: consumer internet india": 1798081181249,
     "news: global ai": 1798084375127,
-    "news: global chips": 1798081151888,
+    "news: global chips": 1798086015278,
     "news: global it services": 1798037114085,
-    "news: india ai deeptech": 1798082059140,
+    "news: india ai deeptech": 1798084890405,
     "news: india edtech gaming": 1798071480381,
-    "news: india fintech": 1798085220739,
+    "news: india fintech": 1798086051870,
     "news: india semiconductors": 1798008586567,
-    "news: india tech policy": 1798075100010,
-    "news: india telecom": 1798083855988,
+    "news: india tech policy": 1798085928010,
+    "news: india telecom": 1798084181601,
     "news: indian it majors": 1798084058917,
     "news: indian it midcaps": 1798084058917,
     "news: pib releases": 1790159940641,
@@ -56482,7 +56411,7 @@
         ]
       }
     },
-    "at": "2026-12-24T09:49:59.378393+05:30",
+    "at": "2026-12-24T10:05:24.632417+05:30",
     "missing": {},
     "pending": []
   },
@@ -56505,7 +56434,7 @@
       "e-Gazette - MHA extraordinary",
       "e-Gazette - MeitY"
     ],
-    "last_server_run": "2026-12-24T04:16:32.382360+00:00",
+    "last_server_run": "2026-12-24T04:31:50.186281+00:00",
     "pages": {
       "https://www.enforcementdirectorate.gov.in/performance/performance-summary/": {
         "checked": "2026-12-24T04:18:29.183003+00:00",
@@ -71057,15 +70986,8 @@
     ],
     "gazette_scanned": [],
     "health": {},
-    "last_run": "2026-12-24T04:19:01.988043+00:00",
+    "last_run": "2026-12-24T04:34:25.136893+00:00",
     "seen": [
-      "x:2134868967374393789",
-      "x:2134868970435961151",
-      "x:2134869037108900293",
-      "x:2134869280638587045",
-      "x:2134869529255924000",
-      "x:2134869698621886836",
-      "x:2134870007557546201",
       "x:2134870008056750105",
       "x:2134870224952569935",
       "x:2134870449544921426",
@@ -74058,7 +73980,14 @@
       "x:2135951124360564871",
       "x:2135951449779851497",
       "x:2135951902886244844",
-      "x:2135952039624814794"
+      "x:2135952039624814794",
+      "x:2135953250864300526",
+      "x:2135954815826206914",
+      "x:2135955051130806740",
+      "x:2135955223843917849",
+      "x:2135955510977593595",
+      "x:2135955906894696933",
+      "x:2135956903012569405"
     ],
     "source_failures": {},
     "sources": []
