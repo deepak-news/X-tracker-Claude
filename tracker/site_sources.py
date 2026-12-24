@@ -51,6 +51,8 @@ More pages and feeds, added 2026-10-11, need no code of their own: each is one l
                      the website (website.send), so the sports desk's is the one that counts there
     apart: true      judged in a request of its own: a news site's story must never make the AI drop a
                      board's own release as "the same story" (ESPNcricinfo and Cricbuzz, 2026-12-08)
+    soon: true       with "ai: true", judged on the run that finds it, not at the AI's hourly look: for a
+                     source with a few rows a month, any of which may be urgent (added 2026-12-24)
     settle_before: "2026-11-23"
                      rows dated before this day (undated ones only until then) go in quietly, unjudged:
                      for a reader moved to the Mac or re-pointed at a rebuilt page, under a
@@ -691,8 +693,10 @@ def _screen(items: list, dry_run: bool) -> list:
         it["quiet"] = True
     hourly = website._cfg().get("ai_hourly", True)
     if waiting and hourly and dt.datetime.now(IST).minute >= 15 and len(waiting) < judge.CHUNK:
-        print(f"  {len(waiting)} new row(s) wait for the AI's hourly look")
-        waiting = []
+        soon = [it for it in waiting if it.get("soon")]
+        if len(waiting) > len(soon):
+            print(f"  {len(waiting) - len(soon)} new row(s) wait for the AI's hourly look")
+        waiting = soon
     if not waiting:
         return first
     batch, later = _fair(waiting)[:AI_PER_RUN], len(waiting) - AI_PER_RUN
@@ -1779,11 +1783,75 @@ def _civis(central: bool):
     return read
 
 
+# The Supreme Court's own press releases (added 2026-12-24, the user's choice). They are listed twice:
+# on their own page, and in a box on the home page. Both are read, because the two do not always agree:
+# on Dec 24 2026 a release put up that day left the page while the home page still had it, and an older
+# one moved up in its place. So each release the website does not have yet is opened once, for its date
+# (an old one goes in quietly, run()) and its text (read by the AI, and shown under the title).
+SCI = "https://www.sci.gov.in/"
+SCI_PRESS = "Supreme Court press releases"          # the source's name in watchlist.yml
+
+
+def _sci_release(url: str) -> tuple:
+    """(date, text) from a release's own page; the text is empty when the release is only a scan."""
+    soup = BeautifulSoup(_get(url).text, "html.parser")
+    page = soup.select_one("#row-content")
+    if page is None:
+        raise RuntimeError("no release on its page (the site may have changed)")
+    when = re.search(r"Publish Date:\s*([A-Z][a-z]+ \d{1,2}, \d{4})", _clean(page.get_text(" ")))
+    for part in page.select("h1, .meta-info, script, style, a.btn"):
+        part.decompose()
+    text = re.sub(r"^(?:SUPREME COURT OF INDIA\s*)?(?:PRESS RELEASE\s*)?", "", _clean(page.get_text(" ")), flags=re.I)
+    return (_day(when.group(1), "%B %d, %Y") if when else None), text[:1500]
+
+
+def sci_press() -> list:
+    rows, seen, failed = [], set(), []
+    for where, links in ((SCI, lambda s: [a for more in s.select('.gen-list a[href$="/press-release/"]')
+                                          for a in more.find_parent(class_="gen-list").select("li a[href]")]),
+                         (SCI + "press-release/", lambda s: s.select(".news-style-1 .awardContent h2 a[href]"))):
+        try:
+            found = links(BeautifulSoup(_get(where).text, "html.parser"))
+        except Exception as exc:                                      # noqa: BLE001
+            failed.append(str(exc)[:100])
+            continue
+        if not found:
+            failed.append(f"no releases on {where}")
+        for place, link in enumerate(found):
+            url = urljoin(SCI, link["href"].strip())
+            title = _clean(link.get_text(" "))
+            short = re.sub(r"^Press Release\s*[:\u2013-]\s*", "", title, flags=re.I)
+            if not title or url in seen or not url.startswith(SCI):
+                continue
+            seen.add(url)
+            rows.append({"key": url, "title": short if len(short) >= 20 else title, "detail": "", "url": url,
+                         "date": None, "place": place})
+    if not rows:
+        raise RuntimeError("; ".join(failed) or "no press releases (the site may have changed)")
+    ids = {f"site:{SCI_PRESS}|{r['key']}"[:300]: r for r in rows}
+    have = (website.known(list(ids), []) or {}).get("known") or set()
+    for key, row in ids.items():
+        if key in have:
+            continue
+        try:
+            row["date"], row["detail"] = _sci_release(row["url"])
+        except Exception as exc:                                      # noqa: BLE001
+            print(f"  ! {row['title'][:60]}: could not open it ({str(exc)[:80]})")
+        for lead in (row["title"], _clean(row["title"]).upper()):       # the release opens with its own headline
+            if row["detail"].startswith(lead):
+                row["detail"] = row["detail"][len(lead):].strip()
+        # no date to go by: only the top of a list can be new, anything lower has moved up from the next page
+        if row["date"] is None and row["place"] >= 3:
+            row["settle"] = True
+    return rows
+
+
 HOME_READERS = {"ofac_actions": ofac_actions, "civis_central": _civis(True), "civis_states": _civis(False), "eci": eci, "ncb": ncb, "lokpal": lokpal, "nse_filings": nse_filings, "mp_news": mp_news, "upsc": upsc_updates, "dgca_traffic": dgca_traffic, "dp_standing": dp_standing, "dp_circulars": dp_circulars,
                 "dp_notifications": dp_notifications, "dp_gazette": dp_gazette, "dp_press": dp_press, "dp_whatsnew": dp_whatsnew,
                 "cbic_gst": _cbic_reader(1000001), "cbic_customs": _cbic_reader(1000002), "cbic_excise": _cbic_reader(1000003),
                 "dipam_circulars": dipam_circulars, "starlink_faq": starlink_faq, "kerala_prd": kerala_prd, "cpcb_latest": cpcb_latest, "starlink_updates": starlink_updates, "income_tax_news": income_tax_news, "gst_advisories": gst_advisories,
                 "icc_releases": icc_releases,
+                "sci_press": sci_press,
     "cricinfo": cricinfo, "cricbuzz": cricbuzz,
                 "caqm": caqm, "delhi_traffic": delhi_traffic, "edudel_circulars": edudel_circulars, "ndmc_notices": ndmc_notices,
                 **{name: _dot_reader(cat) for name, cat in DOT_TABS.items()}}
@@ -1913,7 +1981,7 @@ def run(dry_run: bool = False) -> int:
                     "date": row["date"].isoformat() if row.get("date") else "",
                     "quiet": bool(row.get("settle") or (row.get("date") and row["date"] < old)),
                     **({"settle": True} if row.get("settle") else {}), **({"doc": row["doc"]} if row.get("doc") else {}),
-                    **({k: m[k] for k in ("rubric", "apart") if m.get(k)}),
+                    **({k: m[k] for k in ("rubric", "apart", "soon") if m.get(k)}),
                     **({"general_max": row["general_max"]} if "general_max" in row else {})}
             (screened if m.get("ai") else items).append(item)
         if dry_run:

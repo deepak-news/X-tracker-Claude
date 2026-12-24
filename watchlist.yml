@@ -1301,6 +1301,8 @@ site:
     # 2026-10-11, the user's choice; the Supreme Court's notices still count every row)
     - {source: Supreme Court, sub: Judgments, url: "https://www.sci.gov.in/", match: "/view-pdf/\\?diary_no=.*from=latest_judg", strip: "\\s*\\(Uploaded On [^)]*\\)?\\s*$", ai: true, new_ids: true}
     - {source: Supreme Court, sub: Notices, url: "https://www.sci.gov.in/", match: "s3waas\\.gov\\.in/.+/uploads/", exclude: "listing notices|cause ?list|chamber matters|oral mentioning|nodal officer|court nos?\\.|parking|vacation", strip: "^Latest Updates\\s+|\\s+-\\s+\\d{1,2}\\s+[A-Z][a-z]{2,8},?\\s+\\d{4}$"}
+    # The Supreme Court's own press releases (added 2026-12-24, the user's choice): about three a month
+    - {source: Supreme Court press releases, reader: sci_press, ai: true, soon: true, rubric: court}   # judged by "court" below
     # Added 2026-11-01, the user's choice. Delhi High Court: its Latest Judgments table, each new
     # judgment's opening and decision read before the AI judges it; its lists of verdicts due.
     # The Supreme Court collegium's statements (appointments of judges) count every row.
@@ -1417,6 +1419,32 @@ site:
   # or sooner when 15 rows are waiting -- one request either way. false = in
   # every run, as soon as they appear, at a cost of more requests a day.
   ai_hourly: true
+
+  # The Supreme Court's own press releases (2026-12-24): "newsworthy" looks for orders and rulings, and gave
+  # the court's denial of reports about the Chief Justice a 3
+  court: |
+    The Supreme Court of India's own press releases, for a PTI legal
+    correspondent. The court issues about three a month, so one that says
+    something is news in itself.
+
+    SEND (score 7 or more):
+    - A denial, rebuttal or clarification of media reports, or any statement
+      about the Chief Justice, a judge, or a controversy (8 or more)
+    - Judges' appointments, transfers, resignations, inquiries or complaints
+    - New rules, directions, or changes in how cases are filed, listed or
+      heard; closures or security steps that affect lawyers and litigants
+    - Committees set up, with what they are to do; new services for the
+      public, lawyers or litigants; big building or spending decisions with
+      figures
+
+    MIDDLE (score 5 or 6):
+    - National conferences and the Chief Justice's meetings or speeches, when
+      the release reports something said, found or decided there
+
+    LEAVE OUT (score 4 or less):
+    - An event merely announced, regional conferences, sports days, tours,
+      courtesy calls, ceremonies with nothing decided, exam and recruitment
+      notices
 
   # The sports desk's own rubric, for the sources above marked "rubric: sports" (added
   # 2026-12-08, the user's ask: cricket first, squads are big news, women's sport equal).
