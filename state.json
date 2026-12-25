@@ -1,26 +1,7 @@
 {
   "ai_last_fail": "2026-12-23T09:13:55.681767+00:00",
-  "ai_last_ok": "2026-12-25T09:19:24.442633+00:00",
+  "ai_last_ok": "2026-12-25T09:36:56.894767+00:00",
   "alerted": [
-    {
-      "at": "2026-12-17T08:31:54.655231+00:00",
-      "handle": "News: India fintech",
-      "headline": "Banks discontinue SMS alerts for UPI payments under Rs 500",
-      "tier": 0,
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPX2lmajZRTXpDM054OHNDZmVDYVlxNmpPcVJaMktBb2xSbFc3TGRtd2xuRmpfQ0RNUGdoN2NZck5IR0pSSHNNemJua05DR3ZFN2dHM0QxZkpnd3d6WVRLZ1NCeFBYQjRCemNzZU9RWnhlVXlqQnhnX04tbW9TcnpTLXphZ2xuVkxHZnVFSU8yTmdFdXJyY0dTSU9URGY0dnc0c0pvU2FWTEc1TmxMRldhUWlOcGx6Q1FpWEdPYUVzVUVQck5NU2FqSldXY3NlcmtOOU9F0gHTAUFVX3lxTE9faWZqNlFNekMzTng4c0NmZUNhWXE2ak9xUloyS0FvbFJsVzdMZG13bG5Gal9DRE1QZ2g3Y1lyTkhHSlJIc016Ym5rTkNHdkU3Z0czRDFmSmd3d3pZVEtnU0J4UFhCNEJ6Y3NlT1FaeGVVeWpCeGdfTi1tb1NyelMtemFnbG5WTEdmdUVJTzJOZ0V1cnJjR1NJT1REZjR2dzRzSm9TYVZMRzVObExGV2FRaU5wbHpDUWlYR09hRXNVRVByTk1TYWpKV1djc2Vya045T0U?oc=5",
-      "words": [
-        "500",
-        "alerts",
-        "anymore",
-        "bank",
-        "payments",
-        "rules",
-        "sms",
-        "under",
-        "upi",
-        "your"
-      ]
-    },
     {
       "at": "2026-12-17T08:31:54.655231+00:00",
       "handle": "News: Big tech platforms",
@@ -7476,6 +7457,24 @@
         "step",
         "tcs",
         "tpg"
+      ]
+    },
+    {
+      "at": "2026-12-25T09:31:53.714868+00:00",
+      "handle": "News: Global chips",
+      "headline": "Trump to sign chip export control measure",
+      "tier": 0,
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQcDRqOElzaFlLNl8xUFdlUGxJZ0JLWm12Rk9QeVdlX1diREd0OVdxbjJMNXZCNHFvSUhJeXBIVHlUX1VUT2pnOXRxd1BEamwtSGM4OGo3UURDYUVwV1cwVEw1VzlrMWJxUW5IN01iYkx1Z2hhMktDWHhxNEU0dFlOQ1B0YmwzR2o2V01UZXBiVlRJd2NSbmRNSmhCdXZoRVY4dGZ0Rmx2V3E0cEljZ21jTDlBNA?oc=5",
+      "words": [
+        "chip",
+        "control",
+        "export",
+        "measure",
+        "nbc",
+        "sign",
+        "soon",
+        "tells",
+        "trump"
       ]
     }
   ],
@@ -18043,7 +18042,7 @@
     "health": {
       "down": {}
     },
-    "last_run": "2026-12-25T09:18:13.049068+00:00",
+    "last_run": "2026-12-25T09:33:44.978218+00:00",
     "pib_mark": 2355213,
     "seen": [
       "pib:2348280",
@@ -21140,9 +21139,6 @@
     "nano-banana-pro-preview": "2026-12-08T05:20:02.404319+00:00"
   },
   "handled": [
-    "1797487019764",
-    "1797487251385",
-    "1797503400125",
     "1797528491600",
     "1797531198314",
     "1797549660885",
@@ -25554,14 +25550,12 @@
     "1798179400101",
     "1798099500373",
     "1798099815653",
-    "1798108200771",
     "1798126330227",
     "1798139386570",
     "1798173627825",
     "1798100636019",
     "1798100681786",
     "1798100826550",
-    "1798105210442",
     "1798111140071",
     "1798115289506",
     "1798120866249",
@@ -25589,34 +25583,28 @@
     "1797852564287",
     "1798102380318",
     "1798102452965",
-    "1798105298391",
-    "1798107954137",
-    "1798108380374",
     "1798112379070",
-    "1798113937045",
-    "1798119055053",
-    "1798121381885",
     "1798124100999",
-    "1798129361811",
     "1798135418891",
-    "1798137835393",
-    "1798138881355",
     "1798139322637",
-    "1798146882243",
-    "1798165358316",
-    "1798177405767",
-    "1798179345465",
-    "1798181390781",
     "1798103236051",
     "1798103626037",
     "1798105180033",
-    "1798107525938",
     "1798107876283",
     "1798124820722",
     "1798183342111",
     "1798185270325",
     "1798185605753",
     "1798188163789",
+    "1798103828519",
+    "1798103967901",
+    "1798104209034",
+    "1798104481262",
+    "1798108200801",
+    "1798120578034",
+    "1798129268861",
+    "1798134755484",
+    "1798150174566",
     "1750840795868",
     "1752163200631",
     "1752580800211",
@@ -26808,11 +26796,9 @@
     "1798099200005",
     "1798100293698",
     "1798103382254",
-    "1798103828519",
-    "1798103967901",
-    "1798104209034",
-    "1798104481262",
     "1798104846985",
+    "1798105210442",
+    "1798105298391",
     "1798105431940",
     "1798105826886",
     "1798106028912",
@@ -26823,14 +26809,17 @@
     "1798107076371",
     "1798107105031",
     "1798107126713",
+    "1798107525938",
     "1798107597111",
     "1798107617424",
+    "1798107954137",
     "1798108057909",
     "1798108148012",
-    "1798108200801",
+    "1798108200771",
     "1798108260837",
     "1798108320536",
     "1798108380025",
+    "1798108380374",
     "1798108380396",
     "1798108380521",
     "1798108780320",
@@ -26855,6 +26844,7 @@
     "1798112791210",
     "1798113553067",
     "1798113641349",
+    "1798113937045",
     "1798114098299",
     "1798115051688",
     "1798115273619",
@@ -26878,14 +26868,15 @@
     "1798118803244",
     "1798118971579",
     "1798119044472",
+    "1798119055053",
     "1798119088366",
     "1798119171682",
     "1798119181446",
     "1798119800874",
     "1798119833675",
-    "1798120578034",
     "1798120680474",
     "1798120820946",
+    "1798121381885",
     "1798121537545",
     "1798121547335",
     "1798121700913",
@@ -26905,7 +26896,7 @@
     "1798127094555",
     "1798128480026",
     "1798129186814",
-    "1798129268861",
+    "1798129361811",
     "1798129764951",
     "1798129809510",
     "1798130152707",
@@ -26920,7 +26911,6 @@
     "1798132014968",
     "1798133946651",
     "1798134276167",
-    "1798134755484",
     "1798134848291",
     "1798134976756",
     "1798135031209",
@@ -26929,19 +26919,21 @@
     "1798136019776",
     "1798136770471",
     "1798137055570",
+    "1798137835393",
     "1798138500849",
     "1798138577676",
+    "1798138881355",
     "1798139013647",
     "1798141260468",
     "1798141481834",
     "1798142192298",
     "1798145061028",
     "1798146180300",
+    "1798146882243",
     "1798148100206",
     "1798148708866",
     "1798149273435",
     "1798149720536",
-    "1798150174566",
     "1798150320366",
     "1798150500529",
     "1798151160574",
@@ -26969,6 +26961,7 @@
     "1798164930681",
     "1798165134156",
     "1798165343674",
+    "1798165358316",
     "1798165575332",
     "1798166478503",
     "1798166838043",
@@ -27008,15 +27001,18 @@
     "1798176995194",
     "1798177101504",
     "1798177115784",
+    "1798177405767",
     "1798177538693",
     "1798177691769",
     "1798178405444",
     "1798178426463",
     "1798178772753",
+    "1798179345465",
     "1798179360567",
     "1798180265070",
     "1798180847483",
     "1798181212114",
+    "1798181390781",
     "1798182300278",
     "1798182420031",
     "1798182804352",
@@ -27036,6 +27032,9 @@
     "1798188163833",
     "1798188811888",
     "1798189235399",
+    "1798190400425",
+    "1798190549472",
+    "1798190810753",
     "2344201",
     "2344284",
     "2344307",
@@ -27141,8 +27140,8 @@
     "2354942",
     "2354961"
   ],
-  "last_digest_hour": "2026-12-25T14",
-  "last_success": "2026-12-25T09:16:25.456467+00:00",
+  "last_digest_hour": "2026-12-25T15",
+  "last_success": "2026-12-25T09:31:53.799513+00:00",
   "national": {
     "alerted": [
       {
@@ -37835,11 +37834,9 @@
       "CG-DL-E-25122026-279077"
     ],
     "health": {
-      "down": {
-        "NPCI": "2026-12-25T09:17:56.348984+00:00"
-      }
+      "down": {}
     },
-    "last_run": "2026-12-25T09:17:57.220293+00:00",
+    "last_run": "2026-12-25T09:33:27.063505+00:00",
     "pib_mark": 2355213,
     "seen": [
       "gazette:CG-DL-E-10122026-278597",
@@ -40843,11 +40840,7 @@
       "pib:2355212",
       "page:https://www.pmindia.gov.in/en/news_updates/pm-shares-a-case-study-highlighting-how-india-built-one-of-the-worlds-most-extensive-digital-governance-systems"
     ],
-    "source_failures": {
-      "NPCI": {
-        "count": 1
-      }
-    },
+    "source_failures": {},
     "sources": [
       "CBSE",
       "CCI",
@@ -40904,26 +40897,7 @@
       "site: WTO"
     ]
   },
-  "news_queue": [
-    {
-      "headline": "Trump to sign chip export control measure",
-      "post": {
-        "created_at": "2026-12-25T07:24:00+00:00",
-        "handle": "News: Global chips",
-        "id": "1798183440865",
-        "is_reply": false,
-        "is_repost": false,
-        "likes": 0,
-        "origin": "Bloomberg",
-        "reposts": 0,
-        "text": "Trump Tells NBC He Will Soon Sign Chip Export Control Measure",
-        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQcDRqOElzaFlLNl8xUFdlUGxJZ0JLWm12Rk9QeVdlX1diREd0OVdxbjJMNXZCNHFvSUhJeXBIVHlUX1VUT2pnOXRxd1BEamwtSGM4OGo3UURDYUVwV1cwVEw1VzlrMWJxUW5IN01iYkx1Z2hhMktDWHhxNEU0dFlOQ1B0YmwzR2o2V01UZXBiVlRJd2NSbmRNSmhCdXZoRVY4dGZ0Rmx2V3E0cEljZ21jTDlBNA?oc=5"
-      },
-      "queued_at": "2026-12-25T08:46:31.630944+00:00",
-      "score": 7.0,
-      "why": "Significant global semiconductor policy move affecting trade."
-    }
-  ],
+  "news_queue": [],
   "page_links": {
     "Airtel": {
       "https://www.airtel.in/press-release/01-2016/airtel-expands-its-4g-footprint-across-15-towns-in-punjab-for-mobile-customers": "2026-09-17T07:46:50.716356+00:00",
@@ -42238,13 +42212,13 @@
     "news: big tech platforms": 1798187520132,
     "news: consumer internet india": 1798187580134,
     "news: global ai": 1798186061739,
-    "news: global chips": 1798187340533,
+    "news: global chips": 1798190810753,
     "news: global it services": 1798186798913,
     "news: india ai deeptech": 1798185605964,
     "news: india edtech gaming": 1798100681786,
     "news: india fintech": 1798189235399,
     "news: india semiconductors": 1798173000912,
-    "news: india tech policy": 1798185887625,
+    "news: india tech policy": 1798190400425,
     "news: india telecom": 1798179400101,
     "news: indian it majors": 1798188163833,
     "news: indian it midcaps": 1798183342111,
@@ -42276,10 +42250,7 @@
     "zoho": 1798134848291
   },
   "source_health": {
-    "down": {
-      "News: India telecom": "2026-12-25T09:02:03.906153+00:00",
-      "REG NPCI": "2026-12-25T09:16:21.682298+00:00"
-    }
+    "down": {}
   },
   "starlink_faq": {
     "articles": {
@@ -56466,7 +56437,7 @@
         ]
       }
     },
-    "at": "2026-12-25T14:48:59.150421+05:30",
+    "at": "2026-12-25T15:04:28.593476+05:30",
     "missing": {},
     "pending": []
   },
@@ -56489,7 +56460,7 @@
       "e-Gazette - MHA extraordinary",
       "e-Gazette - MeitY"
     ],
-    "last_server_run": "2026-12-25T09:16:26.692486+00:00",
+    "last_server_run": "2026-12-25T09:31:55.154867+00:00",
     "pages": {
       "https://www.enforcementdirectorate.gov.in/performance/performance-summary/": {
         "checked": "2026-12-25T08:18:26.714662+00:00",
@@ -56618,7 +56589,7 @@
     },
     "sansad": {
       "calendar": {
-        "at": "2026-12-25T03:16:47.256402+00:00",
+        "at": "2026-12-25T09:32:06.885749+00:00",
         "ls": {
           "loksabha": 18,
           "session": 9
@@ -56628,7 +56599,7 @@
         }
       },
       "last": {
-        "calendar": "2026-12-25T03:16:50.170029+00:00",
+        "calendar": "2026-12-25T09:32:09.880609+00:00",
         "ls_reports": "2026-12-25T08:17:58.310840+00:00",
         "rs_committee_press": "2026-12-25T08:18:11.362544+00:00",
         "rs_press": "2026-12-25T08:18:05.869552+00:00",
@@ -60101,66 +60072,6 @@
   },
   "x_test": {
     "alerted": [
-      {
-        "at": "2026-12-20T06:48:25.075773+00:00",
-        "headline": "Security forces recover eight weapons and ammunition in Manipur's Kangpokpi district",
-        "url": "https://x.com/Spearcorps/status/2134539785729687615",
-        "words": [
-          "ammunition",
-          "assamrifles",
-          "cache",
-          "commitment",
-          "coordination",
-          "disrupting",
-          "district",
-          "eight",
-          "illegal",
-          "kangpokpi",
-          "manipur",
-          "manipurpolice",
-          "networks",
-          "reaffirming",
-          "recovered",
-          "security",
-          "smuggling",
-          "spearcorps",
-          "under",
-          "weapon",
-          "weapons"
-        ]
-      },
-      {
-        "at": "2026-12-20T07:03:50.681282+00:00",
-        "headline": "Government reports direct benefit transfer transactions surged significantly over the past decade.",
-        "url": "https://x.com/mygovindia/status/2134543360795046382",
-        "words": [
-          "000",
-          "2014",
-          "2025",
-          "benefit",
-          "dbt",
-          "delivery",
-          "direct",
-          "ecosystem",
-          "fold",
-          "heights",
-          "increased",
-          "lakh",
-          "last",
-          "mile",
-          "payment",
-          "pfms",
-          "reaches",
-          "scale",
-          "strengthening",
-          "transactions",
-          "transfer",
-          "unprecedented",
-          "value",
-          "welfare",
-          "while"
-        ]
-      },
       {
         "at": "2026-12-20T07:32:44.738542+00:00",
         "headline": "Allahabad High Court orders replacement of entire police station staff over emergency call delay",
@@ -71435,26 +71346,68 @@
           "their",
           "valley"
         ]
+      },
+      {
+        "at": "2026-12-25T09:33:37.068271+00:00",
+        "headline": "Delhi court acquits six accused in two 2020 riots murder cases",
+        "url": "https://x.com/LiveLawIndia/status/2136392754880303270",
+        "words": [
+          "564057",
+          "acquits",
+          "acquittal",
+          "cases",
+          "cites",
+          "court",
+          "delhi",
+          "doubts",
+          "eyewitness",
+          "https",
+          "livelaw",
+          "murder",
+          "news",
+          "riots",
+          "serious",
+          "six",
+          "testimonies",
+          "two",
+          "updates",
+          "witness",
+          "www"
+        ]
+      },
+      {
+        "at": "2026-12-25T09:33:37.068271+00:00",
+        "headline": "IMD issues dense fog and cold wave weather warnings",
+        "url": "https://x.com/Indiametdept/status/2136393016260919679",
+        "words": [
+          "2026",
+          "25th",
+          "airnewsalerts",
+          "coldday",
+          "coldwave",
+          "ddnewslive",
+          "december",
+          "densefog",
+          "fogalert",
+          "https",
+          "imd",
+          "minimumtemperature",
+          "moesgoi",
+          "ndmaindia",
+          "pcdmepfvku",
+          "rain",
+          "warning",
+          "weather",
+          "weatheralert",
+          "weatherforecast",
+          "weatherupdate"
+        ]
       }
     ],
     "gazette_scanned": [],
     "health": {},
-    "last_run": "2026-12-25T09:18:06.142908+00:00",
+    "last_run": "2026-12-25T09:33:37.068531+00:00",
     "seen": [
-      "x:2135314628209172894",
-      "x:2135314665379123230",
-      "x:2135314759260180966",
-      "x:2135314949153210507",
-      "x:2135315141877178454",
-      "x:2135315211750080863",
-      "x:2135315453623128497",
-      "x:2135315843924046171",
-      "x:2135315978359890207",
-      "x:2135316254198239487",
-      "x:2135316401292448145",
-      "x:2135316435392229822",
-      "x:2135316724157427805",
-      "x:2135316753693487598",
       "x:2135316759913890089",
       "x:2135316771330793792",
       "x:2135316785570472418",
@@ -74440,7 +74393,21 @@
       "x:2136388978177957961",
       "x:2136389560326336916",
       "x:2136389671798309173",
-      "x:2136389775393468708"
+      "x:2136389775393468708",
+      "x:2136389875427684651",
+      "x:2136389877952614748",
+      "x:2136390024530956414",
+      "x:2136390090415129026",
+      "x:2136390119179550722",
+      "x:2136390240579518755",
+      "x:2136390529625797076",
+      "x:2136390983365615696",
+      "x:2136391498388394060",
+      "x:2136392182466793695",
+      "x:2136392346472476908",
+      "x:2136392754880303270",
+      "x:2136393016260919679",
+      "x:2136393385506128047"
     ],
     "source_failures": {},
     "sources": []
