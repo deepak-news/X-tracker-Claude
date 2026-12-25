@@ -1,28 +1,7 @@
 {
   "ai_last_fail": "2026-12-25T13:02:01.812265+00:00",
-  "ai_last_ok": "2026-12-25T19:16:20.136196+00:00",
+  "ai_last_ok": "2026-12-25T20:35:33.843272+00:00",
   "alerted": [
-    {
-      "at": "2026-12-17T10:31:42.510396+00:00",
-      "handle": "News: Global AI",
-      "headline": "Anthropic data shows Indians use Claude for coursework frequently",
-      "tier": 0,
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPNEZSRkxEcGZwOGpBWmZmVTdub2FLdHBfOGM4LTVNUlU4dERpN1hYRkZZY3RiZGR1WmRYTEtNSTZVbmxPYzg1UFhLNXVRV2JGZGJKUlZFeDYwLVpuNHBLc2hCRXR1SElTZWRmMF81cEw3cFpGNVhwWGg1SDgwRFFPc3VsTEdyeG0yaGZITEpQQ0xKZ3lKa2VubG80clFHVGRSclNVNmhhYVcwY3NXVVd3TDhZc3VSOG5JTW04RmZuRkdtNlpOMW400gHMAUFVX3lxTFBONXNWWUhKaTVGV1pSRkVLVVNOLTR5M3IwTU5XZFdfbnlTcnpFZ3c5b2FYLWhEN1FVN3N6QnNKazRaUTA1UW9pb1otTWhPRDkzcUZHOHhwYkpvTDcxaXpXX3VuQ1E3RWV3UG4zc3RYZ3RDWUFOeml5bktxdEpNVHNRYmRzbHkyVlk0RlkzLW82dS1WVWVhM1ZBTVRYSXhzSDlLUE4yb0tFSjRNOWJtMHZtNVNHRHVILWI4X09OUnhrU3Yxd2IyaFhyNnN0Tw?oc=5",
-      "words": [
-        "anthropic",
-        "claude",
-        "coursework",
-        "data",
-        "indians",
-        "learn",
-        "less",
-        "more",
-        "rest",
-        "than",
-        "use",
-        "world"
-      ]
-    },
     {
       "at": "2026-12-17T10:31:42.510396+00:00",
       "handle": "News: Global AI",
@@ -7480,6 +7459,24 @@
         "rbi",
         "regulatory",
         "under"
+      ]
+    },
+    {
+      "at": "2026-12-25T20:31:53.177506+00:00",
+      "handle": "News: India telecom",
+      "headline": "Centre defends satellite internet rules amid Starlink entry questions",
+      "tier": 0,
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPUkJwN0l4b3lwWFNpUVQtMTA2WExLNkI4eTZFTnBENl9meFYtaHNWM1k4NmNLaWpobjhNaFhicXBieTFvYTdrSzNqd29BZjJBRnlZREY2YWhFcEVpMFg3YTNIM2ZITG05cFl4OExMaUxUd25UVElJT2g2Z2hDcmhTenlmQUJyMkZ5Z3loNUEydG9wZWFPRnNDckwxLVpVbkJGUG1jUFpfZDlvbXkxMi1MV0prLWY4TXBvbkowM0JnMDFYZ1NGMF83WEhXMDlhZ2doQTZfVXRacGdXOWxJcVJwaHVvUnlsd9IB6wFBVV95cUxOWWRuN18xdDY3V3pRTUY2WmJYa2dmRkVyeW5reWZEM29oeTVpR2hsS1VpanlGaUVsTGdlTk85eTBORG9SUHZzV1hnYU8xSTlWc3BDblN4a2kwNW9EUFVaNnFuc1o0V3RjZEJFZEk5R2JyYU9tMDlEb0l4TWNQTFNWYWFYMnRzTjMzS2VBZzZrS252a0U0anBsR2NUZkNpT1JybGotU3IzNkxsdURtdzhXbGNBdG82aWktZkdHOURTOEtCWmItSi1mN1JEZFdBNTZJbDg3MTZWQTAwVnVmRHVidUplLUpIbTNySW5R?oc=5",
+      "words": [
+        "all",
+        "centre",
+        "entry",
+        "fair",
+        "internet",
+        "questions",
+        "rules",
+        "satellite",
+        "starlink"
       ]
     }
   ],
@@ -18045,11 +18042,9 @@
       "CG-DL-E-25122026-279077"
     ],
     "health": {
-      "down": {
-        "IRDAI": "2026-12-25T20:21:03.251523+00:00"
-      }
+      "down": {}
     },
-    "last_run": "2026-12-25T20:21:04.147742+00:00",
+    "last_run": "2026-12-25T20:33:47.681611+00:00",
     "pib_mark": 2355405,
     "seen": [
       "pib:2348464",
@@ -21053,11 +21048,7 @@
       "feed:https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64256",
       "site:ai:UN News|https://news.un.org/feed/view/en/story/2026/12/1169056"
     ],
-    "source_failures": {
-      "IRDAI": {
-        "count": 1
-      }
-    },
+    "source_failures": {},
     "sources": [
       "CCI",
       "CERT-In",
@@ -21150,7 +21141,6 @@
     "nano-banana-pro-preview": "2026-12-08T05:20:02.404319+00:00"
   },
   "handled": [
-    "1797578046570",
     "1797579440326",
     "1797500912710",
     "1797500940261",
@@ -25647,7 +25637,6 @@
     "1798131154888",
     "1798131240521",
     "1798190292323",
-    "1798202117637",
     "1798133946651",
     "1798134276167",
     "1798134755484",
@@ -25692,15 +25681,17 @@
     "1797852564287",
     "1798163880220",
     "1798177115784",
-    "1798191552322",
     "1798192817685",
     "1798207216580",
-    "1798172137482",
     "1798177042865",
     "1798187580134",
     "1798189523554",
-    "1798201834753",
     "1798205410096",
+    "1798165358316",
+    "1798169067702",
+    "1798174606268",
+    "1798195463142",
+    "1798195920921",
     "1750840795868",
     "1752163200631",
     "1752580800211",
@@ -26925,13 +26916,11 @@
     "1798164191123",
     "1798164840321",
     "1798164930681",
-    "1798165358316",
     "1798165575332",
     "1798166478503",
     "1798167240991",
     "1798167548835",
     "1798167781602",
-    "1798169067702",
     "1798169722624",
     "1798169953968",
     "1798170613143",
@@ -26943,13 +26932,13 @@
     "1798171502764",
     "1798171855179",
     "1798171883175",
+    "1798172137482",
     "1798172498433",
     "1798172945202",
     "1798173000912",
     "1798173169864",
     "1798173959580",
     "1798174256480",
-    "1798174606268",
     "1798174811546",
     "1798175340509",
     "1798175841559",
@@ -26988,6 +26977,7 @@
     "1798189770238",
     "1798190400425",
     "1798190549472",
+    "1798191552322",
     "1798192375776",
     "1798193206647",
     "1798193400341",
@@ -26995,10 +26985,8 @@
     "1798194600880",
     "1798194954091",
     "1798195140061",
-    "1798195463142",
     "1798195572673",
     "1798195788187",
-    "1798195920921",
     "1798196056796",
     "1798196533751",
     "1798196597904",
@@ -27012,8 +27000,10 @@
     "1798201787731",
     "1798201800387",
     "1798201800503",
+    "1798201834753",
     "1798201908492",
     "1798201980988",
+    "1798202117637",
     "1798202165014",
     "1798202400881",
     "1798204440661",
@@ -27031,6 +27021,7 @@
     "1798209329662",
     "1798210313306",
     "1798211081468",
+    "1798212210599",
     "1798212827555",
     "1798212949383",
     "1798215263852",
@@ -27151,8 +27142,8 @@
     "2354942",
     "2354961"
   ],
-  "last_digest_hour": "2026-12-26T01",
-  "last_success": "2026-12-25T20:16:25.983166+00:00",
+  "last_digest_hour": "2026-12-26T02",
+  "last_success": "2026-12-25T20:31:53.273550+00:00",
   "national": {
     "alerted": [
       {
@@ -37847,11 +37838,10 @@
     ],
     "health": {
       "down": {
-        "IRDAI": "2026-12-25T20:04:43.054725+00:00",
         "NPCI": "2026-12-25T19:18:47.296409+00:00"
       }
     },
-    "last_run": "2026-12-25T20:19:34.346217+00:00",
+    "last_run": "2026-12-25T20:33:36.036257+00:00",
     "pib_mark": 2355405,
     "seen": [
       "gazette:CG-DL-E-11122026-278611",
@@ -40856,9 +40846,6 @@
       "site:ai:UN News|https://news.un.org/feed/view/en/story/2026/12/1169056"
     ],
     "source_failures": {
-      "IRDAI": {
-        "count": 2
-      },
       "NPCI": {
         "count": 3,
         "until": "2026-12-26T01:47:27.771661+00:00"
@@ -42242,7 +42229,7 @@
     "news: india fintech": 1798219073546,
     "news: india semiconductors": 1798173169864,
     "news: india tech policy": 1798219063779,
-    "news: india telecom": 1798196597904,
+    "news: india telecom": 1798212210599,
     "news: indian it majors": 1798210313306,
     "news: indian it midcaps": 1798183342111,
     "news: pib releases": 1790159940641,
@@ -42273,9 +42260,7 @@
     "zoho": 1798134848291
   },
   "source_health": {
-    "down": {
-      "REG NPCI": "2026-12-25T20:16:24.943086+00:00"
-    }
+    "down": {}
   },
   "starlink_faq": {
     "articles": {
@@ -56462,7 +56447,7 @@
         ]
       }
     },
-    "at": "2026-12-26T01:51:59.918547+05:30",
+    "at": "2026-12-26T02:04:46.354128+05:30",
     "missing": {},
     "pending": []
   },
@@ -56485,7 +56470,7 @@
       "e-Gazette - MHA extraordinary",
       "e-Gazette - MeitY"
     ],
-    "last_server_run": "2026-12-25T20:16:27.180241+00:00",
+    "last_server_run": "2026-12-25T20:31:54.615465+00:00",
     "pages": {
       "https://www.enforcementdirectorate.gov.in/performance/performance-summary/": {
         "checked": "2026-12-25T19:18:27.979494+00:00",
@@ -71532,7 +71517,7 @@
     ],
     "gazette_scanned": [],
     "health": {},
-    "last_run": "2026-12-25T20:19:36.571288+00:00",
+    "last_run": "2026-12-25T20:33:38.834875+00:00",
     "seen": [
       "x:2135381168413724804",
       "x:2135381371547984337",
