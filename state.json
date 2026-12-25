@@ -1,6 +1,6 @@
 {
   "ai_last_fail": "2026-12-23T09:13:55.681767+00:00",
-  "ai_last_ok": "2026-12-25T11:48:33.747425+00:00",
+  "ai_last_ok": "2026-12-25T12:04:27.710270+00:00",
   "alerted": [
     {
       "at": "2026-12-17T09:32:05.243098+00:00",
@@ -7479,52 +7479,6 @@
   ],
   "bureau": {
     "alerted": [
-      {
-        "at": "2026-12-12T13:34:09.037269+00:00",
-        "handle": "Gazette Ministry of Home Affairs",
-        "headline": "Government notifies commencement date for Union Territories Laws Amendment Act",
-        "tier": 1,
-        "url": "https://egazette.gov.in/WriteReadData/2026/278702.pdf",
-        "words": [
-          "12th",
-          "2026",
-          "act",
-          "affairs",
-          "amendment",
-          "appointment",
-          "date",
-          "day",
-          "december",
-          "extraordinary",
-          "gazette",
-          "home",
-          "laws",
-          "ministry"
-        ]
-      },
-      {
-        "at": "2026-12-12T14:02:38.687297+00:00",
-        "handle": "PIB Ministry of Cooperation",
-        "headline": "Amit Shah lays foundation stones for cooperative sugar mills in Bihar",
-        "tier": 1,
-        "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2348851",
-        "words": [
-          "amit",
-          "bihar",
-          "cooperation",
-          "cooperative",
-          "darbhanga",
-          "establishment",
-          "foundation",
-          "home",
-          "lays",
-          "mills",
-          "minister",
-          "ministry",
-          "rayam",
-          "sakri"
-        ]
-      },
       {
         "at": "2026-12-12T16:17:22.178219+00:00",
         "handle": "PIB Ministry of Finance",
@@ -16033,6 +15987,52 @@
           "secretaries",
           "sixth"
         ]
+      },
+      {
+        "at": "2026-12-25T12:04:30.693949+00:00",
+        "handle": "PIB Ministry of Personnel, Public Grievances & Pensions",
+        "headline": "Government launches One Pensioner, One Portal digital platform for pension services",
+        "tier": 1,
+        "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2355311",
+        "words": [
+          "bring",
+          "digital",
+          "grievances",
+          "jitendra",
+          "leap",
+          "major",
+          "ministry",
+          "multiple",
+          "one",
+          "pension",
+          "pensioner",
+          "pensions",
+          "personnel",
+          "platform"
+        ]
+      },
+      {
+        "at": "2026-12-25T12:04:30.693949+00:00",
+        "handle": "PIB Ministry of Rural Development",
+        "headline": "Centre announces 401 crore rupees for rural roads and bridges in Telangana",
+        "tier": 1,
+        "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2355307",
+        "words": [
+          "401",
+          "anniversary",
+          "announces",
+          "atal",
+          "birth",
+          "bridges",
+          "chouhan",
+          "development",
+          "ministry",
+          "roads",
+          "rural",
+          "shivraj",
+          "singh",
+          "telangana"
+        ]
       }
     ],
     "gazette_mark": 279077,
@@ -18041,11 +18041,9 @@
     "health": {
       "down": {}
     },
-    "last_run": "2026-12-25T11:48:34.677329+00:00",
-    "pib_mark": 2355304,
+    "last_run": "2026-12-25T12:04:30.695845+00:00",
+    "pib_mark": 2355311,
     "seen": [
-      "pib:2348410",
-      "pib:2348437",
       "pib:2348426",
       "pib:2348434",
       "pib:2348419",
@@ -21043,7 +21041,9 @@
       "pib:2355288",
       "feed:https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64256",
       "pib:2355299",
-      "pib:2355304"
+      "pib:2355304",
+      "pib:2355311",
+      "pib:2355307"
     ],
     "source_failures": {},
     "sources": [
@@ -21138,12 +21138,6 @@
     "nano-banana-pro-preview": "2026-12-08T05:20:02.404319+00:00"
   },
   "handled": [
-    "1797542520792",
-    "1797544727313",
-    "1797561840687",
-    "1797564162347",
-    "1797572181816",
-    "1797574427688",
     "1797489182762",
     "1797489326044",
     "1797489913209",
@@ -25626,10 +25620,16 @@
     "1798112102099",
     "1798112271371",
     "1798112506726",
-    "1798169067702",
     "1798174606268",
-    "1798190400425",
-    "1798197930835",
+    "1798112791210",
+    "1798113553067",
+    "1798113641349",
+    "1798117500759",
+    "1798161403112",
+    "1798163620243",
+    "1798164000058",
+    "1798177101504",
+    "1798197930173",
     "1752163200631",
     "1752580800211",
     "1752753600530",
@@ -26832,9 +26832,6 @@
     "1798109748869",
     "1798111522861",
     "1798111759696",
-    "1798112791210",
-    "1798113553067",
-    "1798113641349",
     "1798113937045",
     "1798114098299",
     "1798115051688",
@@ -26852,7 +26849,6 @@
     "1798116675309",
     "1798116841911",
     "1798116889161",
-    "1798117500759",
     "1798117538816",
     "1798118235073",
     "1798118582554",
@@ -26931,15 +26927,12 @@
     "1798158600738",
     "1798159862478",
     "1798160868986",
-    "1798161403112",
     "1798161745339",
     "1798162203353",
     "1798162221550",
     "1798162749098",
-    "1798163620243",
     "1798163695886",
     "1798163880220",
-    "1798164000058",
     "1798164191123",
     "1798164840321",
     "1798164930681",
@@ -26952,9 +26945,11 @@
     "1798167319459",
     "1798167781602",
     "1798167989713",
+    "1798169067702",
     "1798169722624",
     "1798169953968",
     "1798170613143",
+    "1798170752974",
     "1798170837683",
     "1798171200531",
     "1798171273898",
@@ -26980,7 +26975,7 @@
     "1798176720398",
     "1798176788925",
     "1798176995194",
-    "1798177101504",
+    "1798177042865",
     "1798177115784",
     "1798177405767",
     "1798177538693",
@@ -27016,6 +27011,7 @@
     "1798189747079",
     "1798189770238",
     "1798190292323",
+    "1798190400425",
     "1798190549472",
     "1798190810753",
     "1798192129478",
@@ -27032,8 +27028,12 @@
     "1798196056796",
     "1798196400857",
     "1798196533751",
-    "1798197930173",
+    "1798197930835",
     "1798198359353",
+    "1798198380115",
+    "1798199382007",
+    "1798199525249",
+    "1798200000919",
     "2344201",
     "2344284",
     "2344307",
@@ -27140,54 +27140,9 @@
     "2354961"
   ],
   "last_digest_hour": "2026-12-25T17",
-  "last_success": "2026-12-25T11:46:26.065092+00:00",
+  "last_success": "2026-12-25T12:02:03.808335+00:00",
   "national": {
     "alerted": [
-      {
-        "at": "2026-12-02T10:17:38.206038+00:00",
-        "handle": "PIB Ministry of Coal",
-        "headline": "India's coal production rose by 4.2 percent and offtake by 9.3 percent in November.",
-        "tier": 1,
-        "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2344736",
-        "words": [
-          "2026",
-          "accounts",
-          "around",
-          "cil",
-          "coal",
-          "fourths",
-          "growth",
-          "ministry",
-          "november",
-          "offtake",
-          "output",
-          "production",
-          "records",
-          "sector"
-        ]
-      },
-      {
-        "at": "2026-12-02T10:36:43.471628+00:00",
-        "handle": "PIB Ministry of Electronics & IT",
-        "headline": "IndiaAI Mission and National Cancer Grid launch CATCH 2.0 to boost cancer care",
-        "tier": 1,
-        "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2344747",
-        "words": [
-          "accelerate",
-          "cancer",
-          "care",
-          "catch",
-          "driven",
-          "electronics",
-          "grid",
-          "indiaai",
-          "innovation",
-          "launch",
-          "ministry",
-          "mission",
-          "national"
-        ]
-      },
       {
         "at": "2026-12-02T11:33:18.639406+00:00",
         "handle": "CBSE",
@@ -35827,6 +35782,52 @@
           "representation",
           "sectio"
         ]
+      },
+      {
+        "at": "2026-12-25T12:04:01.906330+00:00",
+        "handle": "PIB Ministry of Personnel, Public Grievances & Pensions",
+        "headline": "Government launches unified portal to bring multiple pension services together for retirees.",
+        "tier": 1,
+        "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2355311",
+        "words": [
+          "bring",
+          "digital",
+          "grievances",
+          "jitendra",
+          "leap",
+          "major",
+          "ministry",
+          "multiple",
+          "one",
+          "pension",
+          "pensioner",
+          "pensions",
+          "personnel",
+          "platform"
+        ]
+      },
+      {
+        "at": "2026-12-25T12:04:01.906330+00:00",
+        "handle": "PIB Ministry of Rural Development",
+        "headline": "Government announces 401 crore rupees for rural roads and bridges in Telangana.",
+        "tier": 1,
+        "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2355307",
+        "words": [
+          "401",
+          "anniversary",
+          "announces",
+          "atal",
+          "birth",
+          "bridges",
+          "chouhan",
+          "development",
+          "ministry",
+          "roads",
+          "rural",
+          "shivraj",
+          "singh",
+          "telangana"
+        ]
       }
     ],
     "gazette_mark": 279077,
@@ -37837,11 +37838,9 @@
         "NPCI": "2026-12-25T11:17:55.579192+00:00"
       }
     },
-    "last_run": "2026-12-25T11:47:51.329994+00:00",
-    "pib_mark": 2355304,
+    "last_run": "2026-12-25T12:04:01.908080+00:00",
+    "pib_mark": 2355311,
     "seen": [
-      "gazette:CG-DL-E-11122026-278607",
-      "gazette:CG-WB-E-11122026-278609",
       "gazette:CG-DL-E-11122026-278608",
       "gazette:CG-DL-E-11122026-278605",
       "gazette:CG-DL-E-11122026-278606",
@@ -40839,7 +40838,9 @@
       "pib:2355288",
       "feed:https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64256",
       "pib:2355299",
-      "pib:2355304"
+      "pib:2355304",
+      "pib:2355307",
+      "pib:2355311"
     ],
     "source_failures": {
       "NPCI": {
@@ -42215,21 +42216,21 @@
     "microsoft service status": 1797260489873,
     "mistral ai": 1797940842600,
     "naukri": 1798017000592,
-    "news: big tech platforms": 1798196400857,
+    "news: big tech platforms": 1798198380115,
     "news: consumer internet india": 1798193206647,
     "news: global ai": 1798198359353,
     "news: global chips": 1798196056796,
     "news: global it services": 1798194600880,
     "news: india ai deeptech": 1798185605964,
     "news: india edtech gaming": 1798100681786,
-    "news: india fintech": 1798196533751,
+    "news: india fintech": 1798199525249,
     "news: india semiconductors": 1798173000912,
     "news: india tech policy": 1798197930835,
     "news: india telecom": 1798179400101,
-    "news: indian it majors": 1798195788187,
+    "news: indian it majors": 1798199382007,
     "news: indian it midcaps": 1798183342111,
     "news: pib releases": 1790159940641,
-    "news: tech leaders": 1798196056796,
+    "news: tech leaders": 1798200000919,
     "nvidia": 1797267657467,
     "nvidia blog": 1797526835953,
     "openai": 1797984000913,
@@ -42256,9 +42257,7 @@
     "zoho": 1798134848291
   },
   "source_health": {
-    "down": {
-      "REG NPCI": "2026-12-25T11:16:21.236865+00:00"
-    }
+    "down": {}
   },
   "starlink_faq": {
     "articles": {
@@ -56445,7 +56444,7 @@
         ]
       }
     },
-    "at": "2026-12-25T17:19:18.883113+05:30",
+    "at": "2026-12-25T17:35:16.810643+05:30",
     "missing": {},
     "pending": []
   },
@@ -56468,7 +56467,7 @@
       "e-Gazette - MHA extraordinary",
       "e-Gazette - MeitY"
     ],
-    "last_server_run": "2026-12-25T11:46:27.440735+00:00",
+    "last_server_run": "2026-12-25T12:02:05.015075+00:00",
     "pages": {
       "https://www.enforcementdirectorate.gov.in/performance/performance-summary/": {
         "checked": "2026-12-25T10:33:47.085568+00:00",
@@ -60080,12 +60079,6 @@
   },
   "x_test": {
     "alerted": [
-      {
-        "at": "2026-12-20T10:17:26.827282+00:00",
-        "headline": "IMD issues heavy rain, snowfall and dense fog alerts for North India",
-        "url": "https://x.com/Indiametdept/status/2134591304608911706",
-        "words": []
-      },
       {
         "at": "2026-12-20T11:03:05.007980+00:00",
         "headline": "AAP office of MLA Gopal Italia in Gujarat caught fire, party demands probe",
@@ -71458,28 +71451,23 @@
           "world",
           "young"
         ]
+      },
+      {
+        "at": "2026-12-25T12:04:19.278117+00:00",
+        "headline": "UIDAI offers free mandatory biometric updates for children aged 5 to 17 until September 2027",
+        "url": "https://x.com/UIDAI/status/2136431766147871014",
+        "words": [
+          "2027",
+          "aadhaar",
+          "mandatorybiometricupd",
+          "mbu"
+        ]
       }
     ],
     "gazette_scanned": [],
     "health": {},
-    "last_run": "2026-12-25T11:48:05.934521+00:00",
+    "last_run": "2026-12-25T12:04:19.278363+00:00",
     "seen": [
-      "x:2135334740752544107",
-      "x:2135335059536375969",
-      "x:2135335399048241297",
-      "x:2135336629242151313",
-      "x:2135336972898140378",
-      "x:2135337053990830169",
-      "x:2135337056201220295",
-      "x:2135337058571104680",
-      "x:2135337108311277835",
-      "x:2135337147796476184",
-      "x:2135337166675099735",
-      "x:2135337566325121488",
-      "x:2135337610302362065",
-      "x:2135337767060283757",
-      "x:2135338784279724427",
-      "x:2135339036688719883",
       "x:2135339070985490461",
       "x:2135339454646931550",
       "x:2135339518966517819",
@@ -74463,7 +74451,23 @@
       "x:2136426666885079053",
       "x:2136426691748856149",
       "x:2136426862524194818",
-      "x:2136427387718103448"
+      "x:2136427387718103448",
+      "x:2136427732355723578",
+      "x:2136428794638426408",
+      "x:2136428908270805425",
+      "x:2136430157854581065",
+      "x:2136430187520966695",
+      "x:2136430230948753732",
+      "x:2136430399001637301",
+      "x:2136430733162058116",
+      "x:2136431427608830185",
+      "x:2136431766147871014",
+      "x:2136431776411066669",
+      "x:2136431778185523298",
+      "x:2136431801610473557",
+      "x:2136431948600062083",
+      "x:2136432038773461356",
+      "x:2136432619449704766"
     ],
     "source_failures": {},
     "sources": []
