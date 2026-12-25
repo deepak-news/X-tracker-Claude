@@ -1,22 +1,7 @@
 {
   "ai_last_fail": "2026-12-25T13:02:01.812265+00:00",
-  "ai_last_ok": "2026-12-25T17:17:56.258616+00:00",
+  "ai_last_ok": "2026-12-25T17:34:46.684766+00:00",
   "alerted": [
-    {
-      "at": "2026-12-17T09:32:05.243098+00:00",
-      "handle": "News: India semiconductors",
-      "headline": "Primebook partners with Zetwerk for laptop manufacturing",
-      "tier": 0,
-      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPR3FyMzl0alhQVW9FWS1ZbE40aTVKT1k4Qk92bWlkaUQ3S2E3OVJtLTVKbjVSNVN6RVVhUHZLY1hJZmlpVjB4dE9JbVJaaE45ZTJreEN1NlI3SGVCakp5TDNwUVpvanIzbFladUNTcDVNell4dlNUamVTam1jZXlLSlVKcHc0VURadjUwX3pHN2dxSWdOQnFMcmxBMThIcjFqRVdBS0prR0NFV3VqSzZjaWhEalV6Y2Rhd3lfakpHemd2QXE3c0FubGEyc0d5THowMVZ0Z3pEM0VvX3d00gHiAUFVX3lxTFBFUHpWNmdzR2ZhMk9CTDdpSUh2anBKVHF5dk5IRHJLZy1OanlrSW12YXJobnhPQUVBRDV3ek12QVd5ckc1aWdXaTZORm9iYkg0YVp1TUdvdGpBRzhvNDU2SzByOWRvU2RERVdPQUM3eGVBYzEtUTVTLUJrLWdTNE5icWpGQ0kxYlgwS3RxNGdmVWJuUHpuVzg5OHN6alBpWk9yY2h3c1FYamM2WWJNMFVLSDRFbC1lbkZEV0hZbXExSW1BRi1EMl9mZGI0dWRMQkpyT3plcHJ3NW5uMVdNWnBFdlE?oc=5",
-      "words": [
-        "inks",
-        "laptop",
-        "manufacturing",
-        "partnership",
-        "primebook",
-        "zetwerk"
-      ]
-    },
     {
       "at": "2026-12-17T10:31:42.510396+00:00",
       "handle": "News: Global AI",
@@ -7472,6 +7457,29 @@
         "seeks",
         "tests",
         "views"
+      ]
+    },
+    {
+      "at": "2026-12-25T17:31:49.410720+00:00",
+      "handle": "News: India fintech",
+      "headline": "RBI consolidates digital payment circulars into unified framework covering UPI and FASTag",
+      "tier": 0,
+      "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxPcGdxTkxHSDZERmhwRGJyR3ZPVTFtWUdja2VsOF9EQXJISGVSbVJfWXVRckI1UU5laUYwcVFGQmNmLXJOeTZucEsycmxtS3dBRmtYaGVFODUtMzVZNjVfSnVyekFvcktTbUlZbXhhTGtLZGpvbF9qNmpsNjFRekRZOXNkR0JLNzBIOTN3Y0EtQ3ZtaU1Dd0REZmxMLXFZZGxsYVpnYzFUWjlwNXlDd0RDYjJpZmdqWGh6ZkJDdmxsd05BdU5pYXRTR0Q3MWtNYzNEYXBQLTBwZ2JvTGJlazNzeXRuUXdpR0Z1eS1UUEVwV0VSNElDTTl2dEhEZXlpNEd5NWt4SGg2X28yd214Z3ZVUtIBlgJBVV95cUxNQ0VZMHhYUmpZMnJmMGVaLWlaTUlYNzhod0tqQ1ZybTNLQVdrM3k3U2lqU0JHM2JOSzc1Q2d0bFE3U0NtSTdSbkhiNjRzQlRfZFZMRDc0V1BVTVI1bmJCWF8yMGF0emRxekVBM1hzdU1jMUtkZWotNzdXcXhiRFZOYzA2UURVODVLQk1fT1BFSmc5RUpsN1NzdDVfQ0dweHVwblZYR19SdC1IUWxmdTd6b2NVd25KT1did0dpZWh1Q2xqMHJpQmJTQ2lnUGpsbjR5cjc0dWNRY0pNVzJjV0xhWEdpdDBFdmtHRV82UVFnRHg5MmhVcGY4dlhNLU9oR0Fka0Q3ZUxxM3gxUC0xLVNoOFczeEF1QQ?oc=5",
+      "words": [
+        "brings",
+        "circulars",
+        "codes",
+        "covered",
+        "digital",
+        "fastag",
+        "framework",
+        "fraud",
+        "one",
+        "payment",
+        "prevention",
+        "rbi",
+        "regulatory",
+        "under"
       ]
     }
   ],
@@ -18039,7 +18047,7 @@
     "health": {
       "down": {}
     },
-    "last_run": "2026-12-25T17:18:05.497939+00:00",
+    "last_run": "2026-12-25T17:33:38.404357+00:00",
     "pib_mark": 2355405,
     "seen": [
       "pib:2348464",
@@ -21136,9 +21144,6 @@
     "nano-banana-pro-preview": "2026-12-08T05:20:02.404319+00:00"
   },
   "handled": [
-    "1797503580241",
-    "1797503580505",
-    "1797504683181",
     "1797556050784",
     "1797568140266",
     "1797571352980",
@@ -25652,14 +25657,11 @@
     "1798130454137",
     "1798130556029",
     "1798142192298",
-    "1798174606268",
-    "1798177042865",
     "1798196408865",
     "1798131000454",
     "1798131150658",
     "1798131154888",
     "1798131240521",
-    "1789631218440",
     "1794913855369",
     "1794938401068",
     "1795143975862",
@@ -25668,15 +25670,18 @@
     "1796697237306",
     "1796793033663",
     "1796882758336",
-    "1796900488394",
     "1797211832350",
-    "1797625873689",
     "1797852564287",
-    "1798009295153",
-    "1798165134156",
     "1798190292323",
     "1798191552322",
     "1798207216580",
+    "1798134976756",
+    "1798139013647",
+    "1798148198309",
+    "1798164191123",
+    "1798167548835",
+    "1798183342111",
+    "1798202117637",
     "1750840795868",
     "1752163200631",
     "1752580800211",
@@ -26244,6 +26249,7 @@
     "1789631210996",
     "1789631210999",
     "1789631212128",
+    "1789631218440",
     "1789631219642",
     "1789631219653",
     "1789637516540",
@@ -26630,6 +26636,7 @@
     "1796889165639",
     "1796889600620",
     "1796891474538",
+    "1796900488394",
     "1796904000378",
     "1796907600093",
     "1796907600346",
@@ -26779,6 +26786,7 @@
     "1797609600455",
     "1797620404035",
     "1797624047389",
+    "1797625873689",
     "1797638412261",
     "1797644764351",
     "1797651000687",
@@ -26850,6 +26858,7 @@
     "1798000792842",
     "1798005420615",
     "1798009200496",
+    "1798009295153",
     "1798012800137",
     "1798017000592",
     "1798023944294",
@@ -26883,18 +26892,15 @@
     "1798134276167",
     "1798134755484",
     "1798134848291",
-    "1798134976756",
     "1798135418891",
     "1798136019776",
     "1798136770471",
     "1798136940053",
     "1798138500849",
     "1798138577676",
-    "1798139013647",
     "1798145061028",
     "1798146882243",
     "1798148100206",
-    "1798148198309",
     "1798148708866",
     "1798149720687",
     "1798150320366",
@@ -26910,15 +26916,14 @@
     "1798162749098",
     "1798163695886",
     "1798163880220",
-    "1798164191123",
     "1798164840321",
     "1798164930681",
+    "1798165134156",
     "1798165358316",
     "1798165575332",
     "1798166478503",
     "1798166838043",
     "1798167240991",
-    "1798167548835",
     "1798167781602",
     "1798167989713",
     "1798169067702",
@@ -26941,6 +26946,7 @@
     "1798173000912",
     "1798173959580",
     "1798174256480",
+    "1798174606268",
     "1798174811546",
     "1798175340509",
     "1798175841559",
@@ -26949,6 +26955,7 @@
     "1798176720398",
     "1798176788925",
     "1798176995194",
+    "1798177042865",
     "1798177115784",
     "1798177405767",
     "1798177538693",
@@ -26963,7 +26970,6 @@
     "1798181212301",
     "1798182300278",
     "1798182420031",
-    "1798183342111",
     "1798185137448",
     "1798185605964",
     "1798185887625",
@@ -27009,7 +27015,6 @@
     "1798201834753",
     "1798201908492",
     "1798201980988",
-    "1798202117637",
     "1798202165615",
     "1798202400881",
     "1798204440661",
@@ -27032,6 +27037,9 @@
     "1798215263852",
     "1798216401453",
     "1798217931162",
+    "1798219063779",
+    "1798219073546",
+    "1798219560269",
     "2344201",
     "2344284",
     "2344307",
@@ -27137,8 +27145,8 @@
     "2354942",
     "2354961"
   ],
-  "last_digest_hour": "2026-12-25T22",
-  "last_success": "2026-12-25T17:16:28.586091+00:00",
+  "last_digest_hour": "2026-12-25T23",
+  "last_success": "2026-12-25T17:31:49.490518+00:00",
   "national": {
     "alerted": [
       {
@@ -37836,7 +37844,7 @@
         "NPCI": "2026-12-25T11:17:55.579192+00:00"
       }
     },
-    "last_run": "2026-12-25T17:17:50.342104+00:00",
+    "last_run": "2026-12-25T17:33:17.556831+00:00",
     "pib_mark": 2355405,
     "seen": [
       "gazette:CG-DL-E-11122026-278611",
@@ -42216,14 +42224,14 @@
     "naukri": 1798017000592,
     "news: big tech platforms": 1798202117637,
     "news: consumer internet india": 1798209329662,
-    "news: global ai": 1798217931162,
+    "news: global ai": 1798219560269,
     "news: global chips": 1798217931162,
     "news: global it services": 1798194600880,
     "news: india ai deeptech": 1798209275274,
     "news: india edtech gaming": 1798191096866,
-    "news: india fintech": 1798215263852,
+    "news: india fintech": 1798219073546,
     "news: india semiconductors": 1798173000912,
-    "news: india tech policy": 1798212949383,
+    "news: india tech policy": 1798219063779,
     "news: india telecom": 1798196597904,
     "news: indian it majors": 1798210313306,
     "news: indian it midcaps": 1798183342111,
@@ -42256,7 +42264,8 @@
   },
   "source_health": {
     "down": {
-      "Zinnov": "2026-12-25T17:16:27.480143+00:00"
+      "News: Indian IT midcaps": "2026-12-25T17:31:40.335826+00:00",
+      "REG NPCI": "2026-12-25T17:31:40.335826+00:00"
     }
   },
   "starlink_faq": {
@@ -56444,7 +56453,7 @@
         ]
       }
     },
-    "at": "2026-12-25T22:48:49.468296+05:30",
+    "at": "2026-12-25T23:04:27.969812+05:30",
     "missing": {},
     "pending": []
   },
@@ -56467,7 +56476,7 @@
       "e-Gazette - MHA extraordinary",
       "e-Gazette - MeitY"
     ],
-    "last_server_run": "2026-12-25T17:16:29.954914+00:00",
+    "last_server_run": "2026-12-25T17:31:50.787514+00:00",
     "pages": {
       "https://www.enforcementdirectorate.gov.in/performance/performance-summary/": {
         "checked": "2026-12-25T17:04:20.274402+00:00",
@@ -71514,14 +71523,8 @@
     ],
     "gazette_scanned": [],
     "health": {},
-    "last_run": "2026-12-25T17:17:57.268889+00:00",
+    "last_run": "2026-12-25T17:33:30.429238+00:00",
     "seen": [
-      "x:2135377340222099868",
-      "x:2135378213807534422",
-      "x:2135378365129383971",
-      "x:2135378967859483106",
-      "x:2135378972670316731",
-      "x:2135379331283353904",
       "x:2135379598154338677",
       "x:2135380175764488571",
       "x:2135380458120819186",
@@ -74515,7 +74518,13 @@
       "x:2136507278459068724",
       "x:2136507295697887700",
       "x:2136507501076160581",
-      "x:2136510315785597195"
+      "x:2136510315785597195",
+      "x:2136510864308183423",
+      "x:2136510877155414259",
+      "x:2136511219737698788",
+      "x:2136511673553047713",
+      "x:2136513408719860053",
+      "x:2136514007544775121"
     ],
     "source_failures": {},
     "sources": []
