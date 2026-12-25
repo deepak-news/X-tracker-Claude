@@ -1,39 +1,7 @@
 {
   "ai_last_fail": "2026-12-23T09:13:55.681767+00:00",
-  "ai_last_ok": "2026-12-25T06:18:18.884224+00:00",
+  "ai_last_ok": "2026-12-25T06:35:27.014562+00:00",
   "alerted": [
-    {
-      "at": "2026-12-17T06:46:38.580254+00:00",
-      "handle": "PIB MeitY",
-      "headline": "MeitY showcases BHASHINI language AI stack at Korea-India AI Dialogue",
-      "tier": 1,
-      "url": "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2350783",
-      "words": [
-        "2026",
-        "bhashini",
-        "dialogue",
-        "korea",
-        "language",
-        "showcases",
-        "sovereign",
-        "stack"
-      ]
-    },
-    {
-      "at": "2026-12-17T07:31:57.463493+00:00",
-      "handle": "News: India fintech",
-      "headline": "Amazon Pay India CEO Vikas Bansal resigns",
-      "tier": 0,
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOanp4WGNKR0ZUMHF4cmRuVjBNekR3Y195V1IzQUZQeFZXd0JqLTNBT1FLTXJQNzRNMFFfVDk4S24zVi1OQ2JoM1pvdGFsc1poOUFSU1BZRUpEbFYwTWp6d3Z3dk1vV2FMMXVUYjNNZDh3dk9PMmxpSjdIVzlobkotZFlNbWY5OUJWOHV5N3ViNVV1aU5MSUUyVFN1SExXT2hfNUExWFhfSmdzdXI2aEh2QnpEa2hidW5QV0RQedIBwgFBVV95cUxQaHJUeWQ2N3pBdGRLVjJQbEhUVHhZSkkzNE4tRjFyZTJidDRBX0tKV2RMSk1hcUd2MFVackpQZ1ZmdXFlNTlUTGNxeG9WVVczbUs3OUR3dU9OYzEtZjdfX1NJOHFfeHlhR0xlM05IamlUQ3AxOHplQUdXTWZxVk1lYkRlUWlncEF3UERJVzFYMS1ZT3RGX2RTOU5nWnBULXJGTFdjS2ZJVGhKQXVBWkdaM2pVZHV3UWgxdEotclZWd0E3QQ?oc=5",
-      "words": [
-        "amazon",
-        "bansal",
-        "ceo",
-        "pay",
-        "resigns",
-        "vikas"
-      ]
-    },
     {
       "at": "2026-12-17T07:31:57.463493+00:00",
       "handle": "News: Big tech platforms",
@@ -7469,31 +7437,47 @@
         "shortly",
         "use"
       ]
+    },
+    {
+      "at": "2026-12-25T06:31:54.983236+00:00",
+      "handle": "News: India telecom",
+      "headline": "GSTAT allows Input Tax Credit to Bharti Airtel for cell sites",
+      "tier": 0,
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOdVhBTWdsSUEyS1UyYUJ1M1E0MWNva2FaNUh4Rzd1c1R1eHE2YUpROUhEWWM3OFpfVE5ONVFtcUcxMlEtQ0N3LTFhc3JTSjd0V3RhSW4tUVI0cjJRaUZ4Um8zTXVUaXJXbEpBdk1uRjRJOHlzbWdaZE1zTkN3Q2QxMzlPMk8zdlFIVUo4b3R3Smx1ZF9lLU9kNkEzeWh1SDRfQk5KaE92aWFacVgxLTM0eExQNFRuN2wxcWFMTnhVQUtvcGlkSWF2SkZmR1NuWGhUbFY1VWZfVQ?oc=5",
+      "words": [
+        "airtel",
+        "allows",
+        "bharti",
+        "cell",
+        "goods",
+        "gstat",
+        "itc",
+        "services",
+        "sites",
+        "used"
+      ]
+    },
+    {
+      "at": "2026-12-25T06:31:54.983236+00:00",
+      "handle": "News: Consumer internet India",
+      "headline": "Zomato parent company Eternal receives Rs 98.51 crore GST demand order",
+      "tier": 0,
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNVV9Td3pHRUYxTkF2YjV4MUsxaWFiNjZWdFNuWVlMVjhiZmZ6TVZRYUgyY1VlTlY3VU52cFIta2VPVVR4YlhtTmtqVzhUQWxIS3VXTi1FdUMwNDZHaWp3Nk1LbGhmREtaRzBuYnZranhjTDdlZWdOM2xfLXdHYXNqOVRKdnlTLVN2OWlWS240M1ZyMmppb0pjLXhXZVN4c2JVVjU3ZGVfWlJFakJZOEdzNlB5OEtuVU9oemdTTnV0QndZcVHSAcgBQVVfeXFMTjhSSHppQnJJSEwxNGxNbmJVNGZqT25WcmlEcFFNanhoX2lHQTdQQTI0Umk3MXhtR0tOWXBnZjJSbTJzTXBzQ3BPRHl3MWlsazBqME5IODc2TVd5U2VzX0NkRGZ2Mmp0b3FEek45TWUtdkdfY2U4N3UzQVhIRVhlcXNwY2J3ZV9uREltWHJTenVyQmtVZmgtUjZEU1RxODRDbEE5NzVKVFk1Qmd6Z09IY2UxZEpVVVpPcktGbGQxMkVOUWFSN0kwR3I?oc=5",
+      "words": [
+        "appeal",
+        "demand",
+        "eternal",
+        "file",
+        "gets",
+        "gst",
+        "order",
+        "parent",
+        "zomato"
+      ]
     }
   ],
   "bureau": {
     "alerted": [
-      {
-        "at": "2026-12-12T13:04:50.174788+00:00",
-        "handle": "Gazette Ministry of Road Transport and Highways",
-        "headline": "Government rationalises and reduces annual All India Tourist Vehicles permit fees",
-        "tier": 1,
-        "url": "https://egazette.gov.in/WriteReadData/2026/278686.pdf",
-        "words": [
-          "aitp",
-          "annual",
-          "deptt",
-          "extraordinary",
-          "fees",
-          "gazette",
-          "highways",
-          "ministry",
-          "part",
-          "rationalising",
-          "road",
-          "transport"
-        ]
-      },
       {
         "at": "2026-12-12T13:04:50.174788+00:00",
         "handle": "Gazette Ministry of Road Transport and Highways",
@@ -16030,6 +16014,26 @@
           "representation",
           "sectio"
         ]
+      },
+      {
+        "at": "2026-12-25T06:34:16.634141+00:00",
+        "handle": "PIB Prime Minister's Office",
+        "headline": "PM Modi to chair sixth National Conference of Chief Secretaries in New Delhi",
+        "tier": 1,
+        "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2355187",
+        "words": [
+          "chair",
+          "chief",
+          "conference",
+          "december",
+          "delhi",
+          "minister",
+          "national",
+          "office",
+          "prime",
+          "secretaries",
+          "sixth"
+        ]
       }
     ],
     "gazette_mark": 279077,
@@ -18038,10 +18042,9 @@
     "health": {
       "down": {}
     },
-    "last_run": "2026-12-25T06:18:31.365303+00:00",
-    "pib_mark": 2355165,
+    "last_run": "2026-12-25T06:34:16.635635+00:00",
+    "pib_mark": 2355187,
     "seen": [
-      "pib:2348216",
       "pib:2348220",
       "pib:2348258",
       "pib:2348272",
@@ -21040,7 +21043,8 @@
       "page:https://www.pmindia.gov.in/en/news_updates/pm-pays-tribute-to-bharat-ratna-mahamana-pandit-madan-mohan-malaviya-on-his-birth-anniversary",
       "pib:2355155",
       "pib:2355157",
-      "pib:2355165"
+      "pib:2355165",
+      "pib:2355187"
     ],
     "source_failures": {},
     "sources": [
@@ -21135,14 +21139,6 @@
     "nano-banana-pro-preview": "2026-12-08T05:20:02.404319+00:00"
   },
   "handled": [
-    "1797546610775",
-    "1797546780873",
-    "1797559022699",
-    "1797564840972",
-    "1793121437395",
-    "1797480491666",
-    "1797480597729",
-    "1797480721501",
     "1797480846093",
     "1797494335480",
     "1797545087360",
@@ -25190,7 +25186,6 @@
     "1798075484733",
     "1798085208903",
     "1798111862467",
-    "1798112379070",
     "1798114033158",
     "1790573498706",
     "1795170338390",
@@ -25451,7 +25446,6 @@
     "1798129800259",
     "1798130343973",
     "1798140973218",
-    "1798142039932",
     "1798145000730",
     "1798066380777",
     "1798072200044",
@@ -25464,7 +25458,6 @@
     "1798084200013",
     "1798084890405",
     "1798112825926",
-    "1798120866249",
     "1798137848865",
     "1798124937722",
     "1798071480381",
@@ -25488,7 +25481,6 @@
     "1798131000929",
     "1798076906288",
     "1798077360331",
-    "1798104481262",
     "1798109437347",
     "1798129697629",
     "1798130180536",
@@ -25586,6 +25578,33 @@
     "1798111711489",
     "1798129268861",
     "1798172639753",
+    "1797941441807",
+    "1797947375373",
+    "1797947747736",
+    "1798093442642",
+    "1798093449534",
+    "1798093518634",
+    "1798095396794",
+    "1798096362052",
+    "1798097348317",
+    "1798104209034",
+    "1798107057148",
+    "1798108200771",
+    "1798108320536",
+    "1798108380521",
+    "1798112271371",
+    "1798112379030",
+    "1798112791210",
+    "1798119088366",
+    "1798126752269",
+    "1798133946651",
+    "1798134755484",
+    "1798135418891",
+    "1798140660098",
+    "1798141920932",
+    "1798143860008",
+    "1798158203255",
+    "1798161218676",
     "1752163200631",
     "1752580800211",
     "1752753600530",
@@ -26743,9 +26762,6 @@
     "1797939132911",
     "1797940800307",
     "1797940842600",
-    "1797941441807",
-    "1797947375373",
-    "1797947747736",
     "1797947850820",
     "1797948005747",
     "1797948166401",
@@ -26776,19 +26792,13 @@
     "1798050747305",
     "1798090179210",
     "1798091155578",
-    "1798093442642",
-    "1798093449534",
-    "1798093518634",
     "1798094929707",
-    "1798095396794",
     "1798095417108",
     "1798096246644",
-    "1798096362052",
     "1798096480777",
     "1798096855133",
     "1798097149186",
     "1798097164995",
-    "1798097348317",
     "1798099200005",
     "1798099500373",
     "1798099815653",
@@ -26803,12 +26813,14 @@
     "1798102380318",
     "1798102452965",
     "1798103236051",
+    "1798103382254",
     "1798103626037",
     "1798103828519",
     "1798103940534",
     "1798103967901",
-    "1798104209034",
     "1798104377669",
+    "1798104481262",
+    "1798104846985",
     "1798105180033",
     "1798105298391",
     "1798105431940",
@@ -26816,7 +26828,6 @@
     "1798106028912",
     "1798106597607",
     "1798106992613",
-    "1798107057148",
     "1798107076371",
     "1798107105031",
     "1798107126713",
@@ -26825,11 +26836,8 @@
     "1798107954137",
     "1798108057909",
     "1798108148012",
-    "1798108200771",
     "1798108260837",
-    "1798108320536",
     "1798108380374",
-    "1798108380521",
     "1798108780320",
     "1798108849304",
     "1798108974254",
@@ -26843,12 +26851,11 @@
     "1798111069439",
     "1798111140071",
     "1798111500652",
+    "1798111522861",
     "1798111759696",
     "1798112102099",
-    "1798112271371",
-    "1798112379030",
+    "1798112379070",
     "1798112506726",
-    "1798112791210",
     "1798113553067",
     "1798113641349",
     "1798113937045",
@@ -26878,7 +26885,6 @@
     "1798118971579",
     "1798119044472",
     "1798119055053",
-    "1798119088366",
     "1798119171682",
     "1798119181446",
     "1798119800874",
@@ -26886,6 +26892,7 @@
     "1798119926099",
     "1798120680474",
     "1798120820946",
+    "1798120866249",
     "1798121499885",
     "1798121537545",
     "1798121547335",
@@ -26905,7 +26912,6 @@
     "1798125100388",
     "1798126120716",
     "1798126330227",
-    "1798126752269",
     "1798127094555",
     "1798127529894",
     "1798128240592",
@@ -26926,30 +26932,26 @@
     "1798131240521",
     "1798132008224",
     "1798132014968",
-    "1798133946651",
     "1798134276167",
-    "1798134755484",
     "1798134848291",
     "1798134976756",
     "1798135031209",
     "1798135260511",
-    "1798135418891",
     "1798135680182",
     "1798136019776",
     "1798136770471",
     "1798137835393",
     "1798138500849",
+    "1798138577676",
     "1798138881355",
     "1798139013647",
     "1798139386570",
-    "1798140660098",
     "1798140973069",
     "1798141260468",
     "1798141481834",
     "1798141508837",
-    "1798141920932",
+    "1798142039932",
     "1798142192298",
-    "1798143860008",
     "1798145061028",
     "1798146180300",
     "1798146882243",
@@ -26963,12 +26965,10 @@
     "1798155900889",
     "1798156406218",
     "1798157838804",
-    "1798158203255",
     "1798158300199",
     "1798158600738",
     "1798159862478",
     "1798160868986",
-    "1798161218676",
     "1798161745339",
     "1798162203353",
     "1798162221550",
@@ -27018,6 +27018,7 @@
     "1798174848820",
     "1798174882670",
     "1798175340509",
+    "1798175841559",
     "1798176133830",
     "1798176230219",
     "1798176606674",
@@ -27031,6 +27032,9 @@
     "1798177691090",
     "1798178405444",
     "1798178426463",
+    "1798178772753",
+    "1798179274947",
+    "1798179360567",
     "2344201",
     "2344284",
     "2344307",
@@ -27136,8 +27140,8 @@
     "2354942",
     "2354961"
   ],
-  "last_digest_hour": "2026-12-25T11",
-  "last_success": "2026-12-25T06:16:42.099783+00:00",
+  "last_digest_hour": "2026-12-25T12",
+  "last_success": "2026-12-25T06:31:55.082325+00:00",
   "national": {
     "alerted": [
       {
@@ -37830,14 +37834,11 @@
       "CG-DL-E-25122026-279077"
     ],
     "health": {
-      "down": {
-        "NPCI": "2026-12-25T06:18:11.344507+00:00"
-      }
+      "down": {}
     },
-    "last_run": "2026-12-25T06:18:12.291119+00:00",
-    "pib_mark": 2355165,
+    "last_run": "2026-12-25T06:33:40.257388+00:00",
+    "pib_mark": 2355187,
     "seen": [
-      "gazette:CG-DL-E-10122026-278593",
       "gazette:CG-DL-E-10122026-278592",
       "gazette:CG-DL-E-10122026-278594",
       "gazette:CG-DL-E-10122026-278595",
@@ -40836,13 +40837,10 @@
       "page:https://www.pmindia.gov.in/en/news_updates/pm-pays-tribute-to-bharat-ratna-mahamana-pandit-madan-mohan-malaviya-on-his-birth-anniversary",
       "pib:2355155",
       "pib:2355157",
-      "pib:2355165"
+      "pib:2355165",
+      "pib:2355187"
     ],
-    "source_failures": {
-      "NPCI": {
-        "count": 1
-      }
-    },
+    "source_failures": {},
     "sources": [
       "CBSE",
       "CCI",
@@ -40899,26 +40897,7 @@
       "site: WTO"
     ]
   },
-  "news_queue": [
-    {
-      "headline": "GSTAT allows Input Tax Credit to Bharti Airtel for cell sites",
-      "post": {
-        "created_at": "2026-12-25T05:43:25+00:00",
-        "handle": "News: India telecom",
-        "id": "1798177405767",
-        "is_reply": false,
-        "is_repost": false,
-        "likes": 0,
-        "origin": "BusinessLine",
-        "reposts": 0,
-        "text": "GSTAT allows ITC to Bharti Airtel for goods and services used at cell sites",
-        "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOdVhBTWdsSUEyS1UyYUJ1M1E0MWNva2FaNUh4Rzd1c1R1eHE2YUpROUhEWWM3OFpfVE5ONVFtcUcxMlEtQ0N3LTFhc3JTSjd0V3RhSW4tUVI0cjJRaUZ4Um8zTXVUaXJXbEpBdk1uRjRJOHlzbWdaZE1zTkN3Q2QxMzlPMk8zdlFIVUo4b3R3Smx1ZF9lLU9kNkEzeWh1SDRfQk5KaE92aWFacVgxLTM0eExQNFRuN2wxcWFMTnhVQUtvcGlkSWF2SkZmR1NuWGhUbFY1VWZfVQ?oc=5"
-      },
-      "queued_at": "2026-12-25T06:06:34.212915+00:00",
-      "score": 7.0,
-      "why": "It is a tax tribunal ruling granting input tax credit benefits to a major Indian telecom operator."
-    }
-  ],
+  "news_queue": [],
   "page_links": {
     "Airtel": {
       "https://www.airtel.in/press-release/01-2016/airtel-expands-its-4g-footprint-across-15-towns-in-punjab-for-mobile-customers": "2026-09-17T07:46:50.716356+00:00",
@@ -42219,7 +42198,7 @@
     "google cloud": 1798009200496,
     "google deepmind": 1797948166401,
     "google india": 1797913800200,
-    "hcltech": 1798050747305,
+    "hcltech": 1798111522861,
     "ibm": 1796916600537,
     "intel": 1795469400465,
     "lenovo": 1797567231216,
@@ -42230,10 +42209,10 @@
     "microsoft service status": 1797260489873,
     "mistral ai": 1797940842600,
     "naukri": 1798017000592,
-    "news: big tech platforms": 1798178426463,
-    "news: consumer internet india": 1798175340509,
-    "news: global ai": 1798177538693,
-    "news: global chips": 1798177538693,
+    "news: big tech platforms": 1798179360567,
+    "news: consumer internet india": 1798175841559,
+    "news: global ai": 1798179274947,
+    "news: global chips": 1798178772753,
     "news: global it services": 1798176995194,
     "news: india ai deeptech": 1798176788925,
     "news: india edtech gaming": 1798100681786,
@@ -42244,7 +42223,7 @@
     "news: indian it majors": 1798158203255,
     "news: indian it midcaps": 1798164191123,
     "news: pib releases": 1790159940641,
-    "news: tech leaders": 1798176606674,
+    "news: tech leaders": 1798179360567,
     "nvidia": 1797267657467,
     "nvidia blog": 1797526835953,
     "openai": 1797984000913,
@@ -42272,6 +42251,7 @@
   },
   "source_health": {
     "down": {
+      "News: Indian IT majors": "2026-12-25T06:31:48.263736+00:00",
       "REG NPCI": "2026-12-25T06:16:37.832695+00:00"
     }
   },
@@ -56460,7 +56440,7 @@
         ]
       }
     },
-    "at": "2026-12-25T11:49:18.903862+05:30",
+    "at": "2026-12-25T12:05:06.614928+05:30",
     "missing": {},
     "pending": []
   },
@@ -56483,7 +56463,7 @@
       "e-Gazette - MHA extraordinary",
       "e-Gazette - MeitY"
     ],
-    "last_server_run": "2026-12-25T06:16:43.547367+00:00",
+    "last_server_run": "2026-12-25T06:31:56.441884+00:00",
     "pages": {
       "https://www.enforcementdirectorate.gov.in/performance/performance-summary/": {
         "checked": "2026-12-25T06:08:21.422168+00:00",
@@ -60095,31 +60075,6 @@
   },
   "x_test": {
     "alerted": [
-      {
-        "at": "2026-12-19T15:03:27.412264+00:00",
-        "headline": "Supreme Court asks Centre to explain scientific basis for limiting stem cell trials for autism.",
-        "url": "https://x.com/verdictum_in/status/2134300475755237479",
-        "words": [
-          "aged",
-          "asks",
-          "autism",
-          "basis",
-          "cell",
-          "centre",
-          "children",
-          "court",
-          "explain",
-          "google",
-          "https",
-          "limiting",
-          "rqzq5dk4kn5gtmxo2",
-          "scientific",
-          "stem",
-          "supreme",
-          "trials",
-          "years"
-        ]
-      },
       {
         "at": "2026-12-19T15:47:42.829129+00:00",
         "headline": "Delhi Police arrested four people and recovered two crore rupees in stolen jewellery",
@@ -71367,37 +71322,48 @@
           "www",
           "youtube"
         ]
+      },
+      {
+        "at": "2026-12-25T06:33:59.899856+00:00",
+        "headline": "Bombay High Court full bench to decide on pregnancy termination for married women",
+        "url": "https://x.com/LiveLawIndia/status/2136346729801007414",
+        "words": [
+          "aurangabad",
+          "bench",
+          "bombay",
+          "can",
+          "continue",
+          "court",
+          "cruelty",
+          "deciding",
+          "division",
+          "divorced",
+          "forced",
+          "full",
+          "get",
+          "going",
+          "harassment",
+          "hearing",
+          "her",
+          "high",
+          "issue",
+          "marital",
+          "pregnancy",
+          "refused",
+          "seat",
+          "sitting",
+          "special",
+          "suffering",
+          "torture",
+          "woman",
+          "yet"
+        ]
       }
     ],
     "gazette_scanned": [],
     "health": {},
-    "last_run": "2026-12-25T06:18:21.222757+00:00",
+    "last_run": "2026-12-25T06:33:59.900106+00:00",
     "seen": [
-      "x:2135292390579875999",
-      "x:2135292421126902041",
-      "x:2135292853656162630",
-      "x:2135292910698721449",
-      "x:2135293133818904707",
-      "x:2135293414673612923",
-      "x:2135293588611477997",
-      "x:2135293889980583936",
-      "x:2135294277752435123",
-      "x:2135294530195017769",
-      "x:2135294644569424374",
-      "x:2135294675900895247",
-      "x:2135294699988767071",
-      "x:2135294757442392566",
-      "x:2135294791953035411",
-      "x:2135295222200562091",
-      "x:2135295527717613993",
-      "x:2135295822107680971",
-      "x:2135295827669393545",
-      "x:2135296165285638165",
-      "x:2135296197888020666",
-      "x:2135296210093453606",
-      "x:2135296282029879708",
-      "x:2135296301411824020",
-      "x:2135296337541509164",
       "x:2135296638881300664",
       "x:2135297318874464316",
       "x:2135297348515537259",
@@ -74372,7 +74338,32 @@
       "x:2136343781024944158",
       "x:2136344093634834811",
       "x:2136344174798774638",
-      "x:2136344194197393436"
+      "x:2136344194197393436",
+      "x:2136344726378827978",
+      "x:2136346318591426972",
+      "x:2136346565673701564",
+      "x:2136346698272346347",
+      "x:2136346729801007414",
+      "x:2136347020600512955",
+      "x:2136347244442063061",
+      "x:2136347358715879705",
+      "x:2136347360079106219",
+      "x:2136347618565665067",
+      "x:2136347807506432139",
+      "x:2136347978445275471",
+      "x:2136347983415566429",
+      "x:2136348145554686142",
+      "x:2136348244980768886",
+      "x:2136348312064364850",
+      "x:2136348383745020270",
+      "x:2136348502729109781",
+      "x:2136348540104507607",
+      "x:2136348612426879482",
+      "x:2136348719817822616",
+      "x:2136348769688211923",
+      "x:2136349257775132707",
+      "x:2136349263026344189",
+      "x:2136349384946372822"
     ],
     "source_failures": {},
     "sources": []
