@@ -1,6 +1,6 @@
 {
   "ai_last_fail": "2026-12-25T13:02:01.812265+00:00",
-  "ai_last_ok": "2026-12-26T18:06:50.307111+00:00",
+  "ai_last_ok": "2026-12-26T18:34:54.825934+00:00",
   "alerted": [
     {
       "at": "2026-12-17T12:31:54.019330+00:00",
@@ -7504,50 +7504,6 @@
   ],
   "bureau": {
     "alerted": [
-      {
-        "at": "2026-12-12T23:34:32.602401+00:00",
-        "handle": "MEA documents",
-        "headline": "India and Canada sign Comprehensive Economic Partnership Agreement and defense pacts",
-        "tier": 1,
-        "url": "https://www.mea.gov.in/bilateral-documents?dtl/42052/List_of_Outcomes__Prime_Ministers_visit_to_Canada_December_11__12_2026",
-        "words": [
-          "2026",
-          "canada",
-          "december",
-          "documents",
-          "list",
-          "mea",
-          "minister",
-          "outcomes",
-          "prime",
-          "text",
-          "trade",
-          "visit"
-        ]
-      },
-      {
-        "at": "2026-12-13T00:18:20.055871+00:00",
-        "handle": "MEA press releases",
-        "headline": "Prime Minister Narendra Modi meets Canadian Governor General Louise Arbour in Ottawa",
-        "tier": 1,
-        "url": "https://www.mea.gov.in/press-releases?dtl/42055/Prime_Minister_meets_with_the_Governor_General_of_Canada",
-        "words": [
-          "2026",
-          "canada",
-          "december",
-          "general",
-          "governor",
-          "mea",
-          "meets",
-          "met",
-          "minister",
-          "modi",
-          "narendra",
-          "press",
-          "prime",
-          "releases"
-        ]
-      },
       {
         "at": "2026-12-13T05:48:18.710169+00:00",
         "handle": "PIB Ministry of Commerce & Industry",
@@ -16063,12 +16019,56 @@
           "network",
           "piped"
         ]
+      },
+      {
+        "at": "2026-12-26T18:33:34.307186+00:00",
+        "handle": "Gazette Ministry of Law and Justice",
+        "headline": "President gives assent to extend Delhi Special Provisions Act until 2030",
+        "tier": 1,
+        "url": "https://egazette.gov.in/WriteReadData/2026/279103.pdf",
+        "words": [
+          "2026",
+          "act",
+          "amendment",
+          "capital",
+          "delhi",
+          "extraordinary",
+          "gazette",
+          "justice",
+          "law",
+          "laws",
+          "legislative",
+          "ministry",
+          "national",
+          "provisions"
+        ]
+      },
+      {
+        "at": "2026-12-26T18:33:34.307186+00:00",
+        "handle": "Gazette Ministry of Law and Justice",
+        "headline": "President assents to Appropriation Act authorizing Rs 157,702.19 crore from Consolidated Fund",
+        "tier": 1,
+        "url": "https://egazette.gov.in/WriteReadData/2026/279102.pdf",
+        "words": [
+          "2026",
+          "act",
+          "appropriation",
+          "dec",
+          "department",
+          "extraordinary",
+          "gazette",
+          "issued",
+          "justice",
+          "law",
+          "legislative",
+          "ministry",
+          "part",
+          "publi"
+        ]
       }
     ],
-    "gazette_mark": 279101,
+    "gazette_mark": 279103,
     "gazette_scanned": [
-      "CG-MH-E-09102026-276999",
-      "CG-WB-E-09102026-276996",
       "CG-WB-E-09102026-277017",
       "SG-DL-E-09102026-277006",
       "CG-DL-E-09102026-277018",
@@ -18066,16 +18066,16 @@
       "CG-MH-E-26122026-279100",
       "CG-MH-E-26122026-279101",
       "CG-TL-E-26122026-279098",
-      "CG-DL-E-26122026-279099"
+      "CG-DL-E-26122026-279099",
+      "CG-DL-E-26122026-279102",
+      "CG-DL-E-26122026-279103"
     ],
     "health": {
       "down": {}
     },
-    "last_run": "2026-12-26T18:18:23.946950+00:00",
+    "last_run": "2026-12-26T18:33:34.371119+00:00",
     "pib_mark": 2355591,
     "seen": [
-      "site:Delhi Police press releases|dp-press:12/11/2026 12:00:00 AM|DELHI TRAFFIC POLICE PERSONNEL SAVE PRECIOUS LIFE BY ADMINISTERING TIMELY CPR TO UNCONSCIOUS TAXI DRIVER UNDER CHIRAG DELHI FLYOVER",
-      "site:Delhi Police press releases|dp-press:12/11/2026 12:00:00 AM|MAJOR BREAKTHROUGH IN DRUG SYNDICATE CASE ONE MORE ACCUSED APPREHENDED WITH COMMERCIAL QUANTITY OF MDMA, COCAINE AND CHARAS.",
       "site:Delhi Police press releases|dp-press:12/11/2026 12:00:00 AM|NORTHERN RANGE TRAFFIC TAKES EFFECTIVE MEASURES TO DECONGEST AZADPUR VEGETABLE MANDI SERVICE ROAD CLEARED FOR SMOOTH ENTRY OF COMMERCIAL VEHICLES.",
       "site:Delhi Police press releases|dp-press:12/11/2026 12:00:00 AM|DELHI TRAFFIC POLICE LAUNCHES INTENSIFIED DRIVE AGAINST WRONG SIDE DRIVING",
       "site:Delhi Police press releases|dp-press:12/11/2026 12:00:00 AM|TWO DESPERATE SNATCHERS ARRESTED BY ASB CELL, SHAHDARA, UNDER OPERATION STREET SHIELD.",
@@ -20574,6 +20574,8 @@
       "gazette:CG-UP-E-24122026-279030",
       "gazette:CG-DL-E-24122026-279054",
       "gazette:CG-RJ-E-24122026-279056",
+      "gazette:CG-DL-E-24122026-279057",
+      "gazette:CG-DL-E-24122026-279058",
       "page:https://irdai.gov.in/documents/37343/366347/%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A5%87%E0%A4%B8+%E0%A4%B5%E0%A4%BF%E0%A4%9C%E0%A5%8D%E0%A4%9E%E0%A4%AA%E0%A5%8D%E0%A4%A4%E0%A4%BF+-+%E0%A4%B2%E0%A5%8B%E0%A4%95+%E0%A4%AC%E0%A5%80%E0%A4%AE%E0%A4%BE+%E0%A4%B0%E0%A4%9C%E0%A4%BF%E0%A4%B8%E0%A5%8D%E0%A4%9F%E0%A5%8D%E0%A4%B0%E0%A5%80+%28%E0%A4%AA%E0%A5%80%E0%A4%86%E0%A4%88%E0%A4%86%E0%A4%B0%29+%E0%A4%AA%E0%A4%B0+%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%A4%E0%A4%BF%E0%A4%B8%E0%A5%82%E0%A4%9A%E0%A4%A8%E0%A4%BE+%28%E0%A4%AB%E0%A5%80%E0%A4%A1%E0%A4%AC%E0%A5%88%E0%A4%95%29+%E0%A4%95%E0%A5%87+%E0%A4%B8%E0%A4%82%E0%A4%AC%E0%A4%82%E0%A4%A7+%E0%A4%AE%E0%A5%87%E0%A4%82+%E0%A4%85%E0%A4%A8%E0%A5%81%E0%A4%B8%E0%A5%8D%E0%A4%AE%E0%A4%BE%E0%A4%B0%E0%A4%95+_+Press+Release+-+Reminder+on+Public+Insurance+Registry+%28PIR%29+Feedback.pdf/e8d45c02-062d-eaa2-4c6c-06c096b01a75",
       "page:https://irdai.gov.in/documents/37343/366347/%E0%A4%B5%E0%A4%BF%E0%A4%A4%E0%A4%B0%E0%A4%A3+%E0%A4%B8%E0%A5%81%E0%A4%A7%E0%A4%BE%E0%A4%B0%E0%A5%8B%E0%A4%82+%E0%A4%B8%E0%A4%82%E0%A4%AC%E0%A4%82%E0%A4%A7%E0%A5%80+%E0%A4%AA%E0%A4%B0%E0%A4%BE%E0%A4%AE%E0%A4%B0%E0%A5%8D%E0%A4%B6-%E0%A4%AA%E0%A4%A4%E0%A5%8D%E0%A4%B0+%E0%A4%AA%E0%A4%B0+%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%A4%E0%A4%BF%E0%A4%B8%E0%A5%82%E0%A4%9A%E0%A4%A8%E0%A4%BE+%28%E0%A4%AB%E0%A5%80%E0%A4%A1%E0%A4%AC%E0%A5%88%E0%A4%95%29+%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%B8%E0%A5%8D%E0%A4%A4%E0%A5%81%E0%A4%A4+%E0%A4%95%E0%A4%B0%E0%A4%A8%E0%A5%87+%E0%A4%95%E0%A5%87+%E0%A4%B2%E0%A4%BF%E0%A4%8F+%E0%A4%85%E0%A4%82%E0%A4%A4%E0%A4%BF%E0%A4%AE+%E0%A4%A4%E0%A4%BE%E0%A4%B0%E0%A5%80%E0%A4%96+%E0%A4%95%E0%A4%BE+31+%E0%A4%85%E0%A4%95%E0%A5%8D%E0%A4%A4%E0%A5%82%E0%A4%AC%E0%A4%B0+2026+%E0%A4%A4%E0%A4%95+%E0%A4%B8%E0%A4%AE%E0%A4%AF-%E0%A4%B5%E0%A4%BF%E0%A4%B8%E0%A5%8D%E0%A4%A4%E0%A4%BE%E0%A4%B0+_+Extension+of+Last+Date+for+Submission+of+Feedback+on+the+Consultation+Paper+on+Distribution+Reforms+till+31st+October+2026.pdf/3b80fbba-b3e6-937a-bd06-b1dbed936ed2",
       "page:https://irdai.gov.in/documents/37343/366347/%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A5%87%E0%A4%B8+%E0%A4%B5%E0%A4%BF%E0%A4%9C%E0%A5%8D%E0%A4%9E%E0%A4%AA%E0%A5%8D%E0%A4%A4%E0%A4%BF+-+%E0%A4%B8%E0%A4%A6%E0%A4%B8%E0%A5%8D%E0%A4%AF+%28%E0%A4%AC%E0%A5%80%E0%A4%AE%E0%A4%BE%E0%A4%82%E0%A4%95%E0%A4%95%29+%E0%A4%95%E0%A5%87+%E0%A4%B0%E0%A5%82%E0%A4%AA+%E0%A4%AE%E0%A5%87%E0%A4%82+%E0%A4%B6%E0%A5%8D%E0%A4%B0%E0%A5%80+%E0%A4%A6%E0%A4%BF%E0%A4%A8%E0%A5%87%E0%A4%B6+%E0%A4%AA%E0%A4%82%E0%A4%A4+%E0%A4%A6%E0%A5%8D%E0%A4%B5%E0%A4%BE%E0%A4%B0%E0%A4%BE+%E0%A4%95%E0%A4%BE%E0%A4%B0%E0%A5%8D%E0%A4%AF%E0%A4%AD%E0%A4%BE%E0%A4%B0+%E0%A4%97%E0%A5%8D%E0%A4%B0%E0%A4%B9%E0%A4%A3+_+Press+Release+-+Joining+of+Member+%28Actuary%29+-+Shri.+Dinesh+Pant.pdf/213483de-df84-0395-ac23-c276230ffd5e",
@@ -20594,10 +20596,8 @@
       "page:https://irdai.gov.in/documents/37343/366347/%E0%A4%A6%E0%A5%82%E0%A4%B8%E0%A4%B0%E0%A4%BE+%E0%A4%A6%E0%A4%BF%E0%A4%A8+-+%E0%A4%AC%E0%A5%80%E0%A4%AE%E0%A4%BE+%E0%A4%B5%E0%A4%BF%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%AE%E0%A4%A8%E0%A4%95%E0%A4%B0%E0%A5%8D%E0%A4%A4%E0%A4%BE%E0%A4%93%E0%A4%82+%E0%A4%95%E0%A5%87+%E0%A4%8F%E0%A4%B6%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%88+%E0%A4%AB%E0%A5%8B%E0%A4%B0%E0%A4%AE+%28%E0%A4%8F%E0%A4%8F%E0%A4%AB%E0%A4%86%E0%A4%88%E0%A4%86%E0%A4%B0%29+%E0%A4%95%E0%A5%80+21%E0%A4%B5%E0%A5%80%E0%A4%82+%E0%A4%B5%E0%A4%BE%E0%A4%B0%E0%A5%8D%E0%A4%B7%E0%A4%BF%E0%A4%95+%E0%A4%AC%E0%A5%88%E0%A4%A0%E0%A4%95+%E0%A4%94%E0%A4%B0+%E0%A4%B8%E0%A4%AE%E0%A5%8D%E0%A4%AE%E0%A5%87%E0%A4%B2%E0%A4%A8++_+Second+day+-+21st+Annual+Meeting+and+Conference+of+the+Asian+Forum+of+Insurance+Regulators+%28AFIR%29.pdf/9819dbbd-8720-267f-2edc-3295699e5f86",
       "page:https://irdai.gov.in/documents/37343/366347/%E0%A4%AE%E0%A5%87%E0%A4%B8%E0%A4%B0%E0%A5%8D%E0%A4%B8+%E0%A4%87%E0%A4%82%E0%A4%A1%E0%A4%BF%E0%A4%AF%E0%A4%BE+%E0%A4%AB%E0%A4%B8%E0%A5%8D%E0%A4%9F+%E0%A4%B2%E0%A4%BE%E0%A4%87%E0%A4%AB+%E0%A4%87%E0%A4%82%E0%A4%B6%E0%A5%8D%E0%A4%AF%E0%A5%8B%E0%A4%B0%E0%A5%87%E0%A4%82%E0%A4%B8+%E0%A4%95%E0%A4%82%E0%A4%AA%E0%A4%A8%E0%A5%80+%E0%A4%B2%E0%A4%BF%E0%A4%AE%E0%A4%BF%E0%A4%9F%E0%A5%87%E0%A4%A1+%E0%A4%94%E0%A4%B0+%E0%A4%AE%E0%A5%87%E0%A4%B8%E0%A4%B0%E0%A5%8D%E0%A4%B8+%E0%A4%8F%E0%A4%9A%E0%A4%A1%E0%A5%80%E0%A4%8F%E0%A4%AB%E0%A4%B8%E0%A5%80+%E0%A4%B8%E0%A5%87%E0%A4%B2%E0%A5%8D%E0%A4%B8+%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%BE%E0%A4%87%E0%A4%B5%E0%A5%87%E0%A4%9F+%E0%A4%B2%E0%A4%BF%E0%A4%AE%E0%A4%BF%E0%A4%9F%E0%A5%87%E0%A4%A1+%E0%A4%95%E0%A5%87+%E0%A4%AE%E0%A4%BE%E0%A4%AE%E0%A4%B2%E0%A5%8B%E0%A4%82+%E0%A4%AE%E0%A5%87%E0%A4%82+%E0%A4%86%E0%A4%A6%E0%A5%87%E0%A4%B6+_+Orders+in+the+matter+of+Ms+India+First+Life+Insurance+Company+Ltd.+and+Ms+HDFC+Sales+Private+Limited.pdf/9fefb510-0276-65f2-8e8a-c7c056bb70e9",
       "page:https://irdai.gov.in/documents/37343/366347/%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A5%87%E0%A4%B8+%E0%A4%B5%E0%A4%BF%E0%A4%9C%E0%A5%8D%E0%A4%9E%E0%A4%AA%E0%A5%8D%E0%A4%A4%E0%A4%BF+%E0%A4%AE%E0%A5%88%E0%A4%B8%E0%A4%B0%E0%A5%8D%E0%A4%B8+%E0%A4%AC%E0%A4%9C%E0%A4%BE%E0%A4%9C+%E0%A4%9C%E0%A4%A8%E0%A4%B0%E0%A4%B2+%E0%A4%87%E0%A4%82%E0%A4%B6%E0%A5%8D%E0%A4%AF%E0%A5%8B%E0%A4%B0%E0%A5%87%E0%A4%82%E0%A4%B8+%E0%A4%95%E0%A5%87+%E0%A4%AE%E0%A4%BE%E0%A4%AE%E0%A4%B2%E0%A5%87+%E0%A4%AE%E0%A5%87%E0%A4%82+%E0%A4%86%E0%A4%A6%E0%A5%87%E0%A4%B6++++Press+release+Order+in+the+matter+of+Ms+Bajaj+General+Insurance.pdf/77c25e87-299b-71d5-d241-0689a2892a8f",
-      "gazette:CG-DL-E-24122026-279057",
       "gazette:SG-DL-E-24122026-279061",
       "gazette:CG-DL-E-24122026-279059",
-      "gazette:CG-DL-E-24122026-279058",
       "gazette:CG-DL-E-24122026-279060",
       "gazette:CG-DL-E-24122026-279062",
       "gazette:CG-DL-E-24122026-279064",
@@ -21073,7 +21073,9 @@
       "pib:2355573",
       "pib:2355585",
       "pib:2355591",
-      "site:ai:UN News|https://news.un.org/feed/view/en/story/2026/12/1169068"
+      "site:ai:UN News|https://news.un.org/feed/view/en/story/2026/12/1169068",
+      "gazette:CG-DL-E-26122026-279103",
+      "gazette:CG-DL-E-26122026-279102"
     ],
     "source_failures": {},
     "sources": [
@@ -25731,26 +25733,39 @@
     "1798252875700",
     "1798286463857",
     "1798291386992",
-    "1750840795868",
-    "1753336790111",
-    "1753961193710",
-    "1754545309003",
-    "1754606387717",
-    "1755841628620",
-    "1757481986537",
-    "1758090767738",
-    "1759477382598",
-    "1759811990847",
     "1798222474418",
+    "1794913855369",
+    "1794938401068",
+    "1795143975862",
+    "1796180320103",
+    "1796288519005",
+    "1796697237306",
+    "1796793033663",
+    "1796882758336",
+    "1797211832350",
+    "1797852564287",
+    "1798222680444",
+    "1798222682543",
+    "1798256514582",
+    "1750840795868",
     "1752163200631",
     "1752580800211",
     "1752753600530",
     "1753200000005",
+    "1753336790111",
     "1753876800267",
+    "1753961193710",
     "1754049600122",
+    "1754545309003",
+    "1754606387717",
+    "1755841628620",
     "1756785600988",
     "1756814400090",
     "1757401200278",
+    "1757481986537",
+    "1758090767738",
+    "1759477382598",
+    "1759811990847",
     "1761307200724",
     "1763553600182",
     "1764691200824",
@@ -26502,11 +26517,9 @@
     "1794898883393",
     "1794904680842",
     "1794913168220",
-    "1794913855369",
     "1794931291835",
     "1794934776932",
     "1794935203890",
-    "1794938401068",
     "1794940522009",
     "1794940563260",
     "1795006800979",
@@ -26525,7 +26538,6 @@
     "1795077072119",
     "1795103947594",
     "1795115096324",
-    "1795143975862",
     "1795165260241",
     "1795178755776",
     "1795232752123",
@@ -26603,7 +26615,6 @@
     "1796169600950",
     "1796173500277",
     "1796174340328",
-    "1796180320103",
     "1796188759071",
     "1796198400041",
     "1796202000431",
@@ -26626,7 +26637,6 @@
     "1796284800182",
     "1796284800237",
     "1796284800803",
-    "1796288519005",
     "1796295581545",
     "1796299200056",
     "1796299209792",
@@ -26656,7 +26666,6 @@
     "1796688000171",
     "1796688000309",
     "1796688000625",
-    "1796697237306",
     "1796706000580",
     "1796716800082",
     "1796726192539",
@@ -26673,7 +26682,6 @@
     "1796763900198",
     "1796774400562",
     "1796774400882",
-    "1796793033663",
     "1796803800410",
     "1796805337306",
     "1796806800465",
@@ -26687,7 +26695,6 @@
     "1796839200279",
     "1796860800302",
     "1796876175686",
-    "1796882758336",
     "1796886092669",
     "1796889165639",
     "1796889600620",
@@ -26721,7 +26728,6 @@
     "1797206400371",
     "1797206400388",
     "1797206400722",
-    "1797211832350",
     "1797218040422",
     "1797225350422",
     "1797226026210",
@@ -26863,7 +26869,6 @@
     "1797840000454",
     "1797840336895",
     "1797845849464",
-    "1797852564287",
     "1797852643085",
     "1797853533295",
     "1797856309666",
@@ -26948,8 +26953,6 @@
     "1798116354918",
     "1798134848291",
     "1798173959580",
-    "1798222680444",
-    "1798222682543",
     "1798225622862",
     "1798231155001",
     "1798232186653",
@@ -26972,7 +26975,6 @@
     "1798254676299",
     "1798256028048",
     "1798256169890",
-    "1798256514582",
     "1798256834294",
     "1798257067091",
     "1798258650874",
@@ -27169,55 +27171,10 @@
     "2354961",
     "2355498"
   ],
-  "last_digest_hour": "2026-12-26T23",
-  "last_success": "2026-12-26T18:16:22.876830+00:00",
+  "last_digest_hour": "2026-12-27T00",
+  "last_success": "2026-12-26T18:31:45.351206+00:00",
   "national": {
     "alerted": [
-      {
-        "at": "2026-12-02T14:33:35.703151+00:00",
-        "handle": "RBI",
-        "headline": "RBI seeks public comments on draft rules for wilful and large defaulters",
-        "tier": 1,
-        "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64107",
-        "words": [
-          "2026",
-          "bank",
-          "comments",
-          "defaulters",
-          "directions",
-          "draft",
-          "invites",
-          "large",
-          "public",
-          "rbi",
-          "reserve",
-          "treatment",
-          "wilful"
-        ]
-      },
-      {
-        "at": "2026-12-02T15:17:37.896914+00:00",
-        "handle": "PIB Ministry of Social Justice & Empowerment",
-        "headline": "Government launches AI-powered Samajik Sahayak tool to simplify access to social welfare schemes.",
-        "tier": 1,
-        "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2344945",
-        "words": [
-          "access",
-          "barriers",
-          "bridge",
-          "citizens",
-          "empowerment",
-          "justice",
-          "language",
-          "ministry",
-          "powered",
-          "sahayak",
-          "samajik",
-          "schemes",
-          "simplify",
-          "social"
-        ]
-      },
       {
         "at": "2026-12-02T16:33:48.323338+00:00",
         "handle": "Gazette Ministry of Home Affairs",
@@ -35868,12 +35825,56 @@
           "network",
           "piped"
         ]
+      },
+      {
+        "at": "2026-12-26T18:33:10.157834+00:00",
+        "handle": "Gazette Ministry of Law and Justice",
+        "headline": "President assents to Delhi Laws Special Provisions Amendment Act extending protections.",
+        "tier": 1,
+        "url": "https://egazette.gov.in/WriteReadData/2026/279103.pdf",
+        "words": [
+          "2026",
+          "act",
+          "amendment",
+          "capital",
+          "delhi",
+          "extraordinary",
+          "gazette",
+          "justice",
+          "law",
+          "laws",
+          "legislative",
+          "ministry",
+          "national",
+          "provisions"
+        ]
+      },
+      {
+        "at": "2026-12-26T18:33:10.157834+00:00",
+        "handle": "Gazette Ministry of Law and Justice",
+        "headline": "President gives assent to Appropriation Act authorizing Rs 1.57 lakh crore additional spending.",
+        "tier": 1,
+        "url": "https://egazette.gov.in/WriteReadData/2026/279102.pdf",
+        "words": [
+          "2026",
+          "act",
+          "appropriation",
+          "dec",
+          "department",
+          "extraordinary",
+          "gazette",
+          "issued",
+          "justice",
+          "law",
+          "legislative",
+          "ministry",
+          "part",
+          "publi"
+        ]
       }
     ],
-    "gazette_mark": 279101,
+    "gazette_mark": 279103,
     "gazette_scanned": [
-      "CG-MH-E-09102026-276999",
-      "CG-WB-E-09102026-276996",
       "CG-WB-E-09102026-277017",
       "SG-DL-E-09102026-277006",
       "CG-DL-E-09102026-277018",
@@ -37871,18 +37872,18 @@
       "CG-MH-E-26122026-279100",
       "CG-MH-E-26122026-279101",
       "CG-TL-E-26122026-279098",
-      "CG-DL-E-26122026-279099"
+      "CG-DL-E-26122026-279099",
+      "CG-DL-E-26122026-279102",
+      "CG-DL-E-26122026-279103"
     ],
     "health": {
       "down": {
         "NPCI": "2026-12-26T11:18:26.631315+00:00"
       }
     },
-    "last_run": "2026-12-26T18:18:12.778796+00:00",
+    "last_run": "2026-12-26T18:33:10.221861+00:00",
     "pib_mark": 2355591,
     "seen": [
-      "gazette:CG-DL-E-12122026-278660",
-      "gazette:CG-DL-E-12122026-278665",
       "gazette:CG-DL-E-12122026-278664",
       "gazette:CG-DL-E-12122026-278663",
       "gazette:SG-DL-E-12122026-278667",
@@ -40334,6 +40335,8 @@
       "gazette:CG-UP-E-24122026-279030",
       "gazette:CG-DL-E-24122026-279054",
       "gazette:CG-RJ-E-24122026-279056",
+      "gazette:CG-DL-E-24122026-279057",
+      "gazette:CG-DL-E-24122026-279058",
       "page:https://irdai.gov.in/documents/37343/366347/%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A5%87%E0%A4%B8+%E0%A4%B5%E0%A4%BF%E0%A4%9C%E0%A5%8D%E0%A4%9E%E0%A4%AA%E0%A5%8D%E0%A4%A4%E0%A4%BF+-+%E0%A4%B2%E0%A5%8B%E0%A4%95+%E0%A4%AC%E0%A5%80%E0%A4%AE%E0%A4%BE+%E0%A4%B0%E0%A4%9C%E0%A4%BF%E0%A4%B8%E0%A5%8D%E0%A4%9F%E0%A5%8D%E0%A4%B0%E0%A5%80+%28%E0%A4%AA%E0%A5%80%E0%A4%86%E0%A4%88%E0%A4%86%E0%A4%B0%29+%E0%A4%AA%E0%A4%B0+%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%A4%E0%A4%BF%E0%A4%B8%E0%A5%82%E0%A4%9A%E0%A4%A8%E0%A4%BE+%28%E0%A4%AB%E0%A5%80%E0%A4%A1%E0%A4%AC%E0%A5%88%E0%A4%95%29+%E0%A4%95%E0%A5%87+%E0%A4%B8%E0%A4%82%E0%A4%AC%E0%A4%82%E0%A4%A7+%E0%A4%AE%E0%A5%87%E0%A4%82+%E0%A4%85%E0%A4%A8%E0%A5%81%E0%A4%B8%E0%A5%8D%E0%A4%AE%E0%A4%BE%E0%A4%B0%E0%A4%95+_+Press+Release+-+Reminder+on+Public+Insurance+Registry+%28PIR%29+Feedback.pdf/e8d45c02-062d-eaa2-4c6c-06c096b01a75",
       "page:https://irdai.gov.in/documents/37343/366347/%E0%A4%B5%E0%A4%BF%E0%A4%A4%E0%A4%B0%E0%A4%A3+%E0%A4%B8%E0%A5%81%E0%A4%A7%E0%A4%BE%E0%A4%B0%E0%A5%8B%E0%A4%82+%E0%A4%B8%E0%A4%82%E0%A4%AC%E0%A4%82%E0%A4%A7%E0%A5%80+%E0%A4%AA%E0%A4%B0%E0%A4%BE%E0%A4%AE%E0%A4%B0%E0%A5%8D%E0%A4%B6-%E0%A4%AA%E0%A4%A4%E0%A5%8D%E0%A4%B0+%E0%A4%AA%E0%A4%B0+%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%A4%E0%A4%BF%E0%A4%B8%E0%A5%82%E0%A4%9A%E0%A4%A8%E0%A4%BE+%28%E0%A4%AB%E0%A5%80%E0%A4%A1%E0%A4%AC%E0%A5%88%E0%A4%95%29+%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%B8%E0%A5%8D%E0%A4%A4%E0%A5%81%E0%A4%A4+%E0%A4%95%E0%A4%B0%E0%A4%A8%E0%A5%87+%E0%A4%95%E0%A5%87+%E0%A4%B2%E0%A4%BF%E0%A4%8F+%E0%A4%85%E0%A4%82%E0%A4%A4%E0%A4%BF%E0%A4%AE+%E0%A4%A4%E0%A4%BE%E0%A4%B0%E0%A5%80%E0%A4%96+%E0%A4%95%E0%A4%BE+31+%E0%A4%85%E0%A4%95%E0%A5%8D%E0%A4%A4%E0%A5%82%E0%A4%AC%E0%A4%B0+2026+%E0%A4%A4%E0%A4%95+%E0%A4%B8%E0%A4%AE%E0%A4%AF-%E0%A4%B5%E0%A4%BF%E0%A4%B8%E0%A5%8D%E0%A4%A4%E0%A4%BE%E0%A4%B0+_+Extension+of+Last+Date+for+Submission+of+Feedback+on+the+Consultation+Paper+on+Distribution+Reforms+till+31st+October+2026.pdf/3b80fbba-b3e6-937a-bd06-b1dbed936ed2",
       "page:https://irdai.gov.in/documents/37343/366347/%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A5%87%E0%A4%B8+%E0%A4%B5%E0%A4%BF%E0%A4%9C%E0%A5%8D%E0%A4%9E%E0%A4%AA%E0%A5%8D%E0%A4%A4%E0%A4%BF+-+%E0%A4%B8%E0%A4%A6%E0%A4%B8%E0%A5%8D%E0%A4%AF+%28%E0%A4%AC%E0%A5%80%E0%A4%AE%E0%A4%BE%E0%A4%82%E0%A4%95%E0%A4%95%29+%E0%A4%95%E0%A5%87+%E0%A4%B0%E0%A5%82%E0%A4%AA+%E0%A4%AE%E0%A5%87%E0%A4%82+%E0%A4%B6%E0%A5%8D%E0%A4%B0%E0%A5%80+%E0%A4%A6%E0%A4%BF%E0%A4%A8%E0%A5%87%E0%A4%B6+%E0%A4%AA%E0%A4%82%E0%A4%A4+%E0%A4%A6%E0%A5%8D%E0%A4%B5%E0%A4%BE%E0%A4%B0%E0%A4%BE+%E0%A4%95%E0%A4%BE%E0%A4%B0%E0%A5%8D%E0%A4%AF%E0%A4%AD%E0%A4%BE%E0%A4%B0+%E0%A4%97%E0%A5%8D%E0%A4%B0%E0%A4%B9%E0%A4%A3+_+Press+Release+-+Joining+of+Member+%28Actuary%29+-+Shri.+Dinesh+Pant.pdf/213483de-df84-0395-ac23-c276230ffd5e",
@@ -40354,9 +40357,7 @@
       "page:https://irdai.gov.in/documents/37343/366347/%E0%A4%A6%E0%A5%82%E0%A4%B8%E0%A4%B0%E0%A4%BE+%E0%A4%A6%E0%A4%BF%E0%A4%A8+-+%E0%A4%AC%E0%A5%80%E0%A4%AE%E0%A4%BE+%E0%A4%B5%E0%A4%BF%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%AE%E0%A4%A8%E0%A4%95%E0%A4%B0%E0%A5%8D%E0%A4%A4%E0%A4%BE%E0%A4%93%E0%A4%82+%E0%A4%95%E0%A5%87+%E0%A4%8F%E0%A4%B6%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%88+%E0%A4%AB%E0%A5%8B%E0%A4%B0%E0%A4%AE+%28%E0%A4%8F%E0%A4%8F%E0%A4%AB%E0%A4%86%E0%A4%88%E0%A4%86%E0%A4%B0%29+%E0%A4%95%E0%A5%80+21%E0%A4%B5%E0%A5%80%E0%A4%82+%E0%A4%B5%E0%A4%BE%E0%A4%B0%E0%A5%8D%E0%A4%B7%E0%A4%BF%E0%A4%95+%E0%A4%AC%E0%A5%88%E0%A4%A0%E0%A4%95+%E0%A4%94%E0%A4%B0+%E0%A4%B8%E0%A4%AE%E0%A5%8D%E0%A4%AE%E0%A5%87%E0%A4%B2%E0%A4%A8++_+Second+day+-+21st+Annual+Meeting+and+Conference+of+the+Asian+Forum+of+Insurance+Regulators+%28AFIR%29.pdf/9819dbbd-8720-267f-2edc-3295699e5f86",
       "page:https://irdai.gov.in/documents/37343/366347/%E0%A4%AE%E0%A5%87%E0%A4%B8%E0%A4%B0%E0%A5%8D%E0%A4%B8+%E0%A4%87%E0%A4%82%E0%A4%A1%E0%A4%BF%E0%A4%AF%E0%A4%BE+%E0%A4%AB%E0%A4%B8%E0%A5%8D%E0%A4%9F+%E0%A4%B2%E0%A4%BE%E0%A4%87%E0%A4%AB+%E0%A4%87%E0%A4%82%E0%A4%B6%E0%A5%8D%E0%A4%AF%E0%A5%8B%E0%A4%B0%E0%A5%87%E0%A4%82%E0%A4%B8+%E0%A4%95%E0%A4%82%E0%A4%AA%E0%A4%A8%E0%A5%80+%E0%A4%B2%E0%A4%BF%E0%A4%AE%E0%A4%BF%E0%A4%9F%E0%A5%87%E0%A4%A1+%E0%A4%94%E0%A4%B0+%E0%A4%AE%E0%A5%87%E0%A4%B8%E0%A4%B0%E0%A5%8D%E0%A4%B8+%E0%A4%8F%E0%A4%9A%E0%A4%A1%E0%A5%80%E0%A4%8F%E0%A4%AB%E0%A4%B8%E0%A5%80+%E0%A4%B8%E0%A5%87%E0%A4%B2%E0%A5%8D%E0%A4%B8+%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%BE%E0%A4%87%E0%A4%B5%E0%A5%87%E0%A4%9F+%E0%A4%B2%E0%A4%BF%E0%A4%AE%E0%A4%BF%E0%A4%9F%E0%A5%87%E0%A4%A1+%E0%A4%95%E0%A5%87+%E0%A4%AE%E0%A4%BE%E0%A4%AE%E0%A4%B2%E0%A5%8B%E0%A4%82+%E0%A4%AE%E0%A5%87%E0%A4%82+%E0%A4%86%E0%A4%A6%E0%A5%87%E0%A4%B6+_+Orders+in+the+matter+of+Ms+India+First+Life+Insurance+Company+Ltd.+and+Ms+HDFC+Sales+Private+Limited.pdf/9fefb510-0276-65f2-8e8a-c7c056bb70e9",
       "page:https://irdai.gov.in/documents/37343/366347/%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A5%87%E0%A4%B8+%E0%A4%B5%E0%A4%BF%E0%A4%9C%E0%A5%8D%E0%A4%9E%E0%A4%AA%E0%A5%8D%E0%A4%A4%E0%A4%BF+%E0%A4%AE%E0%A5%88%E0%A4%B8%E0%A4%B0%E0%A5%8D%E0%A4%B8+%E0%A4%AC%E0%A4%9C%E0%A4%BE%E0%A4%9C+%E0%A4%9C%E0%A4%A8%E0%A4%B0%E0%A4%B2+%E0%A4%87%E0%A4%82%E0%A4%B6%E0%A5%8D%E0%A4%AF%E0%A5%8B%E0%A4%B0%E0%A5%87%E0%A4%82%E0%A4%B8+%E0%A4%95%E0%A5%87+%E0%A4%AE%E0%A4%BE%E0%A4%AE%E0%A4%B2%E0%A5%87+%E0%A4%AE%E0%A5%87%E0%A4%82+%E0%A4%86%E0%A4%A6%E0%A5%87%E0%A4%B6++++Press+release+Order+in+the+matter+of+Ms+Bajaj+General+Insurance.pdf/77c25e87-299b-71d5-d241-0689a2892a8f",
-      "gazette:CG-DL-E-24122026-279057",
       "gazette:SG-DL-E-24122026-279061",
-      "gazette:CG-DL-E-24122026-279058",
       "gazette:CG-DL-E-24122026-279059",
       "gazette:CG-DL-E-24122026-279060",
       "gazette:CG-DL-E-24122026-279062",
@@ -40880,7 +40881,9 @@
       "pib:2355573",
       "pib:2355585",
       "pib:2355591",
-      "site:ai:UN News|https://news.un.org/feed/view/en/story/2026/12/1169068"
+      "site:ai:UN News|https://news.un.org/feed/view/en/story/2026/12/1169068",
+      "gazette:CG-DL-E-26122026-279102",
+      "gazette:CG-DL-E-26122026-279103"
     ],
     "source_failures": {
       "NPCI": {
@@ -42297,9 +42300,7 @@
     "zoho": 1798134848291
   },
   "source_health": {
-    "down": {
-      "REG NPCI": "2026-12-26T18:01:57.379253+00:00"
-    }
+    "down": {}
   },
   "starlink_faq": {
     "articles": {
@@ -56486,7 +56487,7 @@
         ]
       }
     },
-    "at": "2026-12-26T23:49:22.612780+05:30",
+    "at": "2026-12-27T00:04:30.684206+05:30",
     "missing": {},
     "pending": []
   },
@@ -56509,7 +56510,7 @@
       "e-Gazette - MHA extraordinary",
       "e-Gazette - MeitY"
     ],
-    "last_server_run": "2026-12-26T18:16:24.185331+00:00",
+    "last_server_run": "2026-12-26T18:31:46.496652+00:00",
     "pages": {
       "https://www.enforcementdirectorate.gov.in/performance/performance-summary/": {
         "checked": "2026-12-26T16:35:47.233954+00:00",
@@ -56657,8 +56658,6 @@
       }
     },
     "scanned": [
-      "CG-DL-E-11122026-278605",
-      "CG-DL-E-11122026-278606",
       "CG-DL-E-11122026-278607",
       "CG-DL-E-11122026-278608",
       "CG-DL-E-11122026-278610",
@@ -57624,6 +57623,8 @@
       "CG-DL-E-26122026-279095",
       "CG-DL-E-26122026-279096",
       "CG-DL-E-26122026-279099",
+      "CG-DL-E-26122026-279102",
+      "CG-DL-E-26122026-279103",
       "CG-DL-E-27102026-277425",
       "CG-DL-E-27102026-277439",
       "CG-DL-E-27102026-277441",
@@ -60118,7 +60119,13 @@
       "gazette:CG-DL-E-25122026-279077|GAZETTE_MAIL_TO",
       "gazette:CG-DL-E-25122026-279077|MHA_FINANCE_MAIL_TO",
       "gazette:CG-DL-E-26122026-279090|GAZETTE_MAIL_TO",
-      "gazette:CG-DL-E-26122026-279090|MHA_FINANCE_MAIL_TO"
+      "gazette:CG-DL-E-26122026-279090|MHA_FINANCE_MAIL_TO",
+      "gazette:CG-DL-E-26122026-279103|GAZETTE_MAIL_TO",
+      "gazette:CG-DL-E-26122026-279102|GAZETTE_MAIL_TO",
+      "gazette:CG-DL-E-26122026-279103|GAZETTE_DESKS:law",
+      "gazette:CG-DL-E-26122026-279102|GAZETTE_DESKS:law",
+      "gazette:CG-DL-E-26122026-279103|MHA_FINANCE_MAIL_TO",
+      "gazette:CG-DL-E-26122026-279102|MHA_FINANCE_MAIL_TO"
     ]
   },
   "x_test": {
@@ -71479,7 +71486,7 @@
     ],
     "gazette_scanned": [],
     "health": {},
-    "last_run": "2026-12-26T18:18:16.191517+00:00",
+    "last_run": "2026-12-26T18:33:14.450408+00:00",
     "seen": [
       "x:2135677474814185506",
       "x:2135677813399396540",
