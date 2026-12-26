@@ -1,6 +1,6 @@
 {
   "ai_last_fail": "2026-12-25T13:02:01.812265+00:00",
-  "ai_last_ok": "2026-12-26T13:48:32.271136+00:00",
+  "ai_last_ok": "2026-12-26T14:04:25.476401+00:00",
   "alerted": [
     {
       "at": "2026-12-17T12:31:54.019330+00:00",
@@ -7504,27 +7504,6 @@
   ],
   "bureau": {
     "alerted": [
-      {
-        "at": "2026-12-12T22:18:10.361187+00:00",
-        "handle": "PIB Ministry of Commerce & Industry",
-        "headline": "India and Canada conclude negotiations for a Comprehensive Economic Partnership Agreement",
-        "tier": 1,
-        "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2348952",
-        "words": [
-          "agreement",
-          "canada",
-          "commerce",
-          "comprehensive",
-          "conclusion",
-          "economic",
-          "industry",
-          "joint",
-          "ministry",
-          "negotiations",
-          "partnership",
-          "statement"
-        ]
-      },
       {
         "at": "2026-12-12T23:34:32.602401+00:00",
         "handle": "MEA documents",
@@ -16061,6 +16040,29 @@
           "section",
           "shakti"
         ]
+      },
+      {
+        "at": "2026-12-26T14:04:28.506548+00:00",
+        "handle": "PIB Ministry of Home Affairs",
+        "headline": "Gandhinagar Tehsil becomes India's first to achieve 100 percent PNG village connectivity",
+        "tier": 1,
+        "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2355531",
+        "words": [
+          "100",
+          "affairs",
+          "becomes",
+          "connected",
+          "country",
+          "first",
+          "gandhinagar",
+          "gas",
+          "gujarat",
+          "home",
+          "ministry",
+          "natural",
+          "network",
+          "piped"
+        ]
       }
     ],
     "gazette_mark": 279101,
@@ -18069,11 +18071,9 @@
     "health": {
       "down": {}
     },
-    "last_run": "2026-12-26T13:48:33.202427+00:00",
-    "pib_mark": 2355530,
+    "last_run": "2026-12-26T14:04:28.508386+00:00",
+    "pib_mark": 2355537,
     "seen": [
-      "watch:bulletin:RS|2026-12-11|Bulletin Part-II",
-      "watch:meeting:RS|2415",
       "site:Delhi Police press releases|dp-press:12/11/2026 12:00:00 AM|EFFECTIVE PATROLLING LEADS TO SWIFT APPREHENSION OF TWO ROBBERY ACCUSED BY PS AMBEDKAR NAGAR ROBBED MOBILE PHONE AND GOLD LOCKET RECOVERED",
       "site:Delhi Police press releases|dp-press:12/11/2026 12:00:00 AM|FIVE ARRESTED IN ARMED ROBBERY OF DELIVERY EXECUTIVE TWO ALLEGED ROBBERS AND THREE RECEIVERS NABBED BY PS LODHI COLONY",
       "site:Delhi Police press releases|dp-press:12/11/2026 12:00:00 AM|CREATIVITY MEETS COMMUNITY POLICING SOUTH DISTRICT POLICE ORGANISES RANGOLI COMPETITIONS AND POLICE STATION VISITS FOR SCHOOL STUDENTS",
@@ -21071,7 +21071,9 @@
       "gazette:CG-DL-E-26122026-279099",
       "pib:2355519",
       "pib:2355527",
-      "pib:2355530"
+      "pib:2355530",
+      "pib:2355531",
+      "pib:2355537"
     ],
     "source_failures": {},
     "sources": [
@@ -21166,9 +21168,6 @@
     "nano-banana-pro-preview": "2026-12-08T05:20:02.404319+00:00"
   },
   "handled": [
-    "1797535158012",
-    "1797537943241",
-    "1797569723562",
     "1797572181304",
     "1797582724898",
     "1797587103256",
@@ -25730,11 +25729,16 @@
     "1798278468312",
     "1798278540001",
     "1798205655945",
-    "1798219983398",
     "1798252440612",
     "1798253280886",
     "1798267704017",
     "1798276715979",
+    "1798206823802",
+    "1798207216580",
+    "1798209130155",
+    "1798267516138",
+    "1798284722857",
+    "1798291386154",
     "1752163200631",
     "1752580800211",
     "1752753600530",
@@ -26941,13 +26945,10 @@
     "1798116354918",
     "1798134848291",
     "1798173959580",
-    "1798206823802",
-    "1798207216580",
     "1798207440794",
     "1798208967967",
     "1798209011088",
     "1798209055171",
-    "1798209130155",
     "1798209275274",
     "1798209329662",
     "1798209655107",
@@ -26961,6 +26962,7 @@
     "1798219073546",
     "1798219560269",
     "1798219596713",
+    "1798219983398",
     "1798221840261",
     "1798222474418",
     "1798222680444",
@@ -27012,7 +27014,6 @@
     "1798265955043",
     "1798266096973",
     "1798266285543",
-    "1798267516138",
     "1798267620910",
     "1798268520719",
     "1798268580899",
@@ -27042,6 +27043,7 @@
     "1798278173660",
     "1798278540011",
     "1798280195767",
+    "1798280644793",
     "1798280821116",
     "1798280939979",
     "1798280943982",
@@ -27050,17 +27052,17 @@
     "1798283855651",
     "1798283941992",
     "1798284126219",
-    "1798284722857",
     "1798285788958",
     "1798286400000",
     "1798286439436",
+    "1798286463857",
     "1798287526398",
     "1798289919312",
     "1798290000307",
     "1798290060172",
     "1798290540886",
     "1798290720648",
-    "1798291386154",
+    "1798291386992",
     "2344201",
     "2344284",
     "2344307",
@@ -27168,25 +27170,9 @@
     "2355498"
   ],
   "last_digest_hour": "2026-12-26T19",
-  "last_success": "2026-12-26T13:46:26.936765+00:00",
+  "last_success": "2026-12-26T14:01:52.664457+00:00",
   "national": {
     "alerted": [
-      {
-        "at": "2026-12-02T12:18:16.108143+00:00",
-        "handle": "PIB Ministry of Defence",
-        "headline": "Dr Jagannath Nayak takes charge as the new Chairman of DRDO",
-        "tier": 1,
-        "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2344846",
-        "words": [
-          "chairman",
-          "defence",
-          "drdo",
-          "jagannath",
-          "ministry",
-          "nayak",
-          "takes"
-        ]
-      },
       {
         "at": "2026-12-02T14:33:35.703151+00:00",
         "handle": "RBI",
@@ -35859,6 +35845,29 @@
           "notification",
           "publication"
         ]
+      },
+      {
+        "at": "2026-12-26T14:03:55.956039+00:00",
+        "handle": "PIB Ministry of Home Affairs",
+        "headline": "Gandhinagar tehsil in Gujarat becomes the first in India with complete piped gas connectivity",
+        "tier": 1,
+        "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2355531",
+        "words": [
+          "100",
+          "affairs",
+          "becomes",
+          "connected",
+          "country",
+          "first",
+          "gandhinagar",
+          "gas",
+          "gujarat",
+          "home",
+          "ministry",
+          "natural",
+          "network",
+          "piped"
+        ]
       }
     ],
     "gazette_mark": 279101,
@@ -37869,11 +37878,9 @@
         "NPCI": "2026-12-26T11:18:26.631315+00:00"
       }
     },
-    "last_run": "2026-12-26T13:48:12.501827+00:00",
-    "pib_mark": 2355530,
+    "last_run": "2026-12-26T14:03:55.957844+00:00",
+    "pib_mark": 2355537,
     "seen": [
-      "gazette:CG-DL-E-12122026-278659",
-      "gazette:CG-DL-E-12122026-278657",
       "gazette:CG-DL-E-12122026-278658",
       "gazette:CG-DL-E-12122026-278656",
       "gazette:CG-DL-E-12122026-278661",
@@ -40871,7 +40878,9 @@
       "gazette:CG-DL-E-26122026-279099",
       "pib:2355519",
       "pib:2355527",
-      "pib:2355530"
+      "pib:2355530",
+      "pib:2355531",
+      "pib:2355537"
     ],
     "source_failures": {
       "NPCI": {
@@ -42247,7 +42256,7 @@
     "microsoft service status": 1797260489873,
     "mistral ai": 1797940842600,
     "naukri": 1798017000592,
-    "news: big tech platforms": 1798291386154,
+    "news: big tech platforms": 1798291386992,
     "news: consumer internet india": 1798286439436,
     "news: global ai": 1798290540886,
     "news: global chips": 1798290060172,
@@ -42288,9 +42297,7 @@
     "zoho": 1798134848291
   },
   "source_health": {
-    "down": {
-      "REG NPCI": "2026-12-26T13:01:57.864856+00:00"
-    }
+    "down": {}
   },
   "starlink_faq": {
     "articles": {
@@ -56477,7 +56484,7 @@
         ]
       }
     },
-    "at": "2026-12-26T19:19:31.070557+05:30",
+    "at": "2026-12-26T19:35:24.622621+05:30",
     "missing": {},
     "pending": []
   },
@@ -56500,7 +56507,7 @@
       "e-Gazette - MHA extraordinary",
       "e-Gazette - MeitY"
     ],
-    "last_server_run": "2026-12-26T13:46:28.173142+00:00",
+    "last_server_run": "2026-12-26T14:01:54.021558+00:00",
     "pages": {
       "https://www.enforcementdirectorate.gov.in/performance/performance-summary/": {
         "checked": "2026-12-26T12:33:41.766664+00:00",
@@ -60114,66 +60121,6 @@
   },
   "x_test": {
     "alerted": [
-      {
-        "at": "2026-12-21T09:20:42.982204+00:00",
-        "headline": "Bus accident reported in Sangam Vihar, Delhi",
-        "url": "https://x.com/AamAadmiParty/status/2134941283173150951",
-        "words": [
-          "2134937964736286758",
-          "https",
-          "status"
-        ]
-      },
-      {
-        "at": "2026-12-21T09:33:57.738906+00:00",
-        "headline": "West Bengal's GI-tagged Tulaipanji and Gobindabhog rice exported to USA for first time.",
-        "url": "https://x.com/DoC_GoI/status/2134943066872234256",
-        "words": [
-          "agricultural",
-          "apeda",
-          "bengal",
-          "demand",
-          "ever",
-          "export",
-          "facilitating",
-          "first",
-          "global",
-          "gobindabhog",
-          "growing",
-          "highlights",
-          "international",
-          "making",
-          "mark",
-          "markets",
-          "potential",
-          "products",
-          "rice",
-          "tagged",
-          "their",
-          "traditional",
-          "tulaipanji",
-          "usa",
-          "varieties",
-          "west"
-        ]
-      },
-      {
-        "at": "2026-12-21T09:33:57.738906+00:00",
-        "headline": "Commerce Minister Piyush Goyal makes suo motu statement in Rajya Sabha on international trade agreements.",
-        "url": "https://x.com/PiyushGoyal/status/2134945137801462167",
-        "words": [
-          "2qvajxnpqgwbyn",
-          "agreements",
-          "broadcasts",
-          "https",
-          "moto",
-          "rajya",
-          "sabha",
-          "statement",
-          "suo",
-          "trade"
-        ]
-      },
       {
         "at": "2026-12-21T10:05:47.902427+00:00",
         "headline": "IMD issues heavy rain, snowfall and dense fog alerts for North India",
@@ -71485,24 +71432,78 @@
         "words": [
           "png"
         ]
+      },
+      {
+        "at": "2026-12-26T14:04:10.973172+00:00",
+        "headline": "India administers over one crore HPV vaccine doses for cervical cancer",
+        "url": "https://x.com/MoHFW_INDIA/status/2136821414418411777",
+        "words": [
+          "administered",
+          "advancing",
+          "building",
+          "cancer",
+          "cervical",
+          "cervicalcancerprevention",
+          "come",
+          "daughters",
+          "doses",
+          "future",
+          "headlines",
+          "healthier",
+          "hpv",
+          "hpvvaccination",
+          "https",
+          "ilykblfppp",
+          "making",
+          "prevention",
+          "protection",
+          "today",
+          "vaccine",
+          "years"
+        ]
+      },
+      {
+        "at": "2026-12-26T14:04:10.973172+00:00",
+        "headline": "Delhi High Court rules Gymkhana Club amenable to writ jurisdiction",
+        "url": "https://x.com/verdictum_in/status/2136823418607587619",
+        "words": [
+          "11846",
+          "1628482",
+          "2026",
+          "ambika",
+          "amenable",
+          "central",
+          "club",
+          "court",
+          "delhi",
+          "dhc",
+          "govt",
+          "gymkhana",
+          "high",
+          "https",
+          "jurisdiction",
+          "kapur",
+          "source",
+          "takeover",
+          "union",
+          "utm",
+          "verdictum",
+          "whatsapp",
+          "writ",
+          "www"
+        ]
+      },
+      {
+        "at": "2026-12-26T14:04:10.973172+00:00",
+        "headline": "Dharmendra Pradhan inspects ground subsidence site in Talcher",
+        "url": "https://x.com/dpradhanbjp/status/2136824985587237243",
+        "words": []
       }
     ],
     "gazette_scanned": [],
     "health": {},
-    "last_run": "2026-12-26T13:48:24.114843+00:00",
+    "last_run": "2026-12-26T14:04:10.973525+00:00",
     "seen": [
-      "x:2135659565173891146",
-      "x:2135659616214433972",
-      "x:2135659667963400645",
-      "x:2135659757969314267",
-      "x:2135659808665874443",
-      "x:2135659899342520754",
-      "x:2135659912613228758",
-      "x:2135660286803648966",
-      "x:2135660303774007781",
-      "x:2135660353736568843",
-      "x:2135660515317965077",
-      "x:2135660665675378747",
       "x:2135661036317634664",
       "x:2135661645049536692",
       "x:2135661694554935646",
@@ -74490,7 +74491,19 @@
       "x:2136819121719529603",
       "x:2136819329320857967",
       "x:2136819902283727011",
-      "x:2136820186863059072"
+      "x:2136820186863059072",
+      "x:2136820576685838696",
+      "x:2136820985227796707",
+      "x:2136821414418411777",
+      "x:2136821661869719801",
+      "x:2136822786291314972",
+      "x:2136822893237489989",
+      "x:2136823114910826561",
+      "x:2136823418607587619",
+      "x:2136824213482901969",
+      "x:2136824349546127412",
+      "x:2136824799024341226",
+      "x:2136824985587237243"
     ],
     "source_failures": {},
     "sources": []
