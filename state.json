@@ -1,6 +1,6 @@
 {
   "ai_last_fail": "2026-12-25T13:02:01.812265+00:00",
-  "ai_last_ok": "2026-12-26T01:37:55.000643+00:00",
+  "ai_last_ok": "2026-12-26T01:46:29.075919+00:00",
   "alerted": [
     {
       "at": "2026-12-17T10:31:42.510396+00:00",
@@ -18046,10 +18046,11 @@
     ],
     "health": {
       "down": {
-        "President of India": "2026-12-25T21:50:50.942958+00:00"
+        "President of India": "2026-12-25T21:50:50.942958+00:00",
+        "RBI notifications": "2026-12-26T01:48:26.511753+00:00"
       }
     },
-    "last_run": "2026-12-26T01:35:59.604513+00:00",
+    "last_run": "2026-12-26T01:48:27.634480+00:00",
     "pib_mark": 2355405,
     "seen": [
       "pib:2348471",
@@ -20604,6 +20605,16 @@
       "feed:http://www.presidentofindia.gov.in/speeches/address-honble-president-india-smt-droupadi-murmu-31st-convocation-pondicherry-university",
       "feed:http://www.presidentofindia.gov.in/speeches/address-honble-president-india-smt-droupadi-murmu-2-nd-convocation-ceremony-english-and",
       "feed:http://www.presidentofindia.gov.in/speeches/bhaarata-kai-raasatarapatai-saraimatai-daraaupadai-mauramau-kaa-athavaen-khaelao-indaiyaa",
+      "feed:https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13799&Mode=0",
+      "feed:https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13802&Mode=0",
+      "feed:https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13803&Mode=0",
+      "feed:https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13801&Mode=0",
+      "feed:https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13804&Mode=0",
+      "feed:https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13805&Mode=0",
+      "feed:https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13800&Mode=0",
+      "feed:https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13806&Mode=0",
+      "feed:https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13807&Mode=0",
+      "feed:https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13808&Mode=0",
       "page:https://irdai.gov.in/documents/37343/366347/%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A5%87%E0%A4%B8+%E0%A4%B5%E0%A4%BF%E0%A4%9C%E0%A5%8D%E0%A4%9E%E0%A4%AA%E0%A5%8D%E0%A4%A4%E0%A4%BF+-+%E0%A4%B2%E0%A5%8B%E0%A4%95+%E0%A4%AC%E0%A5%80%E0%A4%AE%E0%A4%BE+%E0%A4%B0%E0%A4%9C%E0%A4%BF%E0%A4%B8%E0%A5%8D%E0%A4%9F%E0%A5%8D%E0%A4%B0%E0%A5%80+%28%E0%A4%AA%E0%A5%80%E0%A4%86%E0%A4%88%E0%A4%86%E0%A4%B0%29+%E0%A4%AA%E0%A4%B0+%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%A4%E0%A4%BF%E0%A4%B8%E0%A5%82%E0%A4%9A%E0%A4%A8%E0%A4%BE+%28%E0%A4%AB%E0%A5%80%E0%A4%A1%E0%A4%AC%E0%A5%88%E0%A4%95%29+%E0%A4%95%E0%A5%87+%E0%A4%B8%E0%A4%82%E0%A4%AC%E0%A4%82%E0%A4%A7+%E0%A4%AE%E0%A5%87%E0%A4%82+%E0%A4%85%E0%A4%A8%E0%A5%81%E0%A4%B8%E0%A5%8D%E0%A4%AE%E0%A4%BE%E0%A4%B0%E0%A4%95+_+Press+Release+-+Reminder+on+Public+Insurance+Registry+%28PIR%29+Feedback.pdf/e8d45c02-062d-eaa2-4c6c-06c096b01a75",
       "page:https://irdai.gov.in/documents/37343/366347/%E0%A4%B5%E0%A4%BF%E0%A4%A4%E0%A4%B0%E0%A4%A3+%E0%A4%B8%E0%A5%81%E0%A4%A7%E0%A4%BE%E0%A4%B0%E0%A5%8B%E0%A4%82+%E0%A4%B8%E0%A4%82%E0%A4%AC%E0%A4%82%E0%A4%A7%E0%A5%80+%E0%A4%AA%E0%A4%B0%E0%A4%BE%E0%A4%AE%E0%A4%B0%E0%A5%8D%E0%A4%B6-%E0%A4%AA%E0%A4%A4%E0%A5%8D%E0%A4%B0+%E0%A4%AA%E0%A4%B0+%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%A4%E0%A4%BF%E0%A4%B8%E0%A5%82%E0%A4%9A%E0%A4%A8%E0%A4%BE+%28%E0%A4%AB%E0%A5%80%E0%A4%A1%E0%A4%AC%E0%A5%88%E0%A4%95%29+%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%B8%E0%A5%8D%E0%A4%A4%E0%A5%81%E0%A4%A4+%E0%A4%95%E0%A4%B0%E0%A4%A8%E0%A5%87+%E0%A4%95%E0%A5%87+%E0%A4%B2%E0%A4%BF%E0%A4%8F+%E0%A4%85%E0%A4%82%E0%A4%A4%E0%A4%BF%E0%A4%AE+%E0%A4%A4%E0%A4%BE%E0%A4%B0%E0%A5%80%E0%A4%96+%E0%A4%95%E0%A4%BE+31+%E0%A4%85%E0%A4%95%E0%A5%8D%E0%A4%A4%E0%A5%82%E0%A4%AC%E0%A4%B0+2026+%E0%A4%A4%E0%A4%95+%E0%A4%B8%E0%A4%AE%E0%A4%AF-%E0%A4%B5%E0%A4%BF%E0%A4%B8%E0%A5%8D%E0%A4%A4%E0%A4%BE%E0%A4%B0+_+Extension+of+Last+Date+for+Submission+of+Feedback+on+the+Consultation+Paper+on+Distribution+Reforms+till+31st+October+2026.pdf/3b80fbba-b3e6-937a-bd06-b1dbed936ed2",
       "page:https://irdai.gov.in/documents/37343/366347/%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A5%87%E0%A4%B8+%E0%A4%B5%E0%A4%BF%E0%A4%9C%E0%A5%8D%E0%A4%9E%E0%A4%AA%E0%A5%8D%E0%A4%A4%E0%A4%BF+-+%E0%A4%B8%E0%A4%A6%E0%A4%B8%E0%A5%8D%E0%A4%AF+%28%E0%A4%AC%E0%A5%80%E0%A4%AE%E0%A4%BE%E0%A4%82%E0%A4%95%E0%A4%95%29+%E0%A4%95%E0%A5%87+%E0%A4%B0%E0%A5%82%E0%A4%AA+%E0%A4%AE%E0%A5%87%E0%A4%82+%E0%A4%B6%E0%A5%8D%E0%A4%B0%E0%A5%80+%E0%A4%A6%E0%A4%BF%E0%A4%A8%E0%A5%87%E0%A4%B6+%E0%A4%AA%E0%A4%82%E0%A4%A4+%E0%A4%A6%E0%A5%8D%E0%A4%B5%E0%A4%BE%E0%A4%B0%E0%A4%BE+%E0%A4%95%E0%A4%BE%E0%A4%B0%E0%A5%8D%E0%A4%AF%E0%A4%AD%E0%A4%BE%E0%A4%B0+%E0%A4%97%E0%A5%8D%E0%A4%B0%E0%A4%B9%E0%A4%A3+_+Press+Release+-+Joining+of+Member+%28Actuary%29+-+Shri.+Dinesh+Pant.pdf/213483de-df84-0395-ac23-c276230ffd5e",
@@ -20696,13 +20707,6 @@
       "page:https://internal.imd.gov.in/press_release/20261218_pr_5627.pdf",
       "page:https://www.mha.gov.in/files/whats_new_documents/DraftHDSMPCIE_24122026.pdf",
       "mea:42063",
-      "feed:https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13799&Mode=0",
-      "feed:https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13802&Mode=0",
-      "feed:https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13803&Mode=0",
-      "feed:https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13801&Mode=0",
-      "feed:https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13804&Mode=0",
-      "feed:https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13805&Mode=0",
-      "feed:https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13800&Mode=0",
       "page:https://www.mha.gov.in/files/whats_new_documents/EGazetteID_23122026.pdf",
       "page:https://information.up.gov.in/cabinetdec/2.pdf",
       "page:https://information.up.gov.in/admin/UploadDocument/OtherPress/compressed_16052025123546PN-CM-Cabinet Decisions-15 May, 2025.pdf",
@@ -20995,9 +20999,6 @@
       "feed:https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64250",
       "feed:http://www.niti.gov.in/node/2504",
       "feed:https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64251",
-      "feed:https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13806&Mode=0",
-      "feed:https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13807&Mode=0",
-      "feed:https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13808&Mode=0",
       "feed:https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64252",
       "feed:https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64253",
       "mea:42114",
@@ -21057,6 +21058,9 @@
       "President of India": {
         "count": 3,
         "until": "2026-12-26T04:17:43.606336+00:00"
+      },
+      "RBI notifications": {
+        "count": 1
       }
     },
     "sources": [
@@ -21151,11 +21155,6 @@
     "nano-banana-pro-preview": "2026-12-08T05:20:02.404319+00:00"
   },
   "handled": [
-    "1797566943533",
-    "1797568200116",
-    "1797570452068",
-    "1797578259266",
-    "1797579173655",
     "1797584303911",
     "1797499104463",
     "1797506658653",
@@ -25693,7 +25692,6 @@
     "1798177101444",
     "1798179400101",
     "1798192817685",
-    "1798194600880",
     "1798222554288",
     "1794913855369",
     "1794938401068",
@@ -25708,22 +25706,17 @@
     "1798161600366",
     "1798161745339",
     "1798162221550",
-    "1798169722624",
-    "1798171410661",
-    "1798171490573",
-    "1798171502764",
-    "1798176788925",
     "1798177042865",
     "1798180265070",
-    "1798185137448",
-    "1798185605753",
-    "1798185960321",
-    "1798189523554",
-    "1798202165014",
-    "1798206823802",
-    "1798208967967",
-    "1798209275274",
-    "1798222474418",
+    "1798162749098",
+    "1798164205107",
+    "1798191552322",
+    "1798196408865",
+    "1798202117637",
+    "1798207216580",
+    "1798232166753",
+    "1798232186653",
+    "1798248100207",
     "1750840795868",
     "1752163200631",
     "1752580800211",
@@ -26929,9 +26922,7 @@
     "1798115780246",
     "1798116354918",
     "1798134848291",
-    "1798162749098",
     "1798164191123",
-    "1798164205107",
     "1798164840321",
     "1798164930681",
     "1798165575332",
@@ -26939,12 +26930,17 @@
     "1798167240991",
     "1798167548835",
     "1798167781602",
+    "1798169722624",
+    "1798169820485",
     "1798169953968",
     "1798170613143",
     "1798170837683",
     "1798171200531",
     "1798171273898",
+    "1798171410661",
     "1798171430519",
+    "1798171490573",
+    "1798171502764",
     "1798171855179",
     "1798171883175",
     "1798172137482",
@@ -26955,10 +26951,12 @@
     "1798174606268",
     "1798174811546",
     "1798175340509",
+    "1798175609670",
     "1798175841559",
     "1798176230219",
     "1798176606674",
     "1798176720398",
+    "1798176788925",
     "1798176995194",
     "1798177405767",
     "1798177538693",
@@ -26971,7 +26969,10 @@
     "1798182300278",
     "1798182420031",
     "1798183342111",
+    "1798185137448",
+    "1798185605753",
     "1798185887625",
+    "1798185960321",
     "1798186204842",
     "1798186798913",
     "1798187582134",
@@ -26979,20 +26980,20 @@
     "1798188811888",
     "1798189235399",
     "1798189256325",
+    "1798189523554",
     "1798189747079",
     "1798189770238",
     "1798190400425",
-    "1798191552322",
     "1798192375776",
     "1798193206647",
     "1798193400341",
     "1798194346440",
+    "1798194600880",
     "1798194954091",
     "1798195140061",
     "1798195572673",
     "1798195788187",
     "1798196056796",
-    "1798196408865",
     "1798196533751",
     "1798196597904",
     "1798197930835",
@@ -27007,17 +27008,19 @@
     "1798201800503",
     "1798201908492",
     "1798201980988",
-    "1798202117637",
+    "1798202165014",
     "1798202400881",
     "1798204440661",
     "1798204500634",
     "1798204658437",
     "1798205655489",
-    "1798207216580",
+    "1798206823802",
     "1798207440794",
+    "1798208967967",
     "1798209011088",
     "1798209055171",
     "1798209130155",
+    "1798209275274",
     "1798209329662",
     "1798210313306",
     "1798211081468",
@@ -27033,20 +27036,21 @@
     "1798219596713",
     "1798220102242",
     "1798221840261",
+    "1798222474418",
     "1798222680444",
     "1798222682543",
     "1798222735566",
     "1798225622862",
     "1798231155001",
-    "1798232166753",
-    "1798232186653",
     "1798242240271",
     "1798243200312",
     "1798244220257",
     "1798244319778",
     "1798246819532",
     "1798246949784",
-    "1798248100207",
+    "1798248605604",
+    "1798248840998",
+    "1798249250424",
     "2344201",
     "2344284",
     "2344307",
@@ -27153,7 +27157,7 @@
     "2354961"
   ],
   "last_digest_hour": "2026-12-26T07",
-  "last_success": "2026-12-26T01:31:42.425000+00:00",
+  "last_success": "2026-12-26T01:46:30.009170+00:00",
   "national": {
     "alerted": [
       {
@@ -37848,12 +37852,11 @@
     ],
     "health": {
       "down": {
-        "IRDAI": "2026-12-26T01:34:57.994328+00:00",
-        "NPCI": "2026-12-25T19:18:47.296409+00:00",
-        "President of India": "2026-12-25T22:03:45.792351+00:00"
+        "President of India": "2026-12-25T22:03:45.792351+00:00",
+        "RBI notifications": "2026-12-26T01:48:12.880794+00:00"
       }
     },
-    "last_run": "2026-12-26T01:34:58.933795+00:00",
+    "last_run": "2026-12-26T01:48:13.686011+00:00",
     "pib_mark": 2355405,
     "seen": [
       "gazette:CG-CG-E-11122026-278618",
@@ -40363,6 +40366,16 @@
       "feed:http://www.presidentofindia.gov.in/speeches/address-honble-president-india-smt-droupadi-murmu-31st-convocation-pondicherry-university",
       "feed:http://www.presidentofindia.gov.in/speeches/address-honble-president-india-smt-droupadi-murmu-2-nd-convocation-ceremony-english-and",
       "feed:http://www.presidentofindia.gov.in/speeches/bhaarata-kai-raasatarapatai-saraimatai-daraaupadai-mauramau-kaa-athavaen-khaelao-indaiyaa",
+      "feed:https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13801&Mode=0",
+      "feed:https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13799&Mode=0",
+      "feed:https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13805&Mode=0",
+      "feed:https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13802&Mode=0",
+      "feed:https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13803&Mode=0",
+      "feed:https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13804&Mode=0",
+      "feed:https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13800&Mode=0",
+      "feed:https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13808&Mode=0",
+      "feed:https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13806&Mode=0",
+      "feed:https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13807&Mode=0",
       "page:https://irdai.gov.in/documents/37343/366347/%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A5%87%E0%A4%B8+%E0%A4%B5%E0%A4%BF%E0%A4%9C%E0%A5%8D%E0%A4%9E%E0%A4%AA%E0%A5%8D%E0%A4%A4%E0%A4%BF+-+%E0%A4%B2%E0%A5%8B%E0%A4%95+%E0%A4%AC%E0%A5%80%E0%A4%AE%E0%A4%BE+%E0%A4%B0%E0%A4%9C%E0%A4%BF%E0%A4%B8%E0%A5%8D%E0%A4%9F%E0%A5%8D%E0%A4%B0%E0%A5%80+%28%E0%A4%AA%E0%A5%80%E0%A4%86%E0%A4%88%E0%A4%86%E0%A4%B0%29+%E0%A4%AA%E0%A4%B0+%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%A4%E0%A4%BF%E0%A4%B8%E0%A5%82%E0%A4%9A%E0%A4%A8%E0%A4%BE+%28%E0%A4%AB%E0%A5%80%E0%A4%A1%E0%A4%AC%E0%A5%88%E0%A4%95%29+%E0%A4%95%E0%A5%87+%E0%A4%B8%E0%A4%82%E0%A4%AC%E0%A4%82%E0%A4%A7+%E0%A4%AE%E0%A5%87%E0%A4%82+%E0%A4%85%E0%A4%A8%E0%A5%81%E0%A4%B8%E0%A5%8D%E0%A4%AE%E0%A4%BE%E0%A4%B0%E0%A4%95+_+Press+Release+-+Reminder+on+Public+Insurance+Registry+%28PIR%29+Feedback.pdf/e8d45c02-062d-eaa2-4c6c-06c096b01a75",
       "page:https://irdai.gov.in/documents/37343/366347/%E0%A4%B5%E0%A4%BF%E0%A4%A4%E0%A4%B0%E0%A4%A3+%E0%A4%B8%E0%A5%81%E0%A4%A7%E0%A4%BE%E0%A4%B0%E0%A5%8B%E0%A4%82+%E0%A4%B8%E0%A4%82%E0%A4%AC%E0%A4%82%E0%A4%A7%E0%A5%80+%E0%A4%AA%E0%A4%B0%E0%A4%BE%E0%A4%AE%E0%A4%B0%E0%A5%8D%E0%A4%B6-%E0%A4%AA%E0%A4%A4%E0%A5%8D%E0%A4%B0+%E0%A4%AA%E0%A4%B0+%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%A4%E0%A4%BF%E0%A4%B8%E0%A5%82%E0%A4%9A%E0%A4%A8%E0%A4%BE+%28%E0%A4%AB%E0%A5%80%E0%A4%A1%E0%A4%AC%E0%A5%88%E0%A4%95%29+%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%B8%E0%A5%8D%E0%A4%A4%E0%A5%81%E0%A4%A4+%E0%A4%95%E0%A4%B0%E0%A4%A8%E0%A5%87+%E0%A4%95%E0%A5%87+%E0%A4%B2%E0%A4%BF%E0%A4%8F+%E0%A4%85%E0%A4%82%E0%A4%A4%E0%A4%BF%E0%A4%AE+%E0%A4%A4%E0%A4%BE%E0%A4%B0%E0%A5%80%E0%A4%96+%E0%A4%95%E0%A4%BE+31+%E0%A4%85%E0%A4%95%E0%A5%8D%E0%A4%A4%E0%A5%82%E0%A4%AC%E0%A4%B0+2026+%E0%A4%A4%E0%A4%95+%E0%A4%B8%E0%A4%AE%E0%A4%AF-%E0%A4%B5%E0%A4%BF%E0%A4%B8%E0%A5%8D%E0%A4%A4%E0%A4%BE%E0%A4%B0+_+Extension+of+Last+Date+for+Submission+of+Feedback+on+the+Consultation+Paper+on+Distribution+Reforms+till+31st+October+2026.pdf/3b80fbba-b3e6-937a-bd06-b1dbed936ed2",
       "page:https://irdai.gov.in/documents/37343/366347/%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A5%87%E0%A4%B8+%E0%A4%B5%E0%A4%BF%E0%A4%9C%E0%A5%8D%E0%A4%9E%E0%A4%AA%E0%A5%8D%E0%A4%A4%E0%A4%BF+-+%E0%A4%B8%E0%A4%A6%E0%A4%B8%E0%A5%8D%E0%A4%AF+%28%E0%A4%AC%E0%A5%80%E0%A4%AE%E0%A4%BE%E0%A4%82%E0%A4%95%E0%A4%95%29+%E0%A4%95%E0%A5%87+%E0%A4%B0%E0%A5%82%E0%A4%AA+%E0%A4%AE%E0%A5%87%E0%A4%82+%E0%A4%B6%E0%A5%8D%E0%A4%B0%E0%A5%80+%E0%A4%A6%E0%A4%BF%E0%A4%A8%E0%A5%87%E0%A4%B6+%E0%A4%AA%E0%A4%82%E0%A4%A4+%E0%A4%A6%E0%A5%8D%E0%A4%B5%E0%A4%BE%E0%A4%B0%E0%A4%BE+%E0%A4%95%E0%A4%BE%E0%A4%B0%E0%A5%8D%E0%A4%AF%E0%A4%AD%E0%A4%BE%E0%A4%B0+%E0%A4%97%E0%A5%8D%E0%A4%B0%E0%A4%B9%E0%A4%A3+_+Press+Release+-+Joining+of+Member+%28Actuary%29+-+Shri.+Dinesh+Pant.pdf/213483de-df84-0395-ac23-c276230ffd5e",
@@ -40463,16 +40476,6 @@
       "gazette:CG-DL-E-25122026-279076",
       "gazette:CG-DL-E-25122026-279075",
       "gazette:CG-DL-E-25122026-279077",
-      "feed:https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13801&Mode=0",
-      "feed:https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13799&Mode=0",
-      "feed:https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13805&Mode=0",
-      "feed:https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13802&Mode=0",
-      "feed:https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13803&Mode=0",
-      "feed:https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13804&Mode=0",
-      "feed:https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13800&Mode=0",
-      "feed:https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13808&Mode=0",
-      "feed:https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13806&Mode=0",
-      "feed:https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13807&Mode=0",
       "page:https://www.mha.gov.in/files/whats_new_documents/DraftHDSMPCIE_24122026.pdf",
       "mea:42063",
       "feed:https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64247",
@@ -40858,16 +40861,12 @@
       "site:ai:UN News|https://news.un.org/feed/view/en/story/2026/12/1169074"
     ],
     "source_failures": {
-      "IRDAI": {
-        "count": 1
-      },
-      "NPCI": {
-        "count": 3,
-        "until": "2026-12-26T01:47:27.771661+00:00"
-      },
       "President of India": {
         "count": 3,
         "until": "2026-12-26T04:32:57.232628+00:00"
+      },
+      "RBI notifications": {
+        "count": 1
       }
     },
     "sources": [
@@ -42240,16 +42239,16 @@
     "naukri": 1798017000592,
     "news: big tech platforms": 1798234364129,
     "news: consumer internet india": 1798219596713,
-    "news: global ai": 1798248100207,
+    "news: global ai": 1798248840998,
     "news: global chips": 1798246819532,
     "news: global it services": 1798194600880,
     "news: india ai deeptech": 1798222474418,
     "news: india edtech gaming": 1798191096866,
     "news: india fintech": 1798219073546,
     "news: india semiconductors": 1798173169864,
-    "news: india tech policy": 1798242240271,
+    "news: india tech policy": 1798248605604,
     "news: india telecom": 1798213920599,
-    "news: indian it majors": 1798231155001,
+    "news: indian it majors": 1798249250424,
     "news: indian it midcaps": 1798183342111,
     "news: pib releases": 1790159940641,
     "news: tech leaders": 1798246949784,
@@ -42279,10 +42278,7 @@
     "zoho": 1798134848291
   },
   "source_health": {
-    "down": {
-      "News: India AI deeptech": "2026-12-26T01:31:38.435921+00:00",
-      "REG NPCI": "2026-12-25T23:31:41.737883+00:00"
-    }
+    "down": {}
   },
   "starlink_faq": {
     "articles": {
@@ -56469,7 +56465,7 @@
         ]
       }
     },
-    "at": "2026-12-26T07:06:57.623516+05:30",
+    "at": "2026-12-26T07:19:23.091420+05:30",
     "missing": {},
     "pending": []
   },
@@ -56492,7 +56488,7 @@
       "e-Gazette - MHA extraordinary",
       "e-Gazette - MeitY"
     ],
-    "last_server_run": "2026-12-26T01:31:43.623934+00:00",
+    "last_server_run": "2026-12-26T01:46:31.269047+00:00",
     "pages": {
       "https://www.enforcementdirectorate.gov.in/performance/performance-summary/": {
         "checked": "2026-12-26T01:33:38.482507+00:00",
@@ -71539,9 +71535,8 @@
     ],
     "gazette_scanned": [],
     "health": {},
-    "last_run": "2026-12-26T01:35:05.971619+00:00",
+    "last_run": "2026-12-26T01:48:16.215270+00:00",
     "seen": [
-      "x:2135386583046230430",
       "x:2135386611705897240",
       "x:2135386649379197292",
       "x:2135386682404823054",
@@ -74540,7 +74535,8 @@
       "x:2136633090801897704",
       "x:2136634806557638975",
       "x:2136635609364021747",
-      "x:2136635932652761155"
+      "x:2136635932652761155",
+      "x:2136638063313043889"
     ],
     "source_failures": {},
     "sources": []
