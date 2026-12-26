@@ -1,57 +1,7 @@
 {
   "ai_last_fail": "2026-12-25T13:02:01.812265+00:00",
-  "ai_last_ok": "2026-12-26T10:20:53.264964+00:00",
+  "ai_last_ok": "2026-12-26T10:38:04.696032+00:00",
   "alerted": [
-    {
-      "at": "2026-12-17T11:31:40.625162+00:00",
-      "handle": "News: Global AI",
-      "headline": "Google, Nvidia, OpenAI join Trump's AI job impact initiative",
-      "tier": 0,
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQM2RXMmxUUFZzQnJHdm1FZjVPQWdqY3dGY0ZUdldxZ3JNdm9mQ1U3YUpLNHdmQk82LUFBaGRZV2txb09XRmppanRYTzliTXFKMUVQS3dDY2cwcktSejN1Rk01MXE4MktfeXdkdDVkanJoMHRsbENOZ2kwdTFUY2xHelZyUW9wdzJScDUzeUdtTENLU1BUYm1MOExMVXRfMFRMTF85ZkhDMkxYbkQtM0IyQzBTQi1jM214c2Y40gHAAUFVX3lxTFBsVlVicVFIc3BXa0JsMnJLQzJFWEN3dmh2Tnkxa2hRN3A5RHBhMHpqTzZFNU5lSmhsVG9pYXFBdzBKOXVVbklVaDd5S25DYUhxZ0tWQW95VWl3WWFUVW5UWGFvakJXWFZfa3AySVBkSElzSlJuWkxTTnFKU1FMT3VvbnhUQ3MwYlZxcnZodnMxeThheGdTOFkybnJBTEZ4TC1HZTFnRUJ1b19JTVg4ZUhtZG4xbVY1N2tnbXpJb1luQg?oc=5",
-      "words": [
-        "google",
-        "impact",
-        "initiative",
-        "jobs",
-        "join",
-        "nvidia",
-        "openai",
-        "track",
-        "trump"
-      ]
-    },
-    {
-      "at": "2026-12-17T11:31:40.625162+00:00",
-      "handle": "News: India telecom",
-      "headline": "Kaya reports annual financial results",
-      "tier": 0,
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1Ib3cybW40NHpoU3ZTVGR6Q3hobTE3eDlKUDhrNXZhZmo0ZjZEcldoNjhxeGlVZlh3MGR5Um5hVjYtOEM0NW1RTWtsOW15Wm9mcDNfRTNrbGlfS0k3SVUtT1VwaXc1XzBvbXg0RmpmX0VORUR0MEJpWnNsZTBEXzQ?oc=5",
-      "words": [
-        "earnings",
-        "financial",
-        "kaya",
-        "results",
-        "summary",
-        "yearly"
-      ]
-    },
-    {
-      "at": "2026-12-17T11:31:40.625162+00:00",
-      "handle": "News: India fintech",
-      "headline": "PhonePe leads UPI transactions with 11.1 billion in November",
-      "tier": 0,
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNNTl5R2dmeGRuczdSbVgwUFpfcHFyLVlrcG5LNElZRjdlSDVTLTlNQ21senNBdExpSVc4cnFGam40X1F3WXBfa2VVeXB4TTd4TGQ1eUZKZkxYb0pMUnNOTEpLWUVHTVpJQ0s4MUdONU1rUUpqUTc2QUxDT21RQm9oUXFkUU5zbkdQWEg0TXBkQ0lyeEc1SUk4WXNKZGxvSnA1Ym9Gc1ZwN281UmE0b09fQmFB0gGyAUFVX3lxTE01OXlHZ2Z4ZG5zN1JtWDBQWl9wcXItWWtwbks0SVlGN2VINVMtOU1DbWx6c0F0TGlJVzhycUZqbjRfUXdZcF9rZVV5cHhNN3hMZDV5RkpmTFhvSkxSc05MSktZRUdNWklDSzgxR041TWtRSmpRNzZBTENPbVFCb2hRcWRRTnNuR1BYSDRNcGRDSXJ4RzVJSThZc0pkbG9KcDVib0ZzVnA3bzVSYTRvT19CYUE?oc=5",
-      "words": [
-        "lead",
-        "nov",
-        "pay",
-        "phonepe",
-        "records",
-        "retains",
-        "transactions",
-        "upi"
-      ]
-    },
     {
       "at": "2026-12-17T12:31:54.019330+00:00",
       "handle": "News: India telecom",
@@ -7497,6 +7447,61 @@
         "role",
         "safety",
         "tests"
+      ]
+    },
+    {
+      "at": "2026-12-26T10:31:53.639187+00:00",
+      "handle": "News: Indian IT majors",
+      "headline": "Infosys and TCS H-1B approvals rise despite registration decline",
+      "tier": 0,
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOWkVnZFgyQW9UUXc4enkxWFo0YkpnQUQ0RC1QNF9jQWRVR2dzMlJRajhHYllzakdCT3psbXJQTEtTQng5dU8wVV9MM1BmUGo0QWEySDNMNWdiTW9QQjVXUlZMNTEtWmtnbnF6ZVJHSWhaSkN4Y2kxT21zWFpFYnA1Z1RpMHlremF1ZVN5TFQyQVVRQkRQandCbEIwNkZUSXVzTUpjVVZlZmJBSmZlb3FOVUU4bzk5RjBZOVV5Y3JESVJJTzVIQ3BfRTJPdW91UTZaajMyZWxWbFBPOHfSAeABQVVfeXFMTjNkMmpMcmNoNnJmeXlyYzBoYWFGTi1FZzVfT0stX1FBelVJcFpyTDl1RmVBbjkyeFd0RW84NkJqMWVUZ2luWjVqcGhJUWlnTm4tQXlUeV9RaTRwUEZSTFNicGx2eEhkNGp2azlEWkQ4bmd6aTNCQ0szTW1SMThyZHh6MzZPZ3ByT1lLaGlSbWJHX2dyZk9CbHA0NW50YnN3THhMdm9VY21sYm83VnlwRm9FanFMVktDcHVXMG9sUU1GMjhBYWdYaUVTLTQwT3EwN0tNcUZHdEgxWnRFQmpmQ20?oc=5",
+      "words": [
+        "000",
+        "100",
+        "approvals",
+        "fee",
+        "infosys",
+        "plunge",
+        "registrations",
+        "rise",
+        "see",
+        "tcs"
+      ]
+    },
+    {
+      "at": "2026-12-26T10:31:53.639187+00:00",
+      "handle": "News: India tech policy",
+      "headline": "India proposes new online safety rules for messaging and platforms",
+      "tier": 0,
+      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQa1NnOXdnVWpHWklQUzR4V001U1ZiQjAyb2xZeE5XT091dUNnaWZJanFtU1Z5YUk2Y1dlaEVReDFsR0JBQ1lhcWlUNnVxOGpIdHdKOHk1MmJyaktOR1VKNnl2Mmc1dUYtMmRzOXVSOUlXMlFhMDJoaElpbDkwZUZBVWgwUXZmcXVsSmhxem1LaVZkYnVJeG5MZDVnTW9EN0V5T1NqMWhnUElGeVJKYndsODZMRmFDY0Z0N18wcHlBVzVZZnBDSVZiTU5PUkVKUzV0dGtJSkM4YU9hcG8tb01sa3hicHhQZUnSAewBQVVfeXFMUFJCeEg2ZFJ5S2pqX2locUQxbVQ5Z1Qtajk3eDhjUnZzakdfNkRkN3QwNXBvM1hzRWNnTUdiQzhQU00xZm53MHYwMEtiUU83d0dNUkJ3bVRCN1lGcW0xVEdnU0o5bUhnbzl2MlNjUmVWeTBZaUh6bDVjN0pLX0k0SUg2QkItSkF1eTlzZHdMWnRORkJHOGh0NGRxWGhhaExreTFrRFlYbG9HWWpzWlZOM2V6eHNOcWI1UERmSjdVdHo2STg1QnMxNlJVQjhtaE5yNDJBSW9jN3ZJb0Ytb1dOczQ3R0Jodzd2VU9BbzA?oc=5",
+      "words": [
+        "changes",
+        "feed",
+        "instagram",
+        "online",
+        "proposal",
+        "safety",
+        "vpns",
+        "whatsapp",
+        "your"
+      ]
+    },
+    {
+      "at": "2026-12-26T10:31:53.639187+00:00",
+      "handle": "News: Tech leaders",
+      "headline": "Sam Altman warns AI reached turning point, urges federal oversight",
+      "tier": 0,
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNMS1FLTJ6OWNURWtNVnppWmlmYTNqMlBVMGVKM2d4UnNGUGhwNlBrTDdBSmpyUmtLTFNXeVRpOVpEVkFaM2NnVW50VkdNeDRZeXVyc1hrZS1KOTk0aFhPWW1ZOEFuTE5GR05iSG5YbEx0QnVkMktBcEh0WE9TT25Gb3dOdWU5djN3dUF5YU4zdVN5RDdEcVhOR0FMRTFUNFNycFJUZHpwNVJEdU9XZVJCR2VSUjNqam01RjkwMmdnSFVGVFRCRmxFQi1TdHFicTRwYnVfTzFQTXRYa05fcllR0gHkAUFVX3lxTE1sOUFOQ2gzb0VyNUVqUHFBVTFlV3FrcEdXOTZfYVJwRWhOTHNTZkFJSWpzQ2VVS2llS3hBV2tZY1U1ZVRWa0VmOG9VVFlwLXhsdTM5aHR1eGMwdkRBclE3UE14a1BZT3hEZlF5eUQtMXJZaFM0ajJPTzYxVXpfYXM0andwTm5MYU9PN2RRQ0N5NE1zeFlKN1VxeFgtanVTVWpfRkxsZUVCbGEwdTNWUVkyRllqQlVINW9hdDRNVnB2d0YtNE9ieS14UTlIVURDRVRzckZCQlk2WHZJSVk3TlRjbnczcQ?oc=5",
+      "words": [
+        "altman",
+        "federal",
+        "oversight",
+        "point",
+        "reached",
+        "stronger",
+        "turning",
+        "urges",
+        "warns"
       ]
     }
   ],
@@ -16060,11 +16065,8 @@
         ]
       }
     ],
-    "gazette_mark": 279090,
+    "gazette_mark": 279096,
     "gazette_scanned": [
-      "CG-DL-E-09102026-277001",
-      "CG-DL-E-09102026-277013",
-      "CG-DL-E-09102026-277014",
       "CG-DL-E-09102026-277015",
       "CG-MH-E-09102026-277012",
       "CG-MH-E-09102026-277011",
@@ -18061,17 +18063,17 @@
       "CG-TL-E-26122026-279083",
       "CG-TL-E-26122026-279078",
       "CG-TL-E-26122026-279081",
-      "CG-DL-E-26122026-279090"
+      "CG-DL-E-26122026-279090",
+      "CG-DL-E-26122026-279093",
+      "CG-DL-E-26122026-279096",
+      "CG-UP-E-26122026-279091"
     ],
     "health": {
       "down": {}
     },
-    "last_run": "2026-12-26T10:20:55.750882+00:00",
+    "last_run": "2026-12-26T10:36:43.978475+00:00",
     "pib_mark": 2355468,
     "seen": [
-      "pib:2348635",
-      "pib:2348641",
-      "pib:2348645",
       "pib:2348640",
       "pib:2348644",
       "pib:2348643",
@@ -20585,10 +20587,10 @@
       "site:ai:ISRO|https://www.isro.gov.in/functional_validation_of_Crew_Module_Uprighting_System_for_GaganyaanG1_Mission.html",
       "site:ai:UN News|https://news.un.org/feed/view/en/story/2026/12/1169074",
       "site:ai:ISRO|https://www.isro.gov.in/Achievements_of_Department_of_Space_2026.html",
-      "gazette:SG-DL-E-23122026-279051",
       "gazette:SG-DL-E-23122026-279050",
       "gazette:CG-RJ-E-23122026-279048",
       "gazette:CG-DL-E-23122026-279049",
+      "gazette:SG-DL-E-23122026-279051",
       "gazette:CG-DL-E-23122026-279052",
       "gazette:CG-MH-E-24122026-279053",
       "gazette:CG-UP-E-24122026-279030",
@@ -21068,7 +21070,10 @@
       "site:GDACS disaster alerts|http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1584449",
       "pib:2355468",
       "pib:2355463",
-      "gazette:CG-DL-E-26122026-279090"
+      "gazette:CG-DL-E-26122026-279090",
+      "gazette:CG-DL-E-26122026-279093",
+      "gazette:CG-DL-E-26122026-279096",
+      "gazette:CG-UP-E-26122026-279091"
     ],
     "source_failures": {},
     "sources": [
@@ -21163,10 +21168,6 @@
     "nano-banana-pro-preview": "2026-12-08T05:20:02.404319+00:00"
   },
   "handled": [
-    "1797591350318",
-    "1797591420668",
-    "1797591826300",
-    "1797507148929",
     "1797507218671",
     "1797507233920",
     "1797507305793",
@@ -25703,26 +25704,10 @@
     "1798212827555",
     "1798213934418",
     "1798244220257",
-    "1798251158415",
     "1798272110145",
     "1798275958142",
     "1798277473127",
-    "1750840795868",
-    "1753336790111",
-    "1753961193710",
-    "1754545309003",
-    "1754606387717",
-    "1755841628620",
-    "1757481986537",
-    "1758090767738",
-    "1759477382598",
-    "1759811990847",
-    "1789631218440",
-    "1796900488394",
-    "1797625873689",
-    "1798009295153",
     "1798193206647",
-    "1798195920921",
     "1798200060599",
     "1798252440612",
     "1798253280886",
@@ -25730,15 +25715,42 @@
     "1798272110499",
     "1798275977420",
     "1798278468558",
+    "1794913855369",
+    "1794938401068",
+    "1795143975862",
+    "1796180320103",
+    "1796288519005",
+    "1796697237306",
+    "1796793033663",
+    "1796882758336",
+    "1797211832350",
+    "1797852564287",
+    "1798194346440",
+    "1798194600880",
+    "1798207216580",
+    "1798222735566",
+    "1798253420721",
+    "1798257067091",
+    "1798276669300",
+    "1750840795868",
     "1752163200631",
     "1752580800211",
     "1752753600530",
     "1753200000005",
+    "1753336790111",
     "1753876800267",
+    "1753961193710",
     "1754049600122",
+    "1754545309003",
+    "1754606387717",
+    "1755841628620",
     "1756785600988",
     "1756814400090",
     "1757401200278",
+    "1757481986537",
+    "1758090767738",
+    "1759477382598",
+    "1759811990847",
     "1761307200724",
     "1763553600182",
     "1764691200824",
@@ -26287,6 +26299,7 @@
     "1789631210996",
     "1789631210999",
     "1789631212128",
+    "1789631218440",
     "1789631219642",
     "1789631219653",
     "1789637516540",
@@ -26489,11 +26502,9 @@
     "1794898883393",
     "1794904680842",
     "1794913168220",
-    "1794913855369",
     "1794931291835",
     "1794934776932",
     "1794935203890",
-    "1794938401068",
     "1794940522009",
     "1794940563260",
     "1795006800979",
@@ -26512,7 +26523,6 @@
     "1795077072119",
     "1795103947594",
     "1795115096324",
-    "1795143975862",
     "1795165260241",
     "1795178755776",
     "1795232752123",
@@ -26590,7 +26600,6 @@
     "1796169600950",
     "1796173500277",
     "1796174340328",
-    "1796180320103",
     "1796188759071",
     "1796198400041",
     "1796202000431",
@@ -26613,7 +26622,6 @@
     "1796284800182",
     "1796284800237",
     "1796284800803",
-    "1796288519005",
     "1796295581545",
     "1796299200056",
     "1796299209792",
@@ -26643,7 +26651,6 @@
     "1796688000171",
     "1796688000309",
     "1796688000625",
-    "1796697237306",
     "1796706000580",
     "1796716800082",
     "1796726192539",
@@ -26660,7 +26667,6 @@
     "1796763900198",
     "1796774400562",
     "1796774400882",
-    "1796793033663",
     "1796803800410",
     "1796805337306",
     "1796806800465",
@@ -26674,11 +26680,11 @@
     "1796839200279",
     "1796860800302",
     "1796876175686",
-    "1796882758336",
     "1796886092669",
     "1796889165639",
     "1796889600620",
     "1796891474538",
+    "1796900488394",
     "1796904000378",
     "1796907600093",
     "1796907600346",
@@ -26707,7 +26713,6 @@
     "1797206400371",
     "1797206400388",
     "1797206400722",
-    "1797211832350",
     "1797218040422",
     "1797225350422",
     "1797226026210",
@@ -26829,6 +26834,7 @@
     "1797609600455",
     "1797620404035",
     "1797624047389",
+    "1797625873689",
     "1797638412261",
     "1797644764351",
     "1797651000687",
@@ -26848,7 +26854,6 @@
     "1797840000454",
     "1797840336895",
     "1797845849464",
-    "1797852564287",
     "1797852643085",
     "1797853533295",
     "1797856309666",
@@ -26901,6 +26906,7 @@
     "1798000792842",
     "1798005420615",
     "1798009200496",
+    "1798009295153",
     "1798012800137",
     "1798017000592",
     "1798023944294",
@@ -26932,10 +26938,9 @@
     "1798116354918",
     "1798134848291",
     "1798173959580",
-    "1798194346440",
-    "1798194600880",
     "1798195140061",
     "1798195788187",
+    "1798195920921",
     "1798196056796",
     "1798196533751",
     "1798196547952",
@@ -26959,7 +26964,6 @@
     "1798204658437",
     "1798205655489",
     "1798206823802",
-    "1798207216580",
     "1798207440794",
     "1798208967967",
     "1798209011088",
@@ -26985,7 +26989,6 @@
     "1798222474418",
     "1798222680444",
     "1798222682543",
-    "1798222735566",
     "1798231155001",
     "1798232186653",
     "1798242240271",
@@ -27001,23 +27004,23 @@
     "1798250280622",
     "1798250393103",
     "1798250420493",
+    "1798251158415",
     "1798251572277",
     "1798252140050",
     "1798252505971",
     "1798252606053",
     "1798253035459",
     "1798253400458",
-    "1798253420721",
     "1798254676299",
     "1798256028048",
     "1798256169890",
     "1798256514582",
     "1798256834769",
-    "1798257067091",
     "1798258650874",
     "1798259160416",
     "1798259580672",
     "1798259697435",
+    "1798260475189",
     "1798261984048",
     "1798262153192",
     "1798262223579",
@@ -27027,6 +27030,7 @@
     "1798263977523",
     "1798264068436",
     "1798264069493",
+    "1798265458179",
     "1798265955043",
     "1798266285543",
     "1798267620910",
@@ -27051,7 +27055,7 @@
     "1798274948792",
     "1798276600160",
     "1798276627237",
-    "1798276669300",
+    "1798276674699",
     "1798276715979",
     "1798277053163",
     "1798277357310",
@@ -27059,6 +27063,7 @@
     "1798278173660",
     "1798278468312",
     "1798278540001",
+    "1798280943982",
     "2344201",
     "2344284",
     "2344307",
@@ -27164,8 +27169,8 @@
     "2354942",
     "2354961"
   ],
-  "last_digest_hour": "2026-12-26T15",
-  "last_success": "2026-12-26T10:16:39.907938+00:00",
+  "last_digest_hour": "2026-12-26T16",
+  "last_success": "2026-12-26T10:31:53.728285+00:00",
   "national": {
     "alerted": [
       {
@@ -35851,11 +35856,8 @@
         ]
       }
     ],
-    "gazette_mark": 279090,
+    "gazette_mark": 279096,
     "gazette_scanned": [
-      "CG-DL-E-09102026-277001",
-      "CG-DL-E-09102026-277013",
-      "CG-DL-E-09102026-277014",
       "CG-DL-E-09102026-277015",
       "CG-MH-E-09102026-277012",
       "CG-MH-E-09102026-277011",
@@ -37852,19 +37854,17 @@
       "CG-TL-E-26122026-279083",
       "CG-TL-E-26122026-279078",
       "CG-TL-E-26122026-279081",
-      "CG-DL-E-26122026-279090"
+      "CG-DL-E-26122026-279090",
+      "CG-DL-E-26122026-279093",
+      "CG-DL-E-26122026-279096",
+      "CG-UP-E-26122026-279091"
     ],
     "health": {
-      "down": {
-        "NPCI": "2026-12-26T10:20:05.126758+00:00"
-      }
+      "down": {}
     },
-    "last_run": "2026-12-26T10:20:15.034770+00:00",
+    "last_run": "2026-12-26T10:33:57.761151+00:00",
     "pib_mark": 2355468,
     "seen": [
-      "gazette:CG-MH-E-11122026-278638",
-      "gazette:CG-MH-E-11122026-278635",
-      "gazette:CG-DL-E-11122026-278640",
       "gazette:CG-DL-E-11122026-278639",
       "gazette:CG-MH-E-11122026-278641",
       "gazette:CG-WB-E-11122026-278634",
@@ -40332,9 +40332,9 @@
       "site:ai:ISRO|https://www.isro.gov.in/functional_validation_of_Crew_Module_Uprighting_System_for_GaganyaanG1_Mission.html",
       "site:ai:UN News|https://news.un.org/feed/view/en/story/2026/12/1169074",
       "gazette:SG-DL-E-23122026-279050",
-      "gazette:SG-DL-E-23122026-279051",
       "gazette:CG-DL-E-23122026-279049",
       "gazette:CG-RJ-E-23122026-279048",
+      "gazette:SG-DL-E-23122026-279051",
       "gazette:CG-DL-E-23122026-279052",
       "gazette:CG-MH-E-24122026-279053",
       "gazette:CG-UP-E-24122026-279030",
@@ -40861,13 +40861,12 @@
       "site:GDACS disaster alerts|http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1584449",
       "pib:2355463",
       "pib:2355468",
-      "gazette:CG-DL-E-26122026-279090"
+      "gazette:CG-DL-E-26122026-279090",
+      "gazette:CG-DL-E-26122026-279096",
+      "gazette:CG-DL-E-26122026-279093",
+      "gazette:CG-UP-E-26122026-279091"
     ],
-    "source_failures": {
-      "NPCI": {
-        "count": 1
-      }
-    },
+    "source_failures": {},
     "sources": [
       "CBSE",
       "CCI",
@@ -40924,26 +40923,7 @@
       "site: WTO"
     ]
   },
-  "news_queue": [
-    {
-      "headline": "Infosys and TCS H-1B approvals rise despite registration decline",
-      "post": {
-        "created_at": "2026-12-26T09:16:40+00:00",
-        "handle": "News: Indian IT majors",
-        "id": "1798276600160",
-        "is_reply": false,
-        "is_repost": false,
-        "likes": 0,
-        "origin": "The Economic Times",
-        "reposts": 0,
-        "text": "Infosys, TCS see US H-1B approvals rise, but registrations plunge after $100,000 fee",
-        "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOWkVnZFgyQW9UUXc4enkxWFo0YkpnQUQ0RC1QNF9jQWRVR2dzMlJRajhHYllzakdCT3psbXJQTEtTQng5dU8wVV9MM1BmUGo0QWEySDNMNWdiTW9QQjVXUlZMNTEtWmtnbnF6ZVJHSWhaSkN4Y2kxT21zWFpFYnA1Z1RpMHlremF1ZVN5TFQyQVVRQkRQandCbEIwNkZUSXVzTUpjVVZlZmJBSmZlb3FOVUU4bzk5RjBZOVV5Y3JESVJJTzVIQ3BfRTJPdW91UTZaajMyZWxWbFBPOHfSAeABQVVfeXFMTjNkMmpMcmNoNnJmeXlyYzBoYWFGTi1FZzVfT0stX1FBelVJcFpyTDl1RmVBbjkyeFd0RW84NkJqMWVUZ2luWjVqcGhJUWlnTm4tQXlUeV9RaTRwUEZSTFNicGx2eEhkNGp2azlEWkQ4bmd6aTNCQ0szTW1SMThyZHh6MzZPZ3ByT1lLaGlSbWJHX2dyZk9CbHA0NW50YnN3THhMdm9VY21sYm83VnlwRm9FanFMVktDcHVXMG9sUU1GMjhBYWdYaUVTLTQwT3EwN0tNcUZHdEgxWnRFQmpmQ20?oc=5"
-      },
-      "queued_at": "2026-12-26T09:46:26.432090+00:00",
-      "score": 7.0,
-      "why": "Significant data on H-1B visa trends for major Indian IT firms."
-    }
-  ],
+  "news_queue": [],
   "page_links": {
     "Airtel": {
       "https://www.airtel.in/press-release/01-2016/airtel-expands-its-4g-footprint-across-15-towns-in-punjab-for-mobile-customers": "2026-09-17T07:46:50.716356+00:00",
@@ -42269,7 +42249,7 @@
     "news: indian it majors": 1798278540001,
     "news: indian it midcaps": 1798251572277,
     "news: pib releases": 1790159940641,
-    "news: tech leaders": 1798269000976,
+    "news: tech leaders": 1798280943982,
     "nvidia": 1797267657467,
     "nvidia blog": 1797526835953,
     "openai": 1797984000913,
@@ -42296,10 +42276,7 @@
     "zoho": 1798134848291
   },
   "source_health": {
-    "down": {
-      "REG NPCI": "2026-12-26T10:16:35.181007+00:00",
-      "Zinnov": "2026-12-26T10:16:35.181007+00:00"
-    }
+    "down": {}
   },
   "starlink_faq": {
     "articles": {
@@ -56486,7 +56463,7 @@
         ]
       }
     },
-    "at": "2026-12-26T15:51:55.475542+05:30",
+    "at": "2026-12-26T16:07:43.092473+05:30",
     "missing": {},
     "pending": []
   },
@@ -56509,7 +56486,7 @@
       "e-Gazette - MHA extraordinary",
       "e-Gazette - MeitY"
     ],
-    "last_server_run": "2026-12-26T10:16:41.287486+00:00",
+    "last_server_run": "2026-12-26T10:31:55.098079+00:00",
     "pages": {
       "https://www.enforcementdirectorate.gov.in/performance/performance-summary/": {
         "checked": "2026-12-26T10:19:14.265822+00:00",
@@ -56657,9 +56634,6 @@
       }
     },
     "scanned": [
-      "CG-DL-E-11112026-277839",
-      "CG-DL-E-11112026-277841",
-      "CG-DL-E-11112026-277842",
       "CG-DL-E-11112026-277843",
       "CG-DL-E-11112026-277844",
       "CG-DL-E-11112026-277845",
@@ -57629,6 +57603,8 @@
       "CG-DL-E-26122026-279085",
       "CG-DL-E-26122026-279086",
       "CG-DL-E-26122026-279090",
+      "CG-DL-E-26122026-279093",
+      "CG-DL-E-26122026-279096",
       "CG-DL-E-27102026-277425",
       "CG-DL-E-27102026-277439",
       "CG-DL-E-27102026-277441",
@@ -58449,6 +58425,7 @@
       "CG-UP-E-25112026-278051",
       "CG-UP-E-26102026-277436",
       "CG-UP-E-26102026-277438",
+      "CG-UP-E-26122026-279091",
       "CG-UP-E-27102026-277443",
       "CG-UP-E-27102026-277446",
       "CG-UP-E-28102026-277487",
@@ -60123,35 +60100,6 @@
   },
   "x_test": {
     "alerted": [
-      {
-        "at": "2026-12-21T06:49:52.913949+00:00",
-        "headline": "DRI seizes 4.5 kg cocaine at Mumbai airport, two foreigners arrested",
-        "url": "https://x.com/FinMinIndia/status/2134899894267809950",
-        "words": [
-          "2352224",
-          "41yk2cb3tn",
-          "airport",
-          "arrested",
-          "aspx",
-          "cocaine",
-          "dri",
-          "driatwork",
-          "foreigners",
-          "gov",
-          "https",
-          "lang",
-          "more",
-          "mumbai",
-          "pib",
-          "pressreleasepage",
-          "prid",
-          "read",
-          "reg",
-          "seizes",
-          "two",
-          "www"
-        ]
-      },
       {
         "at": "2026-12-21T06:49:52.913949+00:00",
         "headline": "Power Ministry reports record power demand met and transmission projects approved in 2026",
@@ -71571,26 +71519,44 @@
           "traffic",
           "trial"
         ]
+      },
+      {
+        "at": "2026-12-26T10:36:10.997133+00:00",
+        "headline": "Aadhaar mandates biometric updates for children at ages 5 and 15",
+        "url": "https://x.com/UIDAI/status/2136771530168152101",
+        "words": [
+          "access",
+          "admission",
+          "ages",
+          "benefits",
+          "biometric",
+          "child",
+          "completes",
+          "educational",
+          "ensure",
+          "essential",
+          "https",
+          "important",
+          "including",
+          "institutions",
+          "mandatory",
+          "mbu",
+          "milestones",
+          "othzfdkrcq",
+          "scholarships",
+          "seamless",
+          "services",
+          "updates",
+          "various",
+          "wherever",
+          "your"
+        ]
       }
     ],
     "gazette_scanned": [],
     "health": {},
-    "last_run": "2026-12-26T10:20:38.466473+00:00",
+    "last_run": "2026-12-26T10:36:10.997426+00:00",
     "seen": [
-      "x:2135618291783836125",
-      "x:2135618446570475917",
-      "x:2135618655186723038",
-      "x:2135619673702170803",
-      "x:2135620597141098580",
-      "x:2135620652560531663",
-      "x:2135620886736843088",
-      "x:2135621393350009107",
-      "x:2135621465496273051",
-      "x:2135622356211261683",
-      "x:2135622888460087569",
-      "x:2135622940356165982",
-      "x:2135623476493091263",
-      "x:2135623543245386207",
       "x:2135623784489206258",
       "x:2135623801241255962",
       "x:2135624207954579575",
@@ -74576,7 +74542,21 @@
       "x:2136767725515264106",
       "x:2136768043619594563",
       "x:2136768059767705748",
-      "x:2136768325732770077"
+      "x:2136768325732770077",
+      "x:2136768702268014800",
+      "x:2136769211825639694",
+      "x:2136769909468324013",
+      "x:2136769975503224973",
+      "x:2136770549519089830",
+      "x:2136770651071689181",
+      "x:2136771311506776555",
+      "x:2136771504113148230",
+      "x:2136771530168152101",
+      "x:2136771599718400052",
+      "x:2136771819579555969",
+      "x:2136771936227406201",
+      "x:2136771968833909179",
+      "x:2136772276872008145"
     ],
     "source_failures": {},
     "sources": []
