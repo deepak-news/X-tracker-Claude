@@ -1,23 +1,7 @@
 {
   "ai_last_fail": "2026-12-25T13:02:01.812265+00:00",
-  "ai_last_ok": "2026-12-26T06:21:43.611605+00:00",
+  "ai_last_ok": "2026-12-26T06:35:42.832556+00:00",
   "alerted": [
-    {
-      "at": "2026-12-17T11:31:40.625162+00:00",
-      "handle": "News: India semiconductors",
-      "headline": "Unimech breaks ground on \u20b9320 crore semiconductor centre in Bengaluru",
-      "tier": 0,
-      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNR2syenYtTlU2RWlpRTZNUm9wei1yeUdWbk5WVHg2Wk5MYVdsNXFKX2RaZE9xSjRGZ0lVV2t4SURHUExkZFQ2THhlMmRmLVI4TjhaVVVyWXkwR2xKVDJQUlZGdmNOd3ZkMF82VzdaRFc2ZWhZUl9hQm9oMGt5b2hPWXZySk4xeU1vdjZnOF9XNlg1STg1UExkMElTWkpXaXlQOUN2LTFKTDdQX0pUYUdqaHlTTklwTF9Tb2ZXYUxCOWVUaTVPV19pZzJMVjZ4SWNfTnkzMTRESmZRZ0w4Yk5fc3pueXd0QdIB6wFBVV95cUxORmpiemREY3hCRjNYVy1faS1sS3huRlRKaWpJOEFSUTZacEdlRkJhZzF6MXV1TEZRUzFtRm5aUW91Y3BfMXZwZy13TWtueXVBWEdkek5yWEdzeEF5R2djU1BKOFRhTmVfN2d6U1VvXzYwNUhqTXR1MUhpY1hiaFRmQ3pISFcxbGVDZ0R4dWhVT2dyNmhBeTA0eGVudWtreFppWThjMkJIWjV3Z1lDLTYzNG1TQzQ3Qk9FTTlyLWliZDZKcHh0NWlkbXEtREZwQlV4ZUFZem9CRExBZjZIbmFQREJDcXRoVzdqN1pJ?oc=5",
-      "words": [
-        "320",
-        "bengaluru",
-        "breaks",
-        "centre",
-        "ground",
-        "semiconductor",
-        "unimech"
-      ]
-    },
     {
       "at": "2026-12-17T11:31:40.625162+00:00",
       "handle": "News: Global AI",
@@ -7489,6 +7473,25 @@
         "software",
         "suffers",
         "system"
+      ]
+    },
+    {
+      "at": "2026-12-26T06:31:51.740098+00:00",
+      "handle": "News: Indian IT majors",
+      "headline": "Amazon, Google, Infosys and TCS lead FY26 H-1B visa approvals",
+      "tier": 0,
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNMzV6aEtmT2E2cFg5UUJCYTQxaUUzV3NiVkxqNEl2MnFGam85U00yVm5SQzhvZExmQi1QSXA4Ri1vYkFLOVhGUmQtOGYtX0Y4OUl0Nzd6Qmc0WlFLVEtyMERqLUFmbWRQanl6ck9UUmNqYjVmcVZNaUNlbEpKc3dtajZKRVhwdUdPejNacno2WGJkdFhnUGtVU1pVSVRLbG5iZE1WUVlKdDZwbEI3LUR0T29XNEtkOXVCRzB2WlJjTUNyMllxUllrcdIBzgFBVV95cUxOSkdURkYtYWhSZUlmVjd1Zk16SW9OVld2SWM4ZldPT0toUlM1dEZzaXlhQm1PMzVTaEJqTy1rRC1GSHlOZjRDaUFIWkdEWmQ1QWdCa0hqMlBxVFpORUlQNV9uSVRzcFBlR1FmUVhKc3daTC1FMmh1dk8xX2UyWTJ4Z01zbHI4dDZMX2s0WnFUMko2WmRwbDliLVZEM2dhUW1rQVVXbEJaWmg0V2xmdkNjSmUwQlRpZV81RFFGdGlZV0xaalhTVzhrUGE1MmVSUQ?oc=5",
+      "words": [
+        "amazon",
+        "approvals",
+        "fy26",
+        "gains",
+        "google",
+        "infosys",
+        "post",
+        "sharp",
+        "tcs",
+        "tops"
       ]
     }
   ],
@@ -16050,10 +16053,8 @@
         ]
       }
     ],
-    "gazette_mark": 279077,
+    "gazette_mark": 279086,
     "gazette_scanned": [
-      "CG-DL-E-09102026-276993",
-      "CG-DL-E-09102026-276994",
       "CG-DL-E-09102026-277002",
       "CG-DL-E-09102026-277003",
       "CG-TL-E-09102026-277004",
@@ -18051,21 +18052,16 @@
       "CG-DL-E-24122026-279074",
       "CG-DL-E-25122026-279075",
       "CG-DL-E-25122026-279076",
-      "CG-DL-E-25122026-279077"
+      "CG-DL-E-25122026-279077",
+      "CG-DL-E-26122026-279085",
+      "CG-DL-E-26122026-279086"
     ],
     "health": {
-      "down": {
-        "IRDAI": "2026-12-26T06:20:11.122037+00:00"
-      }
+      "down": {}
     },
-    "last_run": "2026-12-26T06:20:13.199134+00:00",
-    "pib_mark": 2355437,
+    "last_run": "2026-12-26T06:33:55.453372+00:00",
+    "pib_mark": 2355441,
     "seen": [
-      "pib:2348494",
-      "pib:2348495",
-      "pib:2348493",
-      "pib:2348522",
-      "pib:2348524",
       "pib:2348556",
       "pib:2348548",
       "pib:2348552",
@@ -20396,25 +20392,7 @@
       "pib:2355101",
       "pib:2355100",
       "gazette:CG-DL-E-23122026-279040",
-      "gazette:CG-DL-E-23122026-279042",
-      "gazette:CG-DL-E-23122026-279043",
       "gazette:CG-DL-E-23122026-279041",
-      "gazette:CG-DL-E-23122026-279044",
-      "gazette:CG-DL-E-23122026-279045",
-      "gazette:CG-MH-E-23122026-279046",
-      "gazette:SG-DL-E-23122026-279051",
-      "gazette:SG-DL-E-23122026-279050",
-      "gazette:CG-RJ-E-23122026-279048",
-      "gazette:CG-MH-E-23122026-279047",
-      "gazette:CG-DL-E-23122026-279049",
-      "gazette:CG-DL-E-23122026-279052",
-      "gazette:CG-MH-E-24122026-279053",
-      "gazette:CG-UP-E-24122026-279030",
-      "gazette:CG-TL-E-24122026-279029",
-      "gazette:CG-UP-E-24122026-279028",
-      "gazette:CG-DL-E-24122026-279054",
-      "gazette:CG-RJ-E-24122026-279056",
-      "gazette:CG-DL-E-24122026-279057",
       "site:Delhi Police press releases|dp-press:12/24/2026 12:00:00 AM|MURDER CASE SOLVED BY PS SONIA VIHAR, NORTH EAST DISTRICT",
       "watch:report:L|18|Labour, Textiles and Skill Development|22",
       "watch:report:L|18|Labour, Textiles and Skill Development|21",
@@ -20601,6 +20579,24 @@
       "pib:2355405",
       "site:ai:UN News|https://news.un.org/feed/view/en/story/2026/12/1169056",
       "page:https://www.pmindia.gov.in/en/news_updates/pm-shares-a-sanskrit-subhashitam-inspiring-truth-simplicity-and-righteousness-for-societal-welfare",
+      "gazette:CG-DL-E-23122026-279042",
+      "gazette:CG-DL-E-23122026-279043",
+      "gazette:CG-DL-E-23122026-279044",
+      "gazette:CG-DL-E-23122026-279045",
+      "gazette:CG-MH-E-23122026-279046",
+      "gazette:SG-DL-E-23122026-279051",
+      "gazette:SG-DL-E-23122026-279050",
+      "gazette:CG-RJ-E-23122026-279048",
+      "gazette:CG-MH-E-23122026-279047",
+      "gazette:CG-DL-E-23122026-279049",
+      "gazette:CG-DL-E-23122026-279052",
+      "gazette:CG-MH-E-24122026-279053",
+      "gazette:CG-UP-E-24122026-279030",
+      "gazette:CG-TL-E-24122026-279029",
+      "gazette:CG-UP-E-24122026-279028",
+      "gazette:CG-DL-E-24122026-279054",
+      "gazette:CG-RJ-E-24122026-279056",
+      "gazette:CG-DL-E-24122026-279057",
       "page:https://irdai.gov.in/documents/37343/366347/%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A5%87%E0%A4%B8+%E0%A4%B5%E0%A4%BF%E0%A4%9C%E0%A5%8D%E0%A4%9E%E0%A4%AA%E0%A5%8D%E0%A4%A4%E0%A4%BF+-+%E0%A4%B2%E0%A5%8B%E0%A4%95+%E0%A4%AC%E0%A5%80%E0%A4%AE%E0%A4%BE+%E0%A4%B0%E0%A4%9C%E0%A4%BF%E0%A4%B8%E0%A5%8D%E0%A4%9F%E0%A5%8D%E0%A4%B0%E0%A5%80+%28%E0%A4%AA%E0%A5%80%E0%A4%86%E0%A4%88%E0%A4%86%E0%A4%B0%29+%E0%A4%AA%E0%A4%B0+%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%A4%E0%A4%BF%E0%A4%B8%E0%A5%82%E0%A4%9A%E0%A4%A8%E0%A4%BE+%28%E0%A4%AB%E0%A5%80%E0%A4%A1%E0%A4%AC%E0%A5%88%E0%A4%95%29+%E0%A4%95%E0%A5%87+%E0%A4%B8%E0%A4%82%E0%A4%AC%E0%A4%82%E0%A4%A7+%E0%A4%AE%E0%A5%87%E0%A4%82+%E0%A4%85%E0%A4%A8%E0%A5%81%E0%A4%B8%E0%A5%8D%E0%A4%AE%E0%A4%BE%E0%A4%B0%E0%A4%95+_+Press+Release+-+Reminder+on+Public+Insurance+Registry+%28PIR%29+Feedback.pdf/e8d45c02-062d-eaa2-4c6c-06c096b01a75",
       "page:https://irdai.gov.in/documents/37343/366347/%E0%A4%B5%E0%A4%BF%E0%A4%A4%E0%A4%B0%E0%A4%A3+%E0%A4%B8%E0%A5%81%E0%A4%A7%E0%A4%BE%E0%A4%B0%E0%A5%8B%E0%A4%82+%E0%A4%B8%E0%A4%82%E0%A4%AC%E0%A4%82%E0%A4%A7%E0%A5%80+%E0%A4%AA%E0%A4%B0%E0%A4%BE%E0%A4%AE%E0%A4%B0%E0%A5%8D%E0%A4%B6-%E0%A4%AA%E0%A4%A4%E0%A5%8D%E0%A4%B0+%E0%A4%AA%E0%A4%B0+%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%A4%E0%A4%BF%E0%A4%B8%E0%A5%82%E0%A4%9A%E0%A4%A8%E0%A4%BE+%28%E0%A4%AB%E0%A5%80%E0%A4%A1%E0%A4%AC%E0%A5%88%E0%A4%95%29+%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%B8%E0%A5%8D%E0%A4%A4%E0%A5%81%E0%A4%A4+%E0%A4%95%E0%A4%B0%E0%A4%A8%E0%A5%87+%E0%A4%95%E0%A5%87+%E0%A4%B2%E0%A4%BF%E0%A4%8F+%E0%A4%85%E0%A4%82%E0%A4%A4%E0%A4%BF%E0%A4%AE+%E0%A4%A4%E0%A4%BE%E0%A4%B0%E0%A5%80%E0%A4%96+%E0%A4%95%E0%A4%BE+31+%E0%A4%85%E0%A4%95%E0%A5%8D%E0%A4%A4%E0%A5%82%E0%A4%AC%E0%A4%B0+2026+%E0%A4%A4%E0%A4%95+%E0%A4%B8%E0%A4%AE%E0%A4%AF-%E0%A4%B5%E0%A4%BF%E0%A4%B8%E0%A5%8D%E0%A4%A4%E0%A4%BE%E0%A4%B0+_+Extension+of+Last+Date+for+Submission+of+Feedback+on+the+Consultation+Paper+on+Distribution+Reforms+till+31st+October+2026.pdf/3b80fbba-b3e6-937a-bd06-b1dbed936ed2",
       "page:https://irdai.gov.in/documents/37343/366347/%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A5%87%E0%A4%B8+%E0%A4%B5%E0%A4%BF%E0%A4%9C%E0%A5%8D%E0%A4%9E%E0%A4%AA%E0%A5%8D%E0%A4%A4%E0%A4%BF+-+%E0%A4%B8%E0%A4%A6%E0%A4%B8%E0%A5%8D%E0%A4%AF+%28%E0%A4%AC%E0%A5%80%E0%A4%AE%E0%A4%BE%E0%A4%82%E0%A4%95%E0%A4%95%29+%E0%A4%95%E0%A5%87+%E0%A4%B0%E0%A5%82%E0%A4%AA+%E0%A4%AE%E0%A5%87%E0%A4%82+%E0%A4%B6%E0%A5%8D%E0%A4%B0%E0%A5%80+%E0%A4%A6%E0%A4%BF%E0%A4%A8%E0%A5%87%E0%A4%B6+%E0%A4%AA%E0%A4%82%E0%A4%A4+%E0%A4%A6%E0%A5%8D%E0%A4%B5%E0%A4%BE%E0%A4%B0%E0%A4%BE+%E0%A4%95%E0%A4%BE%E0%A4%B0%E0%A5%8D%E0%A4%AF%E0%A4%AD%E0%A4%BE%E0%A4%B0+%E0%A4%97%E0%A5%8D%E0%A4%B0%E0%A4%B9%E0%A4%A3+_+Press+Release+-+Joining+of+Member+%28Actuary%29+-+Shri.+Dinesh+Pant.pdf/213483de-df84-0395-ac23-c276230ffd5e",
@@ -21060,13 +21056,14 @@
       "pib:2355425",
       "pib:2355426",
       "page:https://www.pmindia.gov.in/en/news_updates/pm-pays-tribute-to-the-brave-sahibzades-and-mata-gujri-ji-on-veer-baal-diwas",
-      "pib:2355437"
+      "pib:2355437",
+      "pib:2355440",
+      "gazette:CG-DL-E-26122026-279086",
+      "gazette:CG-DL-E-26122026-279085",
+      "pib:2355438",
+      "pib:2355441"
     ],
-    "source_failures": {
-      "IRDAI": {
-        "count": 1
-      }
-    },
+    "source_failures": {},
     "sources": [
       "CCI",
       "CERT-In",
@@ -21159,9 +21156,6 @@
     "nano-banana-pro-preview": "2026-12-08T05:20:02.404319+00:00"
   },
   "handled": [
-    "1794025425714",
-    "1797259417432",
-    "1797502871531",
     "1797502871706",
     "1797502920907",
     "1797503038110",
@@ -25704,55 +25698,48 @@
     "1798177042865",
     "1798177405767",
     "1798253280886",
-    "1750840795868",
-    "1753336790111",
-    "1753961193710",
-    "1754545309003",
-    "1754606387717",
-    "1755841628620",
-    "1757481986537",
-    "1758090767738",
-    "1759477382598",
-    "1759811990847",
     "1798177691769",
     "1798177900119",
     "1798178405444",
     "1798255935454",
     "1798258666374",
-    "1796169600118",
-    "1796169600627",
-    "1796169600692",
-    "1796169600730",
-    "1796169600796",
-    "1796169600807",
-    "1796169600819",
-    "1796688000076",
-    "1796688000171",
-    "1796688000309",
-    "1796688000625",
-    "1796774400562",
-    "1797292800054",
-    "1797292800078",
-    "1797292800116",
-    "1797292800712",
-    "1797897600008",
-    "1797897600314",
-    "1797897600334",
-    "1797897600466",
     "1798179360567",
-    "1798195920921",
-    "1798204500634",
-    "1798253420721",
     "1798262100436",
+    "1794913855369",
+    "1794938401068",
+    "1795143975862",
+    "1796180320103",
+    "1796288519005",
+    "1796697237306",
+    "1796793033663",
+    "1796882758336",
+    "1797211832350",
+    "1797852564287",
+    "1798179400101",
+    "1798180137976",
+    "1798194600880",
+    "1798194954091",
+    "1798232186653",
+    "1798262317648",
+    "1750840795868",
     "1752163200631",
     "1752580800211",
     "1752753600530",
     "1753200000005",
+    "1753336790111",
     "1753876800267",
+    "1753961193710",
     "1754049600122",
+    "1754545309003",
+    "1754606387717",
+    "1755841628620",
     "1756785600988",
     "1756814400090",
     "1757401200278",
+    "1757481986537",
+    "1758090767738",
+    "1759477382598",
+    "1759811990847",
     "1761307200724",
     "1763553600182",
     "1764691200824",
@@ -26504,11 +26491,9 @@
     "1794898883393",
     "1794904680842",
     "1794913168220",
-    "1794913855369",
     "1794931291835",
     "1794934776932",
     "1794935203890",
-    "1794938401068",
     "1794940522009",
     "1794940563260",
     "1795006800979",
@@ -26527,7 +26512,6 @@
     "1795077072119",
     "1795103947594",
     "1795115096324",
-    "1795143975862",
     "1795165260241",
     "1795178755776",
     "1795232752123",
@@ -26593,12 +26577,18 @@
     "1796163179642",
     "1796163830780",
     "1796166837333",
+    "1796169600118",
     "1796169600491",
+    "1796169600627",
+    "1796169600692",
+    "1796169600730",
+    "1796169600796",
+    "1796169600807",
+    "1796169600819",
     "1796169600835",
     "1796169600950",
     "1796173500277",
     "1796174340328",
-    "1796180320103",
     "1796188759071",
     "1796198400041",
     "1796202000431",
@@ -26621,7 +26611,6 @@
     "1796284800182",
     "1796284800237",
     "1796284800803",
-    "1796288519005",
     "1796295581545",
     "1796299200056",
     "1796299209792",
@@ -26647,7 +26636,10 @@
     "1796652000029",
     "1796681357000",
     "1796684746483",
-    "1796697237306",
+    "1796688000076",
+    "1796688000171",
+    "1796688000309",
+    "1796688000625",
     "1796706000580",
     "1796716800082",
     "1796726192539",
@@ -26662,8 +26654,8 @@
     "1796746323602",
     "1796752800608",
     "1796763900198",
+    "1796774400562",
     "1796774400882",
-    "1796793033663",
     "1796803800410",
     "1796805337306",
     "1796806800465",
@@ -26677,7 +26669,6 @@
     "1796839200279",
     "1796860800302",
     "1796876175686",
-    "1796882758336",
     "1796886092669",
     "1796889165639",
     "1796889600620",
@@ -26711,7 +26702,6 @@
     "1797206400371",
     "1797206400388",
     "1797206400722",
-    "1797211832350",
     "1797218040422",
     "1797225350422",
     "1797226026210",
@@ -26730,6 +26720,10 @@
     "1797272252061",
     "1797276544464",
     "1797278400476",
+    "1797292800054",
+    "1797292800078",
+    "1797292800116",
+    "1797292800712",
     "1797314400972",
     "1797317155932",
     "1797321600187",
@@ -26849,7 +26843,6 @@
     "1797840000454",
     "1797840336895",
     "1797845849464",
-    "1797852564287",
     "1797852643085",
     "1797853533295",
     "1797856309666",
@@ -26866,7 +26859,11 @@
     "1797878753383",
     "1797882358239",
     "1797884458611",
+    "1797897600008",
     "1797897600096",
+    "1797897600314",
+    "1797897600334",
+    "1797897600466",
     "1797897688230",
     "1797913800200",
     "1797920159652",
@@ -26930,8 +26927,6 @@
     "1798116354918",
     "1798134848291",
     "1798173959580",
-    "1798179400101",
-    "1798180137976",
     "1798180505664",
     "1798180847483",
     "1798181408370",
@@ -26958,11 +26953,10 @@
     "1798192817685",
     "1798193206647",
     "1798194346440",
-    "1798194600880",
-    "1798194954091",
     "1798195140061",
     "1798195572673",
     "1798195788187",
+    "1798195920921",
     "1798196056796",
     "1798196533751",
     "1798196547952",
@@ -26983,6 +26977,7 @@
     "1798202400881",
     "1798203473076",
     "1798204440661",
+    "1798204500634",
     "1798204658437",
     "1798205655489",
     "1798206823802",
@@ -27016,7 +27011,6 @@
     "1798222735566",
     "1798225622862",
     "1798231155001",
-    "1798232186653",
     "1798242240271",
     "1798243200671",
     "1798244220257",
@@ -27038,6 +27032,7 @@
     "1798252606053",
     "1798253035459",
     "1798253400458",
+    "1798253420721",
     "1798254676299",
     "1798256028048",
     "1798256169890",
@@ -27045,16 +27040,18 @@
     "1798256834769",
     "1798258650874",
     "1798259160416",
+    "1798259444082",
     "1798259580672",
     "1798259697435",
     "1798261984048",
     "1798262142436",
     "1798262153192",
     "1798262223579",
-    "1798262317648",
+    "1798262317508",
     "1798262837932",
     "1798263501169",
     "1798263977523",
+    "1798265955524",
     "2344201",
     "2344284",
     "2344307",
@@ -27160,8 +27157,8 @@
     "2354942",
     "2354961"
   ],
-  "last_digest_hour": "2026-12-26T11",
-  "last_success": "2026-12-26T06:16:35.221885+00:00",
+  "last_digest_hour": "2026-12-26T12",
+  "last_success": "2026-12-26T06:31:51.843110+00:00",
   "national": {
     "alerted": [
       {
@@ -35851,10 +35848,8 @@
         ]
       }
     ],
-    "gazette_mark": 279077,
+    "gazette_mark": 279086,
     "gazette_scanned": [
-      "CG-DL-E-09102026-276993",
-      "CG-DL-E-09102026-276994",
       "CG-DL-E-09102026-277002",
       "CG-DL-E-09102026-277003",
       "CG-TL-E-09102026-277004",
@@ -37852,22 +37847,18 @@
       "CG-DL-E-24122026-279074",
       "CG-DL-E-25122026-279075",
       "CG-DL-E-25122026-279076",
-      "CG-DL-E-25122026-279077"
+      "CG-DL-E-25122026-279077",
+      "CG-DL-E-26122026-279085",
+      "CG-DL-E-26122026-279086"
     ],
     "health": {
       "down": {
-        "IRDAI": "2026-12-26T06:18:44.609956+00:00",
         "NPCI": "2026-12-26T03:18:11.211730+00:00"
       }
     },
-    "last_run": "2026-12-26T06:18:49.159513+00:00",
-    "pib_mark": 2355437,
+    "last_run": "2026-12-26T06:33:27.282353+00:00",
+    "pib_mark": 2355441,
     "seen": [
-      "gazette:CG-DL-E-11122026-278615",
-      "gazette:CG-DL-E-11122026-278613",
-      "gazette:CG-DL-E-11122026-278581",
-      "gazette:CG-DL-E-11122026-278619",
-      "gazette:CG-DL-E-11122026-278622",
       "gazette:CG-DL-E-11122026-278624",
       "gazette:CG-DL-E-11122026-278631",
       "gazette:CG-MH-E-11122026-278632",
@@ -40151,25 +40142,7 @@
       "pib:2355100",
       "pib:2355101",
       "gazette:CG-DL-E-23122026-279040",
-      "gazette:CG-DL-E-23122026-279042",
-      "gazette:CG-DL-E-23122026-279043",
       "gazette:CG-DL-E-23122026-279041",
-      "gazette:CG-DL-E-23122026-279045",
-      "gazette:CG-DL-E-23122026-279044",
-      "gazette:SG-DL-E-23122026-279050",
-      "gazette:SG-DL-E-23122026-279051",
-      "gazette:CG-MH-E-23122026-279046",
-      "gazette:CG-DL-E-23122026-279049",
-      "gazette:CG-MH-E-23122026-279047",
-      "gazette:CG-RJ-E-23122026-279048",
-      "gazette:CG-DL-E-23122026-279052",
-      "gazette:CG-MH-E-24122026-279053",
-      "gazette:CG-UP-E-24122026-279030",
-      "gazette:CG-UP-E-24122026-279028",
-      "gazette:CG-TL-E-24122026-279029",
-      "gazette:CG-DL-E-24122026-279054",
-      "gazette:CG-RJ-E-24122026-279056",
-      "gazette:CG-DL-E-24122026-279057",
       "site:Delhi Police press releases|dp-press:12/24/2026 12:00:00 AM|MURDER CASE SOLVED BY PS SONIA VIHAR, NORTH EAST DISTRICT",
       "watch:report:L|18|Labour, Textiles and Skill Development|21",
       "watch:report:L|18|Labour, Textiles and Skill Development|23",
@@ -40358,6 +40331,24 @@
       "pib:2355405",
       "site:ai:UN News|https://news.un.org/feed/view/en/story/2026/12/1169056",
       "page:https://www.pmindia.gov.in/en/news_updates/pm-shares-a-sanskrit-subhashitam-inspiring-truth-simplicity-and-righteousness-for-societal-welfare",
+      "gazette:CG-DL-E-23122026-279042",
+      "gazette:CG-DL-E-23122026-279043",
+      "gazette:CG-DL-E-23122026-279045",
+      "gazette:CG-DL-E-23122026-279044",
+      "gazette:SG-DL-E-23122026-279050",
+      "gazette:SG-DL-E-23122026-279051",
+      "gazette:CG-MH-E-23122026-279046",
+      "gazette:CG-DL-E-23122026-279049",
+      "gazette:CG-MH-E-23122026-279047",
+      "gazette:CG-RJ-E-23122026-279048",
+      "gazette:CG-DL-E-23122026-279052",
+      "gazette:CG-MH-E-24122026-279053",
+      "gazette:CG-UP-E-24122026-279030",
+      "gazette:CG-UP-E-24122026-279028",
+      "gazette:CG-TL-E-24122026-279029",
+      "gazette:CG-DL-E-24122026-279054",
+      "gazette:CG-RJ-E-24122026-279056",
+      "gazette:CG-DL-E-24122026-279057",
       "page:https://irdai.gov.in/documents/37343/366347/%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A5%87%E0%A4%B8+%E0%A4%B5%E0%A4%BF%E0%A4%9C%E0%A5%8D%E0%A4%9E%E0%A4%AA%E0%A5%8D%E0%A4%A4%E0%A4%BF+-+%E0%A4%B2%E0%A5%8B%E0%A4%95+%E0%A4%AC%E0%A5%80%E0%A4%AE%E0%A4%BE+%E0%A4%B0%E0%A4%9C%E0%A4%BF%E0%A4%B8%E0%A5%8D%E0%A4%9F%E0%A5%8D%E0%A4%B0%E0%A5%80+%28%E0%A4%AA%E0%A5%80%E0%A4%86%E0%A4%88%E0%A4%86%E0%A4%B0%29+%E0%A4%AA%E0%A4%B0+%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%A4%E0%A4%BF%E0%A4%B8%E0%A5%82%E0%A4%9A%E0%A4%A8%E0%A4%BE+%28%E0%A4%AB%E0%A5%80%E0%A4%A1%E0%A4%AC%E0%A5%88%E0%A4%95%29+%E0%A4%95%E0%A5%87+%E0%A4%B8%E0%A4%82%E0%A4%AC%E0%A4%82%E0%A4%A7+%E0%A4%AE%E0%A5%87%E0%A4%82+%E0%A4%85%E0%A4%A8%E0%A5%81%E0%A4%B8%E0%A5%8D%E0%A4%AE%E0%A4%BE%E0%A4%B0%E0%A4%95+_+Press+Release+-+Reminder+on+Public+Insurance+Registry+%28PIR%29+Feedback.pdf/e8d45c02-062d-eaa2-4c6c-06c096b01a75",
       "page:https://irdai.gov.in/documents/37343/366347/%E0%A4%B5%E0%A4%BF%E0%A4%A4%E0%A4%B0%E0%A4%A3+%E0%A4%B8%E0%A5%81%E0%A4%A7%E0%A4%BE%E0%A4%B0%E0%A5%8B%E0%A4%82+%E0%A4%B8%E0%A4%82%E0%A4%AC%E0%A4%82%E0%A4%A7%E0%A5%80+%E0%A4%AA%E0%A4%B0%E0%A4%BE%E0%A4%AE%E0%A4%B0%E0%A5%8D%E0%A4%B6-%E0%A4%AA%E0%A4%A4%E0%A5%8D%E0%A4%B0+%E0%A4%AA%E0%A4%B0+%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%A4%E0%A4%BF%E0%A4%B8%E0%A5%82%E0%A4%9A%E0%A4%A8%E0%A4%BE+%28%E0%A4%AB%E0%A5%80%E0%A4%A1%E0%A4%AC%E0%A5%88%E0%A4%95%29+%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%B8%E0%A5%8D%E0%A4%A4%E0%A5%81%E0%A4%A4+%E0%A4%95%E0%A4%B0%E0%A4%A8%E0%A5%87+%E0%A4%95%E0%A5%87+%E0%A4%B2%E0%A4%BF%E0%A4%8F+%E0%A4%85%E0%A4%82%E0%A4%A4%E0%A4%BF%E0%A4%AE+%E0%A4%A4%E0%A4%BE%E0%A4%B0%E0%A5%80%E0%A4%96+%E0%A4%95%E0%A4%BE+31+%E0%A4%85%E0%A4%95%E0%A5%8D%E0%A4%A4%E0%A5%82%E0%A4%AC%E0%A4%B0+2026+%E0%A4%A4%E0%A4%95+%E0%A4%B8%E0%A4%AE%E0%A4%AF-%E0%A4%B5%E0%A4%BF%E0%A4%B8%E0%A5%8D%E0%A4%A4%E0%A4%BE%E0%A4%B0+_+Extension+of+Last+Date+for+Submission+of+Feedback+on+the+Consultation+Paper+on+Distribution+Reforms+till+31st+October+2026.pdf/3b80fbba-b3e6-937a-bd06-b1dbed936ed2",
       "page:https://irdai.gov.in/documents/37343/366347/%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A5%87%E0%A4%B8+%E0%A4%B5%E0%A4%BF%E0%A4%9C%E0%A5%8D%E0%A4%9E%E0%A4%AA%E0%A5%8D%E0%A4%A4%E0%A4%BF+-+%E0%A4%B8%E0%A4%A6%E0%A4%B8%E0%A5%8D%E0%A4%AF+%28%E0%A4%AC%E0%A5%80%E0%A4%AE%E0%A4%BE%E0%A4%82%E0%A4%95%E0%A4%95%29+%E0%A4%95%E0%A5%87+%E0%A4%B0%E0%A5%82%E0%A4%AA+%E0%A4%AE%E0%A5%87%E0%A4%82+%E0%A4%B6%E0%A5%8D%E0%A4%B0%E0%A5%80+%E0%A4%A6%E0%A4%BF%E0%A4%A8%E0%A5%87%E0%A4%B6+%E0%A4%AA%E0%A4%82%E0%A4%A4+%E0%A4%A6%E0%A5%8D%E0%A4%B5%E0%A4%BE%E0%A4%B0%E0%A4%BE+%E0%A4%95%E0%A4%BE%E0%A4%B0%E0%A5%8D%E0%A4%AF%E0%A4%AD%E0%A4%BE%E0%A4%B0+%E0%A4%97%E0%A5%8D%E0%A4%B0%E0%A4%B9%E0%A4%A3+_+Press+Release+-+Joining+of+Member+%28Actuary%29+-+Shri.+Dinesh+Pant.pdf/213483de-df84-0395-ac23-c276230ffd5e",
@@ -40862,12 +40853,14 @@
       "pib:2355425",
       "pib:2355426",
       "pib:2355437",
-      "page:https://www.pmindia.gov.in/en/news_updates/pm-pays-tribute-to-the-brave-sahibzades-and-mata-gujri-ji-on-veer-baal-diwas"
+      "page:https://www.pmindia.gov.in/en/news_updates/pm-pays-tribute-to-the-brave-sahibzades-and-mata-gujri-ji-on-veer-baal-diwas",
+      "pib:2355440",
+      "gazette:CG-DL-E-26122026-279086",
+      "gazette:CG-DL-E-26122026-279085",
+      "pib:2355441",
+      "pib:2355438"
     ],
     "source_failures": {
-      "IRDAI": {
-        "count": 1
-      },
       "NPCI": {
         "count": 3,
         "until": "2026-12-26T09:47:57.540968+00:00"
@@ -40929,26 +40922,7 @@
       "site: WTO"
     ]
   },
-  "news_queue": [
-    {
-      "headline": "Amazon, Google, Infosys and TCS lead FY26 H-1B visa approvals",
-      "post": {
-        "created_at": "2026-12-26T05:27:17+00:00",
-        "handle": "News: Indian IT majors",
-        "id": "1798262837932",
-        "is_reply": false,
-        "is_repost": false,
-        "likes": 0,
-        "origin": "Business Today",
-        "reposts": 0,
-        "text": "Amazon tops FY26 H-1B approvals; Google, Infosys, TCS post sharp gains",
-        "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNMzV6aEtmT2E2cFg5UUJCYTQxaUUzV3NiVkxqNEl2MnFGam85U00yVm5SQzhvZExmQi1QSXA4Ri1vYkFLOVhGUmQtOGYtX0Y4OUl0Nzd6Qmc0WlFLVEtyMERqLUFmbWRQanl6ck9UUmNqYjVmcVZNaUNlbEpKc3dtajZKRVhwdUdPejNacno2WGJkdFhnUGtVU1pVSVRLbG5iZE1WUVlKdDZwbEI3LUR0T29XNEtkOXVCRzB2WlJjTUNyMllxUllrcdIBzgFBVV95cUxOSkdURkYtYWhSZUlmVjd1Zk16SW9OVld2SWM4ZldPT0toUlM1dEZzaXlhQm1PMzVTaEJqTy1rRC1GSHlOZjRDaUFIWkdEWmQ1QWdCa0hqMlBxVFpORUlQNV9uSVRzcFBlR1FmUVhKc3daTC1FMmh1dk8xX2UyWTJ4Z01zbHI4dDZMX2s0WnFUMko2WmRwbDliLVZEM2dhUW1rQVVXbEJaWmg0V2xmdkNjSmUwQlRpZV81RFFGdGlZV0xaalhTVzhrUGE1MmVSUQ?oc=5"
-      },
-      "queued_at": "2026-12-26T05:46:22.305229+00:00",
-      "score": 7.0,
-      "why": "Hard numbers on H-1B visa approvals involving major Indian IT firms."
-    }
-  ],
+  "news_queue": [],
   "page_links": {
     "Airtel": {
       "https://www.airtel.in/press-release/01-2016/airtel-expands-its-4g-footprint-across-15-towns-in-punjab-for-mobile-customers": "2026-09-17T07:46:50.716356+00:00",
@@ -42265,7 +42239,7 @@
     "news: global ai": 1798262153192,
     "news: global chips": 1798256514582,
     "news: global it services": 1798194600880,
-    "news: india ai deeptech": 1798262317648,
+    "news: india ai deeptech": 1798265955524,
     "news: india edtech gaming": 1798253280886,
     "news: india fintech": 1798256028048,
     "news: india semiconductors": 1798243200671,
@@ -42301,10 +42275,7 @@
     "zoho": 1798134848291
   },
   "source_health": {
-    "down": {
-      "REG CCI": "2026-12-26T06:16:29.067037+00:00",
-      "REG NPCI": "2026-12-26T06:16:29.067037+00:00"
-    }
+    "down": {}
   },
   "starlink_faq": {
     "articles": {
@@ -56491,7 +56462,7 @@
         ]
       }
     },
-    "at": "2026-12-26T11:51:07.472606+05:30",
+    "at": "2026-12-26T12:04:45.999058+05:30",
     "missing": {},
     "pending": []
   },
@@ -56514,7 +56485,7 @@
       "e-Gazette - MHA extraordinary",
       "e-Gazette - MeitY"
     ],
-    "last_server_run": "2026-12-26T06:16:36.587393+00:00",
+    "last_server_run": "2026-12-26T06:31:53.099501+00:00",
     "pages": {
       "https://www.enforcementdirectorate.gov.in/performance/performance-summary/": {
         "checked": "2026-12-26T06:03:34.927616+00:00",
@@ -56662,8 +56633,6 @@
       }
     },
     "scanned": [
-      "CG-DL-E-10122026-278597",
-      "CG-DL-E-10122026-278598",
       "CG-DL-E-10122026-278599",
       "CG-DL-E-10122026-278600",
       "CG-DL-E-10122026-278601",
@@ -57638,6 +57607,8 @@
       "CG-DL-E-26102026-277437",
       "CG-DL-E-26112026-278175",
       "CG-DL-E-26112026-278176",
+      "CG-DL-E-26122026-279085",
+      "CG-DL-E-26122026-279086",
       "CG-DL-E-27102026-277425",
       "CG-DL-E-27102026-277439",
       "CG-DL-E-27102026-277441",
@@ -60126,14 +60097,6 @@
   },
   "x_test": {
     "alerted": [
-      {
-        "at": "2026-12-21T02:34:25.939316+00:00",
-        "headline": "UP government distributes appointment letters to 2,911 youth and financial aid to advocates",
-        "url": "https://x.com/myogiadityanath/status/2134835585420513457",
-        "words": [
-          "911"
-        ]
-      },
       {
         "at": "2026-12-21T04:03:04.225605+00:00",
         "headline": "Bombay High Court rules organ donation to relatives cannot be stalled technically",
@@ -71585,14 +71548,28 @@
           "trooper",
           "years"
         ]
+      },
+      {
+        "at": "2026-12-26T06:33:34.970594+00:00",
+        "headline": "Delhi Police destroys 7,461 kilograms of seized drugs worth 225 crore rupees",
+        "url": "https://x.com/DelhiPolice/status/2136708802489745502",
+        "words": [
+          "2029",
+          "225",
+          "7461",
+          "cpdelhi",
+          "destruction",
+          "drug",
+          "event",
+          "mega",
+          "newsline"
+        ]
       }
     ],
     "gazette_scanned": [],
     "health": {},
-    "last_run": "2026-12-26T06:18:59.956884+00:00",
+    "last_run": "2026-12-26T06:33:34.970870+00:00",
     "seen": [
-      "x:2135542019112194062",
-      "x:2135544552979399107",
       "x:2135544668834373666",
       "x:2135547714641474034",
       "x:2135548448489287889",
@@ -74590,7 +74567,9 @@
       "x:2136707923204354407",
       "x:2136707936655208723",
       "x:2136707946847289513",
-      "x:2136708169095328138"
+      "x:2136708169095328138",
+      "x:2136708802489745502",
+      "x:2136709369421320291"
     ],
     "source_failures": {},
     "sources": []
