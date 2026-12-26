@@ -1,6 +1,6 @@
 {
   "ai_last_fail": "2026-12-25T13:02:01.812265+00:00",
-  "ai_last_ok": "2026-12-26T12:05:39.044068+00:00",
+  "ai_last_ok": "2026-12-26T12:18:57.351254+00:00",
   "alerted": [
     {
       "at": "2026-12-17T12:31:54.019330+00:00",
@@ -16066,11 +16066,8 @@
         ]
       }
     ],
-    "gazette_mark": 279097,
+    "gazette_mark": 279101,
     "gazette_scanned": [
-      "CG-MH-E-09102026-276997",
-      "CG-MH-E-09102026-276998",
-      "SG-DL-E-09102026-277008",
       "SG-DL-E-09102026-277009",
       "CG-MH-E-09102026-276999",
       "CG-WB-E-09102026-276996",
@@ -18067,18 +18064,17 @@
       "CG-AS-E-26122026-279092",
       "CG-DL-E-26122026-279088",
       "CG-DL-E-26122026-279095",
-      "CG-MH-E-26122026-279097"
+      "CG-MH-E-26122026-279097",
+      "CG-MH-E-26122026-279100",
+      "CG-MH-E-26122026-279101",
+      "CG-TL-E-26122026-279098"
     ],
     "health": {
       "down": {}
     },
-    "last_run": "2026-12-26T12:05:40.168859+00:00",
-    "pib_mark": 2355498,
+    "last_run": "2026-12-26T12:18:58.493744+00:00",
+    "pib_mark": 2355502,
     "seen": [
-      "site:NHRC|https://nhrc.nic.in/media/press-release/nhrc,-india-takes-suo-motu-cognizance-of-the-reported-sale-and-trafficking-of-a-newborn-baby-of-a-minor-rape-survivor-from-chhattisgarh-to-andhra-pradesh",
-      "watch:meeting:LS|22758",
-      "watch:meeting:LS|22757",
-      "watch:meeting:LS|22759",
       "site:GST Council|https://gstcouncil.gov.in/sites/default/files/2026-12/vacancy_circular_research_fellow_0.pdf",
       "watch:meeting:LS|22764",
       "watch:meeting:LS|22763",
@@ -20585,6 +20581,9 @@
       "gazette:CG-DL-E-23122026-279052",
       "gazette:CG-UP-E-24122026-279028",
       "gazette:CG-TL-E-24122026-279029",
+      "gazette:CG-MH-E-24122026-279053",
+      "gazette:CG-UP-E-24122026-279030",
+      "gazette:CG-DL-E-24122026-279054",
       "page:https://irdai.gov.in/documents/37343/366347/%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A5%87%E0%A4%B8+%E0%A4%B5%E0%A4%BF%E0%A4%9C%E0%A5%8D%E0%A4%9E%E0%A4%AA%E0%A5%8D%E0%A4%A4%E0%A4%BF+-+%E0%A4%B2%E0%A5%8B%E0%A4%95+%E0%A4%AC%E0%A5%80%E0%A4%AE%E0%A4%BE+%E0%A4%B0%E0%A4%9C%E0%A4%BF%E0%A4%B8%E0%A5%8D%E0%A4%9F%E0%A5%8D%E0%A4%B0%E0%A5%80+%28%E0%A4%AA%E0%A5%80%E0%A4%86%E0%A4%88%E0%A4%86%E0%A4%B0%29+%E0%A4%AA%E0%A4%B0+%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%A4%E0%A4%BF%E0%A4%B8%E0%A5%82%E0%A4%9A%E0%A4%A8%E0%A4%BE+%28%E0%A4%AB%E0%A5%80%E0%A4%A1%E0%A4%AC%E0%A5%88%E0%A4%95%29+%E0%A4%95%E0%A5%87+%E0%A4%B8%E0%A4%82%E0%A4%AC%E0%A4%82%E0%A4%A7+%E0%A4%AE%E0%A5%87%E0%A4%82+%E0%A4%85%E0%A4%A8%E0%A5%81%E0%A4%B8%E0%A5%8D%E0%A4%AE%E0%A4%BE%E0%A4%B0%E0%A4%95+_+Press+Release+-+Reminder+on+Public+Insurance+Registry+%28PIR%29+Feedback.pdf/e8d45c02-062d-eaa2-4c6c-06c096b01a75",
       "page:https://irdai.gov.in/documents/37343/366347/%E0%A4%B5%E0%A4%BF%E0%A4%A4%E0%A4%B0%E0%A4%A3+%E0%A4%B8%E0%A5%81%E0%A4%A7%E0%A4%BE%E0%A4%B0%E0%A5%8B%E0%A4%82+%E0%A4%B8%E0%A4%82%E0%A4%AC%E0%A4%82%E0%A4%A7%E0%A5%80+%E0%A4%AA%E0%A4%B0%E0%A4%BE%E0%A4%AE%E0%A4%B0%E0%A5%8D%E0%A4%B6-%E0%A4%AA%E0%A4%A4%E0%A5%8D%E0%A4%B0+%E0%A4%AA%E0%A4%B0+%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%A4%E0%A4%BF%E0%A4%B8%E0%A5%82%E0%A4%9A%E0%A4%A8%E0%A4%BE+%28%E0%A4%AB%E0%A5%80%E0%A4%A1%E0%A4%AC%E0%A5%88%E0%A4%95%29+%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%B8%E0%A5%8D%E0%A4%A4%E0%A5%81%E0%A4%A4+%E0%A4%95%E0%A4%B0%E0%A4%A8%E0%A5%87+%E0%A4%95%E0%A5%87+%E0%A4%B2%E0%A4%BF%E0%A4%8F+%E0%A4%85%E0%A4%82%E0%A4%A4%E0%A4%BF%E0%A4%AE+%E0%A4%A4%E0%A4%BE%E0%A4%B0%E0%A5%80%E0%A4%96+%E0%A4%95%E0%A4%BE+31+%E0%A4%85%E0%A4%95%E0%A5%8D%E0%A4%A4%E0%A5%82%E0%A4%AC%E0%A4%B0+2026+%E0%A4%A4%E0%A4%95+%E0%A4%B8%E0%A4%AE%E0%A4%AF-%E0%A4%B5%E0%A4%BF%E0%A4%B8%E0%A5%8D%E0%A4%A4%E0%A4%BE%E0%A4%B0+_+Extension+of+Last+Date+for+Submission+of+Feedback+on+the+Consultation+Paper+on+Distribution+Reforms+till+31st+October+2026.pdf/3b80fbba-b3e6-937a-bd06-b1dbed936ed2",
       "page:https://irdai.gov.in/documents/37343/366347/%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A5%87%E0%A4%B8+%E0%A4%B5%E0%A4%BF%E0%A4%9C%E0%A5%8D%E0%A4%9E%E0%A4%AA%E0%A5%8D%E0%A4%A4%E0%A4%BF+-+%E0%A4%B8%E0%A4%A6%E0%A4%B8%E0%A5%8D%E0%A4%AF+%28%E0%A4%AC%E0%A5%80%E0%A4%AE%E0%A4%BE%E0%A4%82%E0%A4%95%E0%A4%95%29+%E0%A4%95%E0%A5%87+%E0%A4%B0%E0%A5%82%E0%A4%AA+%E0%A4%AE%E0%A5%87%E0%A4%82+%E0%A4%B6%E0%A5%8D%E0%A4%B0%E0%A5%80+%E0%A4%A6%E0%A4%BF%E0%A4%A8%E0%A5%87%E0%A4%B6+%E0%A4%AA%E0%A4%82%E0%A4%A4+%E0%A4%A6%E0%A5%8D%E0%A4%B5%E0%A4%BE%E0%A4%B0%E0%A4%BE+%E0%A4%95%E0%A4%BE%E0%A4%B0%E0%A5%8D%E0%A4%AF%E0%A4%AD%E0%A4%BE%E0%A4%B0+%E0%A4%97%E0%A5%8D%E0%A4%B0%E0%A4%B9%E0%A4%A3+_+Press+Release+-+Joining+of+Member+%28Actuary%29+-+Shri.+Dinesh+Pant.pdf/213483de-df84-0395-ac23-c276230ffd5e",
@@ -20605,9 +20604,6 @@
       "page:https://irdai.gov.in/documents/37343/366347/%E0%A4%A6%E0%A5%82%E0%A4%B8%E0%A4%B0%E0%A4%BE+%E0%A4%A6%E0%A4%BF%E0%A4%A8+-+%E0%A4%AC%E0%A5%80%E0%A4%AE%E0%A4%BE+%E0%A4%B5%E0%A4%BF%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%AE%E0%A4%A8%E0%A4%95%E0%A4%B0%E0%A5%8D%E0%A4%A4%E0%A4%BE%E0%A4%93%E0%A4%82+%E0%A4%95%E0%A5%87+%E0%A4%8F%E0%A4%B6%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%88+%E0%A4%AB%E0%A5%8B%E0%A4%B0%E0%A4%AE+%28%E0%A4%8F%E0%A4%8F%E0%A4%AB%E0%A4%86%E0%A4%88%E0%A4%86%E0%A4%B0%29+%E0%A4%95%E0%A5%80+21%E0%A4%B5%E0%A5%80%E0%A4%82+%E0%A4%B5%E0%A4%BE%E0%A4%B0%E0%A5%8D%E0%A4%B7%E0%A4%BF%E0%A4%95+%E0%A4%AC%E0%A5%88%E0%A4%A0%E0%A4%95+%E0%A4%94%E0%A4%B0+%E0%A4%B8%E0%A4%AE%E0%A5%8D%E0%A4%AE%E0%A5%87%E0%A4%B2%E0%A4%A8++_+Second+day+-+21st+Annual+Meeting+and+Conference+of+the+Asian+Forum+of+Insurance+Regulators+%28AFIR%29.pdf/9819dbbd-8720-267f-2edc-3295699e5f86",
       "page:https://irdai.gov.in/documents/37343/366347/%E0%A4%AE%E0%A5%87%E0%A4%B8%E0%A4%B0%E0%A5%8D%E0%A4%B8+%E0%A4%87%E0%A4%82%E0%A4%A1%E0%A4%BF%E0%A4%AF%E0%A4%BE+%E0%A4%AB%E0%A4%B8%E0%A5%8D%E0%A4%9F+%E0%A4%B2%E0%A4%BE%E0%A4%87%E0%A4%AB+%E0%A4%87%E0%A4%82%E0%A4%B6%E0%A5%8D%E0%A4%AF%E0%A5%8B%E0%A4%B0%E0%A5%87%E0%A4%82%E0%A4%B8+%E0%A4%95%E0%A4%82%E0%A4%AA%E0%A4%A8%E0%A5%80+%E0%A4%B2%E0%A4%BF%E0%A4%AE%E0%A4%BF%E0%A4%9F%E0%A5%87%E0%A4%A1+%E0%A4%94%E0%A4%B0+%E0%A4%AE%E0%A5%87%E0%A4%B8%E0%A4%B0%E0%A5%8D%E0%A4%B8+%E0%A4%8F%E0%A4%9A%E0%A4%A1%E0%A5%80%E0%A4%8F%E0%A4%AB%E0%A4%B8%E0%A5%80+%E0%A4%B8%E0%A5%87%E0%A4%B2%E0%A5%8D%E0%A4%B8+%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%BE%E0%A4%87%E0%A4%B5%E0%A5%87%E0%A4%9F+%E0%A4%B2%E0%A4%BF%E0%A4%AE%E0%A4%BF%E0%A4%9F%E0%A5%87%E0%A4%A1+%E0%A4%95%E0%A5%87+%E0%A4%AE%E0%A4%BE%E0%A4%AE%E0%A4%B2%E0%A5%8B%E0%A4%82+%E0%A4%AE%E0%A5%87%E0%A4%82+%E0%A4%86%E0%A4%A6%E0%A5%87%E0%A4%B6+_+Orders+in+the+matter+of+Ms+India+First+Life+Insurance+Company+Ltd.+and+Ms+HDFC+Sales+Private+Limited.pdf/9fefb510-0276-65f2-8e8a-c7c056bb70e9",
       "page:https://irdai.gov.in/documents/37343/366347/%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A5%87%E0%A4%B8+%E0%A4%B5%E0%A4%BF%E0%A4%9C%E0%A5%8D%E0%A4%9E%E0%A4%AA%E0%A5%8D%E0%A4%A4%E0%A4%BF+%E0%A4%AE%E0%A5%88%E0%A4%B8%E0%A4%B0%E0%A5%8D%E0%A4%B8+%E0%A4%AC%E0%A4%9C%E0%A4%BE%E0%A4%9C+%E0%A4%9C%E0%A4%A8%E0%A4%B0%E0%A4%B2+%E0%A4%87%E0%A4%82%E0%A4%B6%E0%A5%8D%E0%A4%AF%E0%A5%8B%E0%A4%B0%E0%A5%87%E0%A4%82%E0%A4%B8+%E0%A4%95%E0%A5%87+%E0%A4%AE%E0%A4%BE%E0%A4%AE%E0%A4%B2%E0%A5%87+%E0%A4%AE%E0%A5%87%E0%A4%82+%E0%A4%86%E0%A4%A6%E0%A5%87%E0%A4%B6++++Press+release+Order+in+the+matter+of+Ms+Bajaj+General+Insurance.pdf/77c25e87-299b-71d5-d241-0689a2892a8f",
-      "gazette:CG-MH-E-24122026-279053",
-      "gazette:CG-UP-E-24122026-279030",
-      "gazette:CG-DL-E-24122026-279054",
       "gazette:CG-RJ-E-24122026-279056",
       "gazette:CG-DL-E-24122026-279057",
       "gazette:SG-DL-E-24122026-279061",
@@ -21074,7 +21070,11 @@
       "pib:2355482",
       "gazette:CG-MH-E-26122026-279097",
       "pib:2355497",
-      "pib:2355498"
+      "pib:2355498",
+      "gazette:CG-TL-E-26122026-279098",
+      "pib:2355502",
+      "gazette:CG-MH-E-26122026-279100",
+      "gazette:CG-MH-E-26122026-279101"
     ],
     "source_failures": {},
     "sources": [
@@ -21169,9 +21169,6 @@
     "nano-banana-pro-preview": "2026-12-08T05:20:02.404319+00:00"
   },
   "handled": [
-    "1797534892560",
-    "1797565336997",
-    "1797589260730",
     "1797589839810",
     "1797592809284",
     "1797508884885",
@@ -25622,7 +25619,6 @@
     "1798177691769",
     "1798177900119",
     "1798178405444",
-    "1798258666374",
     "1798179360567",
     "1798262100436",
     "1798179400101",
@@ -25712,16 +25708,6 @@
     "1798252875700",
     "1798256834769",
     "1798264068436",
-    "1750840795868",
-    "1753336790111",
-    "1753961193710",
-    "1754545309003",
-    "1754606387717",
-    "1755841628620",
-    "1757481986537",
-    "1758090767738",
-    "1759477382598",
-    "1759811990847",
     "1798197930835",
     "1798197975283",
     "1798199525249",
@@ -25735,20 +25721,42 @@
     "1798199934685",
     "1798200000919",
     "1798201980988",
-    "1798203473076",
     "1798204658437",
     "1798276669300",
     "1798279262857",
     "1798283855163",
+    "1794913855369",
+    "1794938401068",
+    "1795143975862",
+    "1796180320103",
+    "1796288519005",
+    "1796697237306",
+    "1796793033663",
+    "1796882758336",
+    "1797211832350",
+    "1797852564287",
+    "1798207216580",
+    "1798232186653",
+    "1798252505971",
+    "1750840795868",
     "1752163200631",
     "1752580800211",
     "1752753600530",
     "1753200000005",
+    "1753336790111",
     "1753876800267",
+    "1753961193710",
     "1754049600122",
+    "1754545309003",
+    "1754606387717",
+    "1755841628620",
     "1756785600988",
     "1756814400090",
     "1757401200278",
+    "1757481986537",
+    "1758090767738",
+    "1759477382598",
+    "1759811990847",
     "1761307200724",
     "1763553600182",
     "1764691200824",
@@ -26500,11 +26508,9 @@
     "1794898883393",
     "1794904680842",
     "1794913168220",
-    "1794913855369",
     "1794931291835",
     "1794934776932",
     "1794935203890",
-    "1794938401068",
     "1794940522009",
     "1794940563260",
     "1795006800979",
@@ -26523,7 +26529,6 @@
     "1795077072119",
     "1795103947594",
     "1795115096324",
-    "1795143975862",
     "1795165260241",
     "1795178755776",
     "1795232752123",
@@ -26601,7 +26606,6 @@
     "1796169600950",
     "1796173500277",
     "1796174340328",
-    "1796180320103",
     "1796188759071",
     "1796198400041",
     "1796202000431",
@@ -26624,7 +26628,6 @@
     "1796284800182",
     "1796284800237",
     "1796284800803",
-    "1796288519005",
     "1796295581545",
     "1796299200056",
     "1796299209792",
@@ -26654,7 +26657,6 @@
     "1796688000171",
     "1796688000309",
     "1796688000625",
-    "1796697237306",
     "1796706000580",
     "1796716800082",
     "1796726192539",
@@ -26671,7 +26673,6 @@
     "1796763900198",
     "1796774400562",
     "1796774400882",
-    "1796793033663",
     "1796803800410",
     "1796805337306",
     "1796806800465",
@@ -26685,7 +26686,6 @@
     "1796839200279",
     "1796860800302",
     "1796876175686",
-    "1796882758336",
     "1796886092669",
     "1796889165639",
     "1796889600620",
@@ -26719,7 +26719,6 @@
     "1797206400371",
     "1797206400388",
     "1797206400722",
-    "1797211832350",
     "1797218040422",
     "1797225350422",
     "1797226026210",
@@ -26861,7 +26860,6 @@
     "1797840000454",
     "1797840336895",
     "1797845849464",
-    "1797852564287",
     "1797852643085",
     "1797853533295",
     "1797856309666",
@@ -26953,10 +26951,10 @@
     "1798202011107",
     "1798202165014",
     "1798202400881",
+    "1798203473076",
     "1798204440661",
     "1798205655489",
     "1798206823802",
-    "1798207216580",
     "1798207440794",
     "1798208967967",
     "1798209011088",
@@ -26984,7 +26982,6 @@
     "1798222682543",
     "1798225622862",
     "1798231155001",
-    "1798232186653",
     "1798242240271",
     "1798243200312",
     "1798244319778",
@@ -26999,7 +26996,6 @@
     "1798250393103",
     "1798251572277",
     "1798252140050",
-    "1798252505971",
     "1798252606053",
     "1798253035459",
     "1798253400458",
@@ -27010,6 +27006,7 @@
     "1798256834294",
     "1798257067091",
     "1798258650874",
+    "1798258666374",
     "1798259160416",
     "1798259580672",
     "1798259697435",
@@ -27045,6 +27042,7 @@
     "1798273383404",
     "1798273563092",
     "1798273947887",
+    "1798274159268",
     "1798274948792",
     "1798276600160",
     "1798276627237",
@@ -27064,6 +27062,8 @@
     "1798283941992",
     "1798284126219",
     "1798285788958",
+    "1798286400000",
+    "1798286439436",
     "2344201",
     "2344284",
     "2344307",
@@ -27171,7 +27171,7 @@
     "2355498"
   ],
   "last_digest_hour": "2026-12-26T17",
-  "last_success": "2026-12-26T12:02:08.358543+00:00",
+  "last_success": "2026-12-26T12:16:23.510997+00:00",
   "national": {
     "alerted": [
       {
@@ -35857,11 +35857,8 @@
         ]
       }
     ],
-    "gazette_mark": 279097,
+    "gazette_mark": 279101,
     "gazette_scanned": [
-      "CG-MH-E-09102026-276997",
-      "CG-MH-E-09102026-276998",
-      "SG-DL-E-09102026-277008",
       "SG-DL-E-09102026-277009",
       "CG-MH-E-09102026-276999",
       "CG-WB-E-09102026-276996",
@@ -37858,20 +37855,19 @@
       "CG-AS-E-26122026-279092",
       "CG-DL-E-26122026-279088",
       "CG-DL-E-26122026-279095",
-      "CG-MH-E-26122026-279097"
+      "CG-MH-E-26122026-279097",
+      "CG-MH-E-26122026-279100",
+      "CG-MH-E-26122026-279101",
+      "CG-TL-E-26122026-279098"
     ],
     "health": {
       "down": {
         "NPCI": "2026-12-26T11:18:26.631315+00:00"
       }
     },
-    "last_run": "2026-12-26T12:05:13.768557+00:00",
-    "pib_mark": 2355498,
+    "last_run": "2026-12-26T12:18:25.938948+00:00",
+    "pib_mark": 2355502,
     "seen": [
-      "gazette:CG-TL-E-12122026-278623",
-      "site:ai:UN News|https://news.un.org/feed/view/en/story/2026/12/1168991",
-      "site:ai:UN News|https://news.un.org/feed/view/en/story/2026/12/1168985",
-      "site:ai:UN News|https://news.un.org/feed/view/en/story/2026/12/1168990",
       "site:ai:UN News|https://news.un.org/feed/view/en/story/2026/12/1168992",
       "site:ai:UN News|https://news.un.org/feed/view/en/story/2026/12/1168993",
       "gazette:CG-DL-E-12122026-278655",
@@ -40331,6 +40327,9 @@
       "gazette:CG-DL-E-23122026-279052",
       "gazette:CG-UP-E-24122026-279028",
       "gazette:CG-TL-E-24122026-279029",
+      "gazette:CG-MH-E-24122026-279053",
+      "gazette:CG-UP-E-24122026-279030",
+      "gazette:CG-DL-E-24122026-279054",
       "page:https://irdai.gov.in/documents/37343/366347/%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A5%87%E0%A4%B8+%E0%A4%B5%E0%A4%BF%E0%A4%9C%E0%A5%8D%E0%A4%9E%E0%A4%AA%E0%A5%8D%E0%A4%A4%E0%A4%BF+-+%E0%A4%B2%E0%A5%8B%E0%A4%95+%E0%A4%AC%E0%A5%80%E0%A4%AE%E0%A4%BE+%E0%A4%B0%E0%A4%9C%E0%A4%BF%E0%A4%B8%E0%A5%8D%E0%A4%9F%E0%A5%8D%E0%A4%B0%E0%A5%80+%28%E0%A4%AA%E0%A5%80%E0%A4%86%E0%A4%88%E0%A4%86%E0%A4%B0%29+%E0%A4%AA%E0%A4%B0+%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%A4%E0%A4%BF%E0%A4%B8%E0%A5%82%E0%A4%9A%E0%A4%A8%E0%A4%BE+%28%E0%A4%AB%E0%A5%80%E0%A4%A1%E0%A4%AC%E0%A5%88%E0%A4%95%29+%E0%A4%95%E0%A5%87+%E0%A4%B8%E0%A4%82%E0%A4%AC%E0%A4%82%E0%A4%A7+%E0%A4%AE%E0%A5%87%E0%A4%82+%E0%A4%85%E0%A4%A8%E0%A5%81%E0%A4%B8%E0%A5%8D%E0%A4%AE%E0%A4%BE%E0%A4%B0%E0%A4%95+_+Press+Release+-+Reminder+on+Public+Insurance+Registry+%28PIR%29+Feedback.pdf/e8d45c02-062d-eaa2-4c6c-06c096b01a75",
       "page:https://irdai.gov.in/documents/37343/366347/%E0%A4%B5%E0%A4%BF%E0%A4%A4%E0%A4%B0%E0%A4%A3+%E0%A4%B8%E0%A5%81%E0%A4%A7%E0%A4%BE%E0%A4%B0%E0%A5%8B%E0%A4%82+%E0%A4%B8%E0%A4%82%E0%A4%AC%E0%A4%82%E0%A4%A7%E0%A5%80+%E0%A4%AA%E0%A4%B0%E0%A4%BE%E0%A4%AE%E0%A4%B0%E0%A5%8D%E0%A4%B6-%E0%A4%AA%E0%A4%A4%E0%A5%8D%E0%A4%B0+%E0%A4%AA%E0%A4%B0+%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%A4%E0%A4%BF%E0%A4%B8%E0%A5%82%E0%A4%9A%E0%A4%A8%E0%A4%BE+%28%E0%A4%AB%E0%A5%80%E0%A4%A1%E0%A4%AC%E0%A5%88%E0%A4%95%29+%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%B8%E0%A5%8D%E0%A4%A4%E0%A5%81%E0%A4%A4+%E0%A4%95%E0%A4%B0%E0%A4%A8%E0%A5%87+%E0%A4%95%E0%A5%87+%E0%A4%B2%E0%A4%BF%E0%A4%8F+%E0%A4%85%E0%A4%82%E0%A4%A4%E0%A4%BF%E0%A4%AE+%E0%A4%A4%E0%A4%BE%E0%A4%B0%E0%A5%80%E0%A4%96+%E0%A4%95%E0%A4%BE+31+%E0%A4%85%E0%A4%95%E0%A5%8D%E0%A4%A4%E0%A5%82%E0%A4%AC%E0%A4%B0+2026+%E0%A4%A4%E0%A4%95+%E0%A4%B8%E0%A4%AE%E0%A4%AF-%E0%A4%B5%E0%A4%BF%E0%A4%B8%E0%A5%8D%E0%A4%A4%E0%A4%BE%E0%A4%B0+_+Extension+of+Last+Date+for+Submission+of+Feedback+on+the+Consultation+Paper+on+Distribution+Reforms+till+31st+October+2026.pdf/3b80fbba-b3e6-937a-bd06-b1dbed936ed2",
       "page:https://irdai.gov.in/documents/37343/366347/%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A5%87%E0%A4%B8+%E0%A4%B5%E0%A4%BF%E0%A4%9C%E0%A5%8D%E0%A4%9E%E0%A4%AA%E0%A5%8D%E0%A4%A4%E0%A4%BF+-+%E0%A4%B8%E0%A4%A6%E0%A4%B8%E0%A5%8D%E0%A4%AF+%28%E0%A4%AC%E0%A5%80%E0%A4%AE%E0%A4%BE%E0%A4%82%E0%A4%95%E0%A4%95%29+%E0%A4%95%E0%A5%87+%E0%A4%B0%E0%A5%82%E0%A4%AA+%E0%A4%AE%E0%A5%87%E0%A4%82+%E0%A4%B6%E0%A5%8D%E0%A4%B0%E0%A5%80+%E0%A4%A6%E0%A4%BF%E0%A4%A8%E0%A5%87%E0%A4%B6+%E0%A4%AA%E0%A4%82%E0%A4%A4+%E0%A4%A6%E0%A5%8D%E0%A4%B5%E0%A4%BE%E0%A4%B0%E0%A4%BE+%E0%A4%95%E0%A4%BE%E0%A4%B0%E0%A5%8D%E0%A4%AF%E0%A4%AD%E0%A4%BE%E0%A4%B0+%E0%A4%97%E0%A5%8D%E0%A4%B0%E0%A4%B9%E0%A4%A3+_+Press+Release+-+Joining+of+Member+%28Actuary%29+-+Shri.+Dinesh+Pant.pdf/213483de-df84-0395-ac23-c276230ffd5e",
@@ -40351,9 +40350,6 @@
       "page:https://irdai.gov.in/documents/37343/366347/%E0%A4%A6%E0%A5%82%E0%A4%B8%E0%A4%B0%E0%A4%BE+%E0%A4%A6%E0%A4%BF%E0%A4%A8+-+%E0%A4%AC%E0%A5%80%E0%A4%AE%E0%A4%BE+%E0%A4%B5%E0%A4%BF%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%AE%E0%A4%A8%E0%A4%95%E0%A4%B0%E0%A5%8D%E0%A4%A4%E0%A4%BE%E0%A4%93%E0%A4%82+%E0%A4%95%E0%A5%87+%E0%A4%8F%E0%A4%B6%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%88+%E0%A4%AB%E0%A5%8B%E0%A4%B0%E0%A4%AE+%28%E0%A4%8F%E0%A4%8F%E0%A4%AB%E0%A4%86%E0%A4%88%E0%A4%86%E0%A4%B0%29+%E0%A4%95%E0%A5%80+21%E0%A4%B5%E0%A5%80%E0%A4%82+%E0%A4%B5%E0%A4%BE%E0%A4%B0%E0%A5%8D%E0%A4%B7%E0%A4%BF%E0%A4%95+%E0%A4%AC%E0%A5%88%E0%A4%A0%E0%A4%95+%E0%A4%94%E0%A4%B0+%E0%A4%B8%E0%A4%AE%E0%A5%8D%E0%A4%AE%E0%A5%87%E0%A4%B2%E0%A4%A8++_+Second+day+-+21st+Annual+Meeting+and+Conference+of+the+Asian+Forum+of+Insurance+Regulators+%28AFIR%29.pdf/9819dbbd-8720-267f-2edc-3295699e5f86",
       "page:https://irdai.gov.in/documents/37343/366347/%E0%A4%AE%E0%A5%87%E0%A4%B8%E0%A4%B0%E0%A5%8D%E0%A4%B8+%E0%A4%87%E0%A4%82%E0%A4%A1%E0%A4%BF%E0%A4%AF%E0%A4%BE+%E0%A4%AB%E0%A4%B8%E0%A5%8D%E0%A4%9F+%E0%A4%B2%E0%A4%BE%E0%A4%87%E0%A4%AB+%E0%A4%87%E0%A4%82%E0%A4%B6%E0%A5%8D%E0%A4%AF%E0%A5%8B%E0%A4%B0%E0%A5%87%E0%A4%82%E0%A4%B8+%E0%A4%95%E0%A4%82%E0%A4%AA%E0%A4%A8%E0%A5%80+%E0%A4%B2%E0%A4%BF%E0%A4%AE%E0%A4%BF%E0%A4%9F%E0%A5%87%E0%A4%A1+%E0%A4%94%E0%A4%B0+%E0%A4%AE%E0%A5%87%E0%A4%B8%E0%A4%B0%E0%A5%8D%E0%A4%B8+%E0%A4%8F%E0%A4%9A%E0%A4%A1%E0%A5%80%E0%A4%8F%E0%A4%AB%E0%A4%B8%E0%A5%80+%E0%A4%B8%E0%A5%87%E0%A4%B2%E0%A5%8D%E0%A4%B8+%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%BE%E0%A4%87%E0%A4%B5%E0%A5%87%E0%A4%9F+%E0%A4%B2%E0%A4%BF%E0%A4%AE%E0%A4%BF%E0%A4%9F%E0%A5%87%E0%A4%A1+%E0%A4%95%E0%A5%87+%E0%A4%AE%E0%A4%BE%E0%A4%AE%E0%A4%B2%E0%A5%8B%E0%A4%82+%E0%A4%AE%E0%A5%87%E0%A4%82+%E0%A4%86%E0%A4%A6%E0%A5%87%E0%A4%B6+_+Orders+in+the+matter+of+Ms+India+First+Life+Insurance+Company+Ltd.+and+Ms+HDFC+Sales+Private+Limited.pdf/9fefb510-0276-65f2-8e8a-c7c056bb70e9",
       "page:https://irdai.gov.in/documents/37343/366347/%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A5%87%E0%A4%B8+%E0%A4%B5%E0%A4%BF%E0%A4%9C%E0%A5%8D%E0%A4%9E%E0%A4%AA%E0%A5%8D%E0%A4%A4%E0%A4%BF+%E0%A4%AE%E0%A5%88%E0%A4%B8%E0%A4%B0%E0%A5%8D%E0%A4%B8+%E0%A4%AC%E0%A4%9C%E0%A4%BE%E0%A4%9C+%E0%A4%9C%E0%A4%A8%E0%A4%B0%E0%A4%B2+%E0%A4%87%E0%A4%82%E0%A4%B6%E0%A5%8D%E0%A4%AF%E0%A5%8B%E0%A4%B0%E0%A5%87%E0%A4%82%E0%A4%B8+%E0%A4%95%E0%A5%87+%E0%A4%AE%E0%A4%BE%E0%A4%AE%E0%A4%B2%E0%A5%87+%E0%A4%AE%E0%A5%87%E0%A4%82+%E0%A4%86%E0%A4%A6%E0%A5%87%E0%A4%B6++++Press+release+Order+in+the+matter+of+Ms+Bajaj+General+Insurance.pdf/77c25e87-299b-71d5-d241-0689a2892a8f",
-      "gazette:CG-MH-E-24122026-279053",
-      "gazette:CG-UP-E-24122026-279030",
-      "gazette:CG-DL-E-24122026-279054",
       "gazette:CG-RJ-E-24122026-279056",
       "gazette:CG-DL-E-24122026-279057",
       "gazette:SG-DL-E-24122026-279061",
@@ -40867,7 +40863,11 @@
       "pib:2355485",
       "gazette:CG-MH-E-26122026-279097",
       "pib:2355498",
-      "pib:2355497"
+      "pib:2355497",
+      "gazette:CG-MH-E-26122026-279100",
+      "gazette:CG-TL-E-26122026-279098",
+      "pib:2355502",
+      "gazette:CG-MH-E-26122026-279101"
     ],
     "source_failures": {
       "NPCI": {
@@ -40931,7 +40931,26 @@
       "site: WTO"
     ]
   },
-  "news_queue": [],
+  "news_queue": [
+    {
+      "headline": "MapMyIndia accuses WhatsApp of preferring Google and Apple maps",
+      "post": {
+        "created_at": "2026-12-26T08:35:59+00:00",
+        "handle": "News: Big tech platforms",
+        "id": "1798274159268",
+        "is_reply": false,
+        "is_repost": false,
+        "likes": 0,
+        "origin": "BusinessLine",
+        "reposts": 0,
+        "text": "MapMyIndia accuses WhatsApp of preference to Google, Apple maps",
+        "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPbXllOHIwZXZmSDBtZ0RkSzJDRXpWMDlhenp3bzhXQTdENndxa2dLOGxMWWI2eUJ2aFN6N3JLejN4MEdDT2ZPbnFBaTRIWHpiVFZnbXhDMWc3Ums4b1hpemVhMldFVVRHOHEzLVdmUkdyNFFDdEU2SXJtNVlCeDNOVlM0a2V2VU1UT3FLUmlzVlRDc01Yc0swaERYbW5IMU50OFlsa043NlV5eW5wTGlCY09pTmRCUGRJbE41VEJSRXR0ZE5OQUJDQtIBzwFBVV95cUxOdUZxRXFNVXpWOEJMYTFrbTREQ3FQMXZWM25xSkNqWjN6WlVvOFJ1TXNmM3ZPa0lFWi1lYURYdE96bS04OWxKVWdvWjdoQnZEQUZwcU1zS0JwWjZLNE1abUgzSnh0OGV1SV9WV3hFZTFsNnNYejVEMmRLQjIxQlJ1dERGSmc0dWNPWmJlUXlTUXdzMkpuc092ZFVaN0x4RlBJaldnNjRmRlhJRGhhWXI1Sm5RTmFxU08za2NiOURBU0xmM3UyMzZJMlhrYlhqY28?oc=5"
+      },
+      "queued_at": "2026-12-26T12:16:23.419156+00:00",
+      "score": 7.0,
+      "why": "A major domestic map provider alleges anti-competitive behavior against a leading messaging platform."
+    }
+  ],
   "page_links": {
     "Airtel": {
       "https://www.airtel.in/press-release/01-2016/airtel-expands-its-4g-footprint-across-15-towns-in-punjab-for-mobile-customers": "2026-09-17T07:46:50.716356+00:00",
@@ -42243,8 +42262,8 @@
     "microsoft service status": 1797260489873,
     "mistral ai": 1797940842600,
     "naukri": 1798017000592,
-    "news: big tech platforms": 1798283855651,
-    "news: consumer internet india": 1798277053163,
+    "news: big tech platforms": 1798286400000,
+    "news: consumer internet india": 1798286439436,
     "news: global ai": 1798272110499,
     "news: global chips": 1798278173660,
     "news: global it services": 1798194600880,
@@ -42284,9 +42303,7 @@
     "zoho": 1798134848291
   },
   "source_health": {
-    "down": {
-      "News: India semiconductors": "2026-12-26T11:50:23.363700+00:00"
-    }
+    "down": {}
   },
   "starlink_faq": {
     "articles": {
@@ -56473,7 +56490,7 @@
         ]
       }
     },
-    "at": "2026-12-26T17:36:38.530819+05:30",
+    "at": "2026-12-26T17:49:52.556825+05:30",
     "missing": {},
     "pending": []
   },
@@ -56496,7 +56513,7 @@
       "e-Gazette - MHA extraordinary",
       "e-Gazette - MeitY"
     ],
-    "last_server_run": "2026-12-26T12:02:09.670719+00:00",
+    "last_server_run": "2026-12-26T12:16:24.740679+00:00",
     "pages": {
       "https://www.enforcementdirectorate.gov.in/performance/performance-summary/": {
         "checked": "2026-12-26T10:19:14.265822+00:00",
@@ -56644,9 +56661,6 @@
       }
     },
     "scanned": [
-      "CG-DL-E-11112026-277846",
-      "CG-DL-E-11122026-278550",
-      "CG-DL-E-11122026-278581",
       "CG-DL-E-11122026-278604",
       "CG-DL-E-11122026-278605",
       "CG-DL-E-11122026-278606",
@@ -58129,6 +58143,8 @@
       "CG-MH-E-26092026-276525",
       "CG-MH-E-26102026-277422",
       "CG-MH-E-26122026-279097",
+      "CG-MH-E-26122026-279100",
+      "CG-MH-E-26122026-279101",
       "CG-MH-E-27102026-277447",
       "CG-MH-E-27112026-278178",
       "CG-MH-E-27112026-278179",
@@ -58375,6 +58391,7 @@
       "CG-TL-E-26122026-279078",
       "CG-TL-E-26122026-279081",
       "CG-TL-E-26122026-279083",
+      "CG-TL-E-26122026-279098",
       "CG-TL-E-27102026-277450",
       "CG-TL-E-28092026-276551",
       "CG-TL-E-28092026-276556",
@@ -71540,15 +71557,8 @@
     ],
     "gazette_scanned": [],
     "health": {},
-    "last_run": "2026-12-26T12:05:27.491196+00:00",
+    "last_run": "2026-12-26T12:18:36.047451+00:00",
     "seen": [
-      "x:2135641999424528468",
-      "x:2135642028390113530",
-      "x:2135642125849239897",
-      "x:2135642572714656230",
-      "x:2135642813505458582",
-      "x:2135642821352964222",
-      "x:2135642864164262243",
       "x:2135642996871983468",
       "x:2135643217542750226",
       "x:2135643546267083157",
@@ -74541,7 +74551,14 @@
       "x:2136793804531437681",
       "x:2136793956965028113",
       "x:2136794021163118827",
-      "x:2136794171323421112"
+      "x:2136794171323421112",
+      "x:2136795216892072201",
+      "x:2136795511508328947",
+      "x:2136795980439974130",
+      "x:2136796020940181585",
+      "x:2136796408523157645",
+      "x:2136797434013491322",
+      "x:2136797466045698219"
     ],
     "source_failures": {},
     "sources": []
