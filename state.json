@@ -1,6 +1,6 @@
 {
   "ai_last_fail": "2026-12-25T13:02:01.812265+00:00",
-  "ai_last_ok": "2026-12-26T03:35:37.386221+00:00",
+  "ai_last_ok": "2026-12-26T03:50:36.831951+00:00",
   "alerted": [
     {
       "at": "2026-12-17T10:31:42.510396+00:00",
@@ -18052,13 +18052,13 @@
     ],
     "health": {
       "down": {
+        "IRDAI": "2026-12-26T03:50:35.772900+00:00",
         "President of India": "2026-12-25T21:50:50.942958+00:00"
       }
     },
-    "last_run": "2026-12-26T03:33:44.230558+00:00",
-    "pib_mark": 2355405,
+    "last_run": "2026-12-26T03:50:37.853798+00:00",
+    "pib_mark": 2355425,
     "seen": [
-      "pib:2348471",
       "pib:2348472",
       "pib:2348481",
       "pib:2348487",
@@ -20610,16 +20610,6 @@
       "feed:http://www.presidentofindia.gov.in/speeches/address-honble-president-india-smt-droupadi-murmu-31st-convocation-pondicherry-university",
       "feed:http://www.presidentofindia.gov.in/speeches/address-honble-president-india-smt-droupadi-murmu-2-nd-convocation-ceremony-english-and",
       "feed:http://www.presidentofindia.gov.in/speeches/bhaarata-kai-raasatarapatai-saraimatai-daraaupadai-mauramau-kaa-athavaen-khaelao-indaiyaa",
-      "feed:https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13799&Mode=0",
-      "feed:https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13802&Mode=0",
-      "feed:https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13803&Mode=0",
-      "feed:https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13801&Mode=0",
-      "feed:https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13804&Mode=0",
-      "feed:https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13805&Mode=0",
-      "feed:https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13800&Mode=0",
-      "feed:https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13806&Mode=0",
-      "feed:https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13807&Mode=0",
-      "feed:https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13808&Mode=0",
       "page:https://irdai.gov.in/documents/37343/366347/%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A5%87%E0%A4%B8+%E0%A4%B5%E0%A4%BF%E0%A4%9C%E0%A5%8D%E0%A4%9E%E0%A4%AA%E0%A5%8D%E0%A4%A4%E0%A4%BF+-+%E0%A4%B2%E0%A5%8B%E0%A4%95+%E0%A4%AC%E0%A5%80%E0%A4%AE%E0%A4%BE+%E0%A4%B0%E0%A4%9C%E0%A4%BF%E0%A4%B8%E0%A5%8D%E0%A4%9F%E0%A5%8D%E0%A4%B0%E0%A5%80+%28%E0%A4%AA%E0%A5%80%E0%A4%86%E0%A4%88%E0%A4%86%E0%A4%B0%29+%E0%A4%AA%E0%A4%B0+%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%A4%E0%A4%BF%E0%A4%B8%E0%A5%82%E0%A4%9A%E0%A4%A8%E0%A4%BE+%28%E0%A4%AB%E0%A5%80%E0%A4%A1%E0%A4%AC%E0%A5%88%E0%A4%95%29+%E0%A4%95%E0%A5%87+%E0%A4%B8%E0%A4%82%E0%A4%AC%E0%A4%82%E0%A4%A7+%E0%A4%AE%E0%A5%87%E0%A4%82+%E0%A4%85%E0%A4%A8%E0%A5%81%E0%A4%B8%E0%A5%8D%E0%A4%AE%E0%A4%BE%E0%A4%B0%E0%A4%95+_+Press+Release+-+Reminder+on+Public+Insurance+Registry+%28PIR%29+Feedback.pdf/e8d45c02-062d-eaa2-4c6c-06c096b01a75",
       "page:https://irdai.gov.in/documents/37343/366347/%E0%A4%B5%E0%A4%BF%E0%A4%A4%E0%A4%B0%E0%A4%A3+%E0%A4%B8%E0%A5%81%E0%A4%A7%E0%A4%BE%E0%A4%B0%E0%A5%8B%E0%A4%82+%E0%A4%B8%E0%A4%82%E0%A4%AC%E0%A4%82%E0%A4%A7%E0%A5%80+%E0%A4%AA%E0%A4%B0%E0%A4%BE%E0%A4%AE%E0%A4%B0%E0%A5%8D%E0%A4%B6-%E0%A4%AA%E0%A4%A4%E0%A5%8D%E0%A4%B0+%E0%A4%AA%E0%A4%B0+%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%A4%E0%A4%BF%E0%A4%B8%E0%A5%82%E0%A4%9A%E0%A4%A8%E0%A4%BE+%28%E0%A4%AB%E0%A5%80%E0%A4%A1%E0%A4%AC%E0%A5%88%E0%A4%95%29+%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%B8%E0%A5%8D%E0%A4%A4%E0%A5%81%E0%A4%A4+%E0%A4%95%E0%A4%B0%E0%A4%A8%E0%A5%87+%E0%A4%95%E0%A5%87+%E0%A4%B2%E0%A4%BF%E0%A4%8F+%E0%A4%85%E0%A4%82%E0%A4%A4%E0%A4%BF%E0%A4%AE+%E0%A4%A4%E0%A4%BE%E0%A4%B0%E0%A5%80%E0%A4%96+%E0%A4%95%E0%A4%BE+31+%E0%A4%85%E0%A4%95%E0%A5%8D%E0%A4%A4%E0%A5%82%E0%A4%AC%E0%A4%B0+2026+%E0%A4%A4%E0%A4%95+%E0%A4%B8%E0%A4%AE%E0%A4%AF-%E0%A4%B5%E0%A4%BF%E0%A4%B8%E0%A5%8D%E0%A4%A4%E0%A4%BE%E0%A4%B0+_+Extension+of+Last+Date+for+Submission+of+Feedback+on+the+Consultation+Paper+on+Distribution+Reforms+till+31st+October+2026.pdf/3b80fbba-b3e6-937a-bd06-b1dbed936ed2",
       "page:https://irdai.gov.in/documents/37343/366347/%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A5%87%E0%A4%B8+%E0%A4%B5%E0%A4%BF%E0%A4%9C%E0%A5%8D%E0%A4%9E%E0%A4%AA%E0%A5%8D%E0%A4%A4%E0%A4%BF+-+%E0%A4%B8%E0%A4%A6%E0%A4%B8%E0%A5%8D%E0%A4%AF+%28%E0%A4%AC%E0%A5%80%E0%A4%AE%E0%A4%BE%E0%A4%82%E0%A4%95%E0%A4%95%29+%E0%A4%95%E0%A5%87+%E0%A4%B0%E0%A5%82%E0%A4%AA+%E0%A4%AE%E0%A5%87%E0%A4%82+%E0%A4%B6%E0%A5%8D%E0%A4%B0%E0%A5%80+%E0%A4%A6%E0%A4%BF%E0%A4%A8%E0%A5%87%E0%A4%B6+%E0%A4%AA%E0%A4%82%E0%A4%A4+%E0%A4%A6%E0%A5%8D%E0%A4%B5%E0%A4%BE%E0%A4%B0%E0%A4%BE+%E0%A4%95%E0%A4%BE%E0%A4%B0%E0%A5%8D%E0%A4%AF%E0%A4%AD%E0%A4%BE%E0%A4%B0+%E0%A4%97%E0%A5%8D%E0%A4%B0%E0%A4%B9%E0%A4%A3+_+Press+Release+-+Joining+of+Member+%28Actuary%29+-+Shri.+Dinesh+Pant.pdf/213483de-df84-0395-ac23-c276230ffd5e",
@@ -20640,6 +20630,17 @@
       "page:https://irdai.gov.in/documents/37343/366347/%E0%A4%A6%E0%A5%82%E0%A4%B8%E0%A4%B0%E0%A4%BE+%E0%A4%A6%E0%A4%BF%E0%A4%A8+-+%E0%A4%AC%E0%A5%80%E0%A4%AE%E0%A4%BE+%E0%A4%B5%E0%A4%BF%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%AE%E0%A4%A8%E0%A4%95%E0%A4%B0%E0%A5%8D%E0%A4%A4%E0%A4%BE%E0%A4%93%E0%A4%82+%E0%A4%95%E0%A5%87+%E0%A4%8F%E0%A4%B6%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%88+%E0%A4%AB%E0%A5%8B%E0%A4%B0%E0%A4%AE+%28%E0%A4%8F%E0%A4%8F%E0%A4%AB%E0%A4%86%E0%A4%88%E0%A4%86%E0%A4%B0%29+%E0%A4%95%E0%A5%80+21%E0%A4%B5%E0%A5%80%E0%A4%82+%E0%A4%B5%E0%A4%BE%E0%A4%B0%E0%A5%8D%E0%A4%B7%E0%A4%BF%E0%A4%95+%E0%A4%AC%E0%A5%88%E0%A4%A0%E0%A4%95+%E0%A4%94%E0%A4%B0+%E0%A4%B8%E0%A4%AE%E0%A5%8D%E0%A4%AE%E0%A5%87%E0%A4%B2%E0%A4%A8++_+Second+day+-+21st+Annual+Meeting+and+Conference+of+the+Asian+Forum+of+Insurance+Regulators+%28AFIR%29.pdf/9819dbbd-8720-267f-2edc-3295699e5f86",
       "page:https://irdai.gov.in/documents/37343/366347/%E0%A4%AE%E0%A5%87%E0%A4%B8%E0%A4%B0%E0%A5%8D%E0%A4%B8+%E0%A4%87%E0%A4%82%E0%A4%A1%E0%A4%BF%E0%A4%AF%E0%A4%BE+%E0%A4%AB%E0%A4%B8%E0%A5%8D%E0%A4%9F+%E0%A4%B2%E0%A4%BE%E0%A4%87%E0%A4%AB+%E0%A4%87%E0%A4%82%E0%A4%B6%E0%A5%8D%E0%A4%AF%E0%A5%8B%E0%A4%B0%E0%A5%87%E0%A4%82%E0%A4%B8+%E0%A4%95%E0%A4%82%E0%A4%AA%E0%A4%A8%E0%A5%80+%E0%A4%B2%E0%A4%BF%E0%A4%AE%E0%A4%BF%E0%A4%9F%E0%A5%87%E0%A4%A1+%E0%A4%94%E0%A4%B0+%E0%A4%AE%E0%A5%87%E0%A4%B8%E0%A4%B0%E0%A5%8D%E0%A4%B8+%E0%A4%8F%E0%A4%9A%E0%A4%A1%E0%A5%80%E0%A4%8F%E0%A4%AB%E0%A4%B8%E0%A5%80+%E0%A4%B8%E0%A5%87%E0%A4%B2%E0%A5%8D%E0%A4%B8+%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%BE%E0%A4%87%E0%A4%B5%E0%A5%87%E0%A4%9F+%E0%A4%B2%E0%A4%BF%E0%A4%AE%E0%A4%BF%E0%A4%9F%E0%A5%87%E0%A4%A1+%E0%A4%95%E0%A5%87+%E0%A4%AE%E0%A4%BE%E0%A4%AE%E0%A4%B2%E0%A5%8B%E0%A4%82+%E0%A4%AE%E0%A5%87%E0%A4%82+%E0%A4%86%E0%A4%A6%E0%A5%87%E0%A4%B6+_+Orders+in+the+matter+of+Ms+India+First+Life+Insurance+Company+Ltd.+and+Ms+HDFC+Sales+Private+Limited.pdf/9fefb510-0276-65f2-8e8a-c7c056bb70e9",
       "page:https://irdai.gov.in/documents/37343/366347/%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A5%87%E0%A4%B8+%E0%A4%B5%E0%A4%BF%E0%A4%9C%E0%A5%8D%E0%A4%9E%E0%A4%AA%E0%A5%8D%E0%A4%A4%E0%A4%BF+%E0%A4%AE%E0%A5%88%E0%A4%B8%E0%A4%B0%E0%A5%8D%E0%A4%B8+%E0%A4%AC%E0%A4%9C%E0%A4%BE%E0%A4%9C+%E0%A4%9C%E0%A4%A8%E0%A4%B0%E0%A4%B2+%E0%A4%87%E0%A4%82%E0%A4%B6%E0%A5%8D%E0%A4%AF%E0%A5%8B%E0%A4%B0%E0%A5%87%E0%A4%82%E0%A4%B8+%E0%A4%95%E0%A5%87+%E0%A4%AE%E0%A4%BE%E0%A4%AE%E0%A4%B2%E0%A5%87+%E0%A4%AE%E0%A5%87%E0%A4%82+%E0%A4%86%E0%A4%A6%E0%A5%87%E0%A4%B6++++Press+release+Order+in+the+matter+of+Ms+Bajaj+General+Insurance.pdf/77c25e87-299b-71d5-d241-0689a2892a8f",
+      "site:ai:UN News|https://news.un.org/feed/view/en/story/2026/12/1169056",
+      "feed:https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13799&Mode=0",
+      "feed:https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13802&Mode=0",
+      "feed:https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13803&Mode=0",
+      "feed:https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13801&Mode=0",
+      "feed:https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13804&Mode=0",
+      "feed:https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13805&Mode=0",
+      "feed:https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13800&Mode=0",
+      "feed:https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13806&Mode=0",
+      "feed:https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13807&Mode=0",
+      "feed:https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13808&Mode=0",
       "feed:https://www.telangana.gov.in/news/press-releases/2026/12/%e0%b0%ae%e0%b1%81%e0%b0%96%e0%b1%8d%e0%b0%af%e0%b0%ae%e0%b0%82%e0%b0%a4%e0%b1%8d%e0%b0%b0%e0%b0%bf-%e0%b0%b6%e0%b1%8d%e0%b0%b0%e0%b1%80-%e0%b0%8e-%e0%b0%b0%e0%b1%87%e0%b0%b5%e0%b0%82%e0%b0%a4-7/",
       "feed:https://www.telangana.gov.in/news/press-releases/2026/12/%e0%b0%ad%e0%b0%be%e0%b0%b0%e0%b0%a4-%e0%b0%b0%e0%b0%be%e0%b0%b7%e0%b1%8d%e0%b0%9f%e0%b1%8d%e0%b0%b0%e0%b0%aa%e0%b0%a4%e0%b0%bf-%e0%b0%b6%e0%b1%8d%e0%b0%b0%e0%b1%80%e0%b0%ae%e0%b0%a4%e0%b0%bf/",
       "feed:https://www.telangana.gov.in/news/press-releases/2026/12/honble-cm-sri-a-revanth-reddy-participates-in-india-today-telangana-roundtable-on-the-road-ahead-for-telangana-in-hyderabad/",
@@ -21054,12 +21055,15 @@
       "page:https://www.pmindia.gov.in/en/news_updates/pm-to-chair-sixth-national-conference-of-chief-secretaries-in-delhi-on-26-27-december",
       "page:https://www.pmindia.gov.in/en/news_updates/pm-shares-a-case-study-highlighting-how-india-built-one-of-the-worlds-most-extensive-digital-governance-systems",
       "feed:https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64256",
-      "site:ai:UN News|https://news.un.org/feed/view/en/story/2026/12/1169056",
       "site:ai:ISRO|https://www.isro.gov.in/functional_validation_of_Crew_Module_Uprighting_System_for_GaganyaanG1_Mission.html",
       "site:ai:UN News|https://news.un.org/feed/view/en/story/2026/12/1169074",
-      "site:ai:ISRO|https://www.isro.gov.in/Achievements_of_Department_of_Space_2026.html"
+      "site:ai:ISRO|https://www.isro.gov.in/Achievements_of_Department_of_Space_2026.html",
+      "pib:2355425"
     ],
     "source_failures": {
+      "IRDAI": {
+        "count": 1
+      },
       "President of India": {
         "count": 3,
         "until": "2026-12-26T04:17:43.606336+00:00"
@@ -21157,11 +21161,6 @@
     "nano-banana-pro-preview": "2026-12-08T05:20:02.404319+00:00"
   },
   "handled": [
-    "1797422221870",
-    "1797424855021",
-    "1797500527756",
-    "1797535740839",
-    "1797559462330",
     "1797559557631",
     "1797561125191",
     "1797561547199",
@@ -25715,6 +25714,8 @@
     "1798169067702",
     "1798182420031",
     "1798193400341",
+    "1798169722624",
+    "1798169953968",
     "1752163200631",
     "1752580800211",
     "1752753600530",
@@ -26920,8 +26921,6 @@
     "1798115780246",
     "1798116354918",
     "1798134848291",
-    "1798169722624",
-    "1798169953968",
     "1798170613143",
     "1798170837683",
     "1798171200531",
@@ -27018,6 +27017,7 @@
     "1798212827555",
     "1798212949383",
     "1798213920599",
+    "1798213934418",
     "1798215263852",
     "1798216401453",
     "1798217931162",
@@ -27037,6 +27037,7 @@
     "1798243200671",
     "1798244220257",
     "1798244319778",
+    "1798245000016",
     "1798246052110",
     "1798246819532",
     "1798246949784",
@@ -27051,8 +27052,11 @@
     "1798252140050",
     "1798252606053",
     "1798253035459",
+    "1798253280825",
     "1798253400458",
     "1798254676299",
+    "1798256028048",
+    "1798256169890",
     "2344201",
     "2344284",
     "2344307",
@@ -27159,7 +27163,7 @@
     "2354961"
   ],
   "last_digest_hour": "2026-12-26T09",
-  "last_success": "2026-12-26T03:31:39.650193+00:00",
+  "last_success": "2026-12-26T03:46:34.644985+00:00",
   "national": {
     "alerted": [
       {
@@ -37854,14 +37858,14 @@
     ],
     "health": {
       "down": {
+        "IRDAI": "2026-12-26T03:49:09.168712+00:00",
         "NPCI": "2026-12-26T03:18:11.211730+00:00",
         "President of India": "2026-12-25T22:03:45.792351+00:00"
       }
     },
-    "last_run": "2026-12-26T03:33:26.499610+00:00",
-    "pib_mark": 2355405,
+    "last_run": "2026-12-26T03:49:13.259906+00:00",
+    "pib_mark": 2355425,
     "seen": [
-      "gazette:CG-CG-E-11122026-278618",
       "gazette:CG-MH-E-11122026-278612",
       "gazette:CG-CG-E-11122026-278616",
       "gazette:CG-DL-E-11122026-278614",
@@ -40388,6 +40392,7 @@
       "page:https://irdai.gov.in/documents/37343/366347/%E0%A4%A6%E0%A5%82%E0%A4%B8%E0%A4%B0%E0%A4%BE+%E0%A4%A6%E0%A4%BF%E0%A4%A8+-+%E0%A4%AC%E0%A5%80%E0%A4%AE%E0%A4%BE+%E0%A4%B5%E0%A4%BF%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%AE%E0%A4%A8%E0%A4%95%E0%A4%B0%E0%A5%8D%E0%A4%A4%E0%A4%BE%E0%A4%93%E0%A4%82+%E0%A4%95%E0%A5%87+%E0%A4%8F%E0%A4%B6%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%88+%E0%A4%AB%E0%A5%8B%E0%A4%B0%E0%A4%AE+%28%E0%A4%8F%E0%A4%8F%E0%A4%AB%E0%A4%86%E0%A4%88%E0%A4%86%E0%A4%B0%29+%E0%A4%95%E0%A5%80+21%E0%A4%B5%E0%A5%80%E0%A4%82+%E0%A4%B5%E0%A4%BE%E0%A4%B0%E0%A5%8D%E0%A4%B7%E0%A4%BF%E0%A4%95+%E0%A4%AC%E0%A5%88%E0%A4%A0%E0%A4%95+%E0%A4%94%E0%A4%B0+%E0%A4%B8%E0%A4%AE%E0%A5%8D%E0%A4%AE%E0%A5%87%E0%A4%B2%E0%A4%A8++_+Second+day+-+21st+Annual+Meeting+and+Conference+of+the+Asian+Forum+of+Insurance+Regulators+%28AFIR%29.pdf/9819dbbd-8720-267f-2edc-3295699e5f86",
       "page:https://irdai.gov.in/documents/37343/366347/%E0%A4%AE%E0%A5%87%E0%A4%B8%E0%A4%B0%E0%A5%8D%E0%A4%B8+%E0%A4%87%E0%A4%82%E0%A4%A1%E0%A4%BF%E0%A4%AF%E0%A4%BE+%E0%A4%AB%E0%A4%B8%E0%A5%8D%E0%A4%9F+%E0%A4%B2%E0%A4%BE%E0%A4%87%E0%A4%AB+%E0%A4%87%E0%A4%82%E0%A4%B6%E0%A5%8D%E0%A4%AF%E0%A5%8B%E0%A4%B0%E0%A5%87%E0%A4%82%E0%A4%B8+%E0%A4%95%E0%A4%82%E0%A4%AA%E0%A4%A8%E0%A5%80+%E0%A4%B2%E0%A4%BF%E0%A4%AE%E0%A4%BF%E0%A4%9F%E0%A5%87%E0%A4%A1+%E0%A4%94%E0%A4%B0+%E0%A4%AE%E0%A5%87%E0%A4%B8%E0%A4%B0%E0%A5%8D%E0%A4%B8+%E0%A4%8F%E0%A4%9A%E0%A4%A1%E0%A5%80%E0%A4%8F%E0%A4%AB%E0%A4%B8%E0%A5%80+%E0%A4%B8%E0%A5%87%E0%A4%B2%E0%A5%8D%E0%A4%B8+%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%BE%E0%A4%87%E0%A4%B5%E0%A5%87%E0%A4%9F+%E0%A4%B2%E0%A4%BF%E0%A4%AE%E0%A4%BF%E0%A4%9F%E0%A5%87%E0%A4%A1+%E0%A4%95%E0%A5%87+%E0%A4%AE%E0%A4%BE%E0%A4%AE%E0%A4%B2%E0%A5%8B%E0%A4%82+%E0%A4%AE%E0%A5%87%E0%A4%82+%E0%A4%86%E0%A4%A6%E0%A5%87%E0%A4%B6+_+Orders+in+the+matter+of+Ms+India+First+Life+Insurance+Company+Ltd.+and+Ms+HDFC+Sales+Private+Limited.pdf/9fefb510-0276-65f2-8e8a-c7c056bb70e9",
       "page:https://irdai.gov.in/documents/37343/366347/%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A5%87%E0%A4%B8+%E0%A4%B5%E0%A4%BF%E0%A4%9C%E0%A5%8D%E0%A4%9E%E0%A4%AA%E0%A5%8D%E0%A4%A4%E0%A4%BF+%E0%A4%AE%E0%A5%88%E0%A4%B8%E0%A4%B0%E0%A5%8D%E0%A4%B8+%E0%A4%AC%E0%A4%9C%E0%A4%BE%E0%A4%9C+%E0%A4%9C%E0%A4%A8%E0%A4%B0%E0%A4%B2+%E0%A4%87%E0%A4%82%E0%A4%B6%E0%A5%8D%E0%A4%AF%E0%A5%8B%E0%A4%B0%E0%A5%87%E0%A4%82%E0%A4%B8+%E0%A4%95%E0%A5%87+%E0%A4%AE%E0%A4%BE%E0%A4%AE%E0%A4%B2%E0%A5%87+%E0%A4%AE%E0%A5%87%E0%A4%82+%E0%A4%86%E0%A4%A6%E0%A5%87%E0%A4%B6++++Press+release+Order+in+the+matter+of+Ms+Bajaj+General+Insurance.pdf/77c25e87-299b-71d5-d241-0689a2892a8f",
+      "site:ai:UN News|https://news.un.org/feed/view/en/story/2026/12/1169056",
       "feed:https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13801&Mode=0",
       "feed:https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13799&Mode=0",
       "feed:https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13805&Mode=0",
@@ -40857,14 +40862,18 @@
       "page:https://www.pmindia.gov.in/en/news_updates/pm-to-chair-sixth-national-conference-of-chief-secretaries-in-delhi-on-26-27-december",
       "page:https://www.pmindia.gov.in/en/news_updates/pm-shares-a-case-study-highlighting-how-india-built-one-of-the-worlds-most-extensive-digital-governance-systems",
       "feed:https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64256",
-      "site:ai:UN News|https://news.un.org/feed/view/en/story/2026/12/1169056",
       "site:ai:ISRO|https://www.isro.gov.in/Achievements_of_Department_of_Space_2026.html",
       "site:ai:ISRO|https://www.isro.gov.in/functional_validation_of_Crew_Module_Uprighting_System_for_GaganyaanG1_Mission.html",
-      "site:ai:UN News|https://news.un.org/feed/view/en/story/2026/12/1169074"
+      "site:ai:UN News|https://news.un.org/feed/view/en/story/2026/12/1169074",
+      "pib:2355425"
     ],
     "source_failures": {
+      "IRDAI": {
+        "count": 1
+      },
       "NPCI": {
-        "count": 2
+        "count": 3,
+        "until": "2026-12-26T09:47:57.540968+00:00"
       },
       "President of India": {
         "count": 3,
@@ -42245,10 +42254,10 @@
     "news: global chips": 1798253400458,
     "news: global it services": 1798194600880,
     "news: india ai deeptech": 1798222474418,
-    "news: india edtech gaming": 1798191096866,
-    "news: india fintech": 1798219073546,
+    "news: india edtech gaming": 1798253280825,
+    "news: india fintech": 1798256028048,
     "news: india semiconductors": 1798173169864,
-    "news: india tech policy": 1798248605604,
+    "news: india tech policy": 1798256169890,
     "news: india telecom": 1798250280622,
     "news: indian it majors": 1798251572277,
     "news: indian it midcaps": 1798251572277,
@@ -56469,7 +56478,7 @@
         ]
       }
     },
-    "at": "2026-12-26T09:04:45.201772+05:30",
+    "at": "2026-12-26T09:21:23.586332+05:30",
     "missing": {},
     "pending": []
   },
@@ -56492,17 +56501,17 @@
       "e-Gazette - MHA extraordinary",
       "e-Gazette - MeitY"
     ],
-    "last_server_run": "2026-12-26T03:31:40.970766+00:00",
+    "last_server_run": "2026-12-26T03:46:35.814978+00:00",
     "pages": {
       "https://www.enforcementdirectorate.gov.in/performance/performance-summary/": {
-        "checked": "2026-12-26T01:33:38.482507+00:00",
+        "checked": "2026-12-26T03:47:55.520797+00:00",
         "hash": "eac6b26a5cd6e9ac7f267bd88ce76f760e742c7852c6a223196cc04a575ff6ef",
         "lines": [
           "Sr.No | Title | Download"
         ]
       },
       "https://www.enforcementdirectorate.gov.in/performance/restitution-of-properties-assets/": {
-        "checked": "2026-12-26T01:33:29.539124+00:00",
+        "checked": "2026-12-26T03:47:47.564708+00:00",
         "hash": "88793739bdcf07239f85ad34eee8d947949c2cfb6c21d6adfb508d886f688b07",
         "lines": [
           "Sr. No. | Case Details | Quantum of Assets Restored (Rs. in Crore)",
@@ -56578,7 +56587,7 @@
         ]
       },
       "https://www.enforcementdirectorate.gov.in/performance/statistics/": {
-        "checked": "2026-12-26T01:33:34.048475+00:00",
+        "checked": "2026-12-26T03:47:51.569666+00:00",
         "hash": "7b3e28ce1fe3d4144d3c2ac8b8d392784ab8ea0889dd610a2bcd2c4902c1f6fe",
         "lines": [
           "Key details of PMLA cases up to 31.03.2026",
@@ -56632,11 +56641,11 @@
       },
       "last": {
         "calendar": "2026-12-25T21:47:07.064138+00:00",
-        "ls_reports": "2026-12-26T01:33:10.201467+00:00",
-        "rs_committee_press": "2026-12-26T01:33:23.409398+00:00",
-        "rs_press": "2026-12-26T01:33:18.353606+00:00",
-        "rs_reports": "2026-12-26T01:33:13.377167+00:00",
-        "rs_updates": "2026-12-26T01:33:25.533605+00:00"
+        "ls_reports": "2026-12-26T03:47:27.773568+00:00",
+        "rs_committee_press": "2026-12-26T03:47:41.357437+00:00",
+        "rs_press": "2026-12-26T03:47:36.041697+00:00",
+        "rs_reports": "2026-12-26T03:47:31.447911+00:00",
+        "rs_updates": "2026-12-26T03:47:43.290674+00:00"
       }
     },
     "scanned": [
@@ -60104,16 +60113,6 @@
   },
   "x_test": {
     "alerted": [
-      {
-        "at": "2026-12-20T13:03:15.617591+00:00",
-        "headline": "Punjab government disburses 51000 rupees financial aid under Ashirwad scheme",
-        "url": "https://x.com/AamAadmiParty/status/2134631235725250932",
-        "words": [
-          "000",
-          "https",
-          "uixchyrmwm"
-        ]
-      },
       {
         "at": "2026-12-20T13:48:40.381805+00:00",
         "headline": "Supreme Court forms panel headed by Justice Chelameswar to inquire into Vantara.",
@@ -71535,24 +71534,18 @@
           "tirupati",
           "towards"
         ]
+      },
+      {
+        "at": "2026-12-26T03:49:26.276206+00:00",
+        "headline": "Opposition criticizes government over new ten kilogram LPG cylinder pricing",
+        "url": "https://x.com/Jairam_Ramesh/status/2136666119335538827",
+        "words": []
       }
     ],
     "gazette_scanned": [],
     "health": {},
-    "last_run": "2026-12-26T03:33:36.224989+00:00",
+    "last_run": "2026-12-26T03:49:26.276418+00:00",
     "seen": [
-      "x:2135398921761640724",
-      "x:2135399757959041128",
-      "x:2135400002050781252",
-      "x:2135401147263537657",
-      "x:2135401207120482460",
-      "x:2135401459776995610",
-      "x:2135401782901866875",
-      "x:2135402444771467714",
-      "x:2135402866122911790",
-      "x:2135404305062691235",
-      "x:2135404480925684159",
-      "x:2135404648500711692",
       "x:2135404809822048437",
       "x:2135404878621208905",
       "x:2135404916294459558",
@@ -74540,7 +74533,19 @@
       "x:2136663614484590599",
       "x:2136663878721478767",
       "x:2136664361733398603",
-      "x:2136664554767847597"
+      "x:2136664554767847597",
+      "x:2136665510200901875",
+      "x:2136665879761002933",
+      "x:2136666119335538827",
+      "x:2136666277930488043",
+      "x:2136666893327257639",
+      "x:2136667457536565344",
+      "x:2136667784759411114",
+      "x:2136668322905124893",
+      "x:2136668356157804628",
+      "x:2136669112759931021",
+      "x:2136669227629371784",
+      "x:2136669375180718243"
     ],
     "source_failures": {},
     "sources": []
