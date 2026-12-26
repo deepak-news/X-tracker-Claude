@@ -1,26 +1,7 @@
 {
   "ai_last_fail": "2026-12-25T13:02:01.812265+00:00",
-  "ai_last_ok": "2026-12-26T12:18:57.351254+00:00",
+  "ai_last_ok": "2026-12-26T12:38:51.137945+00:00",
   "alerted": [
-    {
-      "at": "2026-12-17T12:31:54.019330+00:00",
-      "handle": "News: India telecom",
-      "headline": "BSNL launches 2G mobile connectivity in remote Andaman island",
-      "tier": 0,
-      "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPZUw2TG5uekY5bzIxS2N0TjJycXRidE9rbzRHRGF4emI2SERRemViTUdJOTJiRVFrVGVlZktaNGJ0X3JMYUxrbXhESEttbUgxSW9WckZ3VGxTWk5OSzE4cTE0S0NhZjA1azN5RmRZN0RLOFZaakV2Qm1uVGs5am9fSWdfSW9YWXBOSkwzODRvWlh4eGhrcTRaMjhvRFBWLWlmRDhqcnZBRVBDOVNwZndDeW55U3lxVUZoQkpteWJibWVTNmM5eDFoMGV2U1RsWnpfeC1OUlpOZ21IM1FraW41dXFhZWVTUGhJc1M0aHB5VDI1TTdUUXlVUThuYjJLQdIBhAJBVV95cUxPQWI5ekVPd2lHS1Y0dDBpNHVrdXZIbkNiRTBLQ2NVci03Q1pRdk5IUVI1TVJIbkRWaXI1eUZiZ0tfWWNGdTdvODE2eFcxTkZ5bVNpc1ZQZ2NKYzN2NWx3SkEtNUJ3dFJoY2pseDBwMnB2b0QxZmsydWNuU2NnaHc4VFFyeHlHZGZ5Y0xmbDZNZ25BeHFnTDliNWRDbEIxUm1tZXlLa3RWUWc0UTRqZWxxNE9veHNhNHlVY0FtamFfcEUxU19CQ19Rck1MV0pWbTM2Q2VPdlJHMXd1dmlidU0tRGY1S0FwQXZKcGxWOTFyQzFuWGM1SVJCenFhMXJfM3RLMExDaw?oc=5",
-      "words": [
-        "andaman",
-        "bsnl",
-        "connectivity",
-        "first",
-        "gets",
-        "island",
-        "mobile",
-        "remote",
-        "service",
-        "time"
-      ]
-    },
     {
       "at": "2026-12-17T12:31:54.019330+00:00",
       "handle": "News: Consumer internet India",
@@ -7502,6 +7483,22 @@
         "turning",
         "urges",
         "warns"
+      ]
+    },
+    {
+      "at": "2026-12-26T12:31:44.440710+00:00",
+      "handle": "News: Big tech platforms",
+      "headline": "MapMyIndia accuses WhatsApp of preferring Google and Apple maps",
+      "tier": 0,
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPbXllOHIwZXZmSDBtZ0RkSzJDRXpWMDlhenp3bzhXQTdENndxa2dLOGxMWWI2eUJ2aFN6N3JLejN4MEdDT2ZPbnFBaTRIWHpiVFZnbXhDMWc3Ums4b1hpemVhMldFVVRHOHEzLVdmUkdyNFFDdEU2SXJtNVlCeDNOVlM0a2V2VU1UT3FLUmlzVlRDc01Yc0swaERYbW5IMU50OFlsa043NlV5eW5wTGlCY09pTmRCUGRJbE41VEJSRXR0ZE5OQUJDQtIBzwFBVV95cUxOdUZxRXFNVXpWOEJMYTFrbTREQ3FQMXZWM25xSkNqWjN6WlVvOFJ1TXNmM3ZPa0lFWi1lYURYdE96bS04OWxKVWdvWjdoQnZEQUZwcU1zS0JwWjZLNE1abUgzSnh0OGV1SV9WV3hFZTFsNnNYejVEMmRLQjIxQlJ1dERGSmc0dWNPWmJlUXlTUXdzMkpuc092ZFVaN0x4RlBJaldnNjRmRlhJRGhhWXI1Sm5RTmFxU08za2NiOURBU0xmM3UyMzZJMlhrYlhqY28?oc=5",
+      "words": [
+        "accuses",
+        "apple",
+        "google",
+        "mapmyindia",
+        "maps",
+        "preference",
+        "whatsapp"
       ]
     }
   ],
@@ -16068,7 +16065,6 @@
     ],
     "gazette_mark": 279101,
     "gazette_scanned": [
-      "SG-DL-E-09102026-277009",
       "CG-MH-E-09102026-276999",
       "CG-WB-E-09102026-276996",
       "CG-WB-E-09102026-277017",
@@ -18067,15 +18063,17 @@
       "CG-MH-E-26122026-279097",
       "CG-MH-E-26122026-279100",
       "CG-MH-E-26122026-279101",
-      "CG-TL-E-26122026-279098"
+      "CG-TL-E-26122026-279098",
+      "CG-DL-E-26122026-279099"
     ],
     "health": {
-      "down": {}
+      "down": {
+        "IRDAI": "2026-12-26T12:36:39.911473+00:00"
+      }
     },
-    "last_run": "2026-12-26T12:18:58.493744+00:00",
+    "last_run": "2026-12-26T12:36:51.533536+00:00",
     "pib_mark": 2355502,
     "seen": [
-      "site:GST Council|https://gstcouncil.gov.in/sites/default/files/2026-12/vacancy_circular_research_fellow_0.pdf",
       "watch:meeting:LS|22764",
       "watch:meeting:LS|22763",
       "watch:bulletin:LS|2026-12-11|Bulletin-II",
@@ -21074,9 +21072,14 @@
       "gazette:CG-TL-E-26122026-279098",
       "pib:2355502",
       "gazette:CG-MH-E-26122026-279100",
-      "gazette:CG-MH-E-26122026-279101"
+      "gazette:CG-MH-E-26122026-279101",
+      "gazette:CG-DL-E-26122026-279099"
     ],
-    "source_failures": {},
+    "source_failures": {
+      "IRDAI": {
+        "count": 1
+      }
+    },
     "sources": [
       "CCI",
       "CERT-In",
@@ -21169,9 +21172,6 @@
     "nano-banana-pro-preview": "2026-12-08T05:20:02.404319+00:00"
   },
   "handled": [
-    "1797589839810",
-    "1797592809284",
-    "1797508884885",
     "1797509384701",
     "1797509696934",
     "1797510461657",
@@ -25424,7 +25424,6 @@
     "1798118352448",
     "1798137055570",
     "1798151160574",
-    "1798202122686",
     "1798118235073",
     "1798118582554",
     "1798118803244",
@@ -25682,7 +25681,6 @@
     "1798252440612",
     "1798267704017",
     "1798272110499",
-    "1798275977420",
     "1798278468558",
     "1798194346440",
     "1798194600880",
@@ -25698,7 +25696,6 @@
     "1798195788187",
     "1798195920921",
     "1798196056796",
-    "1798205215426",
     "1798276674699",
     "1798196533751",
     "1798196547952",
@@ -25724,39 +25721,31 @@
     "1798204658437",
     "1798276669300",
     "1798279262857",
-    "1798283855163",
-    "1794913855369",
-    "1794938401068",
-    "1795143975862",
-    "1796180320103",
-    "1796288519005",
-    "1796697237306",
-    "1796793033663",
-    "1796882758336",
-    "1797211832350",
-    "1797852564287",
-    "1798207216580",
-    "1798232186653",
     "1798252505971",
     "1750840795868",
-    "1752163200631",
-    "1752580800211",
-    "1752753600530",
-    "1753200000005",
     "1753336790111",
-    "1753876800267",
     "1753961193710",
-    "1754049600122",
     "1754545309003",
     "1754606387717",
     "1755841628620",
-    "1756785600988",
-    "1756814400090",
-    "1757401200278",
     "1757481986537",
     "1758090767738",
     "1759477382598",
     "1759811990847",
+    "1798201787731",
+    "1798201800387",
+    "1798201800503",
+    "1798277043157",
+    "1798283855651",
+    "1752163200631",
+    "1752580800211",
+    "1752753600530",
+    "1753200000005",
+    "1753876800267",
+    "1754049600122",
+    "1756785600988",
+    "1756814400090",
+    "1757401200278",
     "1761307200724",
     "1763553600182",
     "1764691200824",
@@ -26508,9 +26497,11 @@
     "1794898883393",
     "1794904680842",
     "1794913168220",
+    "1794913855369",
     "1794931291835",
     "1794934776932",
     "1794935203890",
+    "1794938401068",
     "1794940522009",
     "1794940563260",
     "1795006800979",
@@ -26529,6 +26520,7 @@
     "1795077072119",
     "1795103947594",
     "1795115096324",
+    "1795143975862",
     "1795165260241",
     "1795178755776",
     "1795232752123",
@@ -26606,6 +26598,7 @@
     "1796169600950",
     "1796173500277",
     "1796174340328",
+    "1796180320103",
     "1796188759071",
     "1796198400041",
     "1796202000431",
@@ -26628,6 +26621,7 @@
     "1796284800182",
     "1796284800237",
     "1796284800803",
+    "1796288519005",
     "1796295581545",
     "1796299200056",
     "1796299209792",
@@ -26657,6 +26651,7 @@
     "1796688000171",
     "1796688000309",
     "1796688000625",
+    "1796697237306",
     "1796706000580",
     "1796716800082",
     "1796726192539",
@@ -26673,6 +26668,7 @@
     "1796763900198",
     "1796774400562",
     "1796774400882",
+    "1796793033663",
     "1796803800410",
     "1796805337306",
     "1796806800465",
@@ -26686,6 +26682,7 @@
     "1796839200279",
     "1796860800302",
     "1796876175686",
+    "1796882758336",
     "1796886092669",
     "1796889165639",
     "1796889600620",
@@ -26719,6 +26716,7 @@
     "1797206400371",
     "1797206400388",
     "1797206400722",
+    "1797211832350",
     "1797218040422",
     "1797225350422",
     "1797226026210",
@@ -26860,6 +26858,7 @@
     "1797840000454",
     "1797840336895",
     "1797845849464",
+    "1797852564287",
     "1797852643085",
     "1797853533295",
     "1797856309666",
@@ -26944,17 +26943,18 @@
     "1798116354918",
     "1798134848291",
     "1798173959580",
-    "1798201787731",
-    "1798201800387",
-    "1798201800503",
     "1798201908492",
     "1798202011107",
+    "1798202122686",
     "1798202165014",
     "1798202400881",
+    "1798202405275",
     "1798203473076",
     "1798204440661",
+    "1798205215426",
     "1798205655489",
     "1798206823802",
+    "1798207216580",
     "1798207440794",
     "1798208967967",
     "1798209011088",
@@ -26982,6 +26982,7 @@
     "1798222682543",
     "1798225622862",
     "1798231155001",
+    "1798232186653",
     "1798242240271",
     "1798243200312",
     "1798244319778",
@@ -27044,10 +27045,10 @@
     "1798273947887",
     "1798274159268",
     "1798274948792",
+    "1798275977420",
     "1798276600160",
     "1798276627237",
     "1798276715979",
-    "1798277043157",
     "1798277053163",
     "1798277357310",
     "1798277473266",
@@ -27058,12 +27059,14 @@
     "1798280943982",
     "1798282615693",
     "1798282963637",
-    "1798283855651",
+    "1798283855163",
     "1798283941992",
     "1798284126219",
+    "1798284722857",
     "1798285788958",
     "1798286400000",
     "1798286439436",
+    "1798287526398",
     "2344201",
     "2344284",
     "2344307",
@@ -27170,26 +27173,10 @@
     "2354961",
     "2355498"
   ],
-  "last_digest_hour": "2026-12-26T17",
-  "last_success": "2026-12-26T12:16:23.510997+00:00",
+  "last_digest_hour": "2026-12-26T18",
+  "last_success": "2026-12-26T12:31:44.535672+00:00",
   "national": {
     "alerted": [
-      {
-        "at": "2026-12-02T12:03:14.256575+00:00",
-        "handle": "PIB PIB Backgrounder",
-        "headline": "India enters the United Nations High Human Development category for the first time",
-        "tier": 1,
-        "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2344817",
-        "words": [
-          "backgrounder",
-          "category",
-          "development",
-          "enters",
-          "high",
-          "human",
-          "pib"
-        ]
-      },
       {
         "at": "2026-12-02T12:18:16.108143+00:00",
         "handle": "PIB Ministry of Defence",
@@ -35855,11 +35842,33 @@
           "products",
           "revenue"
         ]
+      },
+      {
+        "at": "2026-12-26T12:34:52.181173+00:00",
+        "handle": "Gazette Ministry of Social Justice and Empowerment",
+        "headline": "Aadhaar authentication now mandatory for Pradhan Mantri Anusuchit Jaati Abhyuday Yojana benefits",
+        "tier": 1,
+        "url": "https://egazette.gov.in/WriteReadData/2026/279099.pdf",
+        "words": [
+          "2016",
+          "aadhaar",
+          "act",
+          "aid",
+          "centrally",
+          "component",
+          "empowerment",
+          "extraordinary",
+          "gazette",
+          "grants",
+          "justice",
+          "ministry",
+          "notification",
+          "publication"
+        ]
       }
     ],
     "gazette_mark": 279101,
     "gazette_scanned": [
-      "SG-DL-E-09102026-277009",
       "CG-MH-E-09102026-276999",
       "CG-WB-E-09102026-276996",
       "CG-WB-E-09102026-277017",
@@ -37858,17 +37867,18 @@
       "CG-MH-E-26122026-279097",
       "CG-MH-E-26122026-279100",
       "CG-MH-E-26122026-279101",
-      "CG-TL-E-26122026-279098"
+      "CG-TL-E-26122026-279098",
+      "CG-DL-E-26122026-279099"
     ],
     "health": {
       "down": {
+        "IRDAI": "2026-12-26T12:34:44.374485+00:00",
         "NPCI": "2026-12-26T11:18:26.631315+00:00"
       }
     },
-    "last_run": "2026-12-26T12:18:25.938948+00:00",
+    "last_run": "2026-12-26T12:34:52.237180+00:00",
     "pib_mark": 2355502,
     "seen": [
-      "site:ai:UN News|https://news.un.org/feed/view/en/story/2026/12/1168992",
       "site:ai:UN News|https://news.un.org/feed/view/en/story/2026/12/1168993",
       "gazette:CG-DL-E-12122026-278655",
       "gazette:CG-DL-E-12122026-278654",
@@ -40867,9 +40877,13 @@
       "gazette:CG-MH-E-26122026-279100",
       "gazette:CG-TL-E-26122026-279098",
       "pib:2355502",
-      "gazette:CG-MH-E-26122026-279101"
+      "gazette:CG-MH-E-26122026-279101",
+      "gazette:CG-DL-E-26122026-279099"
     ],
     "source_failures": {
+      "IRDAI": {
+        "count": 1
+      },
       "NPCI": {
         "count": 3,
         "until": "2026-12-26T17:51:56.354594+00:00"
@@ -40931,26 +40945,7 @@
       "site: WTO"
     ]
   },
-  "news_queue": [
-    {
-      "headline": "MapMyIndia accuses WhatsApp of preferring Google and Apple maps",
-      "post": {
-        "created_at": "2026-12-26T08:35:59+00:00",
-        "handle": "News: Big tech platforms",
-        "id": "1798274159268",
-        "is_reply": false,
-        "is_repost": false,
-        "likes": 0,
-        "origin": "BusinessLine",
-        "reposts": 0,
-        "text": "MapMyIndia accuses WhatsApp of preference to Google, Apple maps",
-        "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPbXllOHIwZXZmSDBtZ0RkSzJDRXpWMDlhenp3bzhXQTdENndxa2dLOGxMWWI2eUJ2aFN6N3JLejN4MEdDT2ZPbnFBaTRIWHpiVFZnbXhDMWc3Ums4b1hpemVhMldFVVRHOHEzLVdmUkdyNFFDdEU2SXJtNVlCeDNOVlM0a2V2VU1UT3FLUmlzVlRDc01Yc0swaERYbW5IMU50OFlsa043NlV5eW5wTGlCY09pTmRCUGRJbE41VEJSRXR0ZE5OQUJDQtIBzwFBVV95cUxOdUZxRXFNVXpWOEJMYTFrbTREQ3FQMXZWM25xSkNqWjN6WlVvOFJ1TXNmM3ZPa0lFWi1lYURYdE96bS04OWxKVWdvWjdoQnZEQUZwcU1zS0JwWjZLNE1abUgzSnh0OGV1SV9WV3hFZTFsNnNYejVEMmRLQjIxQlJ1dERGSmc0dWNPWmJlUXlTUXdzMkpuc092ZFVaN0x4RlBJaldnNjRmRlhJRGhhWXI1Sm5RTmFxU08za2NiOURBU0xmM3UyMzZJMlhrYlhqY28?oc=5"
-      },
-      "queued_at": "2026-12-26T12:16:23.419156+00:00",
-      "score": 7.0,
-      "why": "A major domestic map provider alleges anti-competitive behavior against a leading messaging platform."
-    }
-  ],
+  "news_queue": [],
   "page_links": {
     "Airtel": {
       "https://www.airtel.in/press-release/01-2016/airtel-expands-its-4g-footprint-across-15-towns-in-punjab-for-mobile-customers": "2026-09-17T07:46:50.716356+00:00",
@@ -42264,7 +42259,7 @@
     "naukri": 1798017000592,
     "news: big tech platforms": 1798286400000,
     "news: consumer internet india": 1798286439436,
-    "news: global ai": 1798272110499,
+    "news: global ai": 1798287526398,
     "news: global chips": 1798278173660,
     "news: global it services": 1798194600880,
     "news: india ai deeptech": 1798283941992,
@@ -42303,7 +42298,9 @@
     "zoho": 1798134848291
   },
   "source_health": {
-    "down": {}
+    "down": {
+      "REG NPCI": "2026-12-26T12:31:40.183483+00:00"
+    }
   },
   "starlink_faq": {
     "articles": {
@@ -56490,7 +56487,7 @@
         ]
       }
     },
-    "at": "2026-12-26T17:49:52.556825+05:30",
+    "at": "2026-12-26T18:07:48.280331+05:30",
     "missing": {},
     "pending": []
   },
@@ -56513,17 +56510,17 @@
       "e-Gazette - MHA extraordinary",
       "e-Gazette - MeitY"
     ],
-    "last_server_run": "2026-12-26T12:16:24.740679+00:00",
+    "last_server_run": "2026-12-26T12:31:45.822342+00:00",
     "pages": {
       "https://www.enforcementdirectorate.gov.in/performance/performance-summary/": {
-        "checked": "2026-12-26T10:19:14.265822+00:00",
+        "checked": "2026-12-26T12:33:41.766664+00:00",
         "hash": "eac6b26a5cd6e9ac7f267bd88ce76f760e742c7852c6a223196cc04a575ff6ef",
         "lines": [
           "Sr.No | Title | Download"
         ]
       },
       "https://www.enforcementdirectorate.gov.in/performance/restitution-of-properties-assets/": {
-        "checked": "2026-12-26T10:19:04.878786+00:00",
+        "checked": "2026-12-26T12:33:33.456611+00:00",
         "hash": "88793739bdcf07239f85ad34eee8d947949c2cfb6c21d6adfb508d886f688b07",
         "lines": [
           "Sr. No. | Case Details | Quantum of Assets Restored (Rs. in Crore)",
@@ -56599,7 +56596,7 @@
         ]
       },
       "https://www.enforcementdirectorate.gov.in/performance/statistics/": {
-        "checked": "2026-12-26T10:19:09.721966+00:00",
+        "checked": "2026-12-26T12:33:37.970282+00:00",
         "hash": "7b3e28ce1fe3d4144d3c2ac8b8d392784ab8ea0889dd610a2bcd2c4902c1f6fe",
         "lines": [
           "Key details of PMLA cases up to 31.03.2026",
@@ -56653,15 +56650,14 @@
       },
       "last": {
         "calendar": "2026-12-26T10:02:53.641624+00:00",
-        "ls_reports": "2026-12-26T10:18:45.845133+00:00",
-        "rs_committee_press": "2026-12-26T10:18:57.903262+00:00",
-        "rs_press": "2026-12-26T10:18:53.822432+00:00",
-        "rs_reports": "2026-12-26T10:18:49.529200+00:00",
-        "rs_updates": "2026-12-26T10:18:59.950897+00:00"
+        "ls_reports": "2026-12-26T12:33:12.914108+00:00",
+        "rs_committee_press": "2026-12-26T12:33:27.205793+00:00",
+        "rs_press": "2026-12-26T12:33:21.090818+00:00",
+        "rs_reports": "2026-12-26T12:33:16.230007+00:00",
+        "rs_updates": "2026-12-26T12:33:28.883439+00:00"
       }
     },
     "scanned": [
-      "CG-DL-E-11122026-278604",
       "CG-DL-E-11122026-278605",
       "CG-DL-E-11122026-278606",
       "CG-DL-E-11122026-278607",
@@ -57628,6 +57624,7 @@
       "CG-DL-E-26122026-279093",
       "CG-DL-E-26122026-279095",
       "CG-DL-E-26122026-279096",
+      "CG-DL-E-26122026-279099",
       "CG-DL-E-27102026-277425",
       "CG-DL-E-27102026-277439",
       "CG-DL-E-27102026-277441",
@@ -60127,58 +60124,6 @@
   },
   "x_test": {
     "alerted": [
-      {
-        "at": "2026-12-21T08:36:46.245657+00:00",
-        "headline": "Consortium of NLUs tells Delhi High Court it will halt CLAT-UG counselling",
-        "url": "https://x.com/LiveLawIndia/status/2134926986116264061",
-        "words": [
-          "0111",
-          "2027",
-          "563490",
-          "clat",
-          "consortium",
-          "counselling",
-          "court",
-          "delhi",
-          "high",
-          "https",
-          "livelaw",
-          "nlus",
-          "nupur",
-          "paper",
-          "proceed",
-          "question",
-          "tells",
-          "won",
-          "www"
-        ]
-      },
-      {
-        "at": "2026-12-21T08:36:46.245657+00:00",
-        "headline": "Cabinet approves Rs 4,371 crore VISTAR scheme for statistical transformation",
-        "url": "https://x.com/PIB_India/status/2134928137859596679",
-        "words": [
-          "2026",
-          "2030",
-          "371",
-          "analytics",
-          "approved",
-          "bharat",
-          "cabinet",
-          "https",
-          "initiative",
-          "llodund",
-          "outlay",
-          "period",
-          "research",
-          "scheme",
-          "statistical",
-          "transformation",
-          "union",
-          "viksit",
-          "vistar"
-        ]
-      },
       {
         "at": "2026-12-21T08:36:46.245657+00:00",
         "headline": "Government reports increase in public sector procurement from MSMEs to 49.31 percent",
@@ -71553,27 +71498,82 @@
           "tonnes",
           "tracks"
         ]
+      },
+      {
+        "at": "2026-12-26T12:35:12.376896+00:00",
+        "headline": "Punjab Police arrests four, recovers 10.1 kg heroin in Amritsar",
+        "url": "https://x.com/AamAadmiParty/status/2136801794227609885",
+        "words": [
+          "2136761099450237241",
+          "accused",
+          "amritsar",
+          "another",
+          "arms",
+          "arrests",
+          "busts",
+          "crackdown",
+          "drug",
+          "government",
+          "heroin",
+          "https",
+          "illegal",
+          "major",
+          "mann",
+          "network",
+          "police",
+          "punjab",
+          "recovers",
+          "status",
+          "supply",
+          "trafficking",
+          "under",
+          "weapons"
+        ]
+      },
+      {
+        "at": "2026-12-26T12:35:12.376896+00:00",
+        "headline": "Government highlights rising digital arrest fraud cases targeting senior citizens",
+        "url": "https://x.com/PIB_India/status/2136802293995769863",
+        "words": [
+          "another",
+          "arrest",
+          "become",
+          "case",
+          "cases",
+          "citizens",
+          "coming",
+          "continue",
+          "cyber",
+          "digital",
+          "elderly",
+          "fraud",
+          "https",
+          "life",
+          "light",
+          "lost",
+          "most",
+          "one",
+          "our",
+          "pandemic",
+          "people",
+          "practically",
+          "q1uyalt",
+          "rather",
+          "savings",
+          "senior",
+          "several",
+          "such",
+          "than",
+          "their",
+          "tolerate",
+          "vulnerable"
+        ]
       }
     ],
     "gazette_scanned": [],
     "health": {},
-    "last_run": "2026-12-26T12:18:36.047451+00:00",
+    "last_run": "2026-12-26T12:35:12.377202+00:00",
     "seen": [
-      "x:2135642996871983468",
-      "x:2135643217542750226",
-      "x:2135643546267083157",
-      "x:2135643705377685605",
-      "x:2135644031359336558",
-      "x:2135644078889181385",
-      "x:2135644119129079887",
-      "x:2135644375631769907",
-      "x:2135644521635725360",
-      "x:2135644671858860456",
-      "x:2135644679739973733",
-      "x:2135644780306764109",
-      "x:2135644844991320250",
-      "x:2135645133223960706",
-      "x:2135645309628031259",
       "x:2135645360714572049",
       "x:2135646468908478890",
       "x:2135646633740349820",
@@ -74558,7 +74558,22 @@
       "x:2136796020940181585",
       "x:2136796408523157645",
       "x:2136797434013491322",
-      "x:2136797466045698219"
+      "x:2136797466045698219",
+      "x:2136797915129758161",
+      "x:2136797944611508365",
+      "x:2136798055123067279",
+      "x:2136798384442810432",
+      "x:2136798417313513600",
+      "x:2136798630476763278",
+      "x:2136799351846641761",
+      "x:2136799707389452676",
+      "x:2136801412709573056",
+      "x:2136801706449256777",
+      "x:2136801794227609885",
+      "x:2136802017138069779",
+      "x:2136802083034808641",
+      "x:2136802293995769863",
+      "x:2136802423041892564"
     ],
     "source_failures": {},
     "sources": []
