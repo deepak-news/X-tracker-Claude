@@ -1,6 +1,6 @@
 {
   "ai_last_fail": "2026-12-25T13:02:01.812265+00:00",
-  "ai_last_ok": "2026-12-26T07:17:37.878285+00:00",
+  "ai_last_ok": "2026-12-26T07:36:04.822269+00:00",
   "alerted": [
     {
       "at": "2026-12-17T11:31:40.625162+00:00",
@@ -18058,9 +18058,11 @@
       "CG-TL-E-26122026-279081"
     ],
     "health": {
-      "down": {}
+      "down": {
+        "IRDAI": "2026-12-26T07:34:24.694808+00:00"
+      }
     },
-    "last_run": "2026-12-26T07:17:48.307671+00:00",
+    "last_run": "2026-12-26T07:34:25.626120+00:00",
     "pib_mark": 2355442,
     "seen": [
       "pib:2348629",
@@ -20599,16 +20601,6 @@
       "gazette:CG-DL-E-24122026-279062",
       "gazette:CG-DL-E-24122026-279064",
       "gazette:CG-WB-E-24122026-279063",
-      "feed:https://www.telangana.gov.in/news/press-releases/2026/12/%e0%b0%ae%e0%b1%81%e0%b0%96%e0%b1%8d%e0%b0%af%e0%b0%ae%e0%b0%82%e0%b0%a4%e0%b1%8d%e0%b0%b0%e0%b0%bf-%e0%b0%b6%e0%b1%8d%e0%b0%b0%e0%b1%80-%e0%b0%8e-%e0%b0%b0%e0%b1%87%e0%b0%b5%e0%b0%82%e0%b0%a4-7/",
-      "feed:https://www.telangana.gov.in/news/press-releases/2026/12/%e0%b0%ad%e0%b0%be%e0%b0%b0%e0%b0%a4-%e0%b0%b0%e0%b0%be%e0%b0%b7%e0%b1%8d%e0%b0%9f%e0%b1%8d%e0%b0%b0%e0%b0%aa%e0%b0%a4%e0%b0%bf-%e0%b0%b6%e0%b1%8d%e0%b0%b0%e0%b1%80%e0%b0%ae%e0%b0%a4%e0%b0%bf/",
-      "feed:https://www.telangana.gov.in/news/press-releases/2026/12/honble-cm-sri-a-revanth-reddy-participates-in-india-today-telangana-roundtable-on-the-road-ahead-for-telangana-in-hyderabad/",
-      "feed:https://www.telangana.gov.in/news/press-releases/2026/12/honble-cm-sri-a-revanth-reddy-participates-in-christmas-2026-celebrations-organised-by-the-telangana-government-at-hmda-grounds-beside-prasads-imax-hyd/",
-      "feed:https://www.telangana.gov.in/news/press-releases/2026/12/%e0%b0%b9%e0%b1%88%e0%b0%a6%e0%b0%b0%e0%b0%be%e0%b0%ac%e0%b0%be%e0%b0%a6%e0%b1%8d%e0%b0%b2%e0%b1%8b%e0%b0%a8%e0%b0%bf-%e0%b0%97%e0%b0%9a%e0%b1%8d%e0%b0%9a%e0%b0%bf%e0%b0%ac%e0%b1%8c%e0%b0%b2/",
-      "feed:https://www.telangana.gov.in/videos/2026/12/honble-cm-sri-a-revanth-reddy-participates-in-the-valedictory-ceremony-of-the-special-foundation-course-for-all-india-services-ais-officers-at-dasarathi-hall-mcr-hrd-institute-hyd-2/",
-      "feed:https://www.telangana.gov.in/videos/2026/12/%e0%b0%ad%e0%b0%be%e0%b0%b0%e0%b0%a4-%e0%b0%b0%e0%b0%be%e0%b0%b7%e0%b1%8d%e0%b0%9f%e0%b1%8d%e0%b0%b0%e0%b0%aa%e0%b0%a4%e0%b0%bf-%e0%b0%b6%e0%b1%8d%e0%b0%b0%e0%b1%80%e0%b0%ae%e0%b0%a4%e0%b0%bf-2/",
-      "feed:https://www.telangana.gov.in/videos/2026/12/honble-cm-sri-a-revanth-reddy-participates-in-christmas-2026-celebrations-organised-by-the-telangana-government-at-hmda-grounds-beside-prasads-imax-hyd-2/",
-      "feed:https://www.telangana.gov.in/videos/2026/12/honble-cm-sri-a-revanth-reddy-participates-in-india-today-telangana-roundtable-on-the-road-ahead-for-telangana-in-hyderabad-2/",
-      "feed:https://www.telangana.gov.in/videos/2026/12/%e0%b0%b9%e0%b1%88%e0%b0%a6%e0%b0%b0%e0%b0%be%e0%b0%ac%e0%b0%be%e0%b0%a6%e0%b1%8d%e0%b0%b2%e0%b1%8b%e0%b0%a8%e0%b0%bf-%e0%b0%97%e0%b0%9a%e0%b1%8d%e0%b0%9a%e0%b0%bf%e0%b0%ac%e0%b1%8c%e0%b0%b2-2/",
       "page:https://irdai.gov.in/documents/37343/366347/%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A5%87%E0%A4%B8+%E0%A4%B5%E0%A4%BF%E0%A4%9C%E0%A5%8D%E0%A4%9E%E0%A4%AA%E0%A5%8D%E0%A4%A4%E0%A4%BF+-+%E0%A4%B2%E0%A5%8B%E0%A4%95+%E0%A4%AC%E0%A5%80%E0%A4%AE%E0%A4%BE+%E0%A4%B0%E0%A4%9C%E0%A4%BF%E0%A4%B8%E0%A5%8D%E0%A4%9F%E0%A5%8D%E0%A4%B0%E0%A5%80+%28%E0%A4%AA%E0%A5%80%E0%A4%86%E0%A4%88%E0%A4%86%E0%A4%B0%29+%E0%A4%AA%E0%A4%B0+%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%A4%E0%A4%BF%E0%A4%B8%E0%A5%82%E0%A4%9A%E0%A4%A8%E0%A4%BE+%28%E0%A4%AB%E0%A5%80%E0%A4%A1%E0%A4%AC%E0%A5%88%E0%A4%95%29+%E0%A4%95%E0%A5%87+%E0%A4%B8%E0%A4%82%E0%A4%AC%E0%A4%82%E0%A4%A7+%E0%A4%AE%E0%A5%87%E0%A4%82+%E0%A4%85%E0%A4%A8%E0%A5%81%E0%A4%B8%E0%A5%8D%E0%A4%AE%E0%A4%BE%E0%A4%B0%E0%A4%95+_+Press+Release+-+Reminder+on+Public+Insurance+Registry+%28PIR%29+Feedback.pdf/e8d45c02-062d-eaa2-4c6c-06c096b01a75",
       "page:https://irdai.gov.in/documents/37343/366347/%E0%A4%B5%E0%A4%BF%E0%A4%A4%E0%A4%B0%E0%A4%A3+%E0%A4%B8%E0%A5%81%E0%A4%A7%E0%A4%BE%E0%A4%B0%E0%A5%8B%E0%A4%82+%E0%A4%B8%E0%A4%82%E0%A4%AC%E0%A4%82%E0%A4%A7%E0%A5%80+%E0%A4%AA%E0%A4%B0%E0%A4%BE%E0%A4%AE%E0%A4%B0%E0%A5%8D%E0%A4%B6-%E0%A4%AA%E0%A4%A4%E0%A5%8D%E0%A4%B0+%E0%A4%AA%E0%A4%B0+%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%A4%E0%A4%BF%E0%A4%B8%E0%A5%82%E0%A4%9A%E0%A4%A8%E0%A4%BE+%28%E0%A4%AB%E0%A5%80%E0%A4%A1%E0%A4%AC%E0%A5%88%E0%A4%95%29+%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%B8%E0%A5%8D%E0%A4%A4%E0%A5%81%E0%A4%A4+%E0%A4%95%E0%A4%B0%E0%A4%A8%E0%A5%87+%E0%A4%95%E0%A5%87+%E0%A4%B2%E0%A4%BF%E0%A4%8F+%E0%A4%85%E0%A4%82%E0%A4%A4%E0%A4%BF%E0%A4%AE+%E0%A4%A4%E0%A4%BE%E0%A4%B0%E0%A5%80%E0%A4%96+%E0%A4%95%E0%A4%BE+31+%E0%A4%85%E0%A4%95%E0%A5%8D%E0%A4%A4%E0%A5%82%E0%A4%AC%E0%A4%B0+2026+%E0%A4%A4%E0%A4%95+%E0%A4%B8%E0%A4%AE%E0%A4%AF-%E0%A4%B5%E0%A4%BF%E0%A4%B8%E0%A5%8D%E0%A4%A4%E0%A4%BE%E0%A4%B0+_+Extension+of+Last+Date+for+Submission+of+Feedback+on+the+Consultation+Paper+on+Distribution+Reforms+till+31st+October+2026.pdf/3b80fbba-b3e6-937a-bd06-b1dbed936ed2",
       "page:https://irdai.gov.in/documents/37343/366347/%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A5%87%E0%A4%B8+%E0%A4%B5%E0%A4%BF%E0%A4%9C%E0%A5%8D%E0%A4%9E%E0%A4%AA%E0%A5%8D%E0%A4%A4%E0%A4%BF+-+%E0%A4%B8%E0%A4%A6%E0%A4%B8%E0%A5%8D%E0%A4%AF+%28%E0%A4%AC%E0%A5%80%E0%A4%AE%E0%A4%BE%E0%A4%82%E0%A4%95%E0%A4%95%29+%E0%A4%95%E0%A5%87+%E0%A4%B0%E0%A5%82%E0%A4%AA+%E0%A4%AE%E0%A5%87%E0%A4%82+%E0%A4%B6%E0%A5%8D%E0%A4%B0%E0%A5%80+%E0%A4%A6%E0%A4%BF%E0%A4%A8%E0%A5%87%E0%A4%B6+%E0%A4%AA%E0%A4%82%E0%A4%A4+%E0%A4%A6%E0%A5%8D%E0%A4%B5%E0%A4%BE%E0%A4%B0%E0%A4%BE+%E0%A4%95%E0%A4%BE%E0%A4%B0%E0%A5%8D%E0%A4%AF%E0%A4%AD%E0%A4%BE%E0%A4%B0+%E0%A4%97%E0%A5%8D%E0%A4%B0%E0%A4%B9%E0%A4%A3+_+Press+Release+-+Joining+of+Member+%28Actuary%29+-+Shri.+Dinesh+Pant.pdf/213483de-df84-0395-ac23-c276230ffd5e",
@@ -20629,6 +20621,16 @@
       "page:https://irdai.gov.in/documents/37343/366347/%E0%A4%A6%E0%A5%82%E0%A4%B8%E0%A4%B0%E0%A4%BE+%E0%A4%A6%E0%A4%BF%E0%A4%A8+-+%E0%A4%AC%E0%A5%80%E0%A4%AE%E0%A4%BE+%E0%A4%B5%E0%A4%BF%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%AE%E0%A4%A8%E0%A4%95%E0%A4%B0%E0%A5%8D%E0%A4%A4%E0%A4%BE%E0%A4%93%E0%A4%82+%E0%A4%95%E0%A5%87+%E0%A4%8F%E0%A4%B6%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%88+%E0%A4%AB%E0%A5%8B%E0%A4%B0%E0%A4%AE+%28%E0%A4%8F%E0%A4%8F%E0%A4%AB%E0%A4%86%E0%A4%88%E0%A4%86%E0%A4%B0%29+%E0%A4%95%E0%A5%80+21%E0%A4%B5%E0%A5%80%E0%A4%82+%E0%A4%B5%E0%A4%BE%E0%A4%B0%E0%A5%8D%E0%A4%B7%E0%A4%BF%E0%A4%95+%E0%A4%AC%E0%A5%88%E0%A4%A0%E0%A4%95+%E0%A4%94%E0%A4%B0+%E0%A4%B8%E0%A4%AE%E0%A5%8D%E0%A4%AE%E0%A5%87%E0%A4%B2%E0%A4%A8++_+Second+day+-+21st+Annual+Meeting+and+Conference+of+the+Asian+Forum+of+Insurance+Regulators+%28AFIR%29.pdf/9819dbbd-8720-267f-2edc-3295699e5f86",
       "page:https://irdai.gov.in/documents/37343/366347/%E0%A4%AE%E0%A5%87%E0%A4%B8%E0%A4%B0%E0%A5%8D%E0%A4%B8+%E0%A4%87%E0%A4%82%E0%A4%A1%E0%A4%BF%E0%A4%AF%E0%A4%BE+%E0%A4%AB%E0%A4%B8%E0%A5%8D%E0%A4%9F+%E0%A4%B2%E0%A4%BE%E0%A4%87%E0%A4%AB+%E0%A4%87%E0%A4%82%E0%A4%B6%E0%A5%8D%E0%A4%AF%E0%A5%8B%E0%A4%B0%E0%A5%87%E0%A4%82%E0%A4%B8+%E0%A4%95%E0%A4%82%E0%A4%AA%E0%A4%A8%E0%A5%80+%E0%A4%B2%E0%A4%BF%E0%A4%AE%E0%A4%BF%E0%A4%9F%E0%A5%87%E0%A4%A1+%E0%A4%94%E0%A4%B0+%E0%A4%AE%E0%A5%87%E0%A4%B8%E0%A4%B0%E0%A5%8D%E0%A4%B8+%E0%A4%8F%E0%A4%9A%E0%A4%A1%E0%A5%80%E0%A4%8F%E0%A4%AB%E0%A4%B8%E0%A5%80+%E0%A4%B8%E0%A5%87%E0%A4%B2%E0%A5%8D%E0%A4%B8+%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%BE%E0%A4%87%E0%A4%B5%E0%A5%87%E0%A4%9F+%E0%A4%B2%E0%A4%BF%E0%A4%AE%E0%A4%BF%E0%A4%9F%E0%A5%87%E0%A4%A1+%E0%A4%95%E0%A5%87+%E0%A4%AE%E0%A4%BE%E0%A4%AE%E0%A4%B2%E0%A5%8B%E0%A4%82+%E0%A4%AE%E0%A5%87%E0%A4%82+%E0%A4%86%E0%A4%A6%E0%A5%87%E0%A4%B6+_+Orders+in+the+matter+of+Ms+India+First+Life+Insurance+Company+Ltd.+and+Ms+HDFC+Sales+Private+Limited.pdf/9fefb510-0276-65f2-8e8a-c7c056bb70e9",
       "page:https://irdai.gov.in/documents/37343/366347/%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A5%87%E0%A4%B8+%E0%A4%B5%E0%A4%BF%E0%A4%9C%E0%A5%8D%E0%A4%9E%E0%A4%AA%E0%A5%8D%E0%A4%A4%E0%A4%BF+%E0%A4%AE%E0%A5%88%E0%A4%B8%E0%A4%B0%E0%A5%8D%E0%A4%B8+%E0%A4%AC%E0%A4%9C%E0%A4%BE%E0%A4%9C+%E0%A4%9C%E0%A4%A8%E0%A4%B0%E0%A4%B2+%E0%A4%87%E0%A4%82%E0%A4%B6%E0%A5%8D%E0%A4%AF%E0%A5%8B%E0%A4%B0%E0%A5%87%E0%A4%82%E0%A4%B8+%E0%A4%95%E0%A5%87+%E0%A4%AE%E0%A4%BE%E0%A4%AE%E0%A4%B2%E0%A5%87+%E0%A4%AE%E0%A5%87%E0%A4%82+%E0%A4%86%E0%A4%A6%E0%A5%87%E0%A4%B6++++Press+release+Order+in+the+matter+of+Ms+Bajaj+General+Insurance.pdf/77c25e87-299b-71d5-d241-0689a2892a8f",
+      "feed:https://www.telangana.gov.in/news/press-releases/2026/12/%e0%b0%ae%e0%b1%81%e0%b0%96%e0%b1%8d%e0%b0%af%e0%b0%ae%e0%b0%82%e0%b0%a4%e0%b1%8d%e0%b0%b0%e0%b0%bf-%e0%b0%b6%e0%b1%8d%e0%b0%b0%e0%b1%80-%e0%b0%8e-%e0%b0%b0%e0%b1%87%e0%b0%b5%e0%b0%82%e0%b0%a4-7/",
+      "feed:https://www.telangana.gov.in/news/press-releases/2026/12/%e0%b0%ad%e0%b0%be%e0%b0%b0%e0%b0%a4-%e0%b0%b0%e0%b0%be%e0%b0%b7%e0%b1%8d%e0%b0%9f%e0%b1%8d%e0%b0%b0%e0%b0%aa%e0%b0%a4%e0%b0%bf-%e0%b0%b6%e0%b1%8d%e0%b0%b0%e0%b1%80%e0%b0%ae%e0%b0%a4%e0%b0%bf/",
+      "feed:https://www.telangana.gov.in/news/press-releases/2026/12/honble-cm-sri-a-revanth-reddy-participates-in-india-today-telangana-roundtable-on-the-road-ahead-for-telangana-in-hyderabad/",
+      "feed:https://www.telangana.gov.in/news/press-releases/2026/12/honble-cm-sri-a-revanth-reddy-participates-in-christmas-2026-celebrations-organised-by-the-telangana-government-at-hmda-grounds-beside-prasads-imax-hyd/",
+      "feed:https://www.telangana.gov.in/news/press-releases/2026/12/%e0%b0%b9%e0%b1%88%e0%b0%a6%e0%b0%b0%e0%b0%be%e0%b0%ac%e0%b0%be%e0%b0%a6%e0%b1%8d%e0%b0%b2%e0%b1%8b%e0%b0%a8%e0%b0%bf-%e0%b0%97%e0%b0%9a%e0%b1%8d%e0%b0%9a%e0%b0%bf%e0%b0%ac%e0%b1%8c%e0%b0%b2/",
+      "feed:https://www.telangana.gov.in/videos/2026/12/honble-cm-sri-a-revanth-reddy-participates-in-the-valedictory-ceremony-of-the-special-foundation-course-for-all-india-services-ais-officers-at-dasarathi-hall-mcr-hrd-institute-hyd-2/",
+      "feed:https://www.telangana.gov.in/videos/2026/12/%e0%b0%ad%e0%b0%be%e0%b0%b0%e0%b0%a4-%e0%b0%b0%e0%b0%be%e0%b0%b7%e0%b1%8d%e0%b0%9f%e0%b1%8d%e0%b0%b0%e0%b0%aa%e0%b0%a4%e0%b0%bf-%e0%b0%b6%e0%b1%8d%e0%b0%b0%e0%b1%80%e0%b0%ae%e0%b0%a4%e0%b0%bf-2/",
+      "feed:https://www.telangana.gov.in/videos/2026/12/honble-cm-sri-a-revanth-reddy-participates-in-christmas-2026-celebrations-organised-by-the-telangana-government-at-hmda-grounds-beside-prasads-imax-hyd-2/",
+      "feed:https://www.telangana.gov.in/videos/2026/12/honble-cm-sri-a-revanth-reddy-participates-in-india-today-telangana-roundtable-on-the-road-ahead-for-telangana-in-hyderabad-2/",
+      "feed:https://www.telangana.gov.in/videos/2026/12/%e0%b0%b9%e0%b1%88%e0%b0%a6%e0%b0%b0%e0%b0%be%e0%b0%ac%e0%b0%be%e0%b0%a6%e0%b1%8d%e0%b0%b2%e0%b1%8b%e0%b0%a8%e0%b0%bf-%e0%b0%97%e0%b0%9a%e0%b1%8d%e0%b0%9a%e0%b0%bf%e0%b0%ac%e0%b1%8c%e0%b0%b2-2/",
       "feed:http://www.presidentofindia.gov.in/speeches/bhaarata-kai-raasatarapatai-saraimatai-daraaupadai-mauramau-kaa-daivayaangajanaon-kae-0",
       "feed:http://www.presidentofindia.gov.in/speeches/address-honble-president-india-smt-droupadi-murmu-occasion-call-officer-trainees-indian-8",
       "feed:http://www.presidentofindia.gov.in/speeches/bhaarata-kai-raasatarapatai-saraimatai-daraaupadai-mauramau-kaa-varasa-2025-kae",
@@ -21064,7 +21066,11 @@
       "pib:2355442",
       "gazette:CG-TL-E-26122026-279081"
     ],
-    "source_failures": {},
+    "source_failures": {
+      "IRDAI": {
+        "count": 1
+      }
+    },
     "sources": [
       "CCI",
       "CERT-In",
@@ -21157,13 +21163,6 @@
     "nano-banana-pro-preview": "2026-12-08T05:20:02.404319+00:00"
   },
   "handled": [
-    "1797503400685",
-    "1797510470502",
-    "1797520550655",
-    "1797527237507",
-    "1797530994853",
-    "1797574014553",
-    "1797575737093",
     "1797581025631",
     "1797581172435",
     "1797582423051",
@@ -25722,13 +25721,11 @@
     "1797211832350",
     "1797852564287",
     "1798182300278",
-    "1798189770541",
-    "1798191552322",
     "1798192817685",
-    "1798195920921",
     "1798204500634",
-    "1798207216580",
     "1798213934418",
+    "1798183342111",
+    "1798268292792",
     "1750840795868",
     "1752163200631",
     "1752580800211",
@@ -26935,9 +26932,9 @@
     "1798116354918",
     "1798134848291",
     "1798173959580",
-    "1798183342111",
     "1798185137448",
     "1798185605753",
+    "1798185807107",
     "1798185887625",
     "1798185960321",
     "1798186204842",
@@ -26950,13 +26947,16 @@
     "1798189523554",
     "1798189747079",
     "1798189770238",
+    "1798189770541",
     "1798189864795",
     "1798190400425",
+    "1798191552322",
     "1798193206647",
     "1798194346440",
     "1798195140061",
     "1798195572673",
     "1798195788187",
+    "1798195920921",
     "1798196056796",
     "1798196533751",
     "1798196547952",
@@ -26981,6 +26981,7 @@
     "1798204658437",
     "1798205655489",
     "1798206823802",
+    "1798207216580",
     "1798207440794",
     "1798208967967",
     "1798209011088",
@@ -27049,10 +27050,15 @@
     "1798262837932",
     "1798263501169",
     "1798263977523",
+    "1798264070127",
+    "1798264934792",
     "1798265955043",
     "1798266285543",
     "1798267620910",
-    "1798268292792",
+    "1798269000804",
+    "1798269180861",
+    "1798269393726",
+    "1798269598037",
     "2344201",
     "2344284",
     "2344307",
@@ -27158,8 +27164,8 @@
     "2354942",
     "2354961"
   ],
-  "last_digest_hour": "2026-12-26T12",
-  "last_success": "2026-12-26T07:16:22.901587+00:00",
+  "last_digest_hour": "2026-12-26T13",
+  "last_success": "2026-12-26T07:31:53.936970+00:00",
   "national": {
     "alerted": [
       {
@@ -37857,7 +37863,7 @@
         "NPCI": "2026-12-26T03:18:11.211730+00:00"
       }
     },
-    "last_run": "2026-12-26T07:17:30.191098+00:00",
+    "last_run": "2026-12-26T07:33:12.880218+00:00",
     "pib_mark": 2355442,
     "seen": [
       "gazette:CG-WB-E-11122026-278630",
@@ -42235,21 +42241,21 @@
     "microsoft service status": 1797260489873,
     "mistral ai": 1797940842600,
     "naukri": 1798017000592,
-    "news: big tech platforms": 1798268292792,
+    "news: big tech platforms": 1798269180861,
     "news: consumer internet india": 1798253035459,
-    "news: global ai": 1798262153192,
-    "news: global chips": 1798266285543,
+    "news: global ai": 1798269000804,
+    "news: global chips": 1798269598037,
     "news: global it services": 1798194600880,
     "news: india ai deeptech": 1798267620910,
     "news: india edtech gaming": 1798253280886,
-    "news: india fintech": 1798256028048,
-    "news: india semiconductors": 1798266285543,
+    "news: india fintech": 1798269393726,
+    "news: india semiconductors": 1798269598037,
     "news: india tech policy": 1798268292792,
     "news: india telecom": 1798263501169,
-    "news: indian it majors": 1798262837932,
+    "news: indian it majors": 1798264070127,
     "news: indian it midcaps": 1798251572277,
     "news: pib releases": 1790159940641,
-    "news: tech leaders": 1798258666374,
+    "news: tech leaders": 1798269000804,
     "nvidia": 1797267657467,
     "nvidia blog": 1797526835953,
     "openai": 1797984000913,
@@ -42276,7 +42282,9 @@
     "zoho": 1798134848291
   },
   "source_health": {
-    "down": {}
+    "down": {
+      "REG NPCI": "2026-12-26T07:31:49.473663+00:00"
+    }
   },
   "starlink_faq": {
     "articles": {
@@ -56463,7 +56471,7 @@
         ]
       }
     },
-    "at": "2026-12-26T12:48:37.657677+05:30",
+    "at": "2026-12-26T13:05:13.413067+05:30",
     "missing": {},
     "pending": []
   },
@@ -56486,7 +56494,7 @@
       "e-Gazette - MHA extraordinary",
       "e-Gazette - MeitY"
     ],
-    "last_server_run": "2026-12-26T07:16:24.325147+00:00",
+    "last_server_run": "2026-12-26T07:31:55.196759+00:00",
     "pages": {
       "https://www.enforcementdirectorate.gov.in/performance/performance-summary/": {
         "checked": "2026-12-26T06:03:34.927616+00:00",
@@ -60098,44 +60106,6 @@
   },
   "x_test": {
     "alerted": [
-      {
-        "at": "2026-12-21T04:47:51.797378+00:00",
-        "headline": "Supreme Court rules notional promotion cannot be ordered without junior's promotion",
-        "url": "https://x.com/verdictum_in/status/2134871195103416534",
-        "words": [
-          "1392",
-          "1628135",
-          "2026",
-          "any",
-          "benefits",
-          "can",
-          "court",
-          "during",
-          "employee",
-          "https",
-          "insc",
-          "junior",
-          "notional",
-          "officer",
-          "ordered",
-          "ors",
-          "pandey",
-          "pradesh",
-          "promotion",
-          "ramji",
-          "source",
-          "state",
-          "supreme",
-          "tenure",
-          "there",
-          "utm",
-          "uttar",
-          "verdictum",
-          "whatsapp",
-          "when",
-          "www"
-        ]
-      },
       {
         "at": "2026-12-21T04:47:51.797378+00:00",
         "headline": "Rahul Gandhi gives adjournment notice in Parliament over Adivasi rights",
@@ -71581,26 +71551,48 @@
           "two",
           "used"
         ]
+      },
+      {
+        "at": "2026-12-26T07:33:31.622015+00:00",
+        "headline": "IMD predicts above-normal minimum temperatures across most of India this winter",
+        "url": "https://x.com/Indiametdept/status/2136724761959157949",
+        "words": [
+          "2026",
+          "2027",
+          "above",
+          "according",
+          "ahead",
+          "december",
+          "department",
+          "during",
+          "february",
+          "imd",
+          "informed",
+          "latest",
+          "likely",
+          "meteorological",
+          "minimum",
+          "most",
+          "normal",
+          "outlook",
+          "parts",
+          "plan",
+          "stay",
+          "temperature",
+          "temperatures",
+          "than",
+          "updates",
+          "usual",
+          "warmer",
+          "weather",
+          "winter"
+        ]
       }
     ],
     "gazette_scanned": [],
     "health": {},
-    "last_run": "2026-12-26T07:17:39.060102+00:00",
+    "last_run": "2026-12-26T07:33:31.622293+00:00",
     "seen": [
-      "x:2135575821947646199",
-      "x:2135575831959503207",
-      "x:2135576593691209793",
-      "x:2135576600301425043",
-      "x:2135576654575755665",
-      "x:2135576901876122090",
-      "x:2135577140573921654",
-      "x:2135577311848370423",
-      "x:2135577421600702507",
-      "x:2135577610474373227",
-      "x:2135577811826118867",
-      "x:2135577909675069469",
-      "x:2135578062922363195",
-      "x:2135578087777837478",
       "x:2135578443429646689",
       "x:2135578644101943580",
       "x:2135578645108334606",
@@ -74586,7 +74578,21 @@
       "x:2136721142136316233",
       "x:2136721213745750255",
       "x:2136721281173410003",
-      "x:2136721927771472015"
+      "x:2136721927771472015",
+      "x:2136722410229657713",
+      "x:2136722462394007553",
+      "x:2136722729940238736",
+      "x:2136723209601143113",
+      "x:2136723299237609908",
+      "x:2136723327452676246",
+      "x:2136723352018678051",
+      "x:2136723631338357007",
+      "x:2136723955574829365",
+      "x:2136724761959157949",
+      "x:2136725405122105407",
+      "x:2136725407579943006",
+      "x:2136725731124330985",
+      "x:2136725777043583419"
     ],
     "source_failures": {},
     "sources": []
