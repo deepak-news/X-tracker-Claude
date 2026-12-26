@@ -1,6 +1,6 @@
 {
   "ai_last_fail": "2026-12-25T13:02:01.812265+00:00",
-  "ai_last_ok": "2026-12-26T04:03:07.508031+00:00",
+  "ai_last_ok": "2026-12-26T04:18:41.156919+00:00",
   "alerted": [
     {
       "at": "2026-12-17T10:31:42.510396+00:00",
@@ -18051,14 +18051,11 @@
       "CG-DL-E-25122026-279077"
     ],
     "health": {
-      "down": {
-        "President of India": "2026-12-25T21:50:50.942958+00:00"
-      }
+      "down": {}
     },
-    "last_run": "2026-12-26T04:03:14.949572+00:00",
-    "pib_mark": 2355425,
+    "last_run": "2026-12-26T04:18:42.185572+00:00",
+    "pib_mark": 2355426,
     "seen": [
-      "pib:2348472",
       "pib:2348481",
       "pib:2348487",
       "pib:2348494",
@@ -20599,6 +20596,7 @@
       "pib:2355328",
       "pib:2355349",
       "pib:2355405",
+      "site:ai:UN News|https://news.un.org/feed/view/en/story/2026/12/1169056",
       "feed:http://www.presidentofindia.gov.in/speeches/bhaarata-kai-raasatarapatai-saraimatai-daraaupadai-mauramau-kaa-daivayaangajanaon-kae-0",
       "feed:http://www.presidentofindia.gov.in/speeches/address-honble-president-india-smt-droupadi-murmu-occasion-call-officer-trainees-indian-8",
       "feed:http://www.presidentofindia.gov.in/speeches/bhaarata-kai-raasatarapatai-saraimatai-daraaupadai-mauramau-kaa-varasa-2025-kae",
@@ -20609,7 +20607,6 @@
       "feed:http://www.presidentofindia.gov.in/speeches/address-honble-president-india-smt-droupadi-murmu-31st-convocation-pondicherry-university",
       "feed:http://www.presidentofindia.gov.in/speeches/address-honble-president-india-smt-droupadi-murmu-2-nd-convocation-ceremony-english-and",
       "feed:http://www.presidentofindia.gov.in/speeches/bhaarata-kai-raasatarapatai-saraimatai-daraaupadai-mauramau-kaa-athavaen-khaelao-indaiyaa",
-      "site:ai:UN News|https://news.un.org/feed/view/en/story/2026/12/1169056",
       "page:https://irdai.gov.in/documents/37343/366347/%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A5%87%E0%A4%B8+%E0%A4%B5%E0%A4%BF%E0%A4%9C%E0%A5%8D%E0%A4%9E%E0%A4%AA%E0%A5%8D%E0%A4%A4%E0%A4%BF+-+%E0%A4%B2%E0%A5%8B%E0%A4%95+%E0%A4%AC%E0%A5%80%E0%A4%AE%E0%A4%BE+%E0%A4%B0%E0%A4%9C%E0%A4%BF%E0%A4%B8%E0%A5%8D%E0%A4%9F%E0%A5%8D%E0%A4%B0%E0%A5%80+%28%E0%A4%AA%E0%A5%80%E0%A4%86%E0%A4%88%E0%A4%86%E0%A4%B0%29+%E0%A4%AA%E0%A4%B0+%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%A4%E0%A4%BF%E0%A4%B8%E0%A5%82%E0%A4%9A%E0%A4%A8%E0%A4%BE+%28%E0%A4%AB%E0%A5%80%E0%A4%A1%E0%A4%AC%E0%A5%88%E0%A4%95%29+%E0%A4%95%E0%A5%87+%E0%A4%B8%E0%A4%82%E0%A4%AC%E0%A4%82%E0%A4%A7+%E0%A4%AE%E0%A5%87%E0%A4%82+%E0%A4%85%E0%A4%A8%E0%A5%81%E0%A4%B8%E0%A5%8D%E0%A4%AE%E0%A4%BE%E0%A4%B0%E0%A4%95+_+Press+Release+-+Reminder+on+Public+Insurance+Registry+%28PIR%29+Feedback.pdf/e8d45c02-062d-eaa2-4c6c-06c096b01a75",
       "page:https://irdai.gov.in/documents/37343/366347/%E0%A4%B5%E0%A4%BF%E0%A4%A4%E0%A4%B0%E0%A4%A3+%E0%A4%B8%E0%A5%81%E0%A4%A7%E0%A4%BE%E0%A4%B0%E0%A5%8B%E0%A4%82+%E0%A4%B8%E0%A4%82%E0%A4%AC%E0%A4%82%E0%A4%A7%E0%A5%80+%E0%A4%AA%E0%A4%B0%E0%A4%BE%E0%A4%AE%E0%A4%B0%E0%A5%8D%E0%A4%B6-%E0%A4%AA%E0%A4%A4%E0%A5%8D%E0%A4%B0+%E0%A4%AA%E0%A4%B0+%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%A4%E0%A4%BF%E0%A4%B8%E0%A5%82%E0%A4%9A%E0%A4%A8%E0%A4%BE+%28%E0%A4%AB%E0%A5%80%E0%A4%A1%E0%A4%AC%E0%A5%88%E0%A4%95%29+%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%B8%E0%A5%8D%E0%A4%A4%E0%A5%81%E0%A4%A4+%E0%A4%95%E0%A4%B0%E0%A4%A8%E0%A5%87+%E0%A4%95%E0%A5%87+%E0%A4%B2%E0%A4%BF%E0%A4%8F+%E0%A4%85%E0%A4%82%E0%A4%A4%E0%A4%BF%E0%A4%AE+%E0%A4%A4%E0%A4%BE%E0%A4%B0%E0%A5%80%E0%A4%96+%E0%A4%95%E0%A4%BE+31+%E0%A4%85%E0%A4%95%E0%A5%8D%E0%A4%A4%E0%A5%82%E0%A4%AC%E0%A4%B0+2026+%E0%A4%A4%E0%A4%95+%E0%A4%B8%E0%A4%AE%E0%A4%AF-%E0%A4%B5%E0%A4%BF%E0%A4%B8%E0%A5%8D%E0%A4%A4%E0%A4%BE%E0%A4%B0+_+Extension+of+Last+Date+for+Submission+of+Feedback+on+the+Consultation+Paper+on+Distribution+Reforms+till+31st+October+2026.pdf/3b80fbba-b3e6-937a-bd06-b1dbed936ed2",
       "page:https://irdai.gov.in/documents/37343/366347/%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A5%87%E0%A4%B8+%E0%A4%B5%E0%A4%BF%E0%A4%9C%E0%A5%8D%E0%A4%9E%E0%A4%AA%E0%A5%8D%E0%A4%A4%E0%A4%BF+-+%E0%A4%B8%E0%A4%A6%E0%A4%B8%E0%A5%8D%E0%A4%AF+%28%E0%A4%AC%E0%A5%80%E0%A4%AE%E0%A4%BE%E0%A4%82%E0%A4%95%E0%A4%95%29+%E0%A4%95%E0%A5%87+%E0%A4%B0%E0%A5%82%E0%A4%AA+%E0%A4%AE%E0%A5%87%E0%A4%82+%E0%A4%B6%E0%A5%8D%E0%A4%B0%E0%A5%80+%E0%A4%A6%E0%A4%BF%E0%A4%A8%E0%A5%87%E0%A4%B6+%E0%A4%AA%E0%A4%82%E0%A4%A4+%E0%A4%A6%E0%A5%8D%E0%A4%B5%E0%A4%BE%E0%A4%B0%E0%A4%BE+%E0%A4%95%E0%A4%BE%E0%A4%B0%E0%A5%8D%E0%A4%AF%E0%A4%AD%E0%A4%BE%E0%A4%B0+%E0%A4%97%E0%A5%8D%E0%A4%B0%E0%A4%B9%E0%A4%A3+_+Press+Release+-+Joining+of+Member+%28Actuary%29+-+Shri.+Dinesh+Pant.pdf/213483de-df84-0395-ac23-c276230ffd5e",
@@ -21057,14 +21054,10 @@
       "site:ai:ISRO|https://www.isro.gov.in/functional_validation_of_Crew_Module_Uprighting_System_for_GaganyaanG1_Mission.html",
       "site:ai:UN News|https://news.un.org/feed/view/en/story/2026/12/1169074",
       "site:ai:ISRO|https://www.isro.gov.in/Achievements_of_Department_of_Space_2026.html",
-      "pib:2355425"
+      "pib:2355425",
+      "pib:2355426"
     ],
-    "source_failures": {
-      "President of India": {
-        "count": 3,
-        "until": "2026-12-26T04:17:43.606336+00:00"
-      }
-    },
+    "source_failures": {},
     "sources": [
       "CCI",
       "CERT-In",
@@ -25713,10 +25706,17 @@
     "1798171200531",
     "1798171273898",
     "1798191552322",
-    "1798245000016",
-    "1798248100207",
     "1798250280622",
     "1798253280825",
+    "1798171410661",
+    "1798171430519",
+    "1798171490573",
+    "1798171502764",
+    "1798171855179",
+    "1798171883175",
+    "1798172137482",
+    "1798207216580",
+    "1798213934418",
     "1750840795868",
     "1752163200631",
     "1752580800211",
@@ -26922,13 +26922,6 @@
     "1798115780246",
     "1798116354918",
     "1798134848291",
-    "1798171410661",
-    "1798171430519",
-    "1798171490573",
-    "1798171502764",
-    "1798171855179",
-    "1798171883175",
-    "1798172137482",
     "1798173000912",
     "1798173169864",
     "1798173959580",
@@ -27002,7 +26995,6 @@
     "1798204658437",
     "1798205655489",
     "1798206823802",
-    "1798207216580",
     "1798207440794",
     "1798208967967",
     "1798209011088",
@@ -27015,7 +27007,6 @@
     "1798212827555",
     "1798212949383",
     "1798213920599",
-    "1798213934418",
     "1798215263852",
     "1798216401453",
     "1798217931162",
@@ -27035,9 +27026,11 @@
     "1798243200671",
     "1798244220257",
     "1798244319778",
+    "1798245000016",
     "1798246052110",
     "1798246819532",
     "1798246949784",
+    "1798248100207",
     "1798248605604",
     "1798248840998",
     "1798249250424",
@@ -27159,7 +27152,7 @@
     "2354961"
   ],
   "last_digest_hour": "2026-12-26T09",
-  "last_success": "2026-12-26T04:01:57.670922+00:00",
+  "last_success": "2026-12-26T04:16:25.727440+00:00",
   "national": {
     "alerted": [
       {
@@ -37858,10 +37851,9 @@
         "President of India": "2026-12-25T22:03:45.792351+00:00"
       }
     },
-    "last_run": "2026-12-26T04:03:03.022012+00:00",
-    "pib_mark": 2355425,
+    "last_run": "2026-12-26T04:18:20.836883+00:00",
+    "pib_mark": 2355426,
     "seen": [
-      "gazette:CG-MH-E-11122026-278612",
       "gazette:CG-CG-E-11122026-278616",
       "gazette:CG-DL-E-11122026-278614",
       "gazette:CG-DL-E-11122026-278615",
@@ -40860,7 +40852,8 @@
       "site:ai:ISRO|https://www.isro.gov.in/Achievements_of_Department_of_Space_2026.html",
       "site:ai:ISRO|https://www.isro.gov.in/functional_validation_of_Crew_Module_Uprighting_System_for_GaganyaanG1_Mission.html",
       "site:ai:UN News|https://news.un.org/feed/view/en/story/2026/12/1169074",
-      "pib:2355425"
+      "pib:2355425",
+      "pib:2355426"
     ],
     "source_failures": {
       "NPCI": {
@@ -42281,9 +42274,7 @@
     "zoho": 1798134848291
   },
   "source_health": {
-    "down": {
-      "REG NPCI": "2026-12-26T03:16:21.048438+00:00"
-    }
+    "down": {}
   },
   "starlink_faq": {
     "articles": {
@@ -56470,7 +56461,7 @@
         ]
       }
     },
-    "at": "2026-12-26T09:34:00.588748+05:30",
+    "at": "2026-12-26T09:49:48.384926+05:30",
     "missing": {},
     "pending": []
   },
@@ -56493,7 +56484,7 @@
       "e-Gazette - MHA extraordinary",
       "e-Gazette - MeitY"
     ],
-    "last_server_run": "2026-12-26T04:01:58.836927+00:00",
+    "last_server_run": "2026-12-26T04:16:27.173527+00:00",
     "pages": {
       "https://www.enforcementdirectorate.gov.in/performance/performance-summary/": {
         "checked": "2026-12-26T03:47:55.520797+00:00",
@@ -60105,45 +60096,6 @@
   },
   "x_test": {
     "alerted": [
-      {
-        "at": "2026-12-20T13:48:40.381805+00:00",
-        "headline": "Supreme Court forms panel headed by Justice Chelameswar to inquire into Vantara.",
-        "url": "https://x.com/verdictum_in/status/2134644389607579866",
-        "words": [
-          "1628134",
-          "ambani",
-          "anant",
-          "animals",
-          "cannot",
-          "chelameswar",
-          "commission",
-          "constitutes",
-          "court",
-          "disclosure",
-          "employees",
-          "foundation",
-          "headed",
-          "https",
-          "inquire",
-          "into",
-          "justice",
-          "karanartham",
-          "ndas",
-          "panel",
-          "report",
-          "restrain",
-          "sit",
-          "source",
-          "supreme",
-          "truthful",
-          "union",
-          "utm",
-          "vantara",
-          "verdictum",
-          "viramah",
-          "www"
-        ]
-      },
       {
         "at": "2026-12-20T15:03:28.676399+00:00",
         "headline": "PM Modi highlights 8 percent growth rate and 50 crore people out of poverty",
@@ -71532,20 +71484,40 @@
         "headline": "Opposition criticizes government over new ten kilogram LPG cylinder pricing",
         "url": "https://x.com/Jairam_Ramesh/status/2136666119335538827",
         "words": []
+      },
+      {
+        "at": "2026-12-26T04:18:31.106575+00:00",
+        "headline": "Karnataka High Court permits Prajwal Revanna to recall witnesses in rape case",
+        "url": "https://x.com/LiveLawIndia/status/2136673746354401573",
+        "words": [
+          "564081",
+          "another",
+          "case",
+          "court",
+          "cross",
+          "examination",
+          "high",
+          "https",
+          "karnataka",
+          "livelaw",
+          "permits",
+          "permitted",
+          "plumbermushi",
+          "prajwal",
+          "rape",
+          "recall",
+          "revanna",
+          "two",
+          "victim",
+          "witness",
+          "www"
+        ]
       }
     ],
     "gazette_scanned": [],
     "health": {},
-    "last_run": "2026-12-26T04:03:08.454324+00:00",
+    "last_run": "2026-12-26T04:18:31.106842+00:00",
     "seen": [
-      "x:2135405370109739225",
-      "x:2135405747790049500",
-      "x:2135406003961442444",
-      "x:2135406096496071103",
-      "x:2135406144739037227",
-      "x:2135406320253911490",
-      "x:2135406464965697985",
-      "x:2135407140848501043",
       "x:2135407676695986545",
       "x:2135407924503797939",
       "x:2135408008377311299",
@@ -74537,7 +74509,15 @@
       "x:2136671635331756240",
       "x:2136672269342593370",
       "x:2136672736558903635",
-      "x:2136672891672621248"
+      "x:2136672891672621248",
+      "x:2136673356154015932",
+      "x:2136673362780750100",
+      "x:2136673372364849424",
+      "x:2136673641865892274",
+      "x:2136673683771191427",
+      "x:2136673746354401573",
+      "x:2136674640739360801",
+      "x:2136675872652362112"
     ],
     "source_failures": {},
     "sources": []
