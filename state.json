@@ -1,22 +1,7 @@
 {
   "ai_last_fail": "2026-12-27T08:31:49.260322+00:00",
-  "ai_last_ok": "2026-12-27T19:16:25.084445+00:00",
+  "ai_last_ok": "2026-12-27T19:34:22.048875+00:00",
   "alerted": [
-    {
-      "at": "2026-12-17T17:31:52.394597+00:00",
-      "handle": "News: Global AI",
-      "headline": "Neuralix develops 10-billion-parameter AI model for Army",
-      "tier": 0,
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNWnhlZWxiLS1zZXVIOW95WEFnWjBiamlHcjdpWURLU3lEWXNiTnhwSFJ4YUx4cTdKYi1zaHB2QzIzdVd3Q25aeXpaUHg3UWZ1WGZOVUlOU0Fkam9jSmxJLWkzQS01ZVRvOVBNZXB5THA2VV9PNS01X3hrTW8tR2lPQ0ZmdDJ6RF9EY05qQ1NZTl9nVG1fcjM3V2c5WGZKWVJBemI3THRIakdiUHJNLURXVWtFZzg?oc=5",
-      "words": [
-        "army",
-        "billion",
-        "develops",
-        "model",
-        "neuralix",
-        "parameter"
-      ]
-    },
     {
       "at": "2026-12-17T17:31:52.394597+00:00",
       "handle": "News: Global AI",
@@ -7494,6 +7479,22 @@
         "indigenous",
         "services",
         "shift"
+      ]
+    },
+    {
+      "at": "2026-12-27T19:31:51.771863+00:00",
+      "handle": "News: India tech policy",
+      "headline": "Ashwini Vaishnaw says privacy laws need rethinking in AI era",
+      "tier": 0,
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQMXBsRW1wdXhPOHV0ZVZxV2MtQzFVQ0FtYmdBay1lWUY1enp0enBmVGpDUk1Kc1doMlRVdmRxcTZqUkd0T3RXYzFLa1Q2RHhqckZhbVJrWHlkZ1hTLXBSUXVzRFdGM0xhT0FfNERBV3dMQ3N6UHEtYm9jUGgzQmEweS1fSEZQNGsybmtGR2s5c1QtRkJLLWtMZXN5ZkdKSXRLZGhHTE83M1A5a29LYWpNZlROTdIBugFBVV95cUxQZ1QxeWFHYVdHNVEwa1JzT3lXdXBqZkhQLV8wOHl4ekluWkoxVUVENVdDT0dMSWxOQnhEMVF2TllMVU9Kd2NoRjhUMjdLZEM0bWlLOFZydjc3SlNWeDdmM0kyMDBmeExCVm9GUWFBQUFEMUtvZ2s2SS16TU5tZ3ZpZk1jY05sSnZvVFUySFdFbFFLQ1JyRVZOamY1dGFRaERCM0NpUTJqSk4zcE5kanhFdndVVzV4Mi0xNGc?oc=5",
+      "words": [
+        "ashwini",
+        "era",
+        "laws",
+        "need",
+        "privacy",
+        "rethink",
+        "vaishnaw"
       ]
     }
   ],
@@ -18066,11 +18067,9 @@
       "CG-DL-E-26122026-279103"
     ],
     "health": {
-      "down": {
-        "IRDAI": "2026-12-27T19:20:12.507828+00:00"
-      }
+      "down": {}
     },
-    "last_run": "2026-12-27T19:20:14.273323+00:00",
+    "last_run": "2026-12-27T19:33:09.056317+00:00",
     "pib_mark": 2355742,
     "seen": [
       "gazette:CG-DL-E-10122026-278577",
@@ -20576,6 +20575,24 @@
       "page:https://www.pmindia.gov.in/en/news_updates/pm-shares-an-article-highlighting-how-indias-growing-integration-with-global-markets-is-opening-new-opportunities-for-manufacturers-exporters-and-businesses",
       "feed:http://www.presidentofindia.gov.in/speeches/bhaarata-kai-raasatarapatai-saraimatai-daraaupadai-mauramau-kaa-daivayaangajanaon-kae-0",
       "page:https://www.pmindia.gov.in/en/news_updates/pm-holds-conversation-with-nepal-prime-minister-balendra-shah-to-review-bilateral-cooperation",
+      "pib:2355606",
+      "pib:2355607",
+      "pib:2355611",
+      "pib:2355616",
+      "pib:2355621",
+      "pib:2355636",
+      "pib:2355634",
+      "pib:2355638",
+      "pib:2355646",
+      "pib:2355643",
+      "pib:2355644",
+      "pib:2355669",
+      "pib:2355702",
+      "pib:2355719",
+      "pib:2355732",
+      "pib:2355733",
+      "pib:2355740",
+      "pib:2355742",
       "page:https://irdai.gov.in/documents/37343/366347/%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A5%87%E0%A4%B8+%E0%A4%B5%E0%A4%BF%E0%A4%9C%E0%A5%8D%E0%A4%9E%E0%A4%AA%E0%A5%8D%E0%A4%A4%E0%A4%BF+-+%E0%A4%B2%E0%A5%8B%E0%A4%95+%E0%A4%AC%E0%A5%80%E0%A4%AE%E0%A4%BE+%E0%A4%B0%E0%A4%9C%E0%A4%BF%E0%A4%B8%E0%A5%8D%E0%A4%9F%E0%A5%8D%E0%A4%B0%E0%A5%80+%28%E0%A4%AA%E0%A5%80%E0%A4%86%E0%A4%88%E0%A4%86%E0%A4%B0%29+%E0%A4%AA%E0%A4%B0+%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%A4%E0%A4%BF%E0%A4%B8%E0%A5%82%E0%A4%9A%E0%A4%A8%E0%A4%BE+%28%E0%A4%AB%E0%A5%80%E0%A4%A1%E0%A4%AC%E0%A5%88%E0%A4%95%29+%E0%A4%95%E0%A5%87+%E0%A4%B8%E0%A4%82%E0%A4%AC%E0%A4%82%E0%A4%A7+%E0%A4%AE%E0%A5%87%E0%A4%82+%E0%A4%85%E0%A4%A8%E0%A5%81%E0%A4%B8%E0%A5%8D%E0%A4%AE%E0%A4%BE%E0%A4%B0%E0%A4%95+_+Press+Release+-+Reminder+on+Public+Insurance+Registry+%28PIR%29+Feedback.pdf/e8d45c02-062d-eaa2-4c6c-06c096b01a75",
       "page:https://irdai.gov.in/documents/37343/366347/%E0%A4%B5%E0%A4%BF%E0%A4%A4%E0%A4%B0%E0%A4%A3+%E0%A4%B8%E0%A5%81%E0%A4%A7%E0%A4%BE%E0%A4%B0%E0%A5%8B%E0%A4%82+%E0%A4%B8%E0%A4%82%E0%A4%AC%E0%A4%82%E0%A4%A7%E0%A5%80+%E0%A4%AA%E0%A4%B0%E0%A4%BE%E0%A4%AE%E0%A4%B0%E0%A5%8D%E0%A4%B6-%E0%A4%AA%E0%A4%A4%E0%A5%8D%E0%A4%B0+%E0%A4%AA%E0%A4%B0+%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%A4%E0%A4%BF%E0%A4%B8%E0%A5%82%E0%A4%9A%E0%A4%A8%E0%A4%BE+%28%E0%A4%AB%E0%A5%80%E0%A4%A1%E0%A4%AC%E0%A5%88%E0%A4%95%29+%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%B8%E0%A5%8D%E0%A4%A4%E0%A5%81%E0%A4%A4+%E0%A4%95%E0%A4%B0%E0%A4%A8%E0%A5%87+%E0%A4%95%E0%A5%87+%E0%A4%B2%E0%A4%BF%E0%A4%8F+%E0%A4%85%E0%A4%82%E0%A4%A4%E0%A4%BF%E0%A4%AE+%E0%A4%A4%E0%A4%BE%E0%A4%B0%E0%A5%80%E0%A4%96+%E0%A4%95%E0%A4%BE+31+%E0%A4%85%E0%A4%95%E0%A5%8D%E0%A4%A4%E0%A5%82%E0%A4%AC%E0%A4%B0+2026+%E0%A4%A4%E0%A4%95+%E0%A4%B8%E0%A4%AE%E0%A4%AF-%E0%A4%B5%E0%A4%BF%E0%A4%B8%E0%A5%8D%E0%A4%A4%E0%A4%BE%E0%A4%B0+_+Extension+of+Last+Date+for+Submission+of+Feedback+on+the+Consultation+Paper+on+Distribution+Reforms+till+31st+October+2026.pdf/3b80fbba-b3e6-937a-bd06-b1dbed936ed2",
       "page:https://irdai.gov.in/documents/37343/366347/%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A5%87%E0%A4%B8+%E0%A4%B5%E0%A4%BF%E0%A4%9C%E0%A5%8D%E0%A4%9E%E0%A4%AA%E0%A5%8D%E0%A4%A4%E0%A4%BF+-+%E0%A4%B8%E0%A4%A6%E0%A4%B8%E0%A5%8D%E0%A4%AF+%28%E0%A4%AC%E0%A5%80%E0%A4%AE%E0%A4%BE%E0%A4%82%E0%A4%95%E0%A4%95%29+%E0%A4%95%E0%A5%87+%E0%A4%B0%E0%A5%82%E0%A4%AA+%E0%A4%AE%E0%A5%87%E0%A4%82+%E0%A4%B6%E0%A5%8D%E0%A4%B0%E0%A5%80+%E0%A4%A6%E0%A4%BF%E0%A4%A8%E0%A5%87%E0%A4%B6+%E0%A4%AA%E0%A4%82%E0%A4%A4+%E0%A4%A6%E0%A5%8D%E0%A4%B5%E0%A4%BE%E0%A4%B0%E0%A4%BE+%E0%A4%95%E0%A4%BE%E0%A4%B0%E0%A5%8D%E0%A4%AF%E0%A4%AD%E0%A4%BE%E0%A4%B0+%E0%A4%97%E0%A5%8D%E0%A4%B0%E0%A4%B9%E0%A4%A3+_+Press+Release+-+Joining+of+Member+%28Actuary%29+-+Shri.+Dinesh+Pant.pdf/213483de-df84-0395-ac23-c276230ffd5e",
@@ -21045,27 +21062,9 @@
       "gazette:CG-DL-E-26122026-279099",
       "gazette:CG-DL-E-26122026-279103",
       "gazette:CG-DL-E-26122026-279102",
-      "pib:2355606",
-      "pib:2355607",
-      "pib:2355611",
-      "pib:2355616",
-      "pib:2355621",
       "page:https://www.pmindia.gov.in/en/news_updates/pms-address-in-the-141st-episode-of-mann-ki-baat",
       "page:https://www.pmindia.gov.in/en/news_updates/pm-condoles-loss-of-lives-in-a-mishap-in-bengaluru-south-district-karnataka",
-      "pib:2355636",
-      "pib:2355634",
-      "pib:2355638",
-      "pib:2355646",
-      "pib:2355643",
-      "pib:2355644",
       "feed:http://www.presidentofindia.gov.in/speeches/bhaarata-kai-raasatarapatai-saraimatai-daraaupadai-mauramau-kaa-paradhaanamantarai-2",
-      "pib:2355669",
-      "pib:2355702",
-      "pib:2355719",
-      "pib:2355732",
-      "pib:2355733",
-      "pib:2355740",
-      "pib:2355742",
       "site:ai:UN News|https://news.un.org/feed/view/en/story/2026/12/1169072",
       "page:https://www.pmindia.gov.in/en/news_updates/pm-chairs-sixth-national-conference-of-chief-secretaries-in-new-delhi",
       "watch:papers:RS|2026-12-28|Papers To Be Laid",
@@ -21074,11 +21073,7 @@
       "watch:lob:RS|2026-12-28|List of Business",
       "watch:papers:LS|2026-12-28|Papers To Be Laid"
     ],
-    "source_failures": {
-      "IRDAI": {
-        "count": 1
-      }
-    },
+    "source_failures": {},
     "sources": [
       "CCI",
       "CERT-In",
@@ -25698,7 +25693,6 @@
     "1798355361062",
     "1798372684338",
     "1798304241440",
-    "1798367238163",
     "1798380093058",
     "1798305779148",
     "1798306200106",
@@ -25740,6 +25734,16 @@
     "1798336089406",
     "1798349484869",
     "1798350201954",
+    "1798317433860",
+    "1798340778705",
+    "1798351979197",
+    "1798360950469",
+    "1798361400228",
+    "1798374395070",
+    "1798381061663",
+    "1798388220651",
+    "1798388649051",
+    "1798389149578",
     "1750840795868",
     "1752163200631",
     "1752580800211",
@@ -26945,7 +26949,6 @@
     "1798283489711",
     "1798283490130",
     "1798283492031",
-    "1798317433860",
     "1798322035034",
     "1798322091288",
     "1798327500110",
@@ -26960,7 +26963,6 @@
     "1798340173734",
     "1798340406718",
     "1798340520596",
-    "1798340778705",
     "1798341248650",
     "1798341394150",
     "1798342396200",
@@ -26977,7 +26979,6 @@
     "1798349971629",
     "1798351677143",
     "1798351759397",
-    "1798351979197",
     "1798352760587",
     "1798353044559",
     "1798353720719",
@@ -26995,8 +26996,6 @@
     "1798359998992",
     "1798360482509",
     "1798360560727",
-    "1798360950469",
-    "1798361400228",
     "1798361411443",
     "1798361515330",
     "1798361957412",
@@ -27006,6 +27005,7 @@
     "1798364194184",
     "1798365706946",
     "1798366582488",
+    "1798367238163",
     "1798367238902",
     "1798367520596",
     "1798368371221",
@@ -27020,7 +27020,6 @@
     "1798372689338",
     "1798372869758",
     "1798374106248",
-    "1798374395070",
     "1798377071595",
     "1798377465039",
     "1798378440671",
@@ -27028,7 +27027,6 @@
     "1798380285288",
     "1798380311190",
     "1798380327403",
-    "1798381061663",
     "1798381147459",
     "1798381560947",
     "1798381740957",
@@ -27038,10 +27036,7 @@
     "1798386112377",
     "1798387200303",
     "1798387227960",
-    "1798388220651",
-    "1798388649051",
     "1798388877579",
-    "1798389149578",
     "1798389173756",
     "1798389356329",
     "1798389540382",
@@ -27172,8 +27167,8 @@
     "2355646",
     "2355669"
   ],
-  "last_digest_hour": "2026-12-28T00",
-  "last_success": "2026-12-27T19:16:26.113635+00:00",
+  "last_digest_hour": "2026-12-28T01",
+  "last_success": "2026-12-27T19:31:51.773100+00:00",
   "national": {
     "alerted": [
       {
@@ -37886,11 +37881,10 @@
     ],
     "health": {
       "down": {
-        "IRDAI": "2026-12-27T19:18:40.271537+00:00",
         "NPCI": "2026-12-27T13:03:10.685987+00:00"
       }
     },
-    "last_run": "2026-12-27T19:18:41.187521+00:00",
+    "last_run": "2026-12-27T19:32:52.111539+00:00",
     "pib_mark": 2355742,
     "seen": [
       "pib:2348713",
@@ -40349,6 +40343,24 @@
       "page:https://www.pmindia.gov.in/en/news_updates/pm-shares-an-article-highlighting-indias-digital-governance-journey-and-citizen-centric-reforms",
       "feed:http://www.presidentofindia.gov.in/speeches/bhaarata-kai-raasatarapatai-saraimatai-daraaupadai-mauramau-kaa-daivayaangajanaon-kae-0",
       "page:https://www.pmindia.gov.in/en/news_updates/pm-holds-conversation-with-nepal-prime-minister-balendra-shah-to-review-bilateral-cooperation",
+      "pib:2355606",
+      "pib:2355607",
+      "pib:2355611",
+      "pib:2355616",
+      "pib:2355621",
+      "pib:2355636",
+      "pib:2355634",
+      "pib:2355638",
+      "pib:2355644",
+      "pib:2355646",
+      "pib:2355643",
+      "pib:2355669",
+      "pib:2355702",
+      "pib:2355719",
+      "pib:2355732",
+      "pib:2355733",
+      "pib:2355740",
+      "pib:2355742",
       "page:https://irdai.gov.in/documents/37343/366347/%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A5%87%E0%A4%B8+%E0%A4%B5%E0%A4%BF%E0%A4%9C%E0%A5%8D%E0%A4%9E%E0%A4%AA%E0%A5%8D%E0%A4%A4%E0%A4%BF+-+%E0%A4%B2%E0%A5%8B%E0%A4%95+%E0%A4%AC%E0%A5%80%E0%A4%AE%E0%A4%BE+%E0%A4%B0%E0%A4%9C%E0%A4%BF%E0%A4%B8%E0%A5%8D%E0%A4%9F%E0%A5%8D%E0%A4%B0%E0%A5%80+%28%E0%A4%AA%E0%A5%80%E0%A4%86%E0%A4%88%E0%A4%86%E0%A4%B0%29+%E0%A4%AA%E0%A4%B0+%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%A4%E0%A4%BF%E0%A4%B8%E0%A5%82%E0%A4%9A%E0%A4%A8%E0%A4%BE+%28%E0%A4%AB%E0%A5%80%E0%A4%A1%E0%A4%AC%E0%A5%88%E0%A4%95%29+%E0%A4%95%E0%A5%87+%E0%A4%B8%E0%A4%82%E0%A4%AC%E0%A4%82%E0%A4%A7+%E0%A4%AE%E0%A5%87%E0%A4%82+%E0%A4%85%E0%A4%A8%E0%A5%81%E0%A4%B8%E0%A5%8D%E0%A4%AE%E0%A4%BE%E0%A4%B0%E0%A4%95+_+Press+Release+-+Reminder+on+Public+Insurance+Registry+%28PIR%29+Feedback.pdf/e8d45c02-062d-eaa2-4c6c-06c096b01a75",
       "page:https://irdai.gov.in/documents/37343/366347/%E0%A4%B5%E0%A4%BF%E0%A4%A4%E0%A4%B0%E0%A4%A3+%E0%A4%B8%E0%A5%81%E0%A4%A7%E0%A4%BE%E0%A4%B0%E0%A5%8B%E0%A4%82+%E0%A4%B8%E0%A4%82%E0%A4%AC%E0%A4%82%E0%A4%A7%E0%A5%80+%E0%A4%AA%E0%A4%B0%E0%A4%BE%E0%A4%AE%E0%A4%B0%E0%A5%8D%E0%A4%B6-%E0%A4%AA%E0%A4%A4%E0%A5%8D%E0%A4%B0+%E0%A4%AA%E0%A4%B0+%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%A4%E0%A4%BF%E0%A4%B8%E0%A5%82%E0%A4%9A%E0%A4%A8%E0%A4%BE+%28%E0%A4%AB%E0%A5%80%E0%A4%A1%E0%A4%AC%E0%A5%88%E0%A4%95%29+%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%B8%E0%A5%8D%E0%A4%A4%E0%A5%81%E0%A4%A4+%E0%A4%95%E0%A4%B0%E0%A4%A8%E0%A5%87+%E0%A4%95%E0%A5%87+%E0%A4%B2%E0%A4%BF%E0%A4%8F+%E0%A4%85%E0%A4%82%E0%A4%A4%E0%A4%BF%E0%A4%AE+%E0%A4%A4%E0%A4%BE%E0%A4%B0%E0%A5%80%E0%A4%96+%E0%A4%95%E0%A4%BE+31+%E0%A4%85%E0%A4%95%E0%A5%8D%E0%A4%A4%E0%A5%82%E0%A4%AC%E0%A4%B0+2026+%E0%A4%A4%E0%A4%95+%E0%A4%B8%E0%A4%AE%E0%A4%AF-%E0%A4%B5%E0%A4%BF%E0%A4%B8%E0%A5%8D%E0%A4%A4%E0%A4%BE%E0%A4%B0+_+Extension+of+Last+Date+for+Submission+of+Feedback+on+the+Consultation+Paper+on+Distribution+Reforms+till+31st+October+2026.pdf/3b80fbba-b3e6-937a-bd06-b1dbed936ed2",
       "page:https://irdai.gov.in/documents/37343/366347/%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A5%87%E0%A4%B8+%E0%A4%B5%E0%A4%BF%E0%A4%9C%E0%A5%8D%E0%A4%9E%E0%A4%AA%E0%A5%8D%E0%A4%A4%E0%A4%BF+-+%E0%A4%B8%E0%A4%A6%E0%A4%B8%E0%A5%8D%E0%A4%AF+%28%E0%A4%AC%E0%A5%80%E0%A4%AE%E0%A4%BE%E0%A4%82%E0%A4%95%E0%A4%95%29+%E0%A4%95%E0%A5%87+%E0%A4%B0%E0%A5%82%E0%A4%AA+%E0%A4%AE%E0%A5%87%E0%A4%82+%E0%A4%B6%E0%A5%8D%E0%A4%B0%E0%A5%80+%E0%A4%A6%E0%A4%BF%E0%A4%A8%E0%A5%87%E0%A4%B6+%E0%A4%AA%E0%A4%82%E0%A4%A4+%E0%A4%A6%E0%A5%8D%E0%A4%B5%E0%A4%BE%E0%A4%B0%E0%A4%BE+%E0%A4%95%E0%A4%BE%E0%A4%B0%E0%A5%8D%E0%A4%AF%E0%A4%AD%E0%A4%BE%E0%A4%B0+%E0%A4%97%E0%A5%8D%E0%A4%B0%E0%A4%B9%E0%A4%A3+_+Press+Release+-+Joining+of+Member+%28Actuary%29+-+Shri.+Dinesh+Pant.pdf/213483de-df84-0395-ac23-c276230ffd5e",
@@ -40863,28 +40875,10 @@
       "gazette:CG-DL-E-26122026-279099",
       "gazette:CG-DL-E-26122026-279102",
       "gazette:CG-DL-E-26122026-279103",
-      "pib:2355606",
-      "pib:2355607",
-      "pib:2355611",
-      "pib:2355616",
-      "pib:2355621",
       "page:https://www.pmindia.gov.in/en/news_updates/pm-condoles-loss-of-lives-in-a-mishap-in-bengaluru-south-district-karnataka",
-      "pib:2355636",
-      "pib:2355634",
       "page:https://www.pmindia.gov.in/en/news_updates/pms-address-in-the-141st-episode-of-mann-ki-baat",
-      "pib:2355638",
-      "pib:2355644",
-      "pib:2355646",
-      "pib:2355643",
       "feed:http://www.presidentofindia.gov.in/speeches/bhaarata-kai-raasatarapatai-saraimatai-daraaupadai-mauramau-kaa-paradhaanamantarai-2",
-      "pib:2355669",
-      "pib:2355702",
       "quake:ncs:TEhMU3pJaTIzT2JDeW95eUJVcVFHQT09",
-      "pib:2355719",
-      "pib:2355732",
-      "pib:2355733",
-      "pib:2355740",
-      "pib:2355742",
       "site:ai:UN News|https://news.un.org/feed/view/en/story/2026/12/1169072",
       "page:https://www.pmindia.gov.in/en/news_updates/pm-chairs-sixth-national-conference-of-chief-secretaries-in-new-delhi",
       "watch:lob:RS|2026-12-28|List of Business",
@@ -40895,9 +40889,6 @@
       "watch:lob:LS|2026-12-28|List Of Business"
     ],
     "source_failures": {
-      "IRDAI": {
-        "count": 1
-      },
       "NPCI": {
         "count": 3,
         "until": "2026-12-27T19:32:59.570881+00:00"
@@ -40959,26 +40950,7 @@
       "site: WTO"
     ]
   },
-  "news_queue": [
-    {
-      "headline": "Ashwini Vaishnaw says privacy laws need rethinking in AI era",
-      "post": {
-        "created_at": "2026-12-27T19:00:52+00:00",
-        "handle": "News: India tech policy",
-        "id": "1798398052062",
-        "is_reply": false,
-        "is_repost": false,
-        "likes": 0,
-        "origin": "The Financial Express",
-        "reposts": 0,
-        "text": "Need to rethink privacy laws in AI era: Ashwini Vaishnaw",
-        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQMXBsRW1wdXhPOHV0ZVZxV2MtQzFVQ0FtYmdBay1lWUY1enp0enBmVGpDUk1Kc1doMlRVdmRxcTZqUkd0T3RXYzFLa1Q2RHhqckZhbVJrWHlkZ1hTLXBSUXVzRFdGM0xhT0FfNERBV3dMQ3N6UHEtYm9jUGgzQmEweS1fSEZQNGsybmtGR2s5c1QtRkJLLWtMZXN5ZkdKSXRLZGhHTE83M1A5a29LYWpNZlROTdIBugFBVV95cUxQZ1QxeWFHYVdHNVEwa1JzT3lXdXBqZkhQLV8wOHl4ekluWkoxVUVENVdDT0dMSWxOQnhEMVF2TllMVU9Kd2NoRjhUMjdLZEM0bWlLOFZydjc3SlNWeDdmM0kyMDBmeExCVm9GUWFBQUFEMUtvZ2s2SS16TU5tZ3ZpZk1jY05sSnZvVFUySFdFbFFLQ1JyRVZOamY1dGFRaERCM0NpUTJqSk4zcE5kanhFdndVVzV4Mi0xNGc?oc=5"
-      },
-      "queued_at": "2026-12-27T19:16:26.029727+00:00",
-      "score": 7.0,
-      "why": "A cabinet minister making a policy statement on industry direction and privacy law is a wire story."
-    }
-  ],
+  "news_queue": [],
   "page_links": {
     "Airtel": {
       "https://www.airtel.in/press-release/01-2016/airtel-expands-its-4g-footprint-across-15-towns-in-punjab-for-mobile-customers": "2026-09-17T07:46:50.716356+00:00",
@@ -42332,7 +42304,7 @@
   },
   "source_health": {
     "down": {
-      "REG NPCI": "2026-12-27T19:01:57.450972+00:00"
+      "News: Global chips": "2026-12-27T19:31:47.904573+00:00"
     }
   },
   "starlink_faq": {
@@ -56520,7 +56492,7 @@
         ]
       }
     },
-    "at": "2026-12-28T00:50:59.761984+05:30",
+    "at": "2026-12-28T01:03:59.801840+05:30",
     "missing": {},
     "pending": []
   },
@@ -56543,7 +56515,7 @@
       "e-Gazette - MHA extraordinary",
       "e-Gazette - MeitY"
     ],
-    "last_server_run": "2026-12-27T19:16:27.529667+00:00",
+    "last_server_run": "2026-12-27T19:31:53.273090+00:00",
     "pages": {
       "https://www.enforcementdirectorate.gov.in/performance/performance-summary/": {
         "checked": "2026-12-27T18:19:38.803221+00:00",
@@ -71521,7 +71493,7 @@
     ],
     "gazette_scanned": [],
     "health": {},
-    "last_run": "2026-12-27T19:18:44.535756+00:00",
+    "last_run": "2026-12-27T19:32:59.865773+00:00",
     "seen": [
       "x:2135982423641121194",
       "x:2135982448244932715",
