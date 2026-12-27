@@ -1,30 +1,7 @@
 {
   "ai_last_fail": "2026-12-25T13:02:01.812265+00:00",
-  "ai_last_ok": "2026-12-27T07:35:37.116778+00:00",
+  "ai_last_ok": "2026-12-27T07:48:49.429664+00:00",
   "alerted": [
-    {
-      "at": "2026-12-17T12:31:54.019330+00:00",
-      "handle": "News: Global AI",
-      "headline": "OpenAI seeks more bank credit from JPMorgan and Goldman Sachs before IPO",
-      "tier": 0,
-      "url": "https://news.google.com/rss/articles/CBMiugJBVV95cUxNOFFWdEVZSTBVT0xtN0I5RHFJbVhPNHdScEFwR0VYamZNVDZFNGFvWGNhdzdseHFhdXAyX1VCZE5Ba3BqQXUyWnNZRDVOTTN4Tk1tM3U2bWVRbUV6UzA3OFR5eEhJMmJPamR4clNrTUYxMXlwZEExZGZxOTJMSlNMWmIzck5yMVpGSlJkSnhUVDZGb0lKOVZkNUk3TlkwempJaWsyQU1HNnotNk9HdFh4ZnFiQnlWWmRkX1IzdXNSU2NZMkVUWUxJSlVGc2FFbmRMYWRqelczSzRIWUdpMDhMLWpMSEs4WGxpYUd6anMtX2tjWEJPc3JUMUFkRGZHWnlILS1kTlJwMm16a1FwdzhpcjRmd3F6WGVpc1REMkNJWmVUbkNxVnJYdDEtTm1JQVJONExtUzQ5YWI5QdIBvwJBVV95cUxQaVlMWW1aMlA5WDlGZXFWaDZvS045OWdCMC0yOXk2RjE2UUpSZ0V5OGZIZ0lHQ3JiNmNfS3l1MDJFejFZb1JtcHlnUzRMWERYYVlBaThhM1A5QW5GaFBmMktmS20yaHZGMktqTWFRNktUS2N0Rm05RlVHa1RFX1Zzb1QtamlVV1dSN2hJdEdXNm1ScU8tT1pHckh5d3ZCemQtTUtPVlhTYjVJcGdDYVItVkZIVjVuVlFCS0RuVlFzSmNZbC1aaWVSNDJNcUktTUJiQ29NUlpGWDMwaUlFWmF0emp3U2VRT3VpWGxVLVRKUFJrWFlwdkFHaGdJN0s0ZGh1c1lpOEoyMU9fOUZjQmdfNll4Y2dTZnJIZE96UUwwdmFCNUNUc3JuaXhoemdsZGpmUmpvR2ppdm9fSmtqSTBj?oc=5",
-      "words": [
-        "banks",
-        "before",
-        "chatgpt",
-        "goldman",
-        "ipo",
-        "jpmorgan",
-        "like",
-        "maker",
-        "money",
-        "more",
-        "openai",
-        "sachs",
-        "some",
-        "wants"
-      ]
-    },
     {
       "at": "2026-12-17T12:31:54.019330+00:00",
       "handle": "News: Big tech platforms",
@@ -7494,77 +7471,30 @@
         "users",
         "whatsapp"
       ]
+    },
+    {
+      "at": "2026-12-27T07:46:27.392009+00:00",
+      "handle": "PIB MeitY",
+      "headline": "MeitY calls for online safety safeguards for children",
+      "tier": 1,
+      "url": "https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2355646",
+      "words": [
+        "ashwini",
+        "calls",
+        "child",
+        "children",
+        "highest",
+        "online",
+        "priority",
+        "safeguards",
+        "safety",
+        "shri",
+        "vaishnaw"
+      ]
     }
   ],
   "bureau": {
     "alerted": [
-      {
-        "at": "2026-12-13T05:48:18.710169+00:00",
-        "handle": "PIB Ministry of Commerce & Industry",
-        "headline": "India and Canada conclude negotiations for Comprehensive Economic Partnership Agreement",
-        "tier": 1,
-        "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2348984",
-        "words": [
-          "agreement",
-          "canada",
-          "cepa",
-          "commerce",
-          "comprehensive",
-          "conclude",
-          "economic",
-          "industry",
-          "ministry",
-          "negotiations",
-          "partnership",
-          "successfully"
-        ]
-      },
-      {
-        "at": "2026-12-13T07:02:59.734383+00:00",
-        "handle": "Delhi Police press releases",
-        "headline": "Competent Authority confirms freezing of 64.62 lakh drug money under NDPS Act",
-        "tier": 1,
-        "url": "https://delhipolice.gov.in/Images/newpressrelease/22981_13%2012%2026%20ANS%20DRUG%20PEDDLER.pdf",
-        "words": [
-          "act",
-          "action",
-          "against",
-          "authority",
-          "competent",
-          "confirms",
-          "delhi",
-          "drug",
-          "financial",
-          "freezing",
-          "kingpin",
-          "lady",
-          "lakh",
-          "main"
-        ]
-      },
-      {
-        "at": "2026-12-13T09:03:05.577698+00:00",
-        "handle": "MEA documents",
-        "headline": "India and Canada issue joint statement to elevate bilateral strategic partnership",
-        "tier": 1,
-        "url": "https://www.mea.gov.in/bilateral-documents?dtl/42057/IndiaCanada_Joint_Statement",
-        "words": [
-          "2026",
-          "canada",
-          "december",
-          "documents",
-          "future",
-          "invitation",
-          "joint",
-          "mea",
-          "our",
-          "relations",
-          "shape",
-          "shared",
-          "statement",
-          "strategically"
-        ]
-      },
       {
         "at": "2026-12-13T09:34:44.360686+00:00",
         "handle": "PIB Ministry of Defence",
@@ -16059,6 +15989,74 @@
           "part",
           "publi"
         ]
+      },
+      {
+        "at": "2026-12-27T07:48:52.916653+00:00",
+        "handle": "PIB Ministry of Electronics & IT",
+        "headline": "Ashwini Vaishnaw calls for robust online safeguards and protections for children.",
+        "tier": 1,
+        "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2355646",
+        "words": [
+          "ashwini",
+          "calls",
+          "child",
+          "children",
+          "electronics",
+          "highest",
+          "ministry",
+          "online",
+          "priority",
+          "safeguards",
+          "safety",
+          "shri",
+          "vaishnaw"
+        ]
+      },
+      {
+        "at": "2026-12-27T07:48:52.916653+00:00",
+        "handle": "PIB Ministry of Electronics & IT",
+        "headline": "Government warns citizens that no agency arrests anyone via video call.",
+        "tier": 1,
+        "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2355644",
+        "words": [
+          "agency",
+          "alert",
+          "anyone",
+          "arrest",
+          "arrests",
+          "call",
+          "citizens",
+          "cyber",
+          "deepfakes",
+          "digital",
+          "electronics",
+          "fraud",
+          "ministry",
+          "stay"
+        ]
+      },
+      {
+        "at": "2026-12-27T07:48:52.916653+00:00",
+        "handle": "PIB Ministry of Electronics & IT",
+        "headline": "Ashwini Vaishnaw stresses need for mandatory escalation mechanisms for unhappy platform users.",
+        "tier": 1,
+        "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2355643",
+        "words": [
+          "ashwini",
+          "citizens",
+          "electronics",
+          "escalation",
+          "mechanism",
+          "ministry",
+          "must",
+          "online",
+          "safety",
+          "shri",
+          "there",
+          "unhappy",
+          "user",
+          "vaishnaw"
+        ]
       }
     ],
     "gazette_mark": 279103,
@@ -18067,12 +18065,9 @@
     "health": {
       "down": {}
     },
-    "last_run": "2026-12-27T07:33:32.105332+00:00",
-    "pib_mark": 2355638,
+    "last_run": "2026-12-27T07:48:52.918238+00:00",
+    "pib_mark": 2355646,
     "seen": [
-      "site:Delhi Police press releases|dp-press:12/11/2026 12:00:00 AM|A COMMENDABLE INITIATIVE BY PS LAJPAT NAGAR BOOKS DISTRIBUTED AT POLICE STATION LIBRARY TO PROMOTE EDUCATION, KNOWLEDGE AND INTELLECTUAL DEVELOPMENT AMONG CHILDREN AND YOUTH",
-      "site:Delhi Police press releases|dp-press:12/11/2026 12:00:00 AM|SPECIAL VERIFICATION DRIVE BY FOREIGNER CELL, SPECIAL STAFF, CENTRAL DISTRICT THREE BANGLADESHI NATIONALS APPREHENDED FOR VISA OVERSTAY DEPORTATION PROCEEDINGS INITIATED",
-      "site:Delhi Police press releases|dp-press:12/11/2026 12:00:00 AM|JOINT TEAM OF PS LAXMI NAGAR AND SPECIAL STAFF WORKS OUT DAY BURGLARY CASE TWO BURGLARS AND ONE RECEIVER APPREHENDED WITH RECOVERY OF APPROX. RS 12 LAKH CASH, GOLD AND SILVER JEWELLERY",
       "site:Delhi Police press releases|dp-press:12/11/2026 12:00:00 AM|OUTER NORTH DISTRICT POLICE BUSTS COUNTERFEIT ASIAN PAINTS MANUFACTURING UNIT IN BAWANA HUGE QUANTITY OF COUNTERFEIT PRODUCTS AND PACKAGING MATERIAL RECOVERED.",
       "site:Delhi Police press releases|dp-press:12/11/2026 12:00:00 AM|100 PLUS STAKEHOLDERS, ONE COMMON MISSION CENTRAL DISTRICT POLICE MOBILISED COMMUNITY FOR A DRUG FREE, SAFE AND PEACEFUL DELHI THROUGH SUB DIVISIONAL RWA MWA MEETING AT PS PATEL NAGAR",
       "site:Delhi Police press releases|dp-press:12/11/2026 12:00:00 AM|NORTH WEST DISTRICT POLICE UNCOVERS AN INTERSTATE CRIMINAL SYNDICATE INVOLVED IN DRUG TRAFFICKING, ILLEGAL ARMS, ROBBERIES AND EXPLOITATION OF JUVENILES",
@@ -21069,7 +21064,10 @@
       "page:https://www.pmindia.gov.in/en/news_updates/pm-condoles-loss-of-lives-in-a-mishap-in-bengaluru-south-district-karnataka",
       "pib:2355636",
       "pib:2355634",
-      "pib:2355638"
+      "pib:2355638",
+      "pib:2355646",
+      "pib:2355643",
+      "pib:2355644"
     ],
     "source_failures": {},
     "sources": [
@@ -21164,12 +21162,6 @@
     "nano-banana-pro-preview": "2026-12-08T05:20:02.404319+00:00"
   },
   "handled": [
-    "1797584912028",
-    "1797595500911",
-    "1797595927404",
-    "1797596280996",
-    "1797574427562",
-    "1797590172485",
     "1797590646892",
     "1797593524898",
     "1797596154864",
@@ -25745,11 +25737,12 @@
     "1798269000804",
     "1798269393726",
     "1798269598037",
-    "1798296156004",
-    "1798297113189",
-    "1798305312639",
     "1798322091288",
     "1798354750538",
+    "1798286400000",
+    "1798290060172",
+    "1798309865857",
+    "1798317433860",
     "1750840795868",
     "1752163200631",
     "1752580800211",
@@ -26986,16 +26979,16 @@
     "1798284108070",
     "1798284126219",
     "1798285788958",
-    "1798286400000",
     "1798286439436",
     "1798287526398",
-    "1798290060172",
     "1798290661831",
     "1798292729969",
     "1798293840697",
     "1798294303352",
     "1798294741912",
     "1798295940144",
+    "1798296156004",
+    "1798297113189",
     "1798297140814",
     "1798297835595",
     "1798298199774",
@@ -27003,15 +26996,14 @@
     "1798298434897",
     "1798300691739",
     "1798302562225",
+    "1798305312639",
     "1798305779148",
     "1798306200106",
     "1798306510312",
     "1798308397894",
     "1798309728992",
-    "1798309865857",
     "1798309922245",
     "1798314653824",
-    "1798317433860",
     "1798318800857",
     "1798319925488",
     "1798322035034",
@@ -27059,6 +27051,9 @@
     "1798355361062",
     "1798355858942",
     "1798356008654",
+    "1798356548212",
+    "1798357129708",
+    "1798357176258",
     "2344201",
     "2344284",
     "2344307",
@@ -27163,27 +27158,15 @@
     "2354908",
     "2354942",
     "2354961",
-    "2355498"
+    "2355498",
+    "2355643",
+    "2355644",
+    "2355646"
   ],
   "last_digest_hour": "2026-12-27T13",
-  "last_success": "2026-12-27T07:31:56.285136+00:00",
+  "last_success": "2026-12-27T07:46:27.450864+00:00",
   "national": {
     "alerted": [
-      {
-        "at": "2026-12-02T16:47:51.703741+00:00",
-        "handle": "PMO",
-        "headline": "Prime Minister Modi calls constitutional and delimitation changes historic for women's empowerment",
-        "tier": 1,
-        "url": "https://www.pmindia.gov.in/en/news_updates/pms-remarks-in-the-rajya-sabha-3",
-        "words": [
-          "article",
-          "pmo",
-          "published",
-          "rajya",
-          "remarks",
-          "sabha"
-        ]
-      },
       {
         "at": "2026-12-02T17:47:57.642166+00:00",
         "handle": "Gazette Ministry of Commerce and Industry",
@@ -35864,6 +35847,29 @@
           "published",
           "south"
         ]
+      },
+      {
+        "at": "2026-12-27T07:48:20.289525+00:00",
+        "handle": "PIB Ministry of Electronics & IT",
+        "headline": "Government warns citizens that no agency arrests anyone on video calls",
+        "tier": 1,
+        "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2355644",
+        "words": [
+          "agency",
+          "alert",
+          "anyone",
+          "arrest",
+          "arrests",
+          "call",
+          "citizens",
+          "cyber",
+          "deepfakes",
+          "digital",
+          "electronics",
+          "fraud",
+          "ministry",
+          "stay"
+        ]
       }
     ],
     "gazette_mark": 279103,
@@ -37874,12 +37880,9 @@
         "NPCI": "2026-12-26T11:18:26.631315+00:00"
       }
     },
-    "last_run": "2026-12-27T07:33:17.386378+00:00",
-    "pib_mark": 2355638,
+    "last_run": "2026-12-27T07:48:20.290735+00:00",
+    "pib_mark": 2355646,
     "seen": [
-      "gazette:CG-DL-E-12122026-278675",
-      "gazette:CG-DL-E-12122026-278678",
-      "gazette:CG-DL-E-12122026-278677",
       "mea:41951",
       "gazette:CG-DL-E-12122026-278680",
       "gazette:CG-DL-E-12122026-278681",
@@ -40876,7 +40879,10 @@
       "pib:2355636",
       "pib:2355634",
       "page:https://www.pmindia.gov.in/en/news_updates/pms-address-in-the-141st-episode-of-mann-ki-baat",
-      "pib:2355638"
+      "pib:2355638",
+      "pib:2355644",
+      "pib:2355646",
+      "pib:2355643"
     ],
     "source_failures": {
       "NPCI": {
@@ -42252,28 +42258,28 @@
     "microsoft service status": 1797260489873,
     "mistral ai": 1797940842600,
     "naukri": 1798017000592,
-    "news: big tech platforms": 1798356008654,
+    "news: big tech platforms": 1798357129708,
     "news: consumer internet india": 1798354803753,
     "news: global ai": 1798355858942,
-    "news: global chips": 1798346833940,
+    "news: global chips": 1798357176258,
     "news: global it services": 1798194600880,
     "news: india ai deeptech": 1798351759397,
     "news: india edtech gaming": 1798275958142,
     "news: india fintech": 1798335604247,
-    "news: india semiconductors": 1798333200942,
+    "news: india semiconductors": 1798357176258,
     "news: india tech policy": 1798352760587,
     "news: india telecom": 1798351239143,
     "news: indian it majors": 1798348589001,
     "news: indian it midcaps": 1798354750859,
     "news: pib releases": 1790159940641,
-    "news: tech leaders": 1798355220118,
+    "news: tech leaders": 1798356548212,
     "nvidia": 1797267657467,
     "nvidia blog": 1797526835953,
     "openai": 1797984000913,
     "oracle": 1797329762251,
     "phonepe": 1797225350422,
     "pib communications": 2354961,
-    "pib meity": 2354876,
+    "pib meity": 2355646,
     "pib science and technology": 2355498,
     "razorpay": 1797939132911,
     "redseer": 1798173959580,
@@ -42293,7 +42299,9 @@
     "zoho": 1798134848291
   },
   "source_health": {
-    "down": {}
+    "down": {
+      "REG NPCI": "2026-12-27T07:46:17.979946+00:00"
+    }
   },
   "starlink_faq": {
     "articles": {
@@ -56480,7 +56488,7 @@
         ]
       }
     },
-    "at": "2026-12-27T13:04:37.496594+05:30",
+    "at": "2026-12-27T13:19:54.898447+05:30",
     "missing": {},
     "pending": []
   },
@@ -56503,17 +56511,17 @@
       "e-Gazette - MHA extraordinary",
       "e-Gazette - MeitY"
     ],
-    "last_server_run": "2026-12-27T07:31:57.633789+00:00",
+    "last_server_run": "2026-12-27T07:46:28.693290+00:00",
     "pages": {
       "https://www.enforcementdirectorate.gov.in/performance/performance-summary/": {
-        "checked": "2026-12-27T05:47:16.698955+00:00",
+        "checked": "2026-12-27T07:47:59.710079+00:00",
         "hash": "eac6b26a5cd6e9ac7f267bd88ce76f760e742c7852c6a223196cc04a575ff6ef",
         "lines": [
           "Sr.No | Title | Download"
         ]
       },
       "https://www.enforcementdirectorate.gov.in/performance/restitution-of-properties-assets/": {
-        "checked": "2026-12-27T05:47:07.258971+00:00",
+        "checked": "2026-12-27T07:47:50.953654+00:00",
         "hash": "88793739bdcf07239f85ad34eee8d947949c2cfb6c21d6adfb508d886f688b07",
         "lines": [
           "Sr. No. | Case Details | Quantum of Assets Restored (Rs. in Crore)",
@@ -56589,7 +56597,7 @@
         ]
       },
       "https://www.enforcementdirectorate.gov.in/performance/statistics/": {
-        "checked": "2026-12-27T05:47:12.204208+00:00",
+        "checked": "2026-12-27T07:47:55.162153+00:00",
         "hash": "7b3e28ce1fe3d4144d3c2ac8b8d392784ab8ea0889dd610a2bcd2c4902c1f6fe",
         "lines": [
           "Key details of PMLA cases up to 31.03.2026",
@@ -56643,11 +56651,11 @@
       },
       "last": {
         "calendar": "2026-12-27T04:32:37.815269+00:00",
-        "ls_reports": "2026-12-27T05:46:46.873445+00:00",
-        "rs_committee_press": "2026-12-27T05:47:00.453086+00:00",
-        "rs_press": "2026-12-27T05:46:54.728271+00:00",
-        "rs_reports": "2026-12-27T05:46:50.277295+00:00",
-        "rs_updates": "2026-12-27T05:47:02.010802+00:00"
+        "ls_reports": "2026-12-27T07:47:31.117073+00:00",
+        "rs_committee_press": "2026-12-27T07:47:44.853138+00:00",
+        "rs_press": "2026-12-27T07:47:39.319142+00:00",
+        "rs_reports": "2026-12-27T07:47:34.820799+00:00",
+        "rs_updates": "2026-12-27T07:47:46.878407+00:00"
       }
     },
     "scanned": [
@@ -60123,42 +60131,6 @@
   },
   "x_test": {
     "alerted": [
-      {
-        "at": "2026-12-21T11:04:15.975833+00:00",
-        "headline": "NHAI issues advisory and safety measures for national highways during fog",
-        "url": "https://x.com/PIB_India/status/2134967476463280146",
-        "words": [
-          "advised",
-          "among",
-          "authority",
-          "drive",
-          "during",
-          "enhance",
-          "fog",
-          "foggy",
-          "highway",
-          "highways",
-          "kmph",
-          "limit",
-          "low",
-          "maintain",
-          "measures",
-          "national",
-          "organises",
-          "other",
-          "precautionary",
-          "prone",
-          "related",
-          "safety",
-          "special",
-          "speed",
-          "stretches",
-          "takes",
-          "users",
-          "visibility",
-          "weather"
-        ]
-      },
       {
         "at": "2026-12-21T11:04:15.975833+00:00",
         "headline": "Supreme Court rules award holders can file additional evidence in arbitration challenges",
@@ -71533,26 +71505,18 @@
           "whichever",
           "years"
         ]
+      },
+      {
+        "at": "2026-12-27T07:48:40.736115+00:00",
+        "headline": "IMD predicts heavy rainfall and snowfall across Western Himalayan region",
+        "url": "https://x.com/Indiametdept/status/2137089376081580400",
+        "words": []
       }
     ],
     "gazette_scanned": [],
     "health": {},
-    "last_run": "2026-12-27T07:33:20.226086+00:00",
+    "last_run": "2026-12-27T07:48:40.736389+00:00",
     "seen": [
-      "x:2135714864450736172",
-      "x:2135714903256424801",
-      "x:2135715134987534425",
-      "x:2135715217841737806",
-      "x:2135715609006801225",
-      "x:2135715870890766694",
-      "x:2135715906345206041",
-      "x:2135716133374439676",
-      "x:2135716227175874846",
-      "x:2135716296021139728",
-      "x:2135716407224807670",
-      "x:2135716620211540152",
-      "x:2135716668454338735",
-      "x:2135716777380516221",
       "x:2135716827053306003",
       "x:2135716828714541533",
       "x:2135716880057033126",
@@ -74538,7 +74502,21 @@
       "x:2137084491172868504",
       "x:2137084742202015964",
       "x:2137084807415034235",
-      "x:2137085387067838873"
+      "x:2137085387067838873",
+      "x:2137088217052782798",
+      "x:2137088559345762684",
+      "x:2137088593415795134",
+      "x:2137089038762836212",
+      "x:2137089039400673406",
+      "x:2137089366015271154",
+      "x:2137089370280837233",
+      "x:2137089376081580400",
+      "x:2137089812184313961",
+      "x:2137089927364190298",
+      "x:2137090258001109494",
+      "x:2137090416273219816",
+      "x:2137091039852716076",
+      "x:2137091710476058765"
     ],
     "source_failures": {},
     "sources": []
