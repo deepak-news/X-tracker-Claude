@@ -1,6 +1,6 @@
 {
   "ai_last_fail": "2026-12-27T08:31:49.260322+00:00",
-  "ai_last_ok": "2026-12-27T12:35:00.236715+00:00",
+  "ai_last_ok": "2026-12-27T12:48:15.645319+00:00",
   "alerted": [
     {
       "at": "2026-12-17T16:31:56.864457+00:00",
@@ -18069,7 +18069,7 @@
     "health": {
       "down": {}
     },
-    "last_run": "2026-12-27T12:33:42.230095+00:00",
+    "last_run": "2026-12-27T12:48:27.423539+00:00",
     "pib_mark": 2355702,
     "seen": [
       "site:Delhi Police press releases|dp-press:12/11/2026 12:00:00 AM|SWIFT ACTION ON MANAS RED TICKET LEADS TO APPREHENSION OF THREE SUSPECTED DRUG TRAFFICKERS WITH 20.325 KG GANJA",
@@ -25734,6 +25734,8 @@
     "1759477382598",
     "1759811990847",
     "1798322091288",
+    "1798308397894",
+    "1798367466857",
     "1752163200631",
     "1752580800211",
     "1752753600530",
@@ -26958,7 +26960,6 @@
     "1798305779148",
     "1798306200106",
     "1798306510312",
-    "1798308397894",
     "1798309728992",
     "1798309922245",
     "1798317433860",
@@ -27040,7 +27041,6 @@
     "1798365706946",
     "1798366582488",
     "1798367238163",
-    "1798367466857",
     "1798367520596",
     "1798367571978",
     "1798368359010",
@@ -27168,7 +27168,7 @@
     "2355669"
   ],
   "last_digest_hour": "2026-12-27T18",
-  "last_success": "2026-12-27T12:31:51.203607+00:00",
+  "last_success": "2026-12-27T12:46:29.047720+00:00",
   "national": {
     "alerted": [
       {
@@ -37882,10 +37882,9 @@
     "health": {
       "down": {}
     },
-    "last_run": "2026-12-27T12:33:13.927347+00:00",
+    "last_run": "2026-12-27T12:47:52.255325+00:00",
     "pib_mark": 2355702,
     "seen": [
-      "gazette:CG-DL-E-12122026-278679",
       "gazette:CG-DL-E-12122026-278682",
       "site:Delhi Police press releases|dp-press:12/12/2026 12:00:00 AM|ONE ACCUSED ARRESTED WITH ILLEGAL COUNTRY MADE PISTOL BY ALERT CHETAK MOTORCYCLE PATROLLING TEAM OF PS SEELAMPUR OF NORTH EAST DISTRICT.",
       "site:Delhi Police press releases|dp-press:12/12/2026 12:00:00 AM|ALERT BEAT STAFF OF PS NAND NAGRI ARRESTED ONE ACCUSED WITH 3,350 QUARTERS OF ILLICIT COUNTRY MADE LIQUOR.",
@@ -40884,7 +40883,8 @@
       "pib:2355643",
       "feed:http://www.presidentofindia.gov.in/speeches/bhaarata-kai-raasatarapatai-saraimatai-daraaupadai-mauramau-kaa-paradhaanamantarai-2",
       "pib:2355669",
-      "pib:2355702"
+      "pib:2355702",
+      "quake:ncs:TEhMU3pJaTIzT2JDeW95eUJVcVFHQT09"
     ],
     "source_failures": {},
     "sources": [
@@ -56483,7 +56483,7 @@
         ]
       }
     },
-    "at": "2026-12-27T18:04:34.260412+05:30",
+    "at": "2026-12-27T18:19:29.676145+05:30",
     "missing": {},
     "pending": []
   },
@@ -56506,7 +56506,7 @@
       "e-Gazette - MHA extraordinary",
       "e-Gazette - MeitY"
     ],
-    "last_server_run": "2026-12-27T12:31:52.599407+00:00",
+    "last_server_run": "2026-12-27T12:46:30.360418+00:00",
     "pages": {
       "https://www.enforcementdirectorate.gov.in/performance/performance-summary/": {
         "checked": "2026-12-27T12:03:45.694471+00:00",
@@ -60126,67 +60126,6 @@
   },
   "x_test": {
     "alerted": [
-      {
-        "at": "2026-12-21T11:48:18.589397+00:00",
-        "headline": "Income Tax Department reminds taxpayers of January 31 deadline for Q3 TDS statement",
-        "url": "https://x.com/IncomeTaxIndia/status/2134977260520448030",
-        "words": [
-          "2026",
-          "2027",
-          "7th",
-          "baari",
-          "compliance",
-          "credit",
-          "dec",
-          "deduct",
-          "deposit",
-          "due",
-          "file",
-          "first",
-          "incometax",
-          "january",
-          "keeping",
-          "oct",
-          "quarter",
-          "quarters",
-          "statement",
-          "tds",
-          "teesre",
-          "thank",
-          "traces",
-          "two",
-          "waqt",
-          "you",
-          "your"
-        ]
-      },
-      {
-        "at": "2026-12-21T11:48:18.589397+00:00",
-        "headline": "Supreme Court rules factual assertion of director's role necessary for cheque dishonour liability",
-        "url": "https://x.com/LiveLawIndia/status/2134975734083121357",
-        "words": [
-          "141",
-          "act",
-          "assertion",
-          "cheque",
-          "company",
-          "court",
-          "director",
-          "directors",
-          "dishonour",
-          "factual",
-          "https",
-          "liability",
-          "livelaw",
-          "mittal",
-          "mtn",
-          "necessary",
-          "regarding",
-          "role",
-          "supreme",
-          "www"
-        ]
-      },
       {
         "at": "2026-12-21T11:48:18.589397+00:00",
         "headline": "Delhi High Court attaches client bank accounts over unpaid legal fees",
@@ -71452,28 +71391,82 @@
           "test",
           "upsc"
         ]
+      },
+      {
+        "at": "2026-12-27T12:48:17.857980+00:00",
+        "headline": "India reports sharp increase in memory integrated circuit exports",
+        "url": "https://x.com/DoC_GoI/status/2137164932147970276",
+        "words": [
+          "basket",
+          "both",
+          "categories",
+          "category",
+          "circuit",
+          "composition",
+          "development",
+          "electronics",
+          "export",
+          "exports",
+          "growing",
+          "highlights",
+          "increase",
+          "integrated",
+          "marks",
+          "memory",
+          "multiple",
+          "notable",
+          "presence",
+          "product",
+          "recording",
+          "rise",
+          "sharp",
+          "strong",
+          "trade",
+          "value",
+          "volume"
+        ]
+      },
+      {
+        "at": "2026-12-27T12:48:17.857980+00:00",
+        "headline": "Union Cabinet approves six-laning of Hyderabad\u2013Vijayawada section of NH-65",
+        "url": "https://x.com/NHAI_Official/status/2137163956372509057",
+        "words": [
+          "226",
+          "across",
+          "andhra",
+          "approval",
+          "between",
+          "cabinet",
+          "centres",
+          "connecting",
+          "connectivity",
+          "enhance",
+          "growth",
+          "hyderabad",
+          "industrial",
+          "key",
+          "laning",
+          "linking",
+          "logisti",
+          "logistics",
+          "long",
+          "network",
+          "parks",
+          "pradesh",
+          "section",
+          "six",
+          "southern",
+          "strengthening",
+          "telangana",
+          "union",
+          "vijayawada"
+        ]
       }
     ],
     "gazette_scanned": [],
     "health": {},
-    "last_run": "2026-12-27T12:33:32.970468+00:00",
+    "last_run": "2026-12-27T12:48:17.858330+00:00",
     "seen": [
-      "x:2135778096955744756",
-      "x:2135778808800366849",
-      "x:2135779850501980310",
-      "x:2135779892700877196",
-      "x:2135781452331819307",
-      "x:2135781516408139976",
-      "x:2135782227023995260",
-      "x:2135782504871366874",
-      "x:2135783062206370128",
-      "x:2135783357124599958",
-      "x:2135783397759017262",
-      "x:2135783583076000167",
-      "x:2135785390170837352",
-      "x:2135787158443372721",
-      "x:2135787300701508078",
-      "x:2135789353154838619",
       "x:2135789722865959123",
       "x:2135789730168181069",
       "x:2135790038424146345",
@@ -74457,7 +74450,23 @@
       "x:2137162634780971065",
       "x:2137162767899754610",
       "x:2137163042513445129",
-      "x:2137163644194734435"
+      "x:2137163644194734435",
+      "x:2137163956372509057",
+      "x:2137164094168002572",
+      "x:2137164149243445716",
+      "x:2137164754921885776",
+      "x:2137164932147970276",
+      "x:2137165296767307793",
+      "x:2137165589374550297",
+      "x:2137165887300079710",
+      "x:2137165947396096491",
+      "x:2137165978740171236",
+      "x:2137166565984571589",
+      "x:2137166606631608684",
+      "x:2137166832629149909",
+      "x:2137167004750745726",
+      "x:2137167243729604795",
+      "x:2137167407252934923"
     ],
     "source_failures": {},
     "sources": []
