@@ -1,6 +1,6 @@
 {
   "ai_last_fail": "2026-12-27T08:31:49.260322+00:00",
-  "ai_last_ok": "2026-12-27T09:03:19.123946+00:00",
+  "ai_last_ok": "2026-12-27T09:20:13.992267+00:00",
   "alerted": [
     {
       "at": "2026-12-17T12:31:54.019330+00:00",
@@ -18063,12 +18063,13 @@
       "CG-DL-E-26122026-279103"
     ],
     "health": {
-      "down": {}
+      "down": {
+        "IRDAI": "2026-12-27T09:20:12.195871+00:00"
+      }
     },
-    "last_run": "2026-12-27T09:03:30.951689+00:00",
+    "last_run": "2026-12-27T09:20:15.023479+00:00",
     "pib_mark": 2355646,
     "seen": [
-      "site:Delhi Police press releases|dp-press:12/11/2026 12:00:00 AM|OUTER NORTH DISTRICT POLICE BUSTS COUNTERFEIT ASIAN PAINTS MANUFACTURING UNIT IN BAWANA HUGE QUANTITY OF COUNTERFEIT PRODUCTS AND PACKAGING MATERIAL RECOVERED.",
       "site:Delhi Police press releases|dp-press:12/11/2026 12:00:00 AM|100 PLUS STAKEHOLDERS, ONE COMMON MISSION CENTRAL DISTRICT POLICE MOBILISED COMMUNITY FOR A DRUG FREE, SAFE AND PEACEFUL DELHI THROUGH SUB DIVISIONAL RWA MWA MEETING AT PS PATEL NAGAR",
       "site:Delhi Police press releases|dp-press:12/11/2026 12:00:00 AM|NORTH WEST DISTRICT POLICE UNCOVERS AN INTERSTATE CRIMINAL SYNDICATE INVOLVED IN DRUG TRAFFICKING, ILLEGAL ARMS, ROBBERIES AND EXPLOITATION OF JUVENILES",
       "site:Delhi Police press releases|dp-press:12/11/2026 12:00:00 AM|SWIFT ACTION ON MANAS RED TICKET LEADS TO APPREHENSION OF THREE SUSPECTED DRUG TRAFFICKERS WITH 20.325 KG GANJA",
@@ -21067,9 +21068,14 @@
       "pib:2355638",
       "pib:2355646",
       "pib:2355643",
-      "pib:2355644"
+      "pib:2355644",
+      "feed:http://www.presidentofindia.gov.in/speeches/bhaarata-kai-raasatarapatai-saraimatai-daraaupadai-mauramau-kaa-paradhaanamantarai-2"
     ],
-    "source_failures": {},
+    "source_failures": {
+      "IRDAI": {
+        "count": 1
+      }
+    },
     "sources": [
       "CCI",
       "CERT-In",
@@ -21162,9 +21168,6 @@
     "nano-banana-pro-preview": "2026-12-08T05:20:02.404319+00:00"
   },
   "handled": [
-    "1797593691977",
-    "1797598537941",
-    "1797599220035",
     "1797599383405",
     "1797604636900",
     "1797606675996",
@@ -25549,7 +25552,6 @@
     "1798201787731",
     "1798201800387",
     "1798201800503",
-    "1798277043157",
     "1798201908492",
     "1798202011107",
     "1798202122686",
@@ -25736,10 +25738,8 @@
     "1797211832350",
     "1797852564287",
     "1798274948792",
-    "1798276612583",
-    "1798290661831",
     "1798317433860",
-    "1798333200942",
+    "1798276225420",
     "1750840795868",
     "1752163200631",
     "1752580800211",
@@ -26946,9 +26946,10 @@
     "1798116354918",
     "1798134848291",
     "1798173959580",
-    "1798276225420",
     "1798276600160",
+    "1798276612583",
     "1798276627237",
+    "1798277043157",
     "1798277053163",
     "1798277357310",
     "1798277473266",
@@ -26969,6 +26970,7 @@
     "1798285788958",
     "1798286439436",
     "1798287526398",
+    "1798290661831",
     "1798292729969",
     "1798293840697",
     "1798294303352",
@@ -26997,6 +26999,7 @@
     "1798331153549",
     "1798331416714",
     "1798332427612",
+    "1798333200942",
     "1798333320050",
     "1798335420488",
     "1798335604247",
@@ -27054,6 +27057,9 @@
     "1798360560727",
     "1798361400228",
     "1798361515330",
+    "1798361760232",
+    "1798361957412",
+    "1798362180393",
     "2344201",
     "2344284",
     "2344307",
@@ -27164,7 +27170,7 @@
     "2355646"
   ],
   "last_digest_hour": "2026-12-27T14",
-  "last_success": "2026-12-27T09:01:55.958531+00:00",
+  "last_success": "2026-12-27T09:16:24.386610+00:00",
   "national": {
     "alerted": [
       {
@@ -37877,13 +37883,13 @@
     ],
     "health": {
       "down": {
+        "IRDAI": "2026-12-27T09:18:45.489184+00:00",
         "NPCI": "2026-12-26T11:18:26.631315+00:00"
       }
     },
-    "last_run": "2026-12-27T09:03:12.662873+00:00",
+    "last_run": "2026-12-27T09:18:49.610046+00:00",
     "pib_mark": 2355646,
     "seen": [
-      "mea:41951",
       "gazette:CG-DL-E-12122026-278680",
       "gazette:CG-DL-E-12122026-278681",
       "gazette:CG-DL-E-12122026-278679",
@@ -40882,9 +40888,13 @@
       "pib:2355638",
       "pib:2355644",
       "pib:2355646",
-      "pib:2355643"
+      "pib:2355643",
+      "feed:http://www.presidentofindia.gov.in/speeches/bhaarata-kai-raasatarapatai-saraimatai-daraaupadai-mauramau-kaa-paradhaanamantarai-2"
     ],
     "source_failures": {
+      "IRDAI": {
+        "count": 1
+      },
       "NPCI": {
         "count": 6,
         "until": "2026-12-27T12:32:14.563923+00:00"
@@ -42258,9 +42268,9 @@
     "microsoft service status": 1797260489873,
     "mistral ai": 1797940842600,
     "naukri": 1798017000592,
-    "news: big tech platforms": 1798361515330,
+    "news: big tech platforms": 1798361760232,
     "news: consumer internet india": 1798360482663,
-    "news: global ai": 1798361400228,
+    "news: global ai": 1798362180393,
     "news: global chips": 1798361400228,
     "news: global it services": 1798357553804,
     "news: india ai deeptech": 1798351759397,
@@ -42300,7 +42310,7 @@
   },
   "source_health": {
     "down": {
-      "News: India semiconductors": "2026-12-27T09:01:51.046547+00:00"
+      "REG NPCI": "2026-12-27T09:16:19.438595+00:00"
     }
   },
   "starlink_faq": {
@@ -56488,7 +56498,7 @@
         ]
       }
     },
-    "at": "2026-12-27T14:34:28.331870+05:30",
+    "at": "2026-12-27T14:51:11.720867+05:30",
     "missing": {},
     "pending": []
   },
@@ -56511,7 +56521,7 @@
       "e-Gazette - MHA extraordinary",
       "e-Gazette - MeitY"
     ],
-    "last_server_run": "2026-12-27T09:01:57.326926+00:00",
+    "last_server_run": "2026-12-27T09:16:25.675730+00:00",
     "pages": {
       "https://www.enforcementdirectorate.gov.in/performance/performance-summary/": {
         "checked": "2026-12-27T07:47:59.710079+00:00",
@@ -60131,38 +60141,6 @@
   },
   "x_test": {
     "alerted": [
-      {
-        "at": "2026-12-21T11:04:15.975833+00:00",
-        "headline": "Supreme Court rules award holders can file additional evidence in arbitration challenges",
-        "url": "https://x.com/LiveLawIndia/status/2134967826058563747",
-        "words": [
-          "1996",
-          "act",
-          "additional",
-          "affidavits",
-          "also",
-          "arbitration",
-          "award",
-          "can",
-          "challenging",
-          "conciliation",
-          "confined",
-          "court",
-          "debtor",
-          "defending",
-          "evidence",
-          "explained",
-          "file",
-          "holder",
-          "material",
-          "opportunity",
-          "proceeding",
-          "recently",
-          "section",
-          "supreme",
-          "under"
-        ]
-      },
       {
         "at": "2026-12-21T11:18:44.926118+00:00",
         "headline": "Parliament passes MSME Development Amendment Act to resolve delayed payments and boost business.",
@@ -71511,31 +71489,25 @@
         "headline": "IMD predicts heavy rainfall and snowfall across Western Himalayan region",
         "url": "https://x.com/Indiametdept/status/2137089376081580400",
         "words": []
+      },
+      {
+        "at": "2026-12-27T09:19:01.815744+00:00",
+        "headline": "Delhi Police arrests 255 in massive 48-hour anti-drug operation",
+        "url": "https://x.com/DelhiPolice/status/2137111466964647988",
+        "words": [
+          "1858",
+          "685",
+          "act",
+          "antf",
+          "crimebranchdp",
+          "ndps"
+        ]
       }
     ],
     "gazette_scanned": [],
     "health": {},
-    "last_run": "2026-12-27T09:03:20.263407+00:00",
+    "last_run": "2026-12-27T09:19:01.816013+00:00",
     "seen": [
-      "x:2135723985325506948",
-      "x:2135724130741969054",
-      "x:2135724435860812034",
-      "x:2135725381953184035",
-      "x:2135725544033689714",
-      "x:2135725592192696349",
-      "x:2135725862859534502",
-      "x:2135726011883102367",
-      "x:2135726017750983091",
-      "x:2135726060948095468",
-      "x:2135726755512303777",
-      "x:2135727234308805083",
-      "x:2135727491855876238",
-      "x:2135728181277790569",
-      "x:2135728296633770050",
-      "x:2135728388900094133",
-      "x:2135728550326256070",
-      "x:2135728571889201288",
-      "x:2135728796657680750",
       "x:2135728837933887575",
       "x:2135728905898049886",
       "x:2135729165693554718",
@@ -74516,7 +74488,26 @@
       "x:2137110149517246677",
       "x:2137110636542964103",
       "x:2137110701365928216",
-      "x:2137110779027689686"
+      "x:2137110779027689686",
+      "x:2137110976793301136",
+      "x:2137111152568283623",
+      "x:2137111226400509974",
+      "x:2137111466964647988",
+      "x:2137111582245376135",
+      "x:2137111599811018857",
+      "x:2137111826542538971",
+      "x:2137111928367640792",
+      "x:2137111970885325038",
+      "x:2137111989130604997",
+      "x:2137112216260485310",
+      "x:2137112378319782392",
+      "x:2137112951454835076",
+      "x:2137113234826272998",
+      "x:2137113356159058115",
+      "x:2137113479639408708",
+      "x:2137114071350870083",
+      "x:2137114461626667426",
+      "x:2137115036292460660"
     ],
     "source_failures": {},
     "sources": []
