@@ -1,30 +1,7 @@
 {
   "ai_last_fail": "2026-12-27T08:31:49.260322+00:00",
-  "ai_last_ok": "2026-12-27T16:18:33.145757+00:00",
+  "ai_last_ok": "2026-12-27T16:36:40.193707+00:00",
   "alerted": [
-    {
-      "at": "2026-12-17T17:16:44.727807+00:00",
-      "handle": "Google",
-      "headline": "Google and DeepMind launch research fund for AI-assisted scientific discovery",
-      "tier": 1,
-      "url": "https://blog.google/company-news/outreach-and-initiatives/google-org/research-activation-fund/",
-      "words": [
-        "agents",
-        "article",
-        "bench",
-        "coats",
-        "deepmind",
-        "equipment",
-        "frontier",
-        "fund",
-        "generated",
-        "google",
-        "help",
-        "holding",
-        "ideas",
-        "lab"
-      ]
-    },
     {
       "at": "2026-12-17T17:31:52.394597+00:00",
       "handle": "News: Global AI",
@@ -7500,6 +7477,24 @@
         "nigam",
         "passes",
         "software"
+      ]
+    },
+    {
+      "at": "2026-12-27T16:32:03.658045+00:00",
+      "handle": "News: Global chips",
+      "headline": "China's DeepSeek and Moonshot AI adopt Huawei chips",
+      "tier": 0,
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOOC1oUlhCUmI5TVlMbTFNZWNqSTF0aHVsc3JYbmpqVm4zUUJSanBKbTczakNlMkNmckFGRTAzVldXUWNzNTlPTDQ5a0pwVU8wR0JhNDlIa0JZOV9HbXhSNkpaRTY3ZXJydUREc0NhZVdzVnZtUTl4bnozZ09YZjctU09kUEdHeG5PMVJYWl96aUdLTGgwekpkUkJiMjlRbEdOQzhoaGpmc0ZiRGMxTElzTnprMDFsbWt5S0FhbHhRZDZJWGJYcGt4Q2lJVXk2UDRuVUhuLXd3?oc=5",
+      "words": [
+        "adopt",
+        "china",
+        "chips",
+        "cut",
+        "deepseek",
+        "huawei",
+        "moonshoot",
+        "nvidia",
+        "reliance"
       ]
     }
   ],
@@ -18073,12 +18068,13 @@
       "CG-DL-E-26122026-279103"
     ],
     "health": {
-      "down": {}
+      "down": {
+        "IRDAI": "2026-12-27T16:35:07.144715+00:00"
+      }
     },
-    "last_run": "2026-12-27T16:18:43.744482+00:00",
+    "last_run": "2026-12-27T16:35:21.201678+00:00",
     "pib_mark": 2355742,
     "seen": [
-      "site:ai:ISRO|https://www.isro.gov.in/Callfor_Registration_ISRO_START_2027.html",
       "site:ai:UN News|https://news.un.org/feed/view/en/story/2026/12/1168984",
       "mea:42003",
       "mea:42004",
@@ -21077,9 +21073,14 @@
       "pib:2355732",
       "pib:2355733",
       "pib:2355740",
-      "pib:2355742"
+      "pib:2355742",
+      "site:ai:UN News|https://news.un.org/feed/view/en/story/2026/12/1169072"
     ],
-    "source_failures": {},
+    "source_failures": {
+      "IRDAI": {
+        "count": 1
+      }
+    },
     "sources": [
       "CCI",
       "CERT-In",
@@ -21172,7 +21173,6 @@
     "nano-banana-pro-preview": "2026-12-08T05:20:02.404319+00:00"
   },
   "handled": [
-    "1797595322551",
     "1797601952731",
     "1797612748916",
     "1797615436900",
@@ -25736,11 +25736,13 @@
     "1798353112721",
     "1798367373857",
     "1798378694374",
-    "1798380311190",
     "1798382271070",
-    "1798322091288",
     "1798340406718",
     "1798361760232",
+    "1798301820721",
+    "1798328200951",
+    "1798357740982",
+    "1798374986206",
     "1750840795868",
     "1752163200631",
     "1752580800211",
@@ -26946,15 +26948,14 @@
     "1798283489711",
     "1798283490130",
     "1798283492031",
-    "1798301820721",
     "1798304241440",
     "1798305779148",
     "1798306200106",
     "1798306510312",
     "1798317433860",
     "1798322035034",
+    "1798322091288",
     "1798327500110",
-    "1798328200951",
     "1798331153549",
     "1798331416714",
     "1798332427612",
@@ -27009,7 +27010,6 @@
     "1798357129708",
     "1798357176258",
     "1798357553804",
-    "1798357740982",
     "1798359840701",
     "1798359946819",
     "1798359998992",
@@ -27045,12 +27045,12 @@
     "1798372869758",
     "1798374106248",
     "1798374395070",
-    "1798374986206",
     "1798377071595",
     "1798377465039",
     "1798377613372",
     "1798378980138",
     "1798380285288",
+    "1798380311190",
     "1798380327403",
     "1798380833010",
     "1798381061663",
@@ -27063,6 +27063,7 @@
     "1798386112377",
     "1798387200303",
     "1798387227960",
+    "1798388220066",
     "2344201",
     "2344284",
     "2344307",
@@ -27173,8 +27174,8 @@
     "2355646",
     "2355669"
   ],
-  "last_digest_hour": "2026-12-27T21",
-  "last_success": "2026-12-27T16:16:35.673346+00:00",
+  "last_digest_hour": "2026-12-27T22",
+  "last_success": "2026-12-27T16:32:03.756196+00:00",
   "national": {
     "alerted": [
       {
@@ -37887,13 +37888,13 @@
     ],
     "health": {
       "down": {
+        "IRDAI": "2026-12-27T16:33:48.120898+00:00",
         "NPCI": "2026-12-27T13:03:10.685987+00:00"
       }
     },
-    "last_run": "2026-12-27T16:18:28.107100+00:00",
+    "last_run": "2026-12-27T16:34:02.222673+00:00",
     "pib_mark": 2355742,
     "seen": [
-      "site:Delhi Police press releases|dp-press:12/12/2026 12:00:00 AM|OUTER NORTH DISTRICT POLICE SUCCESSFULLY COMPLETES 15 DAYS NIDAR NARI, SELF DEFENCE PROGRAMME AT A VIDYALAYA, ALIPUR, STUDENTS ALSO TAKE PLEDGE UNDER NASHA NOT COOL 2.0 CAMPAIGN.",
       "site:Delhi Police press releases|dp-press:12/12/2026 12:00:00 AM|AUTO LIFTING GANG BUSTED, 03 ACCUSED ARRESTED AND 05 STOLEN TWO WHEELERS ALONG WITH A COUNTRY MADE PISTOL RECOVERED BY THE STAFF OF PS SARAI ROHILLA, NORTH DISTRICT.",
       "pib:2348661",
       "pib:2348665",
@@ -40892,9 +40893,13 @@
       "pib:2355732",
       "pib:2355733",
       "pib:2355740",
-      "pib:2355742"
+      "pib:2355742",
+      "site:ai:UN News|https://news.un.org/feed/view/en/story/2026/12/1169072"
     ],
     "source_failures": {
+      "IRDAI": {
+        "count": 1
+      },
       "NPCI": {
         "count": 3,
         "until": "2026-12-27T19:32:59.570881+00:00"
@@ -42271,7 +42276,7 @@
     "news: big tech platforms": 1798384272173,
     "news: consumer internet india": 1798374106248,
     "news: global ai": 1798384272173,
-    "news: global chips": 1798385233860,
+    "news: global chips": 1798388220066,
     "news: global it services": 1798372684338,
     "news: india ai deeptech": 1798356720910,
     "news: india edtech gaming": 1798387200303,
@@ -42309,9 +42314,7 @@
     "zoho": 1798134848291
   },
   "source_health": {
-    "down": {
-      "REG NPCI": "2026-12-27T16:02:02.361771+00:00"
-    }
+    "down": {}
   },
   "starlink_faq": {
     "articles": {
@@ -56498,7 +56501,7 @@
         ]
       }
     },
-    "at": "2026-12-27T21:49:42.528312+05:30",
+    "at": "2026-12-27T22:06:22.858423+05:30",
     "missing": {},
     "pending": []
   },
@@ -56521,7 +56524,7 @@
       "e-Gazette - MHA extraordinary",
       "e-Gazette - MeitY"
     ],
-    "last_server_run": "2026-12-27T16:16:37.215343+00:00",
+    "last_server_run": "2026-12-27T16:32:05.210021+00:00",
     "pages": {
       "https://www.enforcementdirectorate.gov.in/performance/performance-summary/": {
         "checked": "2026-12-27T16:18:08.120351+00:00",
@@ -71488,17 +71491,8 @@
     ],
     "gazette_scanned": [],
     "health": {},
-    "last_run": "2026-12-27T16:18:35.052471+00:00",
+    "last_run": "2026-12-27T16:34:12.790605+00:00",
     "seen": [
-      "x:2135964555704697061",
-      "x:2135964685166170513",
-      "x:2135965028952260757",
-      "x:2135965860300997008",
-      "x:2135966015540674638",
-      "x:2135966387726426398",
-      "x:2135966624088051822",
-      "x:2135966952556523614",
-      "x:2135967202583199827",
       "x:2135967454731866325",
       "x:2135968651476115484",
       "x:2135969775180521972",
@@ -74489,7 +74483,16 @@
       "x:2137218100038943018",
       "x:2137218632711360699",
       "x:2137219195301691452",
-      "x:2137220181588140335"
+      "x:2137220181588140335",
+      "x:2137220945693819333",
+      "x:2137221376843108562",
+      "x:2137221460699836544",
+      "x:2137221480060715197",
+      "x:2137221971158925456",
+      "x:2137224290286330271",
+      "x:2137224367818047877",
+      "x:2137224489645527281",
+      "x:2137225134276857868"
     ],
     "source_failures": {},
     "sources": []
