@@ -1,22 +1,7 @@
 {
   "ai_last_fail": "2026-12-27T08:31:49.260322+00:00",
-  "ai_last_ok": "2026-12-27T11:18:06.704230+00:00",
+  "ai_last_ok": "2026-12-27T11:37:40.107315+00:00",
   "alerted": [
-    {
-      "at": "2026-12-17T13:32:03.706973+00:00",
-      "handle": "News: Global IT services",
-      "headline": "Cognizant and VodafoneThree partner to deliver AI services for UK enterprises",
-      "tier": 0,
-      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQdDZLM2taTHJXR1pKZmt0ZXdCOWQ4Uk9wNU50Z3JoWW5mVlYtd0RaalhaY2pIbUNOZ3p3akVDZmplYzJvdDBEeUxxQVZjMFByRmZnN1hheFRqanNiNkFkcmNfVHd5U2JKUXBnd1FNamwyQmFjbnY3NWc4WG1hN3BGenBPaEN3cV95R254QWluMzV4T28zUHZsdXVLZk5QQy1qZDRWR1RnekJwTXplREdLMDFmbGw3dzFjM0NoQlMySkVUYmNaemJORkNidHJjVVBNTVlaUlRGb9IB3gFBVV95cUxNdGVmbkFJOFpKZ1Q1S3ljSzloNHVnS1d1dFhQSDFKeHc2QVRJOE5tTWswa2EwQjM3N0NpOGJ1alFrNW11UnZOUWtKUUpab0p4c2hQVGpidW0yYUM0WWRJLWF2THpKS2syR3VJUzZsNlU2dEM5REhBeXJiaDMzZGw3RHNZNUhsVF9oTEdmLVNBczZPLS0yakJyXzF3UEVhTkRzT1YtSmdZYld2Y3lVcTBybmZPcFc5U01UdEZVdFZwMV9pbDVXMElaRzRfd1ZZYmNPZmFGZFZMVUhLMXRNTXc?oc=5",
-      "words": [
-        "cognizant",
-        "deliver",
-        "enterprises",
-        "partner",
-        "services",
-        "vodafonethree"
-      ]
-    },
     {
       "at": "2026-12-17T14:32:04.746126+00:00",
       "handle": "News: Global chips",
@@ -7486,6 +7471,27 @@
         "safe",
         "saraswat",
         "suspends"
+      ]
+    },
+    {
+      "at": "2026-12-27T11:31:38.404323+00:00",
+      "handle": "News: India tech policy",
+      "headline": "MeitY Secretary says India backs trillion parameter AI models",
+      "tier": 0,
+      "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNaGpucUFEZldMU2VxYk91LWtDdjVaTEhSN1hBWDRyY2NjQ2ZzUGZaRWlmTzdBVl84Uk84YTFiRXdMU29sZE5RVHU5cWVyLTJEcUt4VENhZ1B0c2M0TWlBcXcyaG1lQ2RhVkVlWFBuRDRScjE1R1JCT2wwU01nQmM3dUp5SXlkS3RweUx0Q0JPSWZiVmVuWUlZMEVic3BlNUFnSzFoWGduZ2xJbjFfWUE5dVRTMGRNdkJxXzFwX25FVllWeDVROENMOFlkWnlXdTg5X3EwbGhySVNOaFN6N3ZObTd1YmxCSFp2UEtKYnhWRnlNejZvdlM0NzRyUnFCLWtM0gGHAkFVX3lxTE5URjZzUUpJeE12ZE9MTVpRZzRnMG9hY3d3TzlmU19hVGtFTEZ3cU9lZVF0VkNvSXNRM2NXeXRFdFVrckZPcHUyUWdYdVpaeVFVN0Fja1J3NlV4TlUtZTJSVG8zaVRXaXo2b0k4RmtIR2dlempJZXBBeWJWQnFBLXJuYmd4bEFMVlNHRFJMdnpFeXJoZHNBaWR0MmkwbGZIUXc2amxZN0E3ZDBQRzhNczJ1aTJXbjZfbm1iSndBN1B1c1FLOTdwRTM5bnBYalNxdkJVc0I5THBhX1g5N0p6VUZ5ZGwteTRzaW8zVVFnblJNN2lfbWhJUmpQYXJaTkhNSFVXTDhYUlZv?oc=5",
+      "words": [
+        "build",
+        "least",
+        "meity",
+        "models",
+        "one",
+        "parameter",
+        "players",
+        "secretary",
+        "support",
+        "trillion",
+        "two",
+        "working"
       ]
     }
   ],
@@ -18059,12 +18065,13 @@
       "CG-DL-E-26122026-279103"
     ],
     "health": {
-      "down": {}
+      "down": {
+        "IRDAI": "2026-12-27T11:35:34.115394+00:00"
+      }
     },
-    "last_run": "2026-12-27T11:18:18.739302+00:00",
-    "pib_mark": 2355669,
+    "last_run": "2026-12-27T11:35:36.121311+00:00",
+    "pib_mark": 2355702,
     "seen": [
-      "site:Delhi Police press releases|dp-press:12/11/2026 12:00:00 AM|NORTH WEST DISTRICT POLICE UNCOVERS AN INTERSTATE CRIMINAL SYNDICATE INVOLVED IN DRUG TRAFFICKING, ILLEGAL ARMS, ROBBERIES AND EXPLOITATION OF JUVENILES",
       "site:Delhi Police press releases|dp-press:12/11/2026 12:00:00 AM|SWIFT ACTION ON MANAS RED TICKET LEADS TO APPREHENSION OF THREE SUSPECTED DRUG TRAFFICKERS WITH 20.325 KG GANJA",
       "site:Delhi Police press releases|dp-press:12/11/2026 12:00:00 AM|CRIME BRANCH NABS 03 DREADED SHOOTERS OF TILLU GANG AFTER A FIERY ARMED ENCOUNTER",
       "site:Delhi Police press releases|dp-press:12/11/2026 12:00:00 AM|15 PERSONS INVOLVED IN GAMBLING AND SATTA APPREHENDED BY PS NAND NAGRI",
@@ -21063,9 +21070,14 @@
       "pib:2355643",
       "pib:2355644",
       "feed:http://www.presidentofindia.gov.in/speeches/bhaarata-kai-raasatarapatai-saraimatai-daraaupadai-mauramau-kaa-paradhaanamantarai-2",
-      "pib:2355669"
+      "pib:2355669",
+      "pib:2355702"
     ],
-    "source_failures": {},
+    "source_failures": {
+      "IRDAI": {
+        "count": 1
+      }
+    },
     "sources": [
       "CCI",
       "CERT-In",
@@ -21158,8 +21170,6 @@
     "nano-banana-pro-preview": "2026-12-08T05:20:02.404319+00:00"
   },
   "handled": [
-    "1797603180337",
-    "1797527155164",
     "1797558420673",
     "1797592313434",
     "1797594291465",
@@ -25722,11 +25732,15 @@
     "1798293840697",
     "1798351239143",
     "1798282963637",
-    "1798319925488",
     "1798328200951",
     "1798354750859",
-    "1798364194184",
     "1798365666857",
+    "1798283941992",
+    "1798284108165",
+    "1798284126219",
+    "1798284622793",
+    "1798342152510",
+    "1798366582488",
     "1750840795868",
     "1752163200631",
     "1752580800211",
@@ -26933,10 +26947,6 @@
     "1798283489711",
     "1798283490130",
     "1798283492031",
-    "1798283941992",
-    "1798284108165",
-    "1798284126219",
-    "1798284622793",
     "1798285788958",
     "1798286439203",
     "1798290661831",
@@ -26963,6 +26973,7 @@
     "1798309922245",
     "1798317433860",
     "1798318800857",
+    "1798319925488",
     "1798322035034",
     "1798322091288",
     "1798326066857",
@@ -26986,7 +26997,6 @@
     "1798341248650",
     "1798341394150",
     "1798342140567",
-    "1798342152510",
     "1798342396200",
     "1798342713374",
     "1798342860795",
@@ -26994,6 +27004,8 @@
     "1798343447701",
     "1798345371670",
     "1798345680162",
+    "1798345680353",
+    "1798345680523",
     "1798345680701",
     "1798346434954",
     "1798346833940",
@@ -27038,9 +27050,9 @@
     "1798362180393",
     "1798362900340",
     "1798363469454",
+    "1798364194184",
     "1798365072743",
     "1798365706946",
-    "1798366582488",
     "1798367238163",
     "1798367520596",
     "1798367571978",
@@ -27159,8 +27171,8 @@
     "2355646",
     "2355669"
   ],
-  "last_digest_hour": "2026-12-27T16",
-  "last_success": "2026-12-27T11:16:27.095765+00:00",
+  "last_digest_hour": "2026-12-27T17",
+  "last_success": "2026-12-27T11:31:38.405529+00:00",
   "national": {
     "alerted": [
       {
@@ -37873,13 +37885,14 @@
     ],
     "health": {
       "down": {
+        "IRDAI": "2026-12-27T11:34:04.096634+00:00",
         "NPCI": "2026-12-26T11:18:26.631315+00:00"
-      }
+      },
+      "warned": "2026-12-27T11:34:04.096634+00:00"
     },
-    "last_run": "2026-12-27T11:17:52.567965+00:00",
-    "pib_mark": 2355669,
+    "last_run": "2026-12-27T11:34:06.793124+00:00",
+    "pib_mark": 2355702,
     "seen": [
-      "gazette:CG-DL-E-12122026-278681",
       "gazette:CG-DL-E-12122026-278679",
       "gazette:CG-DL-E-12122026-278682",
       "site:Delhi Police press releases|dp-press:12/12/2026 12:00:00 AM|ONE ACCUSED ARRESTED WITH ILLEGAL COUNTRY MADE PISTOL BY ALERT CHETAK MOTORCYCLE PATROLLING TEAM OF PS SEELAMPUR OF NORTH EAST DISTRICT.",
@@ -40878,9 +40891,13 @@
       "pib:2355646",
       "pib:2355643",
       "feed:http://www.presidentofindia.gov.in/speeches/bhaarata-kai-raasatarapatai-saraimatai-daraaupadai-mauramau-kaa-paradhaanamantarai-2",
-      "pib:2355669"
+      "pib:2355669",
+      "pib:2355702"
     ],
     "source_failures": {
+      "IRDAI": {
+        "count": 1
+      },
       "NPCI": {
         "count": 6,
         "until": "2026-12-27T12:32:14.563923+00:00"
@@ -40942,26 +40959,7 @@
       "site: WTO"
     ]
   },
-  "news_queue": [
-    {
-      "headline": "MeitY Secretary says India backs trillion parameter AI models",
-      "post": {
-        "created_at": "2026-12-27T10:54:43+00:00",
-        "handle": "News: India tech policy",
-        "id": "1798368883721",
-        "is_reply": false,
-        "is_repost": false,
-        "likes": 0,
-        "origin": "BusinessLine",
-        "reposts": 0,
-        "text": "We are working to support at least two players to build one-trillion parameter AI models: MeitY Secretary",
-        "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNaGpucUFEZldMU2VxYk91LWtDdjVaTEhSN1hBWDRyY2NjQ2ZzUGZaRWlmTzdBVl84Uk84YTFiRXdMU29sZE5RVHU5cWVyLTJEcUt4VENhZ1B0c2M0TWlBcXcyaG1lQ2RhVkVlWFBuRDRScjE1R1JCT2wwU01nQmM3dUp5SXlkS3RweUx0Q0JPSWZiVmVuWUlZMEVic3BlNUFnSzFoWGduZ2xJbjFfWUE5dVRTMGRNdkJxXzFwX25FVllWeDVROENMOFlkWnlXdTg5X3EwbGhySVNOaFN6N3ZObTd1YmxCSFp2UEtKYnhWRnlNejZvdlM0NzRyUnFCLWtM0gGHAkFVX3lxTE5URjZzUUpJeE12ZE9MTVpRZzRnMG9hY3d3TzlmU19hVGtFTEZ3cU9lZVF0VkNvSXNRM2NXeXRFdFVrckZPcHUyUWdYdVpaeVFVN0Fja1J3NlV4TlUtZTJSVG8zaVRXaXo2b0k4RmtIR2dlempJZXBBeWJWQnFBLXJuYmd4bEFMVlNHRFJMdnpFeXJoZHNBaWR0MmkwbGZIUXc2amxZN0E3ZDBQRzhNczJ1aTJXbjZfbm1iSndBN1B1c1FLOTdwRTM5bnBYalNxdkJVc0I5THBhX1g5N0p6VUZ5ZGwteTRzaW8zVVFnblJNN2lfbWhJUmpQYXJaTkhNSFVXTDhYUlZv?oc=5"
-      },
-      "queued_at": "2026-12-27T11:16:27.002897+00:00",
-      "score": 7.0,
-      "why": "Official statement by a ministry secretary on national AI strategy."
-    }
-  ],
+  "news_queue": [],
   "page_links": {
     "Airtel": {
       "https://www.airtel.in/press-release/01-2016/airtel-expands-its-4g-footprint-across-15-towns-in-punjab-for-mobile-customers": "2026-09-17T07:46:50.716356+00:00",
@@ -56501,7 +56499,7 @@
         ]
       }
     },
-    "at": "2026-12-27T16:49:20.849490+05:30",
+    "at": "2026-12-27T17:06:46.650993+05:30",
     "missing": {},
     "pending": []
   },
@@ -56524,7 +56522,7 @@
       "e-Gazette - MHA extraordinary",
       "e-Gazette - MeitY"
     ],
-    "last_server_run": "2026-12-27T11:16:28.546415+00:00",
+    "last_server_run": "2026-12-27T11:31:39.714024+00:00",
     "pages": {
       "https://www.enforcementdirectorate.gov.in/performance/performance-summary/": {
         "checked": "2026-12-27T09:48:17.132225+00:00",
@@ -60144,77 +60142,6 @@
   },
   "x_test": {
     "alerted": [
-      {
-        "at": "2026-12-21T11:18:44.926118+00:00",
-        "headline": "Government reports 4.02 lakh MSMEs closed over three years out of 4.71 crore registered.",
-        "url": "https://x.com/PIB_India/status/2134969784186048926",
-        "words": [
-          "against",
-          "been",
-          "closed",
-          "constit",
-          "during",
-          "enterprises",
-          "lakh",
-          "last",
-          "medium",
-          "micro",
-          "msmes",
-          "number",
-          "per",
-          "period",
-          "portal",
-          "registered",
-          "registration",
-          "reported",
-          "same",
-          "shut",
-          "small",
-          "three",
-          "thus",
-          "total",
-          "udyam",
-          "years"
-        ]
-      },
-      {
-        "at": "2026-12-21T11:18:44.926118+00:00",
-        "headline": "Commerce Minister states India has fully protected sensitive agricultural interests in trade deals.",
-        "url": "https://x.com/PiyushGoyal/status/2134970428087263368",
-        "words": [
-          "agricultural",
-          "amaranth",
-          "bajra",
-          "banana",
-          "cereals",
-          "cherries",
-          "citrus",
-          "dairy",
-          "etc",
-          "food",
-          "fruits",
-          "fully",
-          "green",
-          "includes",
-          "interests",
-          "jowar",
-          "kabuli",
-          "kodo",
-          "maize",
-          "meal",
-          "meat",
-          "millets",
-          "peas",
-          "poultry",
-          "products",
-          "protected",
-          "pulses",
-          "ragi",
-          "sensitive",
-          "soya",
-          "strawberries"
-        ]
-      },
       {
         "at": "2026-12-21T11:33:37.064652+00:00",
         "headline": "Delhi Police busts cyber fraud network involving 2.28 crore rupees and arrests three",
@@ -71488,29 +71415,74 @@
           "value",
           "volume"
         ]
+      },
+      {
+        "at": "2026-12-27T11:34:23.952483+00:00",
+        "headline": "TRAI reports India's total telephone subscriptions reach 138.12 crore",
+        "url": "https://x.com/TRAI/status/2137149721382879582",
+        "words": [
+          "138",
+          "access",
+          "across",
+          "comprises",
+          "connections",
+          "country",
+          "different",
+          "fixed",
+          "fwa",
+          "https",
+          "m2m",
+          "machine",
+          "mobile",
+          "network",
+          "see",
+          "subscription",
+          "subscriptions",
+          "swipe",
+          "telephone",
+          "through",
+          "us6seev7ks",
+          "wireless",
+          "wireline",
+          "work"
+        ]
+      },
+      {
+        "at": "2026-12-27T11:34:23.952483+00:00",
+        "headline": "Security forces recover large cache of arms and arrest arms supplier in Manipur's Jiribam district",
+        "url": "https://x.com/Spearcorps/status/2137149680651997272",
+        "words": [
+          "ammunition",
+          "apprehended",
+          "arms",
+          "assamrifles",
+          "cache",
+          "district",
+          "group",
+          "including",
+          "jiribam",
+          "joint",
+          "key",
+          "large",
+          "manipur",
+          "manipurpolice",
+          "nine",
+          "operation",
+          "other",
+          "proscribed",
+          "recovering",
+          "spearcorps",
+          "supplier",
+          "under",
+          "war",
+          "weapons"
+        ]
       }
     ],
     "gazette_scanned": [],
     "health": {},
-    "last_run": "2026-12-27T11:18:09.333200+00:00",
+    "last_run": "2026-12-27T11:34:23.952792+00:00",
     "seen": [
-      "x:2135751449640673487",
-      "x:2135751929095651356",
-      "x:2135752145492443473",
-      "x:2135752299641262161",
-      "x:2135752308361408615",
-      "x:2135752796645495125",
-      "x:2135753016007606778",
-      "x:2135753093099000125",
-      "x:2135753426126688476",
-      "x:2135754984440639960",
-      "x:2135755508883853739",
-      "x:2135755685799584043",
-      "x:2135755978264183177",
-      "x:2135757880649564589",
-      "x:2135758089743958260",
-      "x:2135758125554880593",
-      "x:2135758789957779585",
       "x:2135758962280874192",
       "x:2135759598061826217",
       "x:2135759697429123081",
@@ -74493,7 +74465,24 @@
       "x:2137144232414674978",
       "x:2137144288224137268",
       "x:2137144609117442221",
-      "x:2137144787363094635"
+      "x:2137144787363094635",
+      "x:2137144857361891800",
+      "x:2137145323755892820",
+      "x:2137145700333031712",
+      "x:2137146316308578419",
+      "x:2137146840428732754",
+      "x:2137147263831122250",
+      "x:2137147460518875599",
+      "x:2137148141636038708",
+      "x:2137148250473762877",
+      "x:2137148295504085325",
+      "x:2137148371156754451",
+      "x:2137148991796310377",
+      "x:2137148993817956530",
+      "x:2137148996875419772",
+      "x:2137149293211631992",
+      "x:2137149680651997272",
+      "x:2137149721382879582"
     ],
     "source_failures": {},
     "sources": []
