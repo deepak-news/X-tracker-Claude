@@ -1,6 +1,6 @@
 {
   "ai_last_fail": "2026-12-27T08:31:49.260322+00:00",
-  "ai_last_ok": "2026-12-27T20:36:01.378413+00:00",
+  "ai_last_ok": "2026-12-27T20:49:51.291047+00:00",
   "alerted": [
     {
       "at": "2026-12-17T17:46:39.104884+00:00",
@@ -18068,12 +18068,13 @@
       "CG-DL-E-26122026-279103"
     ],
     "health": {
-      "down": {}
+      "down": {
+        "IRDAI": "2026-12-27T20:49:42.811228+00:00"
+      }
     },
-    "last_run": "2026-12-27T20:34:03.419574+00:00",
+    "last_run": "2026-12-27T20:49:52.213623+00:00",
     "pib_mark": 2355742,
     "seen": [
-      "gazette:CG-DL-E-10122026-278577",
       "feed:http://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64171",
       "feed:http://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64173",
       "feed:http://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64177",
@@ -21072,9 +21073,14 @@
       "watch:lob:LS|2026-12-28|Revised List of Business",
       "watch:lob:LS|2026-12-28|List Of Business",
       "watch:lob:RS|2026-12-28|List of Business",
-      "watch:papers:LS|2026-12-28|Papers To Be Laid"
+      "watch:papers:LS|2026-12-28|Papers To Be Laid",
+      "site:ai:UN News|https://news.un.org/feed/view/en/story/2026/12/1169076"
     ],
-    "source_failures": {},
+    "source_failures": {
+      "IRDAI": {
+        "count": 1
+      }
+    },
     "sources": [
       "CCI",
       "CERT-In",
@@ -21167,7 +21173,6 @@
     "nano-banana-pro-preview": "2026-12-08T05:20:02.404319+00:00"
   },
   "handled": [
-    "1797607884495",
     "1797608040035",
     "1797613200435",
     "1797586860413",
@@ -25732,7 +25737,8 @@
     "1798351979197",
     "1798365072743",
     "1798391642010",
-    "1798397465395",
+    "1798317433860",
+    "1798360950469",
     "1750840795868",
     "1752163200631",
     "1752580800211",
@@ -26938,7 +26944,6 @@
     "1798283489711",
     "1798283490130",
     "1798283492031",
-    "1798317433860",
     "1798322035034",
     "1798322091288",
     "1798325765902",
@@ -26988,7 +26993,6 @@
     "1798359998992",
     "1798360482509",
     "1798360560727",
-    "1798360950469",
     "1798361400228",
     "1798361411443",
     "1798361515330",
@@ -27050,6 +27054,7 @@
     "1798396201604",
     "1798396435570",
     "1798397446055",
+    "1798397465395",
     "1798397465511",
     "1798397940050",
     "1798398052062",
@@ -27058,6 +27063,7 @@
     "1798401421863",
     "1798401602010",
     "1798402543383",
+    "1798403220923",
     "2344201",
     "2344284",
     "2344307",
@@ -27169,7 +27175,7 @@
     "2355669"
   ],
   "last_digest_hour": "2026-12-28T02",
-  "last_success": "2026-12-27T20:31:45.309487+00:00",
+  "last_success": "2026-12-27T20:46:28.346007+00:00",
   "national": {
     "alerted": [
       {
@@ -37885,10 +37891,9 @@
         "NPCI": "2026-12-27T13:03:10.685987+00:00"
       }
     },
-    "last_run": "2026-12-27T20:33:52.392991+00:00",
+    "last_run": "2026-12-27T20:48:45.227936+00:00",
     "pib_mark": 2355742,
     "seen": [
-      "pib:2348713",
       "site:Delhi Police press releases|dp-press:12/12/2026 12:00:00 AM|CENTRAL DISTRICT POLICE, PS KAROL BAGH, APPREHENDED A PROCLAIMED OFFENDER CARRYING A CASH REWARD OF RS 20,000.",
       "pib:2348740",
       "pib:2348742",
@@ -40887,7 +40892,8 @@
       "watch:papers:LS|2026-12-28|Papers To Be Laid",
       "quake:ncs:b01NQTJkK1lsdGFraWtNNWZUNW1HUT09",
       "watch:lob:LS|2026-12-28|Revised List of Business",
-      "watch:lob:LS|2026-12-28|List Of Business"
+      "watch:lob:LS|2026-12-28|List Of Business",
+      "site:ai:UN News|https://news.un.org/feed/view/en/story/2026/12/1169076"
     ],
     "source_failures": {
       "NPCI": {
@@ -42265,7 +42271,7 @@
     "naukri": 1798017000592,
     "news: big tech platforms": 1798397465511,
     "news: consumer internet india": 1798401421863,
-    "news: global ai": 1798399942578,
+    "news: global ai": 1798403220923,
     "news: global chips": 1798389149578,
     "news: global it services": 1798378440671,
     "news: india ai deeptech": 1798368883721,
@@ -56491,7 +56497,7 @@
         ]
       }
     },
-    "at": "2026-12-28T02:05:06.106357+05:30",
+    "at": "2026-12-28T02:20:45.915094+05:30",
     "missing": {},
     "pending": []
   },
@@ -56514,7 +56520,7 @@
       "e-Gazette - MHA extraordinary",
       "e-Gazette - MeitY"
     ],
-    "last_server_run": "2026-12-27T20:31:46.556660+00:00",
+    "last_server_run": "2026-12-27T20:46:29.615157+00:00",
     "pages": {
       "https://www.enforcementdirectorate.gov.in/performance/performance-summary/": {
         "checked": "2026-12-27T20:33:28.707907+00:00",
@@ -71492,7 +71498,7 @@
     ],
     "gazette_scanned": [],
     "health": {},
-    "last_run": "2026-12-27T20:33:54.870001+00:00",
+    "last_run": "2026-12-27T20:48:49.193747+00:00",
     "seen": [
       "x:2135982448244932715",
       "x:2135982452082614310",
