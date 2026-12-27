@@ -1,29 +1,7 @@
 {
   "ai_last_fail": "2026-12-27T08:31:49.260322+00:00",
-  "ai_last_ok": "2026-12-27T22:19:43.003914+00:00",
+  "ai_last_ok": "2026-12-27T22:35:37.371451+00:00",
   "alerted": [
-    {
-      "at": "2026-12-17T17:46:39.104884+00:00",
-      "handle": "Google",
-      "headline": "Google DeepMind releases EmbeddingGemma for Biomedicine open model",
-      "tier": 1,
-      "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
-      "words": [
-        "article",
-        "biomedicine",
-        "developers",
-        "embedding",
-        "embeddinggemma",
-        "health",
-        "introducing",
-        "medi",
-        "model",
-        "open",
-        "our",
-        "researchers",
-        "unifies"
-      ]
-    },
     {
       "at": "2026-12-17T18:32:03.427144+00:00",
       "handle": "Cognizant",
@@ -7496,6 +7474,24 @@
         "guardrails",
         "prevent",
         "weakening"
+      ]
+    },
+    {
+      "at": "2026-12-27T22:31:44.972439+00:00",
+      "handle": "News: Indian IT majors",
+      "headline": "Wipro CTO says AI agents will negotiate and place orders",
+      "tier": 0,
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPSjRhdmhRZ3o4aWlIVG1ZNjZNUV9yLU9kWm9DVm5zTzAyV1pyS21VeGdPekFDZk9ibW9ldlVkT1VleW5Ia3NhYkZaOE1yTWwyS2RKTXRoU3ZlMExFSVNqS2VISGJzQkM1SGhVOHdpaHZub0tiVWtEX3pVMmE1czlPZ1BOVzRfcUNkbEdhUUdWNHc0cE51d3lhR2F2VGF1c3BuN1hEeGx3UVhTTGpKZEtJa2NqU2pTYjJIcXdlSWtB?oc=5",
+      "words": [
+        "2027",
+        "agents",
+        "arun",
+        "cto",
+        "negotiate",
+        "orders",
+        "place",
+        "sandhya",
+        "wipro"
       ]
     }
   ],
@@ -18068,11 +18064,9 @@
       "CG-DL-E-26122026-279103"
     ],
     "health": {
-      "down": {
-        "IRDAI": "2026-12-27T22:20:54.761354+00:00"
-      }
+      "down": {}
     },
-    "last_run": "2026-12-27T22:20:55.701678+00:00",
+    "last_run": "2026-12-27T22:34:10.929111+00:00",
     "pib_mark": 2355742,
     "seen": [
       "feed:http://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64171",
@@ -21076,11 +21070,7 @@
       "watch:papers:LS|2026-12-28|Papers To Be Laid",
       "site:ai:UN News|https://news.un.org/feed/view/en/story/2026/12/1169076"
     ],
-    "source_failures": {
-      "IRDAI": {
-        "count": 1
-      }
-    },
+    "source_failures": {},
     "sources": [
       "CCI",
       "CERT-In",
@@ -21173,8 +21163,6 @@
     "nano-banana-pro-preview": "2026-12-08T05:20:02.404319+00:00"
   },
   "handled": [
-    "1795075200479",
-    "1796817659871",
     "1797357600063",
     "1797580849226",
     "1797586140026",
@@ -25702,7 +25690,6 @@
     "1798353056505",
     "1798367373857",
     "1798367571978",
-    "1798388220066",
     "1798335420488",
     "1798336089406",
     "1798349484869",
@@ -25737,10 +25724,11 @@
     "1798347296688",
     "1798347869981",
     "1798394626608",
-    "1798365072743",
     "1798367238163",
-    "1798368371221",
     "1798408080205",
+    "1798328200951",
+    "1798340778705",
+    "1798388220651",
     "1752163200631",
     "1752580800211",
     "1752753600530",
@@ -26948,7 +26936,6 @@
     "1798283492031",
     "1798325765902",
     "1798327500110",
-    "1798328200951",
     "1798331416714",
     "1798332427612",
     "1798333200942",
@@ -26959,7 +26946,6 @@
     "1798340173734",
     "1798340406718",
     "1798340520596",
-    "1798340778705",
     "1798341248650",
     "1798341394150",
     "1798342396200",
@@ -27000,9 +26986,11 @@
     "1798362900340",
     "1798363469454",
     "1798364194184",
+    "1798365072743",
     "1798365706946",
     "1798367238902",
     "1798367520596",
+    "1798368371221",
     "1798368744700",
     "1798368883721",
     "1798368896792",
@@ -27031,7 +27019,7 @@
     "1798386112377",
     "1798387200303",
     "1798387227960",
-    "1798388220651",
+    "1798388220066",
     "1798388649051",
     "1798388877579",
     "1798389173756",
@@ -27064,6 +27052,8 @@
     "1798408080082",
     "1798408171949",
     "1798408502682",
+    "1798409700185",
+    "1798410348478",
     "2344201",
     "2344284",
     "2344307",
@@ -27174,8 +27164,8 @@
     "2355646",
     "2355669"
   ],
-  "last_digest_hour": "2026-12-28T03",
-  "last_success": "2026-12-27T22:16:25.331906+00:00",
+  "last_digest_hour": "2026-12-28T04",
+  "last_success": "2026-12-27T22:31:45.056828+00:00",
   "national": {
     "alerted": [
       {
@@ -37883,14 +37873,12 @@
     ],
     "health": {
       "down": {
-        "IRDAI": "2026-12-27T22:03:58.920404+00:00",
         "NPCI": "2026-12-27T13:03:10.685987+00:00"
       }
     },
-    "last_run": "2026-12-27T22:19:11.723505+00:00",
+    "last_run": "2026-12-27T22:33:58.141231+00:00",
     "pib_mark": 2355742,
     "seen": [
-      "pib:2348742",
       "pib:2348750",
       "pib:2348765",
       "pib:2348773",
@@ -40889,12 +40877,10 @@
       "watch:lob:LS|2026-12-28|List Of Business",
       "site:ai:UN News|https://news.un.org/feed/view/en/story/2026/12/1169076",
       "quake:usgs:us7000u8wj",
-      "quake:usgs:us7000u8wl"
+      "quake:usgs:us7000u8wl",
+      "quake:ncs:eHJ0bzcrWk9ZVGY0eUJWamN1dkREdz09"
     ],
     "source_failures": {
-      "IRDAI": {
-        "count": 2
-      },
       "NPCI": {
         "count": 4,
         "until": "2026-12-28T01:47:06.490617+00:00"
@@ -42271,7 +42257,7 @@
     "news: big tech platforms": 1798404180100,
     "news: consumer internet india": 1798401421863,
     "news: global ai": 1798408502682,
-    "news: global chips": 1798408171949,
+    "news: global chips": 1798409700185,
     "news: global it services": 1798378440671,
     "news: india ai deeptech": 1798368883721,
     "news: india edtech gaming": 1798400390529,
@@ -42279,7 +42265,7 @@
     "news: india semiconductors": 1798394626608,
     "news: india tech policy": 1798401602010,
     "news: india telecom": 1798389600988,
-    "news: indian it majors": 1798397465511,
+    "news: indian it majors": 1798410348478,
     "news: indian it midcaps": 1798402543383,
     "news: pib releases": 1790159940641,
     "news: tech leaders": 1798393519334,
@@ -42309,7 +42295,9 @@
     "zoho": 1798134848291
   },
   "source_health": {
-    "down": {}
+    "down": {
+      "REG NPCI": "2026-12-27T22:31:38.577579+00:00"
+    }
   },
   "starlink_faq": {
     "articles": {
@@ -56496,7 +56484,7 @@
         ]
       }
     },
-    "at": "2026-12-28T03:51:46.648388+05:30",
+    "at": "2026-12-28T04:05:01.986873+05:30",
     "missing": {},
     "pending": []
   },
@@ -56519,17 +56507,17 @@
       "e-Gazette - MHA extraordinary",
       "e-Gazette - MeitY"
     ],
-    "last_server_run": "2026-12-27T22:16:26.682298+00:00",
+    "last_server_run": "2026-12-27T22:31:46.380618+00:00",
     "pages": {
       "https://www.enforcementdirectorate.gov.in/performance/performance-summary/": {
-        "checked": "2026-12-27T20:33:28.707907+00:00",
+        "checked": "2026-12-27T22:33:35.136558+00:00",
         "hash": "eac6b26a5cd6e9ac7f267bd88ce76f760e742c7852c6a223196cc04a575ff6ef",
         "lines": [
           "Sr.No | Title | Download"
         ]
       },
       "https://www.enforcementdirectorate.gov.in/performance/restitution-of-properties-assets/": {
-        "checked": "2026-12-27T20:33:20.844219+00:00",
+        "checked": "2026-12-27T22:33:26.652623+00:00",
         "hash": "88793739bdcf07239f85ad34eee8d947949c2cfb6c21d6adfb508d886f688b07",
         "lines": [
           "Sr. No. | Case Details | Quantum of Assets Restored (Rs. in Crore)",
@@ -56605,7 +56593,7 @@
         ]
       },
       "https://www.enforcementdirectorate.gov.in/performance/statistics/": {
-        "checked": "2026-12-27T20:33:24.743872+00:00",
+        "checked": "2026-12-27T22:33:30.858656+00:00",
         "hash": "7b3e28ce1fe3d4144d3c2ac8b8d392784ab8ea0889dd610a2bcd2c4902c1f6fe",
         "lines": [
           "Key details of PMLA cases up to 31.03.2026",
@@ -56659,11 +56647,11 @@
       },
       "last": {
         "calendar": "2026-12-27T17:02:20.785124+00:00",
-        "ls_reports": "2026-12-27T20:33:01.196920+00:00",
-        "rs_committee_press": "2026-12-27T20:33:14.641215+00:00",
-        "rs_press": "2026-12-27T20:33:10.213949+00:00",
-        "rs_reports": "2026-12-27T20:33:04.388450+00:00",
-        "rs_updates": "2026-12-27T20:33:16.234962+00:00"
+        "ls_reports": "2026-12-27T22:33:07.257334+00:00",
+        "rs_committee_press": "2026-12-27T22:33:20.815395+00:00",
+        "rs_press": "2026-12-27T22:33:15.548659+00:00",
+        "rs_reports": "2026-12-27T22:33:10.875776+00:00",
+        "rs_updates": "2026-12-27T22:33:22.291193+00:00"
       }
     },
     "scanned": [
@@ -71497,7 +71485,7 @@
     ],
     "gazette_scanned": [],
     "health": {},
-    "last_run": "2026-12-27T22:19:44.009813+00:00",
+    "last_run": "2026-12-27T22:34:01.352172+00:00",
     "seen": [
       "x:2136027369957990545",
       "x:2136027438283096526",
