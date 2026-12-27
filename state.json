@@ -1,6 +1,6 @@
 {
   "ai_last_fail": "2026-12-25T13:02:01.812265+00:00",
-  "ai_last_ok": "2026-12-27T07:03:17.917790+00:00",
+  "ai_last_ok": "2026-12-27T07:20:04.581494+00:00",
   "alerted": [
     {
       "at": "2026-12-17T12:31:54.019330+00:00",
@@ -18065,15 +18065,13 @@
       "CG-DL-E-26122026-279103"
     ],
     "health": {
-      "down": {}
+      "down": {
+        "IRDAI": "2026-12-27T07:19:59.748245+00:00"
+      }
     },
-    "last_run": "2026-12-27T07:03:27.690098+00:00",
-    "pib_mark": 2355621,
+    "last_run": "2026-12-27T07:20:05.513778+00:00",
+    "pib_mark": 2355636,
     "seen": [
-      "site:Delhi Police press releases|dp-press:12/11/2026 12:00:00 AM|OUTER NORTH DISTRICT POLICE TAKES SWIFT ACTION IN ATTEMPT TO MURDER CASE ACCUSED APPREHENDED WITH SEMI AUTOMATIC PISTOL",
-      "site:Delhi Police press releases|dp-press:12/11/2026 12:00:00 AM|NOTORIOUS CRIMINAL ARRESTED BY PS KARAWAL NAGAR",
-      "site:Delhi Police press releases|dp-press:12/11/2026 12:00:00 AM|THREE MOBILE PHONE THIEVES ARRESTED BY ANTI SNATCHING CELL SWD.",
-      "site:Delhi Police press releases|dp-press:12/11/2026 12:00:00 AM|DECISIVE ACTION UNDER \u201cNASHA MUKT BHARAT",
       "site:NHRC|https://nhrc.nic.in/media/press-release/nhrc,-india-takes-suo-motu-cognizance-of-the-reported-death-of-two-students-under-suspicious-circumstances-in-the-hostel-of-a-government-school-in-subarnapur-district,-odisha",
       "site:Delhi Police press releases|dp-press:12/11/2026 12:00:00 AM|A COMMENDABLE INITIATIVE BY PS LAJPAT NAGAR BOOKS DISTRIBUTED AT POLICE STATION LIBRARY TO PROMOTE EDUCATION, KNOWLEDGE AND INTELLECTUAL DEVELOPMENT AMONG CHILDREN AND YOUTH",
       "site:Delhi Police press releases|dp-press:12/11/2026 12:00:00 AM|SPECIAL VERIFICATION DRIVE BY FOREIGNER CELL, SPECIAL STAFF, CENTRAL DISTRICT THREE BANGLADESHI NATIONALS APPREHENDED FOR VISA OVERSTAY DEPORTATION PROCEEDINGS INITIATED",
@@ -20611,6 +20609,9 @@
       "page:https://irdai.gov.in/documents/37343/366347/%E0%A4%A6%E0%A5%82%E0%A4%B8%E0%A4%B0%E0%A4%BE+%E0%A4%A6%E0%A4%BF%E0%A4%A8+-+%E0%A4%AC%E0%A5%80%E0%A4%AE%E0%A4%BE+%E0%A4%B5%E0%A4%BF%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%AE%E0%A4%A8%E0%A4%95%E0%A4%B0%E0%A5%8D%E0%A4%A4%E0%A4%BE%E0%A4%93%E0%A4%82+%E0%A4%95%E0%A5%87+%E0%A4%8F%E0%A4%B6%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%88+%E0%A4%AB%E0%A5%8B%E0%A4%B0%E0%A4%AE+%28%E0%A4%8F%E0%A4%8F%E0%A4%AB%E0%A4%86%E0%A4%88%E0%A4%86%E0%A4%B0%29+%E0%A4%95%E0%A5%80+21%E0%A4%B5%E0%A5%80%E0%A4%82+%E0%A4%B5%E0%A4%BE%E0%A4%B0%E0%A5%8D%E0%A4%B7%E0%A4%BF%E0%A4%95+%E0%A4%AC%E0%A5%88%E0%A4%A0%E0%A4%95+%E0%A4%94%E0%A4%B0+%E0%A4%B8%E0%A4%AE%E0%A5%8D%E0%A4%AE%E0%A5%87%E0%A4%B2%E0%A4%A8++_+Second+day+-+21st+Annual+Meeting+and+Conference+of+the+Asian+Forum+of+Insurance+Regulators+%28AFIR%29.pdf/9819dbbd-8720-267f-2edc-3295699e5f86",
       "page:https://irdai.gov.in/documents/37343/366347/%E0%A4%AE%E0%A5%87%E0%A4%B8%E0%A4%B0%E0%A5%8D%E0%A4%B8+%E0%A4%87%E0%A4%82%E0%A4%A1%E0%A4%BF%E0%A4%AF%E0%A4%BE+%E0%A4%AB%E0%A4%B8%E0%A5%8D%E0%A4%9F+%E0%A4%B2%E0%A4%BE%E0%A4%87%E0%A4%AB+%E0%A4%87%E0%A4%82%E0%A4%B6%E0%A5%8D%E0%A4%AF%E0%A5%8B%E0%A4%B0%E0%A5%87%E0%A4%82%E0%A4%B8+%E0%A4%95%E0%A4%82%E0%A4%AA%E0%A4%A8%E0%A5%80+%E0%A4%B2%E0%A4%BF%E0%A4%AE%E0%A4%BF%E0%A4%9F%E0%A5%87%E0%A4%A1+%E0%A4%94%E0%A4%B0+%E0%A4%AE%E0%A5%87%E0%A4%B8%E0%A4%B0%E0%A5%8D%E0%A4%B8+%E0%A4%8F%E0%A4%9A%E0%A4%A1%E0%A5%80%E0%A4%8F%E0%A4%AB%E0%A4%B8%E0%A5%80+%E0%A4%B8%E0%A5%87%E0%A4%B2%E0%A5%8D%E0%A4%B8+%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%BE%E0%A4%87%E0%A4%B5%E0%A5%87%E0%A4%9F+%E0%A4%B2%E0%A4%BF%E0%A4%AE%E0%A4%BF%E0%A4%9F%E0%A5%87%E0%A4%A1+%E0%A4%95%E0%A5%87+%E0%A4%AE%E0%A4%BE%E0%A4%AE%E0%A4%B2%E0%A5%8B%E0%A4%82+%E0%A4%AE%E0%A5%87%E0%A4%82+%E0%A4%86%E0%A4%A6%E0%A5%87%E0%A4%B6+_+Orders+in+the+matter+of+Ms+India+First+Life+Insurance+Company+Ltd.+and+Ms+HDFC+Sales+Private+Limited.pdf/9fefb510-0276-65f2-8e8a-c7c056bb70e9",
       "page:https://irdai.gov.in/documents/37343/366347/%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A5%87%E0%A4%B8+%E0%A4%B5%E0%A4%BF%E0%A4%9C%E0%A5%8D%E0%A4%9E%E0%A4%AA%E0%A5%8D%E0%A4%A4%E0%A4%BF+%E0%A4%AE%E0%A5%88%E0%A4%B8%E0%A4%B0%E0%A5%8D%E0%A4%B8+%E0%A4%AC%E0%A4%9C%E0%A4%BE%E0%A4%9C+%E0%A4%9C%E0%A4%A8%E0%A4%B0%E0%A4%B2+%E0%A4%87%E0%A4%82%E0%A4%B6%E0%A5%8D%E0%A4%AF%E0%A5%8B%E0%A4%B0%E0%A5%87%E0%A4%82%E0%A4%B8+%E0%A4%95%E0%A5%87+%E0%A4%AE%E0%A4%BE%E0%A4%AE%E0%A4%B2%E0%A5%87+%E0%A4%AE%E0%A5%87%E0%A4%82+%E0%A4%86%E0%A4%A6%E0%A5%87%E0%A4%B6++++Press+release+Order+in+the+matter+of+Ms+Bajaj+General+Insurance.pdf/77c25e87-299b-71d5-d241-0689a2892a8f",
+      "page:https://www.pmindia.gov.in/en/news_updates/pms-remarks-during-g20-summit-session-1-growth-and-deregulation",
+      "page:https://www.pmindia.gov.in/en/news_updates/pm-shares-an-article-highlighting-indias-digital-governance-journey-and-citizen-centric-reforms",
+      "page:https://www.pmindia.gov.in/en/news_updates/pm-shares-an-article-highlighting-how-indias-growing-integration-with-global-markets-is-opening-new-opportunities-for-manufacturers-exporters-and-businesses",
       "feed:http://www.presidentofindia.gov.in/speeches/bhaarata-kai-raasatarapatai-saraimatai-daraaupadai-mauramau-kaa-daivayaangajanaon-kae-0",
       "feed:http://www.presidentofindia.gov.in/speeches/address-honble-president-india-smt-droupadi-murmu-occasion-call-officer-trainees-indian-8",
       "feed:http://www.presidentofindia.gov.in/speeches/bhaarata-kai-raasatarapatai-saraimatai-daraaupadai-mauramau-kaa-varasa-2025-kae",
@@ -20921,7 +20922,6 @@
       "mea:42060",
       "mea:42061",
       "mea:42062",
-      "page:https://www.pmindia.gov.in/en/news_updates/pms-remarks-during-g20-summit-session-1-growth-and-deregulation",
       "mea:42064",
       "mea:42065",
       "cci-merger:C-2026/10/1483|Approved",
@@ -21002,8 +21002,6 @@
       "feed:https://www.sebi.gov.in/enforcement/orders/dec-2026/exemption-order-in-the-matter-of-naga-dhunseri-group-limited_106458.html",
       "feed:https://www.sebi.gov.in/enforcement/orders/dec-2026/ex-parte-interim-order-in-the-matter-of-infinity-software-solution-and-others_106449.html",
       "mea:42103",
-      "page:https://www.pmindia.gov.in/en/news_updates/pm-shares-an-article-highlighting-indias-digital-governance-journey-and-citizen-centric-reforms",
-      "page:https://www.pmindia.gov.in/en/news_updates/pm-shares-an-article-highlighting-how-indias-growing-integration-with-global-markets-is-opening-new-opportunities-for-manufacturers-exporters-and-businesses",
       "feed:http://www.niti.gov.in/node/2504",
       "mea:42114",
       "mea:42112",
@@ -21069,9 +21067,17 @@
       "pib:2355607",
       "pib:2355611",
       "pib:2355616",
-      "pib:2355621"
+      "pib:2355621",
+      "page:https://www.pmindia.gov.in/en/news_updates/pms-address-in-the-141st-episode-of-mann-ki-baat",
+      "page:https://www.pmindia.gov.in/en/news_updates/pm-condoles-loss-of-lives-in-a-mishap-in-bengaluru-south-district-karnataka",
+      "pib:2355636",
+      "pib:2355634"
     ],
-    "source_failures": {},
+    "source_failures": {
+      "IRDAI": {
+        "count": 1
+      }
+    },
     "sources": [
       "CCI",
       "CERT-In",
@@ -21164,12 +21170,6 @@
     "nano-banana-pro-preview": "2026-12-08T05:20:02.404319+00:00"
   },
   "handled": [
-    "1797599700469",
-    "1797601140032",
-    "1797601320098",
-    "1797520874186",
-    "1797521520531",
-    "1797534473372",
     "1797544583821",
     "1797564142726",
     "1797570660402",
@@ -25726,7 +25726,6 @@
     "1798263939490",
     "1798264069493",
     "1798264070127",
-    "1798322091288",
     "1794913855369",
     "1794938401068",
     "1795143975862",
@@ -25751,14 +25750,11 @@
     "1798267620910",
     "1798268151154",
     "1798268580899",
-    "1798269393726",
-    "1798272115511",
-    "1798277473266",
     "1798317433860",
-    "1798322035034",
-    "1798335604247",
     "1798339298688",
     "1798346579830",
+    "1798268880925",
+    "1798269000804",
     "1750840795868",
     "1752163200631",
     "1752580800211",
@@ -26965,9 +26961,9 @@
     "1798116354918",
     "1798134848291",
     "1798173959580",
-    "1798268880925",
-    "1798269000804",
+    "1798269393726",
     "1798269598037",
+    "1798272115511",
     "1798272186082",
     "1798272578328",
     "1798272764364",
@@ -26980,6 +26976,7 @@
     "1798276627237",
     "1798277053163",
     "1798277357310",
+    "1798277473266",
     "1798277772321",
     "1798278468312",
     "1798278540011",
@@ -26992,6 +26989,7 @@
     "1798282615693",
     "1798282963637",
     "1798283941992",
+    "1798284108070",
     "1798284126219",
     "1798285788958",
     "1798286400000",
@@ -27004,6 +27002,8 @@
     "1798294303352",
     "1798294741912",
     "1798295940144",
+    "1798296156004",
+    "1798297113189",
     "1798297140814",
     "1798297835595",
     "1798298199774",
@@ -27022,12 +27022,15 @@
     "1798314653824",
     "1798318800857",
     "1798319925488",
+    "1798322035034",
+    "1798322091288",
     "1798331153549",
     "1798331416714",
     "1798332427612",
     "1798333200942",
     "1798333320050",
     "1798335420488",
+    "1798335604247",
     "1798336089406",
     "1798336809511",
     "1798338619206",
@@ -27059,6 +27062,9 @@
     "1798351759397",
     "1798352760587",
     "1798353056505",
+    "1798354750538",
+    "1798354803753",
+    "1798355361062",
     "2344201",
     "2344284",
     "2344307",
@@ -27166,32 +27172,9 @@
     "2355498"
   ],
   "last_digest_hour": "2026-12-27T12",
-  "last_success": "2026-12-27T07:01:52.554523+00:00",
+  "last_success": "2026-12-27T07:16:29.697589+00:00",
   "national": {
     "alerted": [
-      {
-        "at": "2026-12-02T16:33:48.323338+00:00",
-        "handle": "Gazette Ministry of Home Affairs",
-        "headline": "Dr L Murugan relinquished from charges as Minister of State",
-        "tier": 1,
-        "url": "https://egazette.gov.in/WriteReadData/2026/278377.pdf",
-        "words": [
-          "2026",
-          "affairs",
-          "charge",
-          "dec",
-          "division",
-          "extraordinary",
-          "gazette",
-          "home",
-          "issued",
-          "ministry",
-          "murugan",
-          "part",
-          "published",
-          "relinquishment"
-        ]
-      },
       {
         "at": "2026-12-02T16:47:51.703741+00:00",
         "handle": "PMO",
@@ -35865,6 +35848,28 @@
           "part",
           "publi"
         ]
+      },
+      {
+        "at": "2026-12-27T07:18:51.349943+00:00",
+        "handle": "PMO",
+        "headline": "Prime Minister announces ex-gratia compensation for victims of a tragic Bengaluru South mishap",
+        "tier": 1,
+        "url": "https://www.pmindia.gov.in/en/news_updates/pm-condoles-loss-of-lives-in-a-mishap-in-bengaluru-south-district-karnataka",
+        "words": [
+          "article",
+          "bengaluru",
+          "condoles",
+          "district",
+          "karnataka",
+          "lives",
+          "loss",
+          "minister",
+          "mishap",
+          "pmo",
+          "prime",
+          "published",
+          "south"
+        ]
       }
     ],
     "gazette_mark": 279103,
@@ -37872,16 +37877,13 @@
     ],
     "health": {
       "down": {
+        "IRDAI": "2026-12-27T07:18:43.153573+00:00",
         "NPCI": "2026-12-26T11:18:26.631315+00:00"
       }
     },
-    "last_run": "2026-12-27T07:03:09.490159+00:00",
-    "pib_mark": 2355621,
+    "last_run": "2026-12-27T07:18:51.360233+00:00",
+    "pib_mark": 2355636,
     "seen": [
-      "gazette:CG-DL-E-12122026-278672",
-      "gazette:CG-DL-E-12122026-278673",
-      "gazette:SG-DL-E-12122026-278668",
-      "gazette:CG-DL-E-12122026-278674",
       "gazette:CG-DL-E-12122026-278676",
       "gazette:CG-DL-E-12122026-278675",
       "gazette:CG-DL-E-12122026-278678",
@@ -40374,6 +40376,9 @@
       "page:https://irdai.gov.in/documents/37343/366347/%E0%A4%A6%E0%A5%82%E0%A4%B8%E0%A4%B0%E0%A4%BE+%E0%A4%A6%E0%A4%BF%E0%A4%A8+-+%E0%A4%AC%E0%A5%80%E0%A4%AE%E0%A4%BE+%E0%A4%B5%E0%A4%BF%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%AE%E0%A4%A8%E0%A4%95%E0%A4%B0%E0%A5%8D%E0%A4%A4%E0%A4%BE%E0%A4%93%E0%A4%82+%E0%A4%95%E0%A5%87+%E0%A4%8F%E0%A4%B6%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%88+%E0%A4%AB%E0%A5%8B%E0%A4%B0%E0%A4%AE+%28%E0%A4%8F%E0%A4%8F%E0%A4%AB%E0%A4%86%E0%A4%88%E0%A4%86%E0%A4%B0%29+%E0%A4%95%E0%A5%80+21%E0%A4%B5%E0%A5%80%E0%A4%82+%E0%A4%B5%E0%A4%BE%E0%A4%B0%E0%A5%8D%E0%A4%B7%E0%A4%BF%E0%A4%95+%E0%A4%AC%E0%A5%88%E0%A4%A0%E0%A4%95+%E0%A4%94%E0%A4%B0+%E0%A4%B8%E0%A4%AE%E0%A5%8D%E0%A4%AE%E0%A5%87%E0%A4%B2%E0%A4%A8++_+Second+day+-+21st+Annual+Meeting+and+Conference+of+the+Asian+Forum+of+Insurance+Regulators+%28AFIR%29.pdf/9819dbbd-8720-267f-2edc-3295699e5f86",
       "page:https://irdai.gov.in/documents/37343/366347/%E0%A4%AE%E0%A5%87%E0%A4%B8%E0%A4%B0%E0%A5%8D%E0%A4%B8+%E0%A4%87%E0%A4%82%E0%A4%A1%E0%A4%BF%E0%A4%AF%E0%A4%BE+%E0%A4%AB%E0%A4%B8%E0%A5%8D%E0%A4%9F+%E0%A4%B2%E0%A4%BE%E0%A4%87%E0%A4%AB+%E0%A4%87%E0%A4%82%E0%A4%B6%E0%A5%8D%E0%A4%AF%E0%A5%8B%E0%A4%B0%E0%A5%87%E0%A4%82%E0%A4%B8+%E0%A4%95%E0%A4%82%E0%A4%AA%E0%A4%A8%E0%A5%80+%E0%A4%B2%E0%A4%BF%E0%A4%AE%E0%A4%BF%E0%A4%9F%E0%A5%87%E0%A4%A1+%E0%A4%94%E0%A4%B0+%E0%A4%AE%E0%A5%87%E0%A4%B8%E0%A4%B0%E0%A5%8D%E0%A4%B8+%E0%A4%8F%E0%A4%9A%E0%A4%A1%E0%A5%80%E0%A4%8F%E0%A4%AB%E0%A4%B8%E0%A5%80+%E0%A4%B8%E0%A5%87%E0%A4%B2%E0%A5%8D%E0%A4%B8+%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%BE%E0%A4%87%E0%A4%B5%E0%A5%87%E0%A4%9F+%E0%A4%B2%E0%A4%BF%E0%A4%AE%E0%A4%BF%E0%A4%9F%E0%A5%87%E0%A4%A1+%E0%A4%95%E0%A5%87+%E0%A4%AE%E0%A4%BE%E0%A4%AE%E0%A4%B2%E0%A5%8B%E0%A4%82+%E0%A4%AE%E0%A5%87%E0%A4%82+%E0%A4%86%E0%A4%A6%E0%A5%87%E0%A4%B6+_+Orders+in+the+matter+of+Ms+India+First+Life+Insurance+Company+Ltd.+and+Ms+HDFC+Sales+Private+Limited.pdf/9fefb510-0276-65f2-8e8a-c7c056bb70e9",
       "page:https://irdai.gov.in/documents/37343/366347/%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A5%87%E0%A4%B8+%E0%A4%B5%E0%A4%BF%E0%A4%9C%E0%A5%8D%E0%A4%9E%E0%A4%AA%E0%A5%8D%E0%A4%A4%E0%A4%BF+%E0%A4%AE%E0%A5%88%E0%A4%B8%E0%A4%B0%E0%A5%8D%E0%A4%B8+%E0%A4%AC%E0%A4%9C%E0%A4%BE%E0%A4%9C+%E0%A4%9C%E0%A4%A8%E0%A4%B0%E0%A4%B2+%E0%A4%87%E0%A4%82%E0%A4%B6%E0%A5%8D%E0%A4%AF%E0%A5%8B%E0%A4%B0%E0%A5%87%E0%A4%82%E0%A4%B8+%E0%A4%95%E0%A5%87+%E0%A4%AE%E0%A4%BE%E0%A4%AE%E0%A4%B2%E0%A5%87+%E0%A4%AE%E0%A5%87%E0%A4%82+%E0%A4%86%E0%A4%A6%E0%A5%87%E0%A4%B6++++Press+release+Order+in+the+matter+of+Ms+Bajaj+General+Insurance.pdf/77c25e87-299b-71d5-d241-0689a2892a8f",
+      "page:https://www.pmindia.gov.in/en/news_updates/pms-remarks-during-g20-summit-session-1-growth-and-deregulation",
+      "page:https://www.pmindia.gov.in/en/news_updates/pm-shares-an-article-highlighting-how-indias-growing-integration-with-global-markets-is-opening-new-opportunities-for-manufacturers-exporters-and-businesses",
+      "page:https://www.pmindia.gov.in/en/news_updates/pm-shares-an-article-highlighting-indias-digital-governance-journey-and-citizen-centric-reforms",
       "feed:http://www.presidentofindia.gov.in/speeches/bhaarata-kai-raasatarapatai-saraimatai-daraaupadai-mauramau-kaa-daivayaangajanaon-kae-0",
       "feed:http://www.presidentofindia.gov.in/speeches/address-honble-president-india-smt-droupadi-murmu-occasion-call-officer-trainees-indian-8",
       "feed:http://www.presidentofindia.gov.in/speeches/bhaarata-kai-raasatarapatai-saraimatai-daraaupadai-mauramau-kaa-varasa-2025-kae",
@@ -40711,7 +40716,6 @@
       "mea:42060",
       "mea:42061",
       "mea:42062",
-      "page:https://www.pmindia.gov.in/en/news_updates/pms-remarks-during-g20-summit-session-1-growth-and-deregulation",
       "mea:42064",
       "mea:42065",
       "cci-merger:C-2026/09/1465|Approved",
@@ -40822,8 +40826,6 @@
       "feed:https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/notice-of-completion-of-recovery-certificate-dated-22-12-2026-issued-in-rc-no-9324-of-2026-against-rushabh-shroff-pan-atzps8741c-_106442.html",
       "mea:42103",
       "page:https://www.mha.gov.in/files/whats_new_documents/EGazetteID_23122026.pdf",
-      "page:https://www.pmindia.gov.in/en/news_updates/pm-shares-an-article-highlighting-how-indias-growing-integration-with-global-markets-is-opening-new-opportunities-for-manufacturers-exporters-and-businesses",
-      "page:https://www.pmindia.gov.in/en/news_updates/pm-shares-an-article-highlighting-indias-digital-governance-journey-and-citizen-centric-reforms",
       "feed:http://www.niti.gov.in/node/2504",
       "page:https://www.cbse.gov.in/cbsenew/documents/Notification_Class_IX_XI_Registration_26_24122026.pdf",
       "mea:42114",
@@ -40877,9 +40879,16 @@
       "pib:2355607",
       "pib:2355611",
       "pib:2355616",
-      "pib:2355621"
+      "pib:2355621",
+      "page:https://www.pmindia.gov.in/en/news_updates/pm-condoles-loss-of-lives-in-a-mishap-in-bengaluru-south-district-karnataka",
+      "pib:2355636",
+      "pib:2355634",
+      "page:https://www.pmindia.gov.in/en/news_updates/pms-address-in-the-141st-episode-of-mann-ki-baat"
     ],
     "source_failures": {
+      "IRDAI": {
+        "count": 1
+      },
       "NPCI": {
         "count": 6,
         "until": "2026-12-27T12:32:14.563923+00:00"
@@ -42253,8 +42262,8 @@
     "microsoft service status": 1797260489873,
     "mistral ai": 1797940842600,
     "naukri": 1798017000592,
-    "news: big tech platforms": 1798353056505,
-    "news: consumer internet india": 1798333320050,
+    "news: big tech platforms": 1798355361062,
+    "news: consumer internet india": 1798354803753,
     "news: global ai": 1798351070164,
     "news: global chips": 1798346833940,
     "news: global it services": 1798194600880,
@@ -42265,7 +42274,7 @@
     "news: india tech policy": 1798352760587,
     "news: india telecom": 1798351239143,
     "news: indian it majors": 1798348589001,
-    "news: indian it midcaps": 1798251572277,
+    "news: indian it midcaps": 1798354750538,
     "news: pib releases": 1790159940641,
     "news: tech leaders": 1798341248650,
     "nvidia": 1797267657467,
@@ -42294,9 +42303,7 @@
     "zoho": 1798134848291
   },
   "source_health": {
-    "down": {
-      "News: India fintech": "2026-12-27T07:01:46.365756+00:00"
-    }
+    "down": {}
   },
   "starlink_faq": {
     "articles": {
@@ -56483,7 +56490,7 @@
         ]
       }
     },
-    "at": "2026-12-27T12:34:17.696089+05:30",
+    "at": "2026-12-27T12:50:58.416185+05:30",
     "missing": {},
     "pending": []
   },
@@ -56506,7 +56513,7 @@
       "e-Gazette - MHA extraordinary",
       "e-Gazette - MeitY"
     ],
-    "last_server_run": "2026-12-27T07:01:53.783727+00:00",
+    "last_server_run": "2026-12-27T07:16:30.845640+00:00",
     "pages": {
       "https://www.enforcementdirectorate.gov.in/performance/performance-summary/": {
         "checked": "2026-12-27T05:47:16.698955+00:00",
@@ -71540,21 +71547,8 @@
     ],
     "gazette_scanned": [],
     "health": {},
-    "last_run": "2026-12-27T07:03:18.945532+00:00",
+    "last_run": "2026-12-27T07:19:06.726523+00:00",
     "seen": [
-      "x:2135713449078595836",
-      "x:2135713501612065078",
-      "x:2135713644478623806",
-      "x:2135714111145279510",
-      "x:2135714124193743148",
-      "x:2135714145865732273",
-      "x:2135714218687221939",
-      "x:2135714283178934371",
-      "x:2135714577103175795",
-      "x:2135714589094617506",
-      "x:2135714697525768588",
-      "x:2135714777033036008",
-      "x:2135714839037346024",
       "x:2135714864450736172",
       "x:2135714903256424801",
       "x:2135715134987534425",
@@ -74541,7 +74535,20 @@
       "x:2137079341813244193",
       "x:2137079402270011399",
       "x:2137079769149895030",
-      "x:2137080192636244013"
+      "x:2137080192636244013",
+      "x:2137080935724306605",
+      "x:2137081042347639165",
+      "x:2137081210241527839",
+      "x:2137082087392104494",
+      "x:2137082549637964281",
+      "x:2137082859559297246",
+      "x:2137083541024649331",
+      "x:2137084208233513153",
+      "x:2137084385690263678",
+      "x:2137084491172868504",
+      "x:2137084742202015964",
+      "x:2137084807415034235",
+      "x:2137085387067838873"
     ],
     "source_failures": {},
     "sources": []
