@@ -1,6 +1,6 @@
 {
   "ai_last_fail": "2026-12-27T08:31:49.260322+00:00",
-  "ai_last_ok": "2026-12-27T13:18:46.095718+00:00",
+  "ai_last_ok": "2026-12-27T13:37:16.448938+00:00",
   "alerted": [
     {
       "at": "2026-12-17T16:31:56.864457+00:00",
@@ -7499,29 +7499,6 @@
   ],
   "bureau": {
     "alerted": [
-      {
-        "at": "2026-12-13T09:34:44.360686+00:00",
-        "handle": "PIB Ministry of Defence",
-        "headline": "Defence Minister and UP CM launch National Military Drone Technology Hub at IIT Kanpur",
-        "tier": 1,
-        "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2349045",
-        "words": [
-          "500",
-          "chief",
-          "defence",
-          "drone",
-          "funding",
-          "hub",
-          "iit",
-          "initial",
-          "kanpur",
-          "launch",
-          "mantri",
-          "military",
-          "minister",
-          "ministry"
-        ]
-      },
       {
         "at": "2026-12-13T09:48:03.308421+00:00",
         "handle": "PMO",
@@ -16061,6 +16038,29 @@
           "user",
           "vaishnaw"
         ]
+      },
+      {
+        "at": "2026-12-27T13:34:51.082977+00:00",
+        "handle": "PIB Ministry of Home Affairs",
+        "headline": "Amit Shah inaugurates development projects worth \u20b91,038 crore in Gujarat's Sanand",
+        "tier": 1,
+        "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2355732",
+        "words": [
+          "038",
+          "affairs",
+          "amit",
+          "approximately",
+          "cooperation",
+          "development",
+          "foundation",
+          "home",
+          "inaugurates",
+          "lays",
+          "minister",
+          "ministry",
+          "projects",
+          "san"
+        ]
       }
     ],
     "gazette_mark": 279103,
@@ -18067,14 +18067,11 @@
       "CG-DL-E-26122026-279103"
     ],
     "health": {
-      "down": {
-        "IRDAI": "2026-12-27T13:20:15.126301+00:00"
-      }
+      "down": {}
     },
-    "last_run": "2026-12-27T13:20:16.206424+00:00",
-    "pib_mark": 2355719,
+    "last_run": "2026-12-27T13:34:51.085341+00:00",
+    "pib_mark": 2355732,
     "seen": [
-      "site:Delhi Police press releases|dp-press:12/11/2026 12:00:00 AM|CRIME BRANCH NABS 03 DREADED SHOOTERS OF TILLU GANG AFTER A FIERY ARMED ENCOUNTER",
       "site:Delhi Police press releases|dp-press:12/11/2026 12:00:00 AM|15 PERSONS INVOLVED IN GAMBLING AND SATTA APPREHENDED BY PS NAND NAGRI",
       "site:Delhi Police press releases|dp-press:12/11/2026 12:00:00 AM|TWO SNATCHERS ARRESTED BY PS HARSH VIHAR",
       "site:WTO|https://www.wto.org/english/news_e/news26_e/wtoi_11dec26_584_e.htm",
@@ -21073,13 +21070,10 @@
       "feed:http://www.presidentofindia.gov.in/speeches/bhaarata-kai-raasatarapatai-saraimatai-daraaupadai-mauramau-kaa-paradhaanamantarai-2",
       "pib:2355669",
       "pib:2355702",
-      "pib:2355719"
+      "pib:2355719",
+      "pib:2355732"
     ],
-    "source_failures": {
-      "IRDAI": {
-        "count": 1
-      }
-    },
+    "source_failures": {},
     "sources": [
       "CCI",
       "CERT-In",
@@ -21172,11 +21166,6 @@
     "nano-banana-pro-preview": "2026-12-08T05:20:02.404319+00:00"
   },
   "handled": [
-    "1797613567710",
-    "1797529607686",
-    "1797529650957",
-    "1797547041285",
-    "1797568200603",
     "1797583403945",
     "1797584951120",
     "1797591132929",
@@ -25742,6 +25731,10 @@
     "1798328200951",
     "1798360390104",
     "1798373759326",
+    "1798318800857",
+    "1798340683148",
+    "1798355893141",
+    "1798373759546",
     "1752163200631",
     "1752580800211",
     "1752753600530",
@@ -26968,7 +26961,6 @@
     "1798309728992",
     "1798309922245",
     "1798317433860",
-    "1798318800857",
     "1798322035034",
     "1798327500110",
     "1798331153549",
@@ -26985,7 +26977,6 @@
     "1798340173734",
     "1798340406718",
     "1798340520596",
-    "1798340683148",
     "1798340778705",
     "1798341248650",
     "1798341394150",
@@ -26999,6 +26990,7 @@
     "1798345680353",
     "1798345680523",
     "1798345680701",
+    "1798345980141",
     "1798346434954",
     "1798346833940",
     "1798347296688",
@@ -27019,7 +27011,6 @@
     "1798355220118",
     "1798355361062",
     "1798355858942",
-    "1798355893141",
     "1798356008654",
     "1798356548212",
     "1798356720910",
@@ -27060,9 +27051,12 @@
     "1798372643327",
     "1798372684338",
     "1798372869758",
-    "1798373759546",
     "1798374106248",
     "1798374986206",
+    "1798376329578",
+    "1798377071595",
+    "1798377465039",
+    "1798377613151",
     "2344201",
     "2344284",
     "2344307",
@@ -27173,8 +27167,8 @@
     "2355646",
     "2355669"
   ],
-  "last_digest_hour": "2026-12-27T18",
-  "last_success": "2026-12-27T13:16:28.420876+00:00",
+  "last_digest_hour": "2026-12-27T19",
+  "last_success": "2026-12-27T13:31:46.598265+00:00",
   "national": {
     "alerted": [
       {
@@ -37890,10 +37884,9 @@
         "NPCI": "2026-12-27T13:03:10.685987+00:00"
       }
     },
-    "last_run": "2026-12-27T13:18:32.433204+00:00",
-    "pib_mark": 2355719,
+    "last_run": "2026-12-27T13:34:18.933183+00:00",
+    "pib_mark": 2355732,
     "seen": [
-      "site:Delhi Police press releases|dp-press:12/12/2026 12:00:00 AM|ONE ACCUSED ARRESTED WITH ILLEGAL COUNTRY MADE PISTOL BY ALERT CHETAK MOTORCYCLE PATROLLING TEAM OF PS SEELAMPUR OF NORTH EAST DISTRICT.",
       "site:Delhi Police press releases|dp-press:12/12/2026 12:00:00 AM|ALERT BEAT STAFF OF PS NAND NAGRI ARRESTED ONE ACCUSED WITH 3,350 QUARTERS OF ILLICIT COUNTRY MADE LIQUOR.",
       "site:Delhi Police press releases|dp-press:12/12/2026 12:00:00 AM|THEFT CASE WORKED OUT BY PS HARSH VIHAR THREE BURGLARS ARRESTED IN ANOTHER THEFT CASE.",
       "certin:CIAD-2026-0059",
@@ -40892,11 +40885,13 @@
       "pib:2355669",
       "pib:2355702",
       "quake:ncs:TEhMU3pJaTIzT2JDeW95eUJVcVFHQT09",
-      "pib:2355719"
+      "pib:2355719",
+      "pib:2355732"
     ],
     "source_failures": {
       "NPCI": {
-        "count": 2
+        "count": 3,
+        "until": "2026-12-27T19:32:59.570881+00:00"
       }
     },
     "sources": [
@@ -42202,7 +42197,7 @@
       "meeting:RS|2457",
       "meeting:RS|2459"
     ],
-    "sent_on": "2026-12-26"
+    "sent_on": "2026-12-27"
   },
   "seen": {
     "airtel": 1797920159652,
@@ -42267,10 +42262,10 @@
     "microsoft service status": 1797260489873,
     "mistral ai": 1797940842600,
     "naukri": 1798017000592,
-    "news: big tech platforms": 1798373759546,
+    "news: big tech platforms": 1798377613151,
     "news: consumer internet india": 1798374106248,
-    "news: global ai": 1798374986206,
-    "news: global chips": 1798367571978,
+    "news: global ai": 1798377465039,
+    "news: global chips": 1798377071595,
     "news: global it services": 1798372684338,
     "news: india ai deeptech": 1798356720910,
     "news: india edtech gaming": 1798368744700,
@@ -42278,10 +42273,10 @@
     "news: india semiconductors": 1798365072743,
     "news: india tech policy": 1798368883721,
     "news: india telecom": 1798364194184,
-    "news: indian it majors": 1798348589001,
+    "news: indian it majors": 1798377465039,
     "news: indian it midcaps": 1798354750859,
     "news: pib releases": 1790159940641,
-    "news: tech leaders": 1798374986206,
+    "news: tech leaders": 1798377071595,
     "nvidia": 1797267657467,
     "nvidia blog": 1797526835953,
     "openai": 1797984000913,
@@ -56497,7 +56492,7 @@
         ]
       }
     },
-    "at": "2026-12-27T18:51:16.737380+05:30",
+    "at": "2026-12-27T19:06:19.484812+05:30",
     "missing": {},
     "pending": []
   },
@@ -56520,7 +56515,7 @@
       "e-Gazette - MHA extraordinary",
       "e-Gazette - MeitY"
     ],
-    "last_server_run": "2026-12-27T13:16:29.847069+00:00",
+    "last_server_run": "2026-12-27T13:31:47.954227+00:00",
     "pages": {
       "https://www.enforcementdirectorate.gov.in/performance/performance-summary/": {
         "checked": "2026-12-27T12:03:45.694471+00:00",
@@ -60140,12 +60135,6 @@
   },
   "x_test": {
     "alerted": [
-      {
-        "at": "2026-12-21T11:48:18.589397+00:00",
-        "headline": "Delhi Police arrests active criminal involved in multiple robbery cases",
-        "url": "https://x.com/CrimeBranchDP/status/2134977906195714062",
-        "words": []
-      },
       {
         "at": "2026-12-21T12:18:56.081985+00:00",
         "headline": "South Delhi Police arrests three cyber fraudsters in movie link scam",
@@ -71490,24 +71479,49 @@
           "vigyan",
           "year"
         ]
+      },
+      {
+        "at": "2026-12-27T13:34:36.685279+00:00",
+        "headline": "Commerce Ministry reports record total exports of 862.8 billion dollars for FY 2025-26",
+        "url": "https://x.com/PIB_India/status/2137177758627254675",
+        "words": [
+          "2025",
+          "2026",
+          "862",
+          "access",
+          "all",
+          "billion",
+          "consecutiv",
+          "continued",
+          "diversification",
+          "expanded",
+          "export",
+          "exports",
+          "five",
+          "global",
+          "growing",
+          "high",
+          "journey",
+          "market",
+          "marking",
+          "performance",
+          "presence",
+          "reached",
+          "record",
+          "sector",
+          "sectoral",
+          "strengthen",
+          "through",
+          "time",
+          "total",
+          "trade"
+        ]
       }
     ],
     "gazette_scanned": [],
     "health": {},
-    "last_run": "2026-12-27T13:18:47.369375+00:00",
+    "last_run": "2026-12-27T13:34:36.685573+00:00",
     "seen": [
-      "x:2135911753523532132",
-      "x:2135913887946154059",
-      "x:2135916970625392728",
-      "x:2135918033109680508",
-      "x:2135918385317732763",
-      "x:2135918390124450239",
-      "x:2135919378847928690",
-      "x:2135919427568984407",
-      "x:2135920975434911982",
-      "x:2135922579869421917",
-      "x:2135925171429183854",
-      "x:2135925931038368173",
       "x:2135925931776602537",
       "x:2135925934155067418",
       "x:2135925935551705380",
@@ -74495,7 +74509,19 @@
       "x:2137174101731209338",
       "x:2137174156324340021",
       "x:2137174388504236107",
-      "x:2137175191436620014"
+      "x:2137175191436620014",
+      "x:2137176863831441858",
+      "x:2137177758627254675",
+      "x:2137177778000900539",
+      "x:2137177842186338547",
+      "x:2137178014169587988",
+      "x:2137178617184690212",
+      "x:2137178783660847571",
+      "x:2137179298838839673",
+      "x:2137179376198541581",
+      "x:2137179726582349933",
+      "x:2137179952575574352",
+      "x:2137180043986239929"
     ],
     "source_failures": {},
     "sources": []
