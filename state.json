@@ -1,6 +1,6 @@
 {
   "ai_last_fail": "2026-12-25T13:02:01.812265+00:00",
-  "ai_last_ok": "2026-12-27T02:34:29.469138+00:00",
+  "ai_last_ok": "2026-12-27T02:47:19.118430+00:00",
   "alerted": [
     {
       "at": "2026-12-17T12:31:54.019330+00:00",
@@ -18066,10 +18066,12 @@
     ],
     "health": {
       "down": {
-        "President of India": "2026-12-26T23:02:49.890176+00:00"
+        "President of India": "2026-12-26T23:02:49.890176+00:00",
+        "RBI": "2026-12-27T02:47:30.965745+00:00",
+        "RBI notifications": "2026-12-27T02:47:30.965745+00:00"
       }
     },
-    "last_run": "2026-12-27T02:32:51.996781+00:00",
+    "last_run": "2026-12-27T02:47:32.127794+00:00",
     "pib_mark": 2355591,
     "seen": [
       "site:Delhi Police press releases|dp-press:12/11/2026 12:00:00 AM|NORTHERN RANGE TRAFFIC TAKES EFFECTIVE MEASURES TO DECONGEST AZADPUR VEGETABLE MANDI SERVICE ROAD CLEARED FOR SMOOTH ENTRY OF COMMERCIAL VEHICLES.",
@@ -20607,6 +20609,26 @@
       "feed:http://www.presidentofindia.gov.in/speeches/address-honble-president-india-smt-droupadi-murmu-31st-convocation-pondicherry-university",
       "feed:http://www.presidentofindia.gov.in/speeches/address-honble-president-india-smt-droupadi-murmu-2-nd-convocation-ceremony-english-and",
       "feed:http://www.presidentofindia.gov.in/speeches/bhaarata-kai-raasatarapatai-saraimatai-daraaupadai-mauramau-kaa-athavaen-khaelao-indaiyaa",
+      "feed:https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13799&Mode=0",
+      "feed:https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13802&Mode=0",
+      "feed:https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13803&Mode=0",
+      "feed:https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13801&Mode=0",
+      "feed:https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13804&Mode=0",
+      "feed:https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13805&Mode=0",
+      "feed:https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13800&Mode=0",
+      "feed:https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13806&Mode=0",
+      "feed:https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13807&Mode=0",
+      "feed:https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13808&Mode=0",
+      "feed:https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64247",
+      "feed:https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64248",
+      "feed:https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64249",
+      "feed:https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64250",
+      "feed:https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64251",
+      "feed:https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64252",
+      "feed:https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64253",
+      "feed:https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64254",
+      "feed:https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64255",
+      "feed:https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64256",
       "page:https://irdai.gov.in/documents/37343/366347/%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A5%87%E0%A4%B8+%E0%A4%B5%E0%A4%BF%E0%A4%9C%E0%A5%8D%E0%A4%9E%E0%A4%AA%E0%A5%8D%E0%A4%A4%E0%A4%BF+-+%E0%A4%B2%E0%A5%8B%E0%A4%95+%E0%A4%AC%E0%A5%80%E0%A4%AE%E0%A4%BE+%E0%A4%B0%E0%A4%9C%E0%A4%BF%E0%A4%B8%E0%A5%8D%E0%A4%9F%E0%A5%8D%E0%A4%B0%E0%A5%80+%28%E0%A4%AA%E0%A5%80%E0%A4%86%E0%A4%88%E0%A4%86%E0%A4%B0%29+%E0%A4%AA%E0%A4%B0+%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%A4%E0%A4%BF%E0%A4%B8%E0%A5%82%E0%A4%9A%E0%A4%A8%E0%A4%BE+%28%E0%A4%AB%E0%A5%80%E0%A4%A1%E0%A4%AC%E0%A5%88%E0%A4%95%29+%E0%A4%95%E0%A5%87+%E0%A4%B8%E0%A4%82%E0%A4%AC%E0%A4%82%E0%A4%A7+%E0%A4%AE%E0%A5%87%E0%A4%82+%E0%A4%85%E0%A4%A8%E0%A5%81%E0%A4%B8%E0%A5%8D%E0%A4%AE%E0%A4%BE%E0%A4%B0%E0%A4%95+_+Press+Release+-+Reminder+on+Public+Insurance+Registry+%28PIR%29+Feedback.pdf/e8d45c02-062d-eaa2-4c6c-06c096b01a75",
       "page:https://irdai.gov.in/documents/37343/366347/%E0%A4%B5%E0%A4%BF%E0%A4%A4%E0%A4%B0%E0%A4%A3+%E0%A4%B8%E0%A5%81%E0%A4%A7%E0%A4%BE%E0%A4%B0%E0%A5%8B%E0%A4%82+%E0%A4%B8%E0%A4%82%E0%A4%AC%E0%A4%82%E0%A4%A7%E0%A5%80+%E0%A4%AA%E0%A4%B0%E0%A4%BE%E0%A4%AE%E0%A4%B0%E0%A5%8D%E0%A4%B6-%E0%A4%AA%E0%A4%A4%E0%A5%8D%E0%A4%B0+%E0%A4%AA%E0%A4%B0+%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%A4%E0%A4%BF%E0%A4%B8%E0%A5%82%E0%A4%9A%E0%A4%A8%E0%A4%BE+%28%E0%A4%AB%E0%A5%80%E0%A4%A1%E0%A4%AC%E0%A5%88%E0%A4%95%29+%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%B8%E0%A5%8D%E0%A4%A4%E0%A5%81%E0%A4%A4+%E0%A4%95%E0%A4%B0%E0%A4%A8%E0%A5%87+%E0%A4%95%E0%A5%87+%E0%A4%B2%E0%A4%BF%E0%A4%8F+%E0%A4%85%E0%A4%82%E0%A4%A4%E0%A4%BF%E0%A4%AE+%E0%A4%A4%E0%A4%BE%E0%A4%B0%E0%A5%80%E0%A4%96+%E0%A4%95%E0%A4%BE+31+%E0%A4%85%E0%A4%95%E0%A5%8D%E0%A4%A4%E0%A5%82%E0%A4%AC%E0%A4%B0+2026+%E0%A4%A4%E0%A4%95+%E0%A4%B8%E0%A4%AE%E0%A4%AF-%E0%A4%B5%E0%A4%BF%E0%A4%B8%E0%A5%8D%E0%A4%A4%E0%A4%BE%E0%A4%B0+_+Extension+of+Last+Date+for+Submission+of+Feedback+on+the+Consultation+Paper+on+Distribution+Reforms+till+31st+October+2026.pdf/3b80fbba-b3e6-937a-bd06-b1dbed936ed2",
       "page:https://irdai.gov.in/documents/37343/366347/%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A5%87%E0%A4%B8+%E0%A4%B5%E0%A4%BF%E0%A4%9C%E0%A5%8D%E0%A4%9E%E0%A4%AA%E0%A5%8D%E0%A4%A4%E0%A4%BF+-+%E0%A4%B8%E0%A4%A6%E0%A4%B8%E0%A5%8D%E0%A4%AF+%28%E0%A4%AC%E0%A5%80%E0%A4%AE%E0%A4%BE%E0%A4%82%E0%A4%95%E0%A4%95%29+%E0%A4%95%E0%A5%87+%E0%A4%B0%E0%A5%82%E0%A4%AA+%E0%A4%AE%E0%A5%87%E0%A4%82+%E0%A4%B6%E0%A5%8D%E0%A4%B0%E0%A5%80+%E0%A4%A6%E0%A4%BF%E0%A4%A8%E0%A5%87%E0%A4%B6+%E0%A4%AA%E0%A4%82%E0%A4%A4+%E0%A4%A6%E0%A5%8D%E0%A4%B5%E0%A4%BE%E0%A4%B0%E0%A4%BE+%E0%A4%95%E0%A4%BE%E0%A4%B0%E0%A5%8D%E0%A4%AF%E0%A4%AD%E0%A4%BE%E0%A4%B0+%E0%A4%97%E0%A5%8D%E0%A4%B0%E0%A4%B9%E0%A4%A3+_+Press+Release+-+Joining+of+Member+%28Actuary%29+-+Shri.+Dinesh+Pant.pdf/213483de-df84-0395-ac23-c276230ffd5e",
@@ -20643,16 +20665,6 @@
       "feed:https://www.telangana.gov.in/videos/2026/12/honble-cm-sri-a-revanth-reddy-participates-in-christmas-2026-celebrations-organised-by-the-telangana-government-at-hmda-grounds-beside-prasads-imax-hyd-2/",
       "feed:https://www.telangana.gov.in/videos/2026/12/honble-cm-sri-a-revanth-reddy-participates-in-india-today-telangana-roundtable-on-the-road-ahead-for-telangana-in-hyderabad-2/",
       "feed:https://www.telangana.gov.in/videos/2026/12/%e0%b0%b9%e0%b1%88%e0%b0%a6%e0%b0%b0%e0%b0%be%e0%b0%ac%e0%b0%be%e0%b0%a6%e0%b1%8d%e0%b0%b2%e0%b1%8b%e0%b0%a8%e0%b0%bf-%e0%b0%97%e0%b0%9a%e0%b1%8d%e0%b0%9a%e0%b0%bf%e0%b0%ac%e0%b1%8c%e0%b0%b2-2/",
-      "feed:https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13799&Mode=0",
-      "feed:https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13802&Mode=0",
-      "feed:https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13803&Mode=0",
-      "feed:https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13801&Mode=0",
-      "feed:https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13804&Mode=0",
-      "feed:https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13805&Mode=0",
-      "feed:https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13800&Mode=0",
-      "feed:https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13806&Mode=0",
-      "feed:https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13807&Mode=0",
-      "feed:https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13808&Mode=0",
       "page:https://internal.imd.gov.in/press_release/20261112_pr_5483.pdf",
       "page:https://internal.imd.gov.in/press_release/20261112_pr_5485.pdf",
       "page:https://internal.imd.gov.in/press_release/20261113_pr_5488.pdf",
@@ -20998,16 +21010,9 @@
       "feed:https://www.sebi.gov.in/enforcement/orders/dec-2026/exemption-order-in-the-matter-of-naga-dhunseri-group-limited_106458.html",
       "feed:https://www.sebi.gov.in/enforcement/orders/dec-2026/ex-parte-interim-order-in-the-matter-of-infinity-software-solution-and-others_106449.html",
       "mea:42103",
-      "feed:https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64247",
-      "feed:https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64248",
-      "feed:https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64249",
       "page:https://www.pmindia.gov.in/en/news_updates/pm-shares-an-article-highlighting-indias-digital-governance-journey-and-citizen-centric-reforms",
       "page:https://www.pmindia.gov.in/en/news_updates/pm-shares-an-article-highlighting-how-indias-growing-integration-with-global-markets-is-opening-new-opportunities-for-manufacturers-exporters-and-businesses",
-      "feed:https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64250",
       "feed:http://www.niti.gov.in/node/2504",
-      "feed:https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64251",
-      "feed:https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64252",
-      "feed:https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64253",
       "mea:42114",
       "mea:42112",
       "mea:42109",
@@ -21025,8 +21030,6 @@
       "mea:42115",
       "page:https://www.pmindia.gov.in/en/news_updates/pm-holds-conversation-with-nepal-prime-minister-balendra-shah-to-review-bilateral-cooperation",
       "mea:42117",
-      "feed:https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64254",
-      "feed:https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64255",
       "gazette:CG-DL-E-24122026-279066",
       "gazette:CG-DL-E-24122026-279067",
       "gazette:CG-DL-E-24122026-279068",
@@ -21048,7 +21051,6 @@
       "page:https://www.pmindia.gov.in/en/news_updates/pm-pays-tribute-to-bharat-ratna-mahamana-pandit-madan-mohan-malaviya-on-his-birth-anniversary",
       "page:https://www.pmindia.gov.in/en/news_updates/pm-to-chair-sixth-national-conference-of-chief-secretaries-in-delhi-on-26-27-december",
       "page:https://www.pmindia.gov.in/en/news_updates/pm-shares-a-case-study-highlighting-how-india-built-one-of-the-worlds-most-extensive-digital-governance-systems",
-      "feed:https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64256",
       "page:https://www.pmindia.gov.in/en/news_updates/pm-pays-tribute-to-the-brave-sahibzades-and-mata-gujri-ji-on-veer-baal-diwas",
       "gazette:CG-DL-E-26122026-279086",
       "gazette:CG-DL-E-26122026-279085",
@@ -21077,6 +21079,12 @@
       "President of India": {
         "count": 3,
         "until": "2026-12-27T05:34:15.778061+00:00"
+      },
+      "RBI": {
+        "count": 1
+      },
+      "RBI notifications": {
+        "count": 1
       }
     },
     "sources": [
@@ -21171,7 +21179,6 @@
     "nano-banana-pro-preview": "2026-12-08T05:20:02.404319+00:00"
   },
   "handled": [
-    "1797516913948",
     "1797521275435",
     "1797552355751",
     "1797561677267",
@@ -25757,6 +25764,9 @@
     "1798252140050",
     "1798258650874",
     "1798293387888",
+    "1798252606053",
+    "1798252875700",
+    "1798253035459",
     "1752163200631",
     "1752580800211",
     "1752753600530",
@@ -26963,9 +26973,6 @@
     "1798116354918",
     "1798134848291",
     "1798173959580",
-    "1798252606053",
-    "1798252875700",
-    "1798253035459",
     "1798253400458",
     "1798253420721",
     "1798254676299",
@@ -27066,6 +27073,7 @@
     "1798335604247",
     "1798336089406",
     "1798336809511",
+    "1798338619206",
     "2344201",
     "2344284",
     "2344307",
@@ -27173,7 +27181,7 @@
     "2355498"
   ],
   "last_digest_hour": "2026-12-27T08",
-  "last_success": "2026-12-27T02:31:53.970748+00:00",
+  "last_success": "2026-12-27T02:46:30.281671+00:00",
   "national": {
     "alerted": [
       {
@@ -37880,10 +37888,12 @@
     "health": {
       "down": {
         "NPCI": "2026-12-26T11:18:26.631315+00:00",
-        "President of India": "2026-12-26T23:02:34.837097+00:00"
+        "President of India": "2026-12-26T23:02:34.837097+00:00",
+        "RBI": "2026-12-27T02:47:12.950852+00:00",
+        "RBI notifications": "2026-12-27T02:47:12.950852+00:00"
       }
     },
-    "last_run": "2026-12-27T02:32:39.273125+00:00",
+    "last_run": "2026-12-27T02:47:13.791043+00:00",
     "pib_mark": 2355591,
     "seen": [
       "gazette:CG-DL-E-12122026-278664",
@@ -40376,6 +40386,26 @@
       "feed:http://www.presidentofindia.gov.in/speeches/address-honble-president-india-smt-droupadi-murmu-31st-convocation-pondicherry-university",
       "feed:http://www.presidentofindia.gov.in/speeches/address-honble-president-india-smt-droupadi-murmu-2-nd-convocation-ceremony-english-and",
       "feed:http://www.presidentofindia.gov.in/speeches/bhaarata-kai-raasatarapatai-saraimatai-daraaupadai-mauramau-kaa-athavaen-khaelao-indaiyaa",
+      "feed:https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13801&Mode=0",
+      "feed:https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13799&Mode=0",
+      "feed:https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13805&Mode=0",
+      "feed:https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13802&Mode=0",
+      "feed:https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13803&Mode=0",
+      "feed:https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13804&Mode=0",
+      "feed:https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13800&Mode=0",
+      "feed:https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13808&Mode=0",
+      "feed:https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13806&Mode=0",
+      "feed:https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13807&Mode=0",
+      "feed:https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64247",
+      "feed:https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64248",
+      "feed:https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64249",
+      "feed:https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64250",
+      "feed:https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64251",
+      "feed:https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64252",
+      "feed:https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64253",
+      "feed:https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64254",
+      "feed:https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64255",
+      "feed:https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64256",
       "page:https://irdai.gov.in/documents/37343/366347/%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A5%87%E0%A4%B8+%E0%A4%B5%E0%A4%BF%E0%A4%9C%E0%A5%8D%E0%A4%9E%E0%A4%AA%E0%A5%8D%E0%A4%A4%E0%A4%BF+-+%E0%A4%B2%E0%A5%8B%E0%A4%95+%E0%A4%AC%E0%A5%80%E0%A4%AE%E0%A4%BE+%E0%A4%B0%E0%A4%9C%E0%A4%BF%E0%A4%B8%E0%A5%8D%E0%A4%9F%E0%A5%8D%E0%A4%B0%E0%A5%80+%28%E0%A4%AA%E0%A5%80%E0%A4%86%E0%A4%88%E0%A4%86%E0%A4%B0%29+%E0%A4%AA%E0%A4%B0+%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%A4%E0%A4%BF%E0%A4%B8%E0%A5%82%E0%A4%9A%E0%A4%A8%E0%A4%BE+%28%E0%A4%AB%E0%A5%80%E0%A4%A1%E0%A4%AC%E0%A5%88%E0%A4%95%29+%E0%A4%95%E0%A5%87+%E0%A4%B8%E0%A4%82%E0%A4%AC%E0%A4%82%E0%A4%A7+%E0%A4%AE%E0%A5%87%E0%A4%82+%E0%A4%85%E0%A4%A8%E0%A5%81%E0%A4%B8%E0%A5%8D%E0%A4%AE%E0%A4%BE%E0%A4%B0%E0%A4%95+_+Press+Release+-+Reminder+on+Public+Insurance+Registry+%28PIR%29+Feedback.pdf/e8d45c02-062d-eaa2-4c6c-06c096b01a75",
       "page:https://irdai.gov.in/documents/37343/366347/%E0%A4%B5%E0%A4%BF%E0%A4%A4%E0%A4%B0%E0%A4%A3+%E0%A4%B8%E0%A5%81%E0%A4%A7%E0%A4%BE%E0%A4%B0%E0%A5%8B%E0%A4%82+%E0%A4%B8%E0%A4%82%E0%A4%AC%E0%A4%82%E0%A4%A7%E0%A5%80+%E0%A4%AA%E0%A4%B0%E0%A4%BE%E0%A4%AE%E0%A4%B0%E0%A5%8D%E0%A4%B6-%E0%A4%AA%E0%A4%A4%E0%A5%8D%E0%A4%B0+%E0%A4%AA%E0%A4%B0+%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%A4%E0%A4%BF%E0%A4%B8%E0%A5%82%E0%A4%9A%E0%A4%A8%E0%A4%BE+%28%E0%A4%AB%E0%A5%80%E0%A4%A1%E0%A4%AC%E0%A5%88%E0%A4%95%29+%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%B8%E0%A5%8D%E0%A4%A4%E0%A5%81%E0%A4%A4+%E0%A4%95%E0%A4%B0%E0%A4%A8%E0%A5%87+%E0%A4%95%E0%A5%87+%E0%A4%B2%E0%A4%BF%E0%A4%8F+%E0%A4%85%E0%A4%82%E0%A4%A4%E0%A4%BF%E0%A4%AE+%E0%A4%A4%E0%A4%BE%E0%A4%B0%E0%A5%80%E0%A4%96+%E0%A4%95%E0%A4%BE+31+%E0%A4%85%E0%A4%95%E0%A5%8D%E0%A4%A4%E0%A5%82%E0%A4%AC%E0%A4%B0+2026+%E0%A4%A4%E0%A4%95+%E0%A4%B8%E0%A4%AE%E0%A4%AF-%E0%A4%B5%E0%A4%BF%E0%A4%B8%E0%A5%8D%E0%A4%A4%E0%A4%BE%E0%A4%B0+_+Extension+of+Last+Date+for+Submission+of+Feedback+on+the+Consultation+Paper+on+Distribution+Reforms+till+31st+October+2026.pdf/3b80fbba-b3e6-937a-bd06-b1dbed936ed2",
       "page:https://irdai.gov.in/documents/37343/366347/%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A5%87%E0%A4%B8+%E0%A4%B5%E0%A4%BF%E0%A4%9C%E0%A5%8D%E0%A4%9E%E0%A4%AA%E0%A5%8D%E0%A4%A4%E0%A4%BF+-+%E0%A4%B8%E0%A4%A6%E0%A4%B8%E0%A5%8D%E0%A4%AF+%28%E0%A4%AC%E0%A5%80%E0%A4%AE%E0%A4%BE%E0%A4%82%E0%A4%95%E0%A4%95%29+%E0%A4%95%E0%A5%87+%E0%A4%B0%E0%A5%82%E0%A4%AA+%E0%A4%AE%E0%A5%87%E0%A4%82+%E0%A4%B6%E0%A5%8D%E0%A4%B0%E0%A5%80+%E0%A4%A6%E0%A4%BF%E0%A4%A8%E0%A5%87%E0%A4%B6+%E0%A4%AA%E0%A4%82%E0%A4%A4+%E0%A4%A6%E0%A5%8D%E0%A4%B5%E0%A4%BE%E0%A4%B0%E0%A4%BE+%E0%A4%95%E0%A4%BE%E0%A4%B0%E0%A5%8D%E0%A4%AF%E0%A4%AD%E0%A4%BE%E0%A4%B0+%E0%A4%97%E0%A5%8D%E0%A4%B0%E0%A4%B9%E0%A4%A3+_+Press+Release+-+Joining+of+Member+%28Actuary%29+-+Shri.+Dinesh+Pant.pdf/213483de-df84-0395-ac23-c276230ffd5e",
@@ -40402,16 +40432,6 @@
       "gazette:CG-DL-E-24122026-279062",
       "gazette:CG-DL-E-24122026-279064",
       "gazette:CG-WB-E-24122026-279063",
-      "feed:https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13801&Mode=0",
-      "feed:https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13799&Mode=0",
-      "feed:https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13805&Mode=0",
-      "feed:https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13802&Mode=0",
-      "feed:https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13803&Mode=0",
-      "feed:https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13804&Mode=0",
-      "feed:https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13800&Mode=0",
-      "feed:https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13808&Mode=0",
-      "feed:https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13806&Mode=0",
-      "feed:https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13807&Mode=0",
       "page:https://internal.imd.gov.in/press_release/20261112_pr_5483.pdf",
       "page:https://internal.imd.gov.in/press_release/20261112_pr_5485.pdf",
       "page:https://internal.imd.gov.in/press_release/20261113_pr_5488.pdf",
@@ -40487,7 +40507,6 @@
       "gazette:CG-DL-E-25122026-279077",
       "page:https://www.mha.gov.in/files/whats_new_documents/DraftHDSMPCIE_24122026.pdf",
       "mea:42063",
-      "feed:https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64247",
       "page:https://www.cbse.gov.in/cbsenew/documents/NCERT_Books_Advisory_13112025.pdf",
       "page:https://www.cbse.gov.in/cbsenew/documents/Advisory_against_Fraudulent_Activity_Wizcorp_Edtech_Pvt_Ltd_03082023.pdf",
       "page:https://www.cbse.gov.in/cbsenew/documents/Public_Advisory_13022024.pdf",
@@ -40825,15 +40844,9 @@
       "feed:https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/notice-of-completion-of-recovery-certificate-dated-22-12-2026-issued-in-rc-no-9324-of-2026-against-rushabh-shroff-pan-atzps8741c-_106442.html",
       "mea:42103",
       "page:https://www.mha.gov.in/files/whats_new_documents/EGazetteID_23122026.pdf",
-      "feed:https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64248",
-      "feed:https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64249",
       "page:https://www.pmindia.gov.in/en/news_updates/pm-shares-an-article-highlighting-how-indias-growing-integration-with-global-markets-is-opening-new-opportunities-for-manufacturers-exporters-and-businesses",
       "page:https://www.pmindia.gov.in/en/news_updates/pm-shares-an-article-highlighting-indias-digital-governance-journey-and-citizen-centric-reforms",
-      "feed:https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64250",
       "feed:http://www.niti.gov.in/node/2504",
-      "feed:https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64251",
-      "feed:https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64252",
-      "feed:https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64253",
       "page:https://www.cbse.gov.in/cbsenew/documents/Notification_Class_IX_XI_Registration_26_24122026.pdf",
       "mea:42114",
       "mea:42110",
@@ -40852,8 +40865,6 @@
       "mea:42116",
       "mea:42109",
       "mea:42117",
-      "feed:https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64254",
-      "feed:https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64255",
       "feed:https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/general-remittance-advice-against-fingravy-wealth-creation-services-private-limited-pan-aadcf2427q-sumit-kumar-pan-csipk7343g-hemanchal-singh-pan-fpbps3962e-ravindra-singh-pan-foips5131-_106489.html",
       "feed:https://www.sebi.gov.in/enforcement/orders/dec-2026/final-order-in-respect-of-mr-jyotiranjan-panda-in-the-matter-of-magnox-infraprojects-limited_106490.html",
       "page:https://www.pmindia.gov.in/en/news_updates/pm-shares-a-sanskrit-subhashitam-highlighting-invaluable-treasures-that-transcend-material-wealth",
@@ -40862,7 +40873,6 @@
       "page:https://www.pmindia.gov.in/en/news_updates/pm-pays-tribute-to-bharat-ratna-mahamana-pandit-madan-mohan-malaviya-on-his-birth-anniversary",
       "page:https://www.pmindia.gov.in/en/news_updates/pm-to-chair-sixth-national-conference-of-chief-secretaries-in-delhi-on-26-27-december",
       "page:https://www.pmindia.gov.in/en/news_updates/pm-shares-a-case-study-highlighting-how-india-built-one-of-the-worlds-most-extensive-digital-governance-systems",
-      "feed:https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64256",
       "page:https://www.pmindia.gov.in/en/news_updates/pm-pays-tribute-to-the-brave-sahibzades-and-mata-gujri-ji-on-veer-baal-diwas",
       "gazette:CG-DL-E-26122026-279086",
       "gazette:CG-DL-E-26122026-279085",
@@ -40895,6 +40905,12 @@
       "President of India": {
         "count": 3,
         "until": "2026-12-27T05:32:56.837869+00:00"
+      },
+      "RBI": {
+        "count": 1
+      },
+      "RBI notifications": {
+        "count": 1
       }
     },
     "sources": [
@@ -42276,7 +42292,7 @@
     "news: india semiconductors": 1798333200942,
     "news: india tech policy": 1798331416714,
     "news: india telecom": 1798332427612,
-    "news: indian it majors": 1798292729969,
+    "news: indian it majors": 1798338619206,
     "news: indian it midcaps": 1798251572277,
     "news: pib releases": 1790159940641,
     "news: tech leaders": 1798336809511,
@@ -42306,9 +42322,7 @@
     "zoho": 1798134848291
   },
   "source_health": {
-    "down": {
-      "REG NPCI": "2026-12-27T02:31:50.542557+00:00"
-    }
+    "down": {}
   },
   "starlink_faq": {
     "articles": {
@@ -56495,7 +56509,7 @@
         ]
       }
     },
-    "at": "2026-12-27T08:03:40.766043+05:30",
+    "at": "2026-12-27T08:18:17.290183+05:30",
     "missing": {},
     "pending": []
   },
@@ -56518,7 +56532,7 @@
       "e-Gazette - MHA extraordinary",
       "e-Gazette - MeitY"
     ],
-    "last_server_run": "2026-12-27T02:31:55.320390+00:00",
+    "last_server_run": "2026-12-27T02:46:31.565446+00:00",
     "pages": {
       "https://www.enforcementdirectorate.gov.in/performance/performance-summary/": {
         "checked": "2026-12-27T01:18:00.696811+00:00",
@@ -71502,12 +71516,8 @@
     ],
     "gazette_scanned": [],
     "health": {},
-    "last_run": "2026-12-27T02:32:42.195614+00:00",
+    "last_run": "2026-12-27T02:47:20.149861+00:00",
     "seen": [
-      "x:2135680764805316915",
-      "x:2135680774292840724",
-      "x:2135680837643571394",
-      "x:2135680934938902988",
       "x:2135681011275170256",
       "x:2135681633873494496",
       "x:2135681909602783675",
@@ -74503,7 +74513,11 @@
       "x:2137006608186331469",
       "x:2137008223739953517",
       "x:2137009564075938266",
-      "x:2137010609128632666"
+      "x:2137010609128632666",
+      "x:2137013098485883299",
+      "x:2137014353115381919",
+      "x:2137015308686868724",
+      "x:2137016479656952308"
     ],
     "source_failures": {},
     "sources": []
