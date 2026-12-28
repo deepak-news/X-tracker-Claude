@@ -1,57 +1,7 @@
 {
   "ai_last_fail": "2026-12-27T08:31:49.260322+00:00",
-  "ai_last_ok": "2026-12-28T15:22:21.429278+00:00",
+  "ai_last_ok": "2026-12-28T15:34:33.803752+00:00",
   "alerted": [
-    {
-      "at": "2026-12-18T08:32:01.163607+00:00",
-      "handle": "News: Global chips",
-      "headline": "Qualcomm confirms layoffs with potential impact on India teams",
-      "tier": 0,
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOUnktTFFQT2xmQldEeGxDU3c4N1RWWDB4SEU3UGV2a1JGWjBNUzdpRTJaN253YmxLaXBrQnZvQnIwZlp3WVljbGthR3lZREZveEtwLWptQ3dEaXUyMHFhR3AtT2FKNVAzb21hV3Q1bEI3QVk2d0kyOTdyUzdzdDZfTERGQkQzYVBfMVJqMVhnWU1LQ1YwQTBKR3FRWmZSaURfcG13cDh3UEJUTldBTWlvaFY2c0xiM1BsV2VPY3haT21veENOVVFzTW5R0gHPAUFVX3lxTE1uZEFWbXRLQUFFRHo3dkozaEZGM2RzYXZSRjJRMThWUHhzbzBOZW1EcGw5OVFJTF82YW9JakZxNkRIaVh2dDV4ajdYTUNScHhsTlROZFBQaDZTbnprYnlNRFZGSGhla1Z2dmc2aXpTTnRkTmxtZFJJaFZKYlJub1FXUnFJMmJBejVKX1A1S1hqQmFTNUZDN1c4TnFZUnVYR2pweXktbkprU3JmRy1mcS1MdF9kTnVETUZERUgxbUZDZW1PQWd0T1ZPbjUxRUFXdw?oc=5",
-      "words": [
-        "confirmed",
-        "impact",
-        "layoffs",
-        "may",
-        "qualcomm",
-        "reduction",
-        "teams",
-        "workforce"
-      ]
-    },
-    {
-      "at": "2026-12-18T09:31:58.219488+00:00",
-      "handle": "News: Big tech platforms",
-      "headline": "Truecaller to acquire TaskGenie in AI assistant push",
-      "tier": 0,
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOcnJUQ0RuRVhFTEdkMzN2NHlHakxRN3cxNjAwelREUm5iRHB5WHBETndrTmZGejRyczZHc2ZMRnJBSFoyZTVzZ3lKcmFQdVZXZ0dzdnQ3OHVseEpjeDRQNnVocmNwV0I0d3ZPVmhHcF9wY3JhQ2lkMGV0U1ljbmFDUVR2LWROV0k4VGxIVDRjVmZtcUFjSDhVclFaZl9YZmFINXdWalVaZzE2YXl3UHVudXNVNVFoc3dBcld1RElqY9IBxgFBVV95cUxNZEE4NjFELXVWYlBJYjlHY280dk5uNi1QaWlnS1psSnZnUGVmNDFTVXVMNUppemlHN3Q0WElqXzdvbEtKVDBuXzBoTDhJOEhPQUpvTThmMHJtMno2M3dxZDlxQ05Xc0kxRUtCc2JHQnNQaE1IX05nWXhtXzJJZFdZalB1UXc4eS1qZDZqMkhHbExYT3dOUEo0V3lza2J6cEozVGk4Tm5YY2hyMm1kQWI0bUF2Y3dzY05jMElaUTdSd1RMRlo1cmc?oc=5",
-      "words": [
-        "acquire",
-        "assistant",
-        "developer",
-        "hirobin",
-        "phone",
-        "push",
-        "taskgenie",
-        "truecaller"
-      ]
-    },
-    {
-      "at": "2026-12-18T09:31:58.219488+00:00",
-      "handle": "News: Indian IT majors",
-      "headline": "TCS to build Maharashtra rental housing portal for MHADA",
-      "tier": 0,
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOUnJ0YnZVRTM1MGM3ZEVxbUV1WUJwYnptUm5XSDNUVEJtNmlCdDVQYnBET1Z3TXgwT3VxQmtVSEFybmpaVzQ0UmVOSFltTmlvMTJ3QnFQVFNPSFJQNUtaTWtvWnBXMWx3SGkzVC0ybE02bnppNklOSEhuenhtcnhXNmF2TEE5VzY1Q2pNOUNUOGNJSzJ1UFI0Ym5KWTNBVmFvZnB3NWlORGFQdUdUbk05cGhkbGRKNGg2TkF1VUZ3bUxjZ9IByAFBVV95cUxPbkZObElrY3c4S2JrVjFlemFKWHcxdnNoa20wMjJGUTUwYVNoN250R0JlS3RiQXF3TjF4X0RIa1NVWkFYYklodjBkdnBNRjlIVFIzVDdCd1ZRbkNwTHpSVmRUcFZMQk5fcjQ2ZHVGaDlNb0NZQ3RTdDNnYXFzcHl2WjlPX2xkU2pnQjZJTVFmYms3T0N4M081dF9wU0txUDBKamRsNGpFaDVpSERRUnQwemdZcGc1TmFhRjJyQ1pXcUplUG1wdUswNA?oc=5",
-      "words": [
-        "build",
-        "housing",
-        "maharashtra",
-        "mhada",
-        "portal",
-        "rental",
-        "tcs"
-      ]
-    },
     {
       "at": "2026-12-18T09:31:58.219488+00:00",
       "handle": "News: Big tech platforms",
@@ -7515,33 +7465,59 @@
         "update",
         "users"
       ]
+    },
+    {
+      "at": "2026-12-28T15:31:48.909216+00:00",
+      "handle": "News: Big tech platforms",
+      "headline": "Micron and Apple partner for domestic LPDDR5X memory production",
+      "tier": 0,
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQUXhSTkpnTnRaSGlZVU9HZS0wWWh5VExrcFpKTHVKMkpEYWhZT3Bham00YUlNSmNORG1oQ0hobTJOQ05ZLWNLc25BcEI1ZmVzcUxsWmpINzAyOFp0ZTNXZHBEVEhGR3BIZXdmMFJDbVM2cTRJWmRHQnBQVUxHeDlrZ0szWDVJYzB3T3h0djRHcGRoY3VVMThjUnREWnFkengwSEtjRUlvRVR3RUlQTDdPampzRVRwMlNxSzNCdDJSSGJYVnhORGlJMzM5bXB4NWVyYzh2WUlCSWF2UTh5UkHSAeMBQVVfeXFMTkxLT1RINFF2d1NzU3JZYVFaaF9BUkZTNWNnSzhXX09oMlZkc2Q2ZS1iVEc2RnhhOUR3c2JwNld4MGxJZVFXNVJWTmpZVXFZTUJzMjdOLUNoR1J5eTdaaDlhOW1Qc3N2OWpIZkZ4Nnh3aE5VZFJCMlZvTXpyZ0hLcmNWLVdfQTdVWUxIOUQ2ZzFueW4ydXFPQmdWTF9xLWRfM19XM2t6d0hZaDZEVnZNbVdzVUZFMWVuUlhvaWdmWV9tbndtdmpYdk1sVTBaQWZ6d0I2NndTM3BYZmIwMVRzclVkcGs?oc=5",
+      "words": [
+        "apple",
+        "domestic",
+        "lpddr5x",
+        "memory",
+        "micron",
+        "partner",
+        "production"
+      ]
+    },
+    {
+      "at": "2026-12-28T15:31:48.909216+00:00",
+      "handle": "News: India fintech",
+      "headline": "Nine Indian banks report cyber incidents and suspend digital services in December",
+      "tier": 0,
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQSXd6RzRDS3lBRl9lUnI4bEFWOGZSNEpxbk5laVVTZm9SQ2JuaExDSmRaYnVnSjNKOExiR3ZNODJXQ0JWMzczenRybmtpV2loTm5YNl9RUFE2VElUQ2hzZmNGWUVyc3NxOXNjakFYNW91dEtrUG5JOTYycWdMYjMwSGJIa1VlU0MzZzc5V1VUYU5HU204QlZKUmZ0QmJYVG1keUNidjJHUy1HN2pvTzl6enA1cVdkRnRjZ1kyUWRWRkttd2l4V2piTWYwdFpXeHZ3dHpURURMVUtQM05pM2ZIZnZib09zZ9IB6wFBVV95cUxNd01qdnRCdThjQkNFN0tfbzVjdXVLc0J5UHZ5S1I2YWpOc2JyRm1VQnJMV1U3NExEUHE0YnRKZzNOejZkQzdSQXY1a09FZVQ1blRTb1d4LTBGcHd4djlCMFhKNXM4cU9qTGVIc3VTZy1ydVFxbXFCbFE0RmNBRFNwdFpzdzVUME1oTjBlMERndER0eGVDdC1yd2FMb0ltcmNxdFFMdlFETHpjb2dRcFROS0JtWEtPZDlaTEtxYnhJcXg2clhlbGVYVl9md3JLVlZJOUtQcG9LZ25CeG8wckZvNmZmdkdsT2YyR1Bj?oc=5",
+      "words": [
+        "banks",
+        "cyber",
+        "december",
+        "digital",
+        "incidents",
+        "least",
+        "report",
+        "services",
+        "suspend",
+        "temporarily"
+      ]
+    },
+    {
+      "at": "2026-12-28T15:31:48.909216+00:00",
+      "handle": "News: Indian IT majors",
+      "headline": "Infosys rallies Monday, outperforms competitors",
+      "tier": 0,
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNLUpKdlpqMHM0aG40cndpT3liRG5jNmFCR3RsMDMzNlBqaFp3TkVDMjRIY0c5N2tQcnQ3Q1RweFlGVkc5a1BOUHR2T3FxNmMtVGtvZ0VzMERPUU9ZTWxGZGozeTVxcTYxTXZ1NERYZ3BCZkpoMW5HOGdCY0ZTbXdBSko2WUVvUVQ1ZmhXXzVwXzYzSmxZQ3BpUEFxRTljekJvaXhvRA?oc=5",
+      "words": [
+        "competitors",
+        "infosys",
+        "monday",
+        "outperforms",
+        "rallies"
+      ]
     }
   ],
   "bureau": {
     "alerted": [
-      {
-        "at": "2026-12-14T17:48:14.622370+00:00",
-        "handle": "Gazette Ministry of Commerce and Industry",
-        "headline": "Government notifies procedure for duty-free import of raw sugar via registration certificates",
-        "tier": 1,
-        "url": "https://egazette.gov.in/WriteReadData/2026/278743.pdf",
-        "words": [
-          "170114",
-          "2022",
-          "amendment",
-          "chapter",
-          "code",
-          "commerce",
-          "condition",
-          "exim",
-          "extraordinary",
-          "gazette",
-          "import",
-          "industry",
-          "itc",
-          "ministry"
-        ]
-      },
       {
         "at": "2026-12-14T17:48:14.622370+00:00",
         "handle": "Gazette Ministry of Home Affairs",
@@ -16076,6 +16052,29 @@
           "under",
           "various"
         ]
+      },
+      {
+        "at": "2026-12-28T15:33:17.378927+00:00",
+        "handle": "PIB Ministry of Home Affairs",
+        "headline": "Home Minister Amit Shah chairs high-level meeting on Mahanadi water sharing dispute.",
+        "tier": 1,
+        "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2356170",
+        "words": [
+          "affairs",
+          "amit",
+          "chaired",
+          "cooperation",
+          "home",
+          "jal",
+          "mahanadi",
+          "meeting",
+          "minister",
+          "ministry",
+          "presence",
+          "shah",
+          "shakti",
+          "sharing"
+        ]
       }
     ],
     "gazette_mark": 279105,
@@ -18086,13 +18085,9 @@
         "State: Telangana": "2026-12-28T05:23:03.208502+00:00"
       }
     },
-    "last_run": "2026-12-28T15:20:27.235326+00:00",
+    "last_run": "2026-12-28T15:33:17.380377+00:00",
     "pib_mark": 2356170,
     "seen": [
-      "pib:2348763",
-      "pib:2348778",
-      "pib:2348779",
-      "pib:2348781",
       "pib:2348782",
       "pib:2348807",
       "pib:2348809",
@@ -21088,7 +21083,11 @@
       "pib:2356151",
       "site:ai:UN News|https://news.un.org/feed/view/en/story/2026/12/1169080",
       "site:ai:UN News|https://news.un.org/feed/view/en/story/2026/12/1169079",
-      "pib:2356160"
+      "pib:2356160",
+      "site:ai:ISRO|https://www.isro.gov.in/Six_decades_of_enduring_journey_of_partnership.html",
+      "site:BCCI|https://www.bcci.tv/news/article/ben-langley-appointed-as-head-of-sports-science-and-medicine-at-bcci-centre-of-excellence",
+      "pib:2356170",
+      "watch:bulletin:RS|2026-12-28|Bulletin Part-II"
     ],
     "source_failures": {
       "State: Telangana": {
@@ -25618,7 +25617,6 @@
     "1798440899286",
     "1798451863239",
     "1798456054510",
-    "1798464465700",
     "1798401919393",
     "1798427558892",
     "1798435240673",
@@ -25627,6 +25625,60 @@
     "1798464693546",
     "1798464846238",
     "1798467016975",
+    "1798384673961",
+    "1798385413956",
+    "1798389991993",
+    "1798418901891",
+    "1798420907935",
+    "1798424178892",
+    "1798429058396",
+    "1798429078868",
+    "1798430700701",
+    "1798433087604",
+    "1798433444528",
+    "1798434720673",
+    "1798435390841",
+    "1798435815763",
+    "1798435980087",
+    "1798437260517",
+    "1798437536515",
+    "1798438020220",
+    "1798440058227",
+    "1798440176219",
+    "1798440914731",
+    "1798441089239",
+    "1798441336576",
+    "1798443134726",
+    "1798443552675",
+    "1798443704574",
+    "1798446418228",
+    "1798447020707",
+    "1798447045162",
+    "1798447178788",
+    "1798450045738",
+    "1798450712677",
+    "1798452233383",
+    "1798452595026",
+    "1798452719328",
+    "1798454954505",
+    "1798455386210",
+    "1798457848426",
+    "1798458330501",
+    "1798459096251",
+    "1798459659793",
+    "1798460002750",
+    "1798461484295",
+    "1798461568648",
+    "1798461668494",
+    "1798463395590",
+    "1798463758196",
+    "1798464190792",
+    "1798465586200",
+    "1798466460319",
+    "1798466687134",
+    "1798468320081",
+    "1798468322431",
+    "1798469189926",
     "1752163200631",
     "1752580800211",
     "1752753600530",
@@ -26827,13 +26879,10 @@
     "1798283490130",
     "1798283492031",
     "1798383031229",
-    "1798384673961",
-    "1798385413956",
     "1798386112377",
     "1798387200303",
     "1798387227960",
     "1798389356329",
-    "1798389991993",
     "1798390676906",
     "1798392420838",
     "1798393419523",
@@ -26845,17 +26894,14 @@
     "1798410348882",
     "1798410408290",
     "1798416000276",
-    "1798418901891",
     "1798420187507",
     "1798420638804",
     "1798420680480",
-    "1798420907935",
     "1798420956515",
     "1798421331523",
     "1798422340127",
     "1798423353579",
     "1798424041202",
-    "1798424178892",
     "1798424637474",
     "1798424775138",
     "1798425022405",
@@ -26868,8 +26914,6 @@
     "1798427876670",
     "1798428141001",
     "1798428612962",
-    "1798429058396",
-    "1798429078868",
     "1798429508099",
     "1798429718041",
     "1798429837874",
@@ -26877,7 +26921,6 @@
     "1798430175571",
     "1798430215322",
     "1798430403543",
-    "1798430700701",
     "1798431120687",
     "1798431390498",
     "1798431582520",
@@ -26886,8 +26929,6 @@
     "1798432157115",
     "1798432725467",
     "1798432860094",
-    "1798433087604",
-    "1798433444528",
     "1798433728973",
     "1798433764111",
     "1798434074509",
@@ -26895,20 +26936,13 @@
     "1798434134844",
     "1798434627741",
     "1798434701373",
-    "1798434720673",
     "1798435118596",
     "1798435338861",
-    "1798435390841",
     "1798435589041",
-    "1798435815763",
-    "1798435980087",
     "1798436072393",
     "1798437141896",
-    "1798437260517",
-    "1798437536515",
     "1798437600540",
     "1798438016848",
-    "1798438020220",
     "1798438223685",
     "1798438684156",
     "1798438713541",
@@ -26917,15 +26951,10 @@
     "1798439160227",
     "1798439647457",
     "1798439679965",
-    "1798440058227",
     "1798440096049",
-    "1798440176219",
     "1798440288582",
     "1798440720876",
-    "1798440914731",
     "1798441053010",
-    "1798441089239",
-    "1798441336576",
     "1798441600195",
     "1798441800312",
     "1798442149074",
@@ -26933,11 +26962,8 @@
     "1798442469166",
     "1798442653089",
     "1798442814971",
-    "1798443134726",
     "1798443424149",
-    "1798443552675",
     "1798443603642",
-    "1798443704574",
     "1798443829830",
     "1798443832375",
     "1798443840029",
@@ -26951,16 +26977,12 @@
     "1798445927277",
     "1798445980386",
     "1798446017512",
-    "1798446418228",
     "1798446546914",
     "1798446551902",
     "1798446560459",
     "1798446563682",
     "1798446663128",
     "1798446672064",
-    "1798447020707",
-    "1798447045162",
-    "1798447178788",
     "1798447460289",
     "1798448210221",
     "1798448222335",
@@ -26969,19 +26991,14 @@
     "1798449135342",
     "1798449923473",
     "1798450031145",
-    "1798450045738",
     "1798450141448",
     "1798450318727",
-    "1798450712677",
     "1798451071582",
     "1798451340454",
     "1798451897880",
     "1798451906580",
     "1798452000361",
-    "1798452233383",
     "1798452420702",
-    "1798452595026",
-    "1798452719328",
     "1798452804377",
     "1798452819618",
     "1798453192231",
@@ -27003,26 +27020,19 @@
     "1798454462990",
     "1798454678757",
     "1798454887140",
-    "1798454954505",
     "1798455091876",
-    "1798455386210",
     "1798455795420",
     "1798456794010",
     "1798456800167",
     "1798457002979",
     "1798457591411",
-    "1798457848426",
     "1798458280656",
-    "1798458330501",
     "1798458553002",
     "1798458612441",
     "1798458895946",
-    "1798459096251",
     "1798459233630",
     "1798459321238",
-    "1798459659793",
     "1798459778536",
-    "1798460002750",
     "1798460024529",
     "1798460309907",
     "1798460352016",
@@ -27030,9 +27040,6 @@
     "1798460846674",
     "1798461006851",
     "1798461428022",
-    "1798461484295",
-    "1798461568648",
-    "1798461668494",
     "1798461830168",
     "1798461900126",
     "1798462201069",
@@ -27041,23 +27048,18 @@
     "1798462822919",
     "1798463002941",
     "1798463329325",
-    "1798463395590",
     "1798463446033",
-    "1798463758196",
     "1798464170248",
-    "1798464190792",
+    "1798464465700",
     "1798464691272",
     "1798464695107",
     "1798465146230",
     "1798465440869",
     "1798465560807",
-    "1798465586200",
     "1798465719557",
     "1798465741152",
-    "1798466460319",
     "1798466460612",
     "1798466492666",
-    "1798466687134",
     "1798467052766",
     "1798467360636",
     "1798467374399",
@@ -27065,13 +27067,10 @@
     "1798467514149",
     "1798467564126",
     "1798467682179",
-    "1798468320081",
-    "1798468322431",
     "1798468330786",
     "1798468500567",
     "1798468705984",
     "1798469160453",
-    "1798469189926",
     "1798470398722",
     "2344201",
     "2344284",
@@ -27189,8 +27188,8 @@
     "2355951",
     "2356039"
   ],
-  "last_digest_hour": "2026-12-28T20",
-  "last_success": "2026-12-28T15:16:39.360502+00:00",
+  "last_digest_hour": "2026-12-28T21",
+  "last_success": "2026-12-28T15:31:48.910330+00:00",
   "national": {
     "alerted": [
       {
@@ -37872,15 +37871,12 @@
     ],
     "health": {
       "down": {
-        "IRDAI": "2026-12-28T15:19:04.326963+00:00",
         "State: Telangana": "2026-12-28T05:21:20.425321+00:00"
       }
     },
-    "last_run": "2026-12-28T15:19:18.098032+00:00",
+    "last_run": "2026-12-28T15:32:51.837491+00:00",
     "pib_mark": 2356170,
     "seen": [
-      "page:https://www.pmindia.gov.in/en/news_updates/pms-remarks-in-the-rajya-sabha-3",
-      "gazette:CG-DL-E-12122026-278686",
       "gazette:CG-DL-E-12122026-278684",
       "gazette:CG-DL-E-12122026-278685",
       "gazette:CG-DL-E-12122026-278687",
@@ -40262,6 +40258,9 @@
       "quake:ncs:THQ0VEJsbVM0d2JUVUc3RXYvMno5UT09",
       "mea:42030",
       "site:ai:UN News|https://news.un.org/feed/view/en/story/2026/12/1169077",
+      "page:https://www.mha.gov.in/files/whats_new_documents/SecondmentPolice2_25112026_compressed.pdf",
+      "page:https://www.mha.gov.in/files/whats_new_documents/AwardsrecomRD_10122026_compressed.pdf",
+      "page:https://www.mha.gov.in/files/whats_new_documents/KGDPawrads_31102026_compressed.pdf",
       "page:https://www.mha.gov.in/files/whats_new_documents/AwardsrecomRD_10122026.pdf",
       "page:https://www.mha.gov.in/files/whats_new_documents/SecondmentPolice2_25112026.pdf",
       "page:https://www.mha.gov.in/files/whats_new_documents/KGDPawrads_31102026.pdf",
@@ -40285,9 +40284,6 @@
       "page:https://irdai.gov.in/documents/37343/366347/%E0%A4%A6%E0%A5%82%E0%A4%B8%E0%A4%B0%E0%A4%BE+%E0%A4%A6%E0%A4%BF%E0%A4%A8+-+%E0%A4%AC%E0%A5%80%E0%A4%AE%E0%A4%BE+%E0%A4%B5%E0%A4%BF%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%AE%E0%A4%A8%E0%A4%95%E0%A4%B0%E0%A5%8D%E0%A4%A4%E0%A4%BE%E0%A4%93%E0%A4%82+%E0%A4%95%E0%A5%87+%E0%A4%8F%E0%A4%B6%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%88+%E0%A4%AB%E0%A5%8B%E0%A4%B0%E0%A4%AE+%28%E0%A4%8F%E0%A4%8F%E0%A4%AB%E0%A4%86%E0%A4%88%E0%A4%86%E0%A4%B0%29+%E0%A4%95%E0%A5%80+21%E0%A4%B5%E0%A5%80%E0%A4%82+%E0%A4%B5%E0%A4%BE%E0%A4%B0%E0%A5%8D%E0%A4%B7%E0%A4%BF%E0%A4%95+%E0%A4%AC%E0%A5%88%E0%A4%A0%E0%A4%95+%E0%A4%94%E0%A4%B0+%E0%A4%B8%E0%A4%AE%E0%A5%8D%E0%A4%AE%E0%A5%87%E0%A4%B2%E0%A4%A8++_+Second+day+-+21st+Annual+Meeting+and+Conference+of+the+Asian+Forum+of+Insurance+Regulators+%28AFIR%29.pdf/9819dbbd-8720-267f-2edc-3295699e5f86",
       "page:https://irdai.gov.in/documents/37343/366347/%E0%A4%AE%E0%A5%87%E0%A4%B8%E0%A4%B0%E0%A5%8D%E0%A4%B8+%E0%A4%87%E0%A4%82%E0%A4%A1%E0%A4%BF%E0%A4%AF%E0%A4%BE+%E0%A4%AB%E0%A4%B8%E0%A5%8D%E0%A4%9F+%E0%A4%B2%E0%A4%BE%E0%A4%87%E0%A4%AB+%E0%A4%87%E0%A4%82%E0%A4%B6%E0%A5%8D%E0%A4%AF%E0%A5%8B%E0%A4%B0%E0%A5%87%E0%A4%82%E0%A4%B8+%E0%A4%95%E0%A4%82%E0%A4%AA%E0%A4%A8%E0%A5%80+%E0%A4%B2%E0%A4%BF%E0%A4%AE%E0%A4%BF%E0%A4%9F%E0%A5%87%E0%A4%A1+%E0%A4%94%E0%A4%B0+%E0%A4%AE%E0%A5%87%E0%A4%B8%E0%A4%B0%E0%A5%8D%E0%A4%B8+%E0%A4%8F%E0%A4%9A%E0%A4%A1%E0%A5%80%E0%A4%8F%E0%A4%AB%E0%A4%B8%E0%A5%80+%E0%A4%B8%E0%A5%87%E0%A4%B2%E0%A5%8D%E0%A4%B8+%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%BE%E0%A4%87%E0%A4%B5%E0%A5%87%E0%A4%9F+%E0%A4%B2%E0%A4%BF%E0%A4%AE%E0%A4%BF%E0%A4%9F%E0%A5%87%E0%A4%A1+%E0%A4%95%E0%A5%87+%E0%A4%AE%E0%A4%BE%E0%A4%AE%E0%A4%B2%E0%A5%8B%E0%A4%82+%E0%A4%AE%E0%A5%87%E0%A4%82+%E0%A4%86%E0%A4%A6%E0%A5%87%E0%A4%B6+_+Orders+in+the+matter+of+Ms+India+First+Life+Insurance+Company+Ltd.+and+Ms+HDFC+Sales+Private+Limited.pdf/9fefb510-0276-65f2-8e8a-c7c056bb70e9",
       "page:https://irdai.gov.in/documents/37343/366347/%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A5%87%E0%A4%B8+%E0%A4%B5%E0%A4%BF%E0%A4%9C%E0%A5%8D%E0%A4%9E%E0%A4%AA%E0%A5%8D%E0%A4%A4%E0%A4%BF+%E0%A4%AE%E0%A5%88%E0%A4%B8%E0%A4%B0%E0%A5%8D%E0%A4%B8+%E0%A4%AC%E0%A4%9C%E0%A4%BE%E0%A4%9C+%E0%A4%9C%E0%A4%A8%E0%A4%B0%E0%A4%B2+%E0%A4%87%E0%A4%82%E0%A4%B6%E0%A5%8D%E0%A4%AF%E0%A5%8B%E0%A4%B0%E0%A5%87%E0%A4%82%E0%A4%B8+%E0%A4%95%E0%A5%87+%E0%A4%AE%E0%A4%BE%E0%A4%AE%E0%A4%B2%E0%A5%87+%E0%A4%AE%E0%A5%87%E0%A4%82+%E0%A4%86%E0%A4%A6%E0%A5%87%E0%A4%B6++++Press+release+Order+in+the+matter+of+Ms+Bajaj+General+Insurance.pdf/77c25e87-299b-71d5-d241-0689a2892a8f",
-      "page:https://www.mha.gov.in/files/whats_new_documents/SecondmentPolice2_25112026_compressed.pdf",
-      "page:https://www.mha.gov.in/files/whats_new_documents/AwardsrecomRD_10122026_compressed.pdf",
-      "page:https://www.mha.gov.in/files/whats_new_documents/KGDPawrads_31102026_compressed.pdf",
       "gazette:CG-DL-E-24122026-279062",
       "gazette:CG-DL-E-24122026-279064",
       "gazette:CG-WB-E-24122026-279063",
@@ -40878,12 +40874,11 @@
       "site:ai:UN News|https://news.un.org/feed/view/en/story/2026/12/1169079",
       "pib:2356160",
       "watch:bulletin:RS|2026-12-28|Bulletin Part-II",
-      "pib:2356170"
+      "pib:2356170",
+      "site:ai:ISRO|https://www.isro.gov.in/Six_decades_of_enduring_journey_of_partnership.html",
+      "site:BCCI|https://www.bcci.tv/news/article/ben-langley-appointed-as-head-of-sports-science-and-medicine-at-bcci-centre-of-excellence"
     ],
     "source_failures": {
-      "IRDAI": {
-        "count": 1
-      },
       "State: Telangana": {
         "count": 4,
         "until": "2026-12-28T18:03:00.869322+00:00"
@@ -40945,62 +40940,7 @@
       "site: WTO"
     ]
   },
-  "news_queue": [
-    {
-      "headline": "",
-      "post": {
-        "created_at": "2026-12-28T10:30:00+00:00",
-        "handle": "News: Indian IT majors",
-        "id": "1798453800354",
-        "is_reply": false,
-        "is_repost": false,
-        "likes": 0,
-        "origin": "MarketWatch",
-        "reposts": 0,
-        "text": "Infosys rallies Monday, outperforms competitors",
-        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNLUpKdlpqMHM0aG40cndpT3liRG5jNmFCR3RsMDMzNlBqaFp3TkVDMjRIY0c5N2tQcnQ3Q1RweFlGVkc5a1BOUHR2T3FxNmMtVGtvZ0VzMERPUU9ZTWxGZGozeTVxcTYxTXZ1NERYZ3BCZkpoMW5HOGdCY0ZTbXdBSko2WUVvUVQ1ZmhXXzVwXzYzSmxZQ3BpUEFxRTljekJvaXhvRA?oc=5"
-      },
-      "queued_at": "2026-12-28T14:46:37.247074+00:00",
-      "score": null,
-      "why": ""
-    },
-    {
-      "headline": "Nine Indian banks report cyber incidents and suspend digital services in December",
-      "post": {
-        "created_at": "2026-12-28T12:19:12+00:00",
-        "handle": "News: India fintech",
-        "id": "1798460352016",
-        "is_reply": false,
-        "is_repost": false,
-        "likes": 0,
-        "origin": "Bfsi",
-        "reposts": 0,
-        "text": "At least 9 banks report cyber incidents in December; 6 temporarily suspend digital services",
-        "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQSXd6RzRDS3lBRl9lUnI4bEFWOGZSNEpxbk5laVVTZm9SQ2JuaExDSmRaYnVnSjNKOExiR3ZNODJXQ0JWMzczenRybmtpV2loTm5YNl9RUFE2VElUQ2hzZmNGWUVyc3NxOXNjakFYNW91dEtrUG5JOTYycWdMYjMwSGJIa1VlU0MzZzc5V1VUYU5HU204QlZKUmZ0QmJYVG1keUNidjJHUy1HN2pvTzl6enA1cVdkRnRjZ1kyUWRWRkttd2l4V2piTWYwdFpXeHZ3dHpURURMVUtQM05pM2ZIZnZib09zZ9IB6wFBVV95cUxNd01qdnRCdThjQkNFN0tfbzVjdXVLc0J5UHZ5S1I2YWpOc2JyRm1VQnJMV1U3NExEUHE0YnRKZzNOejZkQzdSQXY1a09FZVQ1blRTb1d4LTBGcHd4djlCMFhKNXM4cU9qTGVIc3VTZy1ydVFxbXFCbFE0RmNBRFNwdFpzdzVUME1oTjBlMERndER0eGVDdC1yd2FMb0ltcmNxdFFMdlFETHpjb2dRcFROS0JtWEtPZDlaTEtxYnhJcXg2clhlbGVYVl9md3JLVlZJOUtQcG9LZ25CeG8wckZvNmZmdkdsT2YyR1Bj?oc=5"
-      },
-      "queued_at": "2026-12-28T15:02:15.978114+00:00",
-      "score": 7.0,
-      "why": "Bank cyber incidents and service suspensions directly impact consumers and financial security."
-    },
-    {
-      "headline": "Micron and Apple partner for domestic LPDDR5X memory production",
-      "post": {
-        "created_at": "2026-12-28T09:38:32+00:00",
-        "handle": "News: Big tech platforms",
-        "id": "1798450712677",
-        "is_reply": false,
-        "is_repost": false,
-        "likes": 0,
-        "origin": "ET Datacenters",
-        "reposts": 0,
-        "text": "Micron and Apple partner for domestic LPDDR5X memory production",
-        "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQUXhSTkpnTnRaSGlZVU9HZS0wWWh5VExrcFpKTHVKMkpEYWhZT3Bham00YUlNSmNORG1oQ0hobTJOQ05ZLWNLc25BcEI1ZmVzcUxsWmpINzAyOFp0ZTNXZHBEVEhGR3BIZXdmMFJDbVM2cTRJWmRHQnBQVUxHeDlrZ0szWDVJYzB3T3h0djRHcGRoY3VVMThjUnREWnFkengwSEtjRUlvRVR3RUlQTDdPampzRVRwMlNxSzNCdDJSSGJYVnhORGlJMzM5bXB4NWVyYzh2WUlCSWF2UTh5UkHSAeMBQVVfeXFMTkxLT1RINFF2d1NzU3JZYVFaaF9BUkZTNWNnSzhXX09oMlZkc2Q2ZS1iVEc2RnhhOUR3c2JwNld4MGxJZVFXNVJWTmpZVXFZTUJzMjdOLUNoR1J5eTdaaDlhOW1Qc3N2OWpIZkZ4Nnh3aE5VZFJCMlZvTXpyZ0hLcmNWLVdfQTdVWUxIOUQ2ZzFueW4ydXFPQmdWTF9xLWRfM19XM2t6d0hZaDZEVnZNbVdzVUZFMWVuUlhvaWdmWV9tbndtdmpYdk1sVTBaQWZ6d0I2NndTM3BYZmIwMVRzclVkcGs?oc=5"
-      },
-      "queued_at": "2026-12-28T15:16:39.273903+00:00",
-      "score": 8.0,
-      "why": "Significant partnership between major tech firms for semiconductor manufacturing."
-    }
-  ],
+  "news_queue": [],
   "page_links": {
     "Airtel": {
       "https://www.airtel.in/press-release/01-2016/airtel-expands-its-4g-footprint-across-15-towns-in-punjab-for-mobile-customers": "2026-09-17T07:46:50.716356+00:00",
@@ -42343,7 +42283,10 @@
     "zoho": 1798134848291
   },
   "source_health": {
-    "down": {}
+    "down": {
+      "News: Consumer internet India": "2026-12-28T15:31:46.626329+00:00",
+      "News: Global chips": "2026-12-28T15:31:46.626329+00:00"
+    }
   },
   "starlink_faq": {
     "articles": {
@@ -56530,7 +56473,7 @@
         ]
       }
     },
-    "at": "2026-12-28T20:51:13.515900+05:30",
+    "at": "2026-12-28T21:04:11.158847+05:30",
     "missing": {},
     "pending": []
   },
@@ -56553,7 +56496,7 @@
       "e-Gazette - MHA extraordinary",
       "e-Gazette - MeitY"
     ],
-    "last_server_run": "2026-12-28T15:16:40.663291+00:00",
+    "last_server_run": "2026-12-28T15:31:50.088830+00:00",
     "pages": {
       "https://www.enforcementdirectorate.gov.in/performance/performance-summary/": {
         "checked": "2026-12-28T14:03:16.012822+00:00",
@@ -71677,14 +71620,8 @@
     ],
     "gazette_scanned": [],
     "health": {},
-    "last_run": "2026-12-28T15:19:41.054103+00:00",
+    "last_run": "2026-12-28T15:33:02.269188+00:00",
     "seen": [
-      "x:2136310421992636623",
-      "x:2136310512078180352",
-      "x:2136310570815283683",
-      "x:2136310836935409948",
-      "x:2136310969319972921",
-      "x:2136310975435542833",
       "x:2136311176304939348",
       "x:2136311328453079421",
       "x:2136311359201857854",
@@ -74678,7 +74615,13 @@
       "x:2137568002333897092",
       "x:2137568526709965123",
       "x:2137568688555593808",
-      "x:2137568841773515011"
+      "x:2137568841773515011",
+      "x:2137569467773407346",
+      "x:2137569631296786932",
+      "x:2137569850147151941",
+      "x:2137569926793830598",
+      "x:2137571028855562431",
+      "x:2137571077656289707"
     ],
     "source_failures": {},
     "sources": []
