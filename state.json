@@ -1,6 +1,6 @@
 {
   "ai_last_fail": "2026-12-27T08:31:49.260322+00:00",
-  "ai_last_ok": "2026-12-28T13:48:19.586188+00:00",
+  "ai_last_ok": "2026-12-28T14:08:46.135688+00:00",
   "alerted": [
     {
       "at": "2026-12-18T08:32:01.163607+00:00",
@@ -7515,29 +7515,6 @@
   ],
   "bureau": {
     "alerted": [
-      {
-        "at": "2026-12-14T15:52:10.976057+00:00",
-        "handle": "PIB Ministry of Commerce & Industry",
-        "headline": "APEDA launches BHARATI Phase II to boost agricultural exports and producer groups",
-        "tier": 1,
-        "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2349607",
-        "words": [
-          "apeda",
-          "bharati",
-          "commerce",
-          "companies",
-          "export",
-          "farmer",
-          "industry",
-          "launches",
-          "ministry",
-          "organisations",
-          "phase",
-          "producer",
-          "readiness",
-          "strengthen"
-        ]
-      },
       {
         "at": "2026-12-14T16:33:38.868846+00:00",
         "handle": "PIB Ministry of Micro,Small & Medium Enterprises",
@@ -16082,6 +16059,27 @@
           "statement",
           "statements"
         ]
+      },
+      {
+        "at": "2026-12-28T14:05:03.322397+00:00",
+        "handle": "PIB Ministry of Defence",
+        "headline": "Vice Admiral Rahul Vilas Gokhale assumes charge as Controller Personnel Services",
+        "tier": 1,
+        "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2356119",
+        "words": [
+          "admiral",
+          "assumes",
+          "charge",
+          "controller",
+          "defence",
+          "gokhale",
+          "ministry",
+          "personnel",
+          "rahul",
+          "services",
+          "vice",
+          "vilas"
+        ]
       }
     ],
     "gazette_mark": 279105,
@@ -18092,10 +18090,9 @@
         "State: Telangana": "2026-12-28T05:23:03.208502+00:00"
       }
     },
-    "last_run": "2026-12-28T13:48:20.665154+00:00",
-    "pib_mark": 2356114,
+    "last_run": "2026-12-28T14:05:03.323829+00:00",
+    "pib_mark": 2356119,
     "seen": [
-      "pib:2348713",
       "site:Delhi Police press releases|dp-press:12/12/2026 12:00:00 AM|CENTRAL DISTRICT POLICE, PS KAROL BAGH, APPREHENDED A PROCLAIMED OFFENDER CARRYING A CASH REWARD OF RS 20,000.",
       "pib:2348742",
       "pib:2348740",
@@ -21094,7 +21091,8 @@
       "pib:2356114",
       "pib:2356112",
       "watch:bill:187|2025|The Provision of Basic Facilities for Neglected Elderly Pers|introduced",
-      "pib:2356107"
+      "pib:2356107",
+      "pib:2356119"
     ],
     "source_failures": {
       "State: Telangana": {
@@ -21194,15 +21192,6 @@
     "nano-banana-pro-preview": "2026-12-08T05:20:02.404319+00:00"
   },
   "handled": [
-    "1797654836629",
-    "1797662630312",
-    "1797663522630",
-    "1797682997886",
-    "1797624590425",
-    "1797625999458",
-    "1797626100347",
-    "1797626906910",
-    "1797659864955",
     "1797661877915",
     "1797663666999",
     "1797665603787",
@@ -25567,7 +25556,6 @@
     "1798443093077",
     "1798445131286",
     "1798368883721",
-    "1798424041202",
     "1798425009125",
     "1798433095478",
     "1798433564908",
@@ -25608,11 +25596,8 @@
     "1798449994888",
     "1798453474843",
     "1798459321238",
-    "1798430215322",
     "1798431187769",
-    "1798438270444",
     "1798441730623",
-    "1798452719328",
     "1798453563154",
     "1798460172111",
     "1798377071595",
@@ -25632,24 +25617,26 @@
     "1798461448208",
     "1798377465039",
     "1798430700523",
-    "1798437382427",
     "1798443655425",
     "1798448646274",
     "1798457553605",
     "1798378440671",
     "1798401919393",
-    "1798430382242",
-    "1798430640111",
     "1798439319568",
     "1798442340531",
     "1798449442973",
-    "1798456492054",
     "1798459671238",
     "1798460024529",
     "1798460314654",
     "1798460446930",
     "1798463332325",
     "1798463395627",
+    "1798430591305",
+    "1798434405669",
+    "1798435075345",
+    "1798438217328",
+    "1798453345183",
+    "1798459213054",
     "1752163200631",
     "1752580800211",
     "1752753600530",
@@ -26879,6 +26866,7 @@
     "1798421331523",
     "1798422340127",
     "1798423353579",
+    "1798424041202",
     "1798424178892",
     "1798424637474",
     "1798424775138",
@@ -26900,8 +26888,10 @@
     "1798429837874",
     "1798429927224",
     "1798430175571",
+    "1798430215322",
+    "1798430382242",
     "1798430403543",
-    "1798430591305",
+    "1798430640111",
     "1798431120687",
     "1798431390498",
     "1798431582520",
@@ -26919,11 +26909,10 @@
     "1798434074509",
     "1798434093736",
     "1798434134844",
-    "1798434405669",
     "1798434627741",
     "1798434701373",
     "1798434720673",
-    "1798435075345",
+    "1798434819772",
     "1798435077524",
     "1798435118596",
     "1798435338861",
@@ -26937,13 +26926,14 @@
     "1798437141896",
     "1798437171887",
     "1798437260517",
+    "1798437382427",
     "1798437458458",
     "1798437536515",
     "1798437600540",
     "1798438016848",
     "1798438020220",
-    "1798438217328",
     "1798438223685",
+    "1798438270444",
     "1798438455068",
     "1798438684156",
     "1798438713541",
@@ -27020,12 +27010,12 @@
     "1798452233383",
     "1798452420702",
     "1798452595026",
+    "1798452719328",
     "1798452804377",
     "1798452819618",
     "1798453192231",
     "1798453223995",
     "1798453250967",
-    "1798453345183",
     "1798453384846",
     "1798453393759",
     "1798453440549",
@@ -27043,6 +27033,7 @@
     "1798455795420",
     "1798456028226",
     "1798456054510",
+    "1798456492054",
     "1798456794010",
     "1798456800167",
     "1798456879183",
@@ -27050,9 +27041,10 @@
     "1798457591411",
     "1798457848426",
     "1798458280656",
+    "1798458330501",
     "1798458553002",
+    "1798458612441",
     "1798458895946",
-    "1798459213054",
     "1798459233630",
     "1798459659793",
     "1798459778536",
@@ -27079,6 +27071,12 @@
     "1798464170248",
     "1798464190792",
     "1798464846238",
+    "1798465146230",
+    "1798465440869",
+    "1798465560807",
+    "1798465586200",
+    "1798465719557",
+    "1798465741152",
     "2344201",
     "2344284",
     "2344307",
@@ -27196,7 +27194,7 @@
     "2356039"
   ],
   "last_digest_hour": "2026-12-28T19",
-  "last_success": "2026-12-28T13:46:35.897061+00:00",
+  "last_success": "2026-12-28T14:01:57.545247+00:00",
   "national": {
     "alerted": [
       {
@@ -37871,15 +37869,13 @@
     ],
     "health": {
       "down": {
-        "NPCI": "2026-12-27T13:03:10.685987+00:00",
+        "IRDAI": "2026-12-28T14:04:29.906591+00:00",
         "State: Telangana": "2026-12-28T05:21:20.425321+00:00"
-      },
-      "warned": "2026-12-28T13:17:40.195905+00:00"
+      }
     },
-    "last_run": "2026-12-28T13:47:50.761496+00:00",
-    "pib_mark": 2356114,
+    "last_run": "2026-12-28T14:04:33.168884+00:00",
+    "pib_mark": 2356119,
     "seen": [
-      "mea:42014",
       "feed:https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64180",
       "pib:2349199",
       "page:https://www.pmindia.gov.in/en/news_updates/pm-meets-with-the-president-of-the-czech-republic",
@@ -40274,9 +40270,6 @@
       "quake:ncs:THQ0VEJsbVM0d2JUVUc3RXYvMno5UT09",
       "mea:42030",
       "site:ai:UN News|https://news.un.org/feed/view/en/story/2026/12/1169077",
-      "page:https://www.mha.gov.in/files/whats_new_documents/SecondmentPolice2_25112026_compressed.pdf",
-      "page:https://www.mha.gov.in/files/whats_new_documents/AwardsrecomRD_10122026_compressed.pdf",
-      "page:https://www.mha.gov.in/files/whats_new_documents/KGDPawrads_31102026_compressed.pdf",
       "page:https://irdai.gov.in/documents/37343/366347/%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A5%87%E0%A4%B8+%E0%A4%B5%E0%A4%BF%E0%A4%9C%E0%A5%8D%E0%A4%9E%E0%A4%AA%E0%A5%8D%E0%A4%A4%E0%A4%BF+-+%E0%A4%B2%E0%A5%8B%E0%A4%95+%E0%A4%AC%E0%A5%80%E0%A4%AE%E0%A4%BE+%E0%A4%B0%E0%A4%9C%E0%A4%BF%E0%A4%B8%E0%A5%8D%E0%A4%9F%E0%A5%8D%E0%A4%B0%E0%A5%80+%28%E0%A4%AA%E0%A5%80%E0%A4%86%E0%A4%88%E0%A4%86%E0%A4%B0%29+%E0%A4%AA%E0%A4%B0+%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%A4%E0%A4%BF%E0%A4%B8%E0%A5%82%E0%A4%9A%E0%A4%A8%E0%A4%BE+%28%E0%A4%AB%E0%A5%80%E0%A4%A1%E0%A4%AC%E0%A5%88%E0%A4%95%29+%E0%A4%95%E0%A5%87+%E0%A4%B8%E0%A4%82%E0%A4%AC%E0%A4%82%E0%A4%A7+%E0%A4%AE%E0%A5%87%E0%A4%82+%E0%A4%85%E0%A4%A8%E0%A5%81%E0%A4%B8%E0%A5%8D%E0%A4%AE%E0%A4%BE%E0%A4%B0%E0%A4%95+_+Press+Release+-+Reminder+on+Public+Insurance+Registry+%28PIR%29+Feedback.pdf/e8d45c02-062d-eaa2-4c6c-06c096b01a75",
       "page:https://irdai.gov.in/documents/37343/366347/%E0%A4%B5%E0%A4%BF%E0%A4%A4%E0%A4%B0%E0%A4%A3+%E0%A4%B8%E0%A5%81%E0%A4%A7%E0%A4%BE%E0%A4%B0%E0%A5%8B%E0%A4%82+%E0%A4%B8%E0%A4%82%E0%A4%AC%E0%A4%82%E0%A4%A7%E0%A5%80+%E0%A4%AA%E0%A4%B0%E0%A4%BE%E0%A4%AE%E0%A4%B0%E0%A5%8D%E0%A4%B6-%E0%A4%AA%E0%A4%A4%E0%A5%8D%E0%A4%B0+%E0%A4%AA%E0%A4%B0+%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%A4%E0%A4%BF%E0%A4%B8%E0%A5%82%E0%A4%9A%E0%A4%A8%E0%A4%BE+%28%E0%A4%AB%E0%A5%80%E0%A4%A1%E0%A4%AC%E0%A5%88%E0%A4%95%29+%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%B8%E0%A5%8D%E0%A4%A4%E0%A5%81%E0%A4%A4+%E0%A4%95%E0%A4%B0%E0%A4%A8%E0%A5%87+%E0%A4%95%E0%A5%87+%E0%A4%B2%E0%A4%BF%E0%A4%8F+%E0%A4%85%E0%A4%82%E0%A4%A4%E0%A4%BF%E0%A4%AE+%E0%A4%A4%E0%A4%BE%E0%A4%B0%E0%A5%80%E0%A4%96+%E0%A4%95%E0%A4%BE+31+%E0%A4%85%E0%A4%95%E0%A5%8D%E0%A4%A4%E0%A5%82%E0%A4%AC%E0%A4%B0+2026+%E0%A4%A4%E0%A4%95+%E0%A4%B8%E0%A4%AE%E0%A4%AF-%E0%A4%B5%E0%A4%BF%E0%A4%B8%E0%A5%8D%E0%A4%A4%E0%A4%BE%E0%A4%B0+_+Extension+of+Last+Date+for+Submission+of+Feedback+on+the+Consultation+Paper+on+Distribution+Reforms+till+31st+October+2026.pdf/3b80fbba-b3e6-937a-bd06-b1dbed936ed2",
       "page:https://irdai.gov.in/documents/37343/366347/%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A5%87%E0%A4%B8+%E0%A4%B5%E0%A4%BF%E0%A4%9C%E0%A5%8D%E0%A4%9E%E0%A4%AA%E0%A5%8D%E0%A4%A4%E0%A4%BF+-+%E0%A4%B8%E0%A4%A6%E0%A4%B8%E0%A5%8D%E0%A4%AF+%28%E0%A4%AC%E0%A5%80%E0%A4%AE%E0%A4%BE%E0%A4%82%E0%A4%95%E0%A4%95%29+%E0%A4%95%E0%A5%87+%E0%A4%B0%E0%A5%82%E0%A4%AA+%E0%A4%AE%E0%A5%87%E0%A4%82+%E0%A4%B6%E0%A5%8D%E0%A4%B0%E0%A5%80+%E0%A4%A6%E0%A4%BF%E0%A4%A8%E0%A5%87%E0%A4%B6+%E0%A4%AA%E0%A4%82%E0%A4%A4+%E0%A4%A6%E0%A5%8D%E0%A4%B5%E0%A4%BE%E0%A4%B0%E0%A4%BE+%E0%A4%95%E0%A4%BE%E0%A4%B0%E0%A5%8D%E0%A4%AF%E0%A4%AD%E0%A4%BE%E0%A4%B0+%E0%A4%97%E0%A5%8D%E0%A4%B0%E0%A4%B9%E0%A4%A3+_+Press+Release+-+Joining+of+Member+%28Actuary%29+-+Shri.+Dinesh+Pant.pdf/213483de-df84-0395-ac23-c276230ffd5e",
@@ -40297,6 +40290,9 @@
       "page:https://irdai.gov.in/documents/37343/366347/%E0%A4%A6%E0%A5%82%E0%A4%B8%E0%A4%B0%E0%A4%BE+%E0%A4%A6%E0%A4%BF%E0%A4%A8+-+%E0%A4%AC%E0%A5%80%E0%A4%AE%E0%A4%BE+%E0%A4%B5%E0%A4%BF%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%AE%E0%A4%A8%E0%A4%95%E0%A4%B0%E0%A5%8D%E0%A4%A4%E0%A4%BE%E0%A4%93%E0%A4%82+%E0%A4%95%E0%A5%87+%E0%A4%8F%E0%A4%B6%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%88+%E0%A4%AB%E0%A5%8B%E0%A4%B0%E0%A4%AE+%28%E0%A4%8F%E0%A4%8F%E0%A4%AB%E0%A4%86%E0%A4%88%E0%A4%86%E0%A4%B0%29+%E0%A4%95%E0%A5%80+21%E0%A4%B5%E0%A5%80%E0%A4%82+%E0%A4%B5%E0%A4%BE%E0%A4%B0%E0%A5%8D%E0%A4%B7%E0%A4%BF%E0%A4%95+%E0%A4%AC%E0%A5%88%E0%A4%A0%E0%A4%95+%E0%A4%94%E0%A4%B0+%E0%A4%B8%E0%A4%AE%E0%A5%8D%E0%A4%AE%E0%A5%87%E0%A4%B2%E0%A4%A8++_+Second+day+-+21st+Annual+Meeting+and+Conference+of+the+Asian+Forum+of+Insurance+Regulators+%28AFIR%29.pdf/9819dbbd-8720-267f-2edc-3295699e5f86",
       "page:https://irdai.gov.in/documents/37343/366347/%E0%A4%AE%E0%A5%87%E0%A4%B8%E0%A4%B0%E0%A5%8D%E0%A4%B8+%E0%A4%87%E0%A4%82%E0%A4%A1%E0%A4%BF%E0%A4%AF%E0%A4%BE+%E0%A4%AB%E0%A4%B8%E0%A5%8D%E0%A4%9F+%E0%A4%B2%E0%A4%BE%E0%A4%87%E0%A4%AB+%E0%A4%87%E0%A4%82%E0%A4%B6%E0%A5%8D%E0%A4%AF%E0%A5%8B%E0%A4%B0%E0%A5%87%E0%A4%82%E0%A4%B8+%E0%A4%95%E0%A4%82%E0%A4%AA%E0%A4%A8%E0%A5%80+%E0%A4%B2%E0%A4%BF%E0%A4%AE%E0%A4%BF%E0%A4%9F%E0%A5%87%E0%A4%A1+%E0%A4%94%E0%A4%B0+%E0%A4%AE%E0%A5%87%E0%A4%B8%E0%A4%B0%E0%A5%8D%E0%A4%B8+%E0%A4%8F%E0%A4%9A%E0%A4%A1%E0%A5%80%E0%A4%8F%E0%A4%AB%E0%A4%B8%E0%A5%80+%E0%A4%B8%E0%A5%87%E0%A4%B2%E0%A5%8D%E0%A4%B8+%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%BE%E0%A4%87%E0%A4%B5%E0%A5%87%E0%A4%9F+%E0%A4%B2%E0%A4%BF%E0%A4%AE%E0%A4%BF%E0%A4%9F%E0%A5%87%E0%A4%A1+%E0%A4%95%E0%A5%87+%E0%A4%AE%E0%A4%BE%E0%A4%AE%E0%A4%B2%E0%A5%8B%E0%A4%82+%E0%A4%AE%E0%A5%87%E0%A4%82+%E0%A4%86%E0%A4%A6%E0%A5%87%E0%A4%B6+_+Orders+in+the+matter+of+Ms+India+First+Life+Insurance+Company+Ltd.+and+Ms+HDFC+Sales+Private+Limited.pdf/9fefb510-0276-65f2-8e8a-c7c056bb70e9",
       "page:https://irdai.gov.in/documents/37343/366347/%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A5%87%E0%A4%B8+%E0%A4%B5%E0%A4%BF%E0%A4%9C%E0%A5%8D%E0%A4%9E%E0%A4%AA%E0%A5%8D%E0%A4%A4%E0%A4%BF+%E0%A4%AE%E0%A5%88%E0%A4%B8%E0%A4%B0%E0%A5%8D%E0%A4%B8+%E0%A4%AC%E0%A4%9C%E0%A4%BE%E0%A4%9C+%E0%A4%9C%E0%A4%A8%E0%A4%B0%E0%A4%B2+%E0%A4%87%E0%A4%82%E0%A4%B6%E0%A5%8D%E0%A4%AF%E0%A5%8B%E0%A4%B0%E0%A5%87%E0%A4%82%E0%A4%B8+%E0%A4%95%E0%A5%87+%E0%A4%AE%E0%A4%BE%E0%A4%AE%E0%A4%B2%E0%A5%87+%E0%A4%AE%E0%A5%87%E0%A4%82+%E0%A4%86%E0%A4%A6%E0%A5%87%E0%A4%B6++++Press+release+Order+in+the+matter+of+Ms+Bajaj+General+Insurance.pdf/77c25e87-299b-71d5-d241-0689a2892a8f",
+      "page:https://www.mha.gov.in/files/whats_new_documents/SecondmentPolice2_25112026_compressed.pdf",
+      "page:https://www.mha.gov.in/files/whats_new_documents/AwardsrecomRD_10122026_compressed.pdf",
+      "page:https://www.mha.gov.in/files/whats_new_documents/KGDPawrads_31102026_compressed.pdf",
       "gazette:CG-DL-E-24122026-279062",
       "gazette:CG-DL-E-24122026-279064",
       "gazette:CG-WB-E-24122026-279063",
@@ -40878,12 +40874,12 @@
       "pib:2356107",
       "pib:2356112",
       "watch:bill:187|2025|The Provision of Basic Facilities for Neglected Elderly Pers|introduced",
-      "pib:2356114"
+      "pib:2356114",
+      "pib:2356119"
     ],
     "source_failures": {
-      "NPCI": {
-        "count": 6,
-        "until": "2026-12-28T14:02:54.654365+00:00"
+      "IRDAI": {
+        "count": 1
       },
       "State: Telangana": {
         "count": 4,
@@ -40946,7 +40942,26 @@
       "site: WTO"
     ]
   },
-  "news_queue": [],
+  "news_queue": [
+    {
+      "headline": "India's active mobile subscriber base adds 4 million in November",
+      "post": {
+        "created_at": "2026-12-28T11:50:12+00:00",
+        "handle": "News: India telecom",
+        "id": "1798458612441",
+        "is_reply": false,
+        "is_repost": false,
+        "likes": 0,
+        "origin": "ET BrandEquity",
+        "reposts": 0,
+        "text": "India's active mobile subscriber base adds 4 million in November, highest in 7 months: Jefferies",
+        "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQalZRNGdSTC03XzNpVW1wZjhhamZvbkVJOTZRN2FkUHdhUWdqWms4SGcwRm1tdXdBbWdPZ0EzNGFPTFQ2MUlIZGZyNWhGVkhQQ1BybERRTFhETlRWbFF5bFRSckF5NnFPOF9fWl9hdzN0LS1xZjJLX0swRURFTG4wRTRxd0lmRklibE12aVVJQ3NRSXBuTDYyaHJlVS1pMEpneDRQMmtwY1FmVnlzdzI5cG5DNE9GVVFkYUk3VzVlT2V2NkVUd3daUTktdTQ4ZEZTWTUzY3EzYnlNSHpURTZVRFRqNHZ1Y1d6blBwZDItY2M1Q0VTM3VyUllwONIB-wFBVV95cUxQalZRNGdSTC03XzNpVW1wZjhhamZvbkVJOTZRN2FkUHdhUWdqWms4SGcwRm1tdXdBbWdPZ0EzNGFPTFQ2MUlIZGZyNWhGVkhQQ1BybERRTFhETlRWbFF5bFRSckF5NnFPOF9fWl9hdzN0LS1xZjJLX0swRURFTG4wRTRxd0lmRklibE12aVVJQ3NRSXBuTDYyaHJlVS1pMEpneDRQMmtwY1FmVnlzdzI5cG5DNE9GVVFkYUk3VzVlT2V2NkVUd3daUTktdTQ4ZEZTWTUzY3EzYnlNSHpURTZVRFRqNHZ1Y1d6blBwZDItY2M1Q0VTM3VyUllwOA?oc=5"
+      },
+      "queued_at": "2026-12-28T14:01:57.467765+00:00",
+      "score": 7.0,
+      "why": "Jefferies report reveals highest active mobile subscriber additions in seven months."
+    }
+  ],
   "page_links": {
     "Airtel": {
       "https://www.airtel.in/press-release/01-2016/airtel-expands-its-4g-footprint-across-15-towns-in-punjab-for-mobile-customers": "2026-09-17T07:46:50.716356+00:00",
@@ -42248,21 +42263,21 @@
     "microsoft service status": 1797260489873,
     "mistral ai": 1797940842600,
     "naukri": 1798017000592,
-    "news: big tech platforms": 1798463002941,
-    "news: consumer internet india": 1798463758196,
+    "news: big tech platforms": 1798465741152,
+    "news: consumer internet india": 1798465586200,
     "news: global ai": 1798464846238,
     "news: global chips": 1798464190792,
     "news: global it services": 1798461006851,
     "news: india ai deeptech": 1798453474843,
     "news: india edtech gaming": 1798434134844,
-    "news: india fintech": 1798460258940,
+    "news: india fintech": 1798465146230,
     "news: india semiconductors": 1798424775050,
     "news: india tech policy": 1798464170248,
     "news: india telecom": 1798459778536,
     "news: indian it majors": 1798454443489,
     "news: indian it midcaps": 1798460846674,
     "news: pib releases": 1790159940641,
-    "news: tech leaders": 1798463446033,
+    "news: tech leaders": 1798465719557,
     "nvidia": 1797267657467,
     "nvidia blog": 1797526835953,
     "openai": 1797984000913,
@@ -42289,9 +42304,7 @@
     "zoho": 1798134848291
   },
   "source_health": {
-    "down": {
-      "REG NPCI": "2026-12-28T13:46:26.769494+00:00"
-    }
+    "down": {}
   },
   "starlink_faq": {
     "articles": {
@@ -56478,7 +56491,7 @@
         ]
       }
     },
-    "at": "2026-12-28T19:19:05.016053+05:30",
+    "at": "2026-12-28T19:35:51.981915+05:30",
     "missing": {},
     "pending": []
   },
@@ -56501,17 +56514,17 @@
       "e-Gazette - MHA extraordinary",
       "e-Gazette - MeitY"
     ],
-    "last_server_run": "2026-12-28T13:46:37.247687+00:00",
+    "last_server_run": "2026-12-28T14:01:58.814462+00:00",
     "pages": {
       "https://www.enforcementdirectorate.gov.in/performance/performance-summary/": {
-        "checked": "2026-12-28T11:48:08.167320+00:00",
+        "checked": "2026-12-28T14:03:16.012822+00:00",
         "hash": "eac6b26a5cd6e9ac7f267bd88ce76f760e742c7852c6a223196cc04a575ff6ef",
         "lines": [
           "Sr.No | Title | Download"
         ]
       },
       "https://www.enforcementdirectorate.gov.in/performance/restitution-of-properties-assets/": {
-        "checked": "2026-12-28T11:47:57.904966+00:00",
+        "checked": "2026-12-28T14:03:07.522258+00:00",
         "hash": "88793739bdcf07239f85ad34eee8d947949c2cfb6c21d6adfb508d886f688b07",
         "lines": [
           "Sr. No. | Case Details | Quantum of Assets Restored (Rs. in Crore)",
@@ -56587,7 +56600,7 @@
         ]
       },
       "https://www.enforcementdirectorate.gov.in/performance/statistics/": {
-        "checked": "2026-12-28T11:48:03.011749+00:00",
+        "checked": "2026-12-28T14:03:11.605548+00:00",
         "hash": "7b3e28ce1fe3d4144d3c2ac8b8d392784ab8ea0889dd610a2bcd2c4902c1f6fe",
         "lines": [
           "Key details of PMLA cases up to 31.03.2026",
@@ -56641,11 +56654,11 @@
       },
       "last": {
         "calendar": "2026-12-28T11:05:55.683018+00:00",
-        "ls_reports": "2026-12-28T11:47:38.265728+00:00",
-        "rs_committee_press": "2026-12-28T11:47:50.756547+00:00",
-        "rs_press": "2026-12-28T11:47:46.063685+00:00",
-        "rs_reports": "2026-12-28T11:47:41.676704+00:00",
-        "rs_updates": "2026-12-28T11:47:52.715154+00:00"
+        "ls_reports": "2026-12-28T14:02:48.974016+00:00",
+        "rs_committee_press": "2026-12-28T14:03:01.494846+00:00",
+        "rs_press": "2026-12-28T14:02:56.124544+00:00",
+        "rs_reports": "2026-12-28T14:02:52.224654+00:00",
+        "rs_updates": "2026-12-28T14:03:03.102010+00:00"
       }
     },
     "scanned": [
@@ -60152,36 +60165,6 @@
   },
   "x_test": {
     "alerted": [
-      {
-        "at": "2026-12-22T09:04:19.754428+00:00",
-        "headline": "Cabinet approves Pradhan Mantri Viksit Gram Swaraj Yojana with Rs 7,395 crore outlay.",
-        "url": "https://x.com/PIB_India/status/2135298857433280967",
-        "words": [
-          "2026",
-          "2030",
-          "395",
-          "aims",
-          "approved",
-          "centrally",
-          "financial",
-          "government",
-          "gram",
-          "mantri",
-          "namely",
-          "outlay",
-          "panchayats",
-          "period",
-          "pradhan",
-          "scheme",
-          "sponsored",
-          "strengthening",
-          "swaraj",
-          "total",
-          "vgsy",
-          "viksit",
-          "yojana"
-        ]
-      },
       {
         "at": "2026-12-22T09:04:19.754428+00:00",
         "headline": "Supreme Court expresses concern over frequent cancellation of state public service exams.",
@@ -71596,21 +71579,45 @@
           "used",
           "whatsapp"
         ]
+      },
+      {
+        "at": "2026-12-28T14:04:44.768390+00:00",
+        "headline": "Security forces arrest nine individuals and recover weapons during joint operations in Manipur.",
+        "url": "https://x.com/Spearcorps/status/2137549230424326530",
+        "words": [
+          "2026",
+          "across",
+          "active",
+          "apprehension",
+          "arms",
+          "based",
+          "cadres",
+          "coordination",
+          "december",
+          "exp",
+          "formations",
+          "improvised",
+          "including",
+          "individuals",
+          "intelligence",
+          "joint",
+          "launched",
+          "manipur",
+          "manipurpolice",
+          "operations",
+          "recovery",
+          "resulted",
+          "spearcorps",
+          "supplier",
+          "under",
+          "weapons"
+        ]
       }
     ],
     "gazette_scanned": [],
     "health": {},
-    "last_run": "2026-12-28T13:48:08.865819+00:00",
+    "last_run": "2026-12-28T14:04:44.768686+00:00",
     "seen": [
-      "x:2136289069516857807",
-      "x:2136289722280608016",
-      "x:2136290217351123214",
-      "x:2136290410050068704",
-      "x:2136290552094273828",
-      "x:2136290743216202011",
-      "x:2136290778758750220",
-      "x:2136290782042796277",
-      "x:2136291014814118258",
       "x:2136291039766081983",
       "x:2136291677749014687",
       "x:2136292052854096182",
@@ -74601,7 +74608,16 @@
       "x:2137543221299601499",
       "x:2137543279982096798",
       "x:2137544288418308485",
-      "x:2137544766883762197"
+      "x:2137544766883762197",
+      "x:2137545352001851816",
+      "x:2137545413301563443",
+      "x:2137545716998561795",
+      "x:2137545948364681448",
+      "x:2137547124242080113",
+      "x:2137547359051743356",
+      "x:2137549177395786086",
+      "x:2137549230424326530",
+      "x:2137549286661583071"
     ],
     "source_failures": {},
     "sources": []
