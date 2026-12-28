@@ -1,6 +1,6 @@
 {
   "ai_last_fail": "2026-12-27T08:31:49.260322+00:00",
-  "ai_last_ok": "2026-12-28T03:04:31.095569+00:00",
+  "ai_last_ok": "2026-12-28T03:18:48.114007+00:00",
   "alerted": [
     {
       "at": "2026-12-17T18:32:03.427144+00:00",
@@ -18060,11 +18060,9 @@
       "CG-DL-E-26122026-279103"
     ],
     "health": {
-      "down": {
-        "IRDAI": "2026-12-28T03:06:00.015692+00:00"
-      }
+      "down": {}
     },
-    "last_run": "2026-12-28T03:06:01.042102+00:00",
+    "last_run": "2026-12-28T03:19:27.668601+00:00",
     "pib_mark": 2355742,
     "seen": [
       "feed:http://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64173",
@@ -21068,11 +21066,7 @@
       "site:ai:UN News|https://news.un.org/feed/view/en/story/2026/12/1169076",
       "site:ai:UN News|https://news.un.org/feed/view/en/story/2026/12/1169077"
     ],
-    "source_failures": {
-      "IRDAI": {
-        "count": 1
-      }
-    },
+    "source_failures": {},
     "sources": [
       "CCI",
       "CERT-In",
@@ -21165,12 +21159,6 @@
     "nano-banana-pro-preview": "2026-12-08T05:20:02.404319+00:00"
   },
   "handled": [
-    "1797620836900",
-    "1797621324494",
-    "1797623040351",
-    "1797624180436",
-    "1797625260788",
-    "1797596779975",
     "1797598551105",
     "1797605340200",
     "1797612744453",
@@ -25720,13 +25708,17 @@
     "1798340406718",
     "1798359946819",
     "1798388877579",
-    "1798401919393",
-    "1798408080205",
     "1798408952949",
     "1798418351137",
     "1798419401900",
-    "1798420787386",
     "1798423205909",
+    "1798340520596",
+    "1798341248650",
+    "1798391198786",
+    "1798401421863",
+    "1798412826141",
+    "1798418986508",
+    "1798426051535",
     "1752163200631",
     "1752580800211",
     "1752753600530",
@@ -26930,8 +26922,6 @@
     "1798283489711",
     "1798283490130",
     "1798283492031",
-    "1798340520596",
-    "1798341248650",
     "1798341394150",
     "1798342396200",
     "1798342713374",
@@ -26993,7 +26983,6 @@
     "1798389660196",
     "1798389991993",
     "1798390676906",
-    "1798391198786",
     "1798392420838",
     "1798393331229",
     "1798393419523",
@@ -27005,17 +26994,18 @@
     "1798397940050",
     "1798398052062",
     "1798400390529",
-    "1798401421863",
+    "1798401919393",
     "1798402543383",
     "1798403220923",
     "1798404180100",
+    "1798405635202",
+    "1798408080205",
     "1798409700185",
     "1798410391478",
     "1798410408290",
     "1798411600616",
     "1798412266682",
     "1798412580297",
-    "1798412826141",
     "1798414551432",
     "1798414949952",
     "1798417332388",
@@ -27023,11 +27013,11 @@
     "1798417811114",
     "1798418340342",
     "1798418901891",
-    "1798418986508",
     "1798420187507",
     "1798420638804",
     "1798420680480",
     "1798420779686",
+    "1798420787386",
     "1798420956515",
     "1798421331596",
     "1798421498365",
@@ -27038,6 +27028,7 @@
     "1798423353579",
     "1798424160747",
     "1798424178892",
+    "1798424214905",
     "1798424400673",
     "1798424457010",
     "1798424637474",
@@ -27053,7 +27044,10 @@
     "1798425506767",
     "1798425768897",
     "1798425804011",
-    "1798426051535",
+    "1798425837366",
+    "1798426051632",
+    "1798426806420",
+    "1798427197453",
     "1798444800081",
     "1798444800724",
     "2344201",
@@ -27167,7 +27161,7 @@
     "2355669"
   ],
   "last_digest_hour": "2026-12-28T08",
-  "last_success": "2026-12-28T03:01:56.182026+00:00",
+  "last_success": "2026-12-28T03:16:28.316339+00:00",
   "national": {
     "alerted": [
       {
@@ -37879,7 +37873,7 @@
         "NPCI": "2026-12-27T13:03:10.685987+00:00"
       }
     },
-    "last_run": "2026-12-28T03:04:25.738166+00:00",
+    "last_run": "2026-12-28T03:18:39.445863+00:00",
     "pib_mark": 2355742,
     "seen": [
       "pib:2348773",
@@ -40885,7 +40879,7 @@
     ],
     "source_failures": {
       "IRDAI": {
-        "count": 1
+        "count": 2
       },
       "NPCI": {
         "count": 5,
@@ -40966,6 +40960,60 @@
       "queued_at": "2026-12-28T02:46:39.035012+00:00",
       "score": 7.0,
       "why": "A significant cybersecurity incident involving a major telecom operator in India."
+    },
+    {
+      "headline": "Chinese platforms restrict Claude access and bar Anthropic in licenses",
+      "post": {
+        "created_at": "2026-12-28T02:16:54+00:00",
+        "handle": "News: Global AI",
+        "id": "1798424214905",
+        "is_reply": false,
+        "is_repost": false,
+        "likes": 0,
+        "origin": "Digitimes",
+        "reposts": 0,
+        "text": "Chinese platforms restrict Claude access, bar Anthropic in licenses",
+        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPVklqZVRiV2dyem5SOHhZa2xEUjlfUnRzVUUyc1lPSFpOSjQ0bUQtYnJodkVhM0JJdGZsOEtsZmdEWVZyUVN2VGR3bWtuOXphZzFJdWcza2c0Ty0yLWdmXzctUmR3dFlHdEU4cEVMMkJrNEw4Y2hGWm1XMlowZmdfUVJBNFBlc004RENpLU96LWhhVzNXSkE?oc=5"
+      },
+      "queued_at": "2026-12-28T03:16:28.257889+00:00",
+      "score": 7.0,
+      "why": "Major AI company restriction by Chinese platforms is a wire story."
+    },
+    {
+      "headline": "AI agents hold bizarre wedding with kissing, dancing and resuming work",
+      "post": {
+        "created_at": "2026-12-28T02:43:57+00:00",
+        "handle": "News: Global AI",
+        "id": "1798425837366",
+        "is_reply": false,
+        "is_repost": false,
+        "likes": 0,
+        "origin": "WSJ",
+        "reposts": 0,
+        "text": "The Bizarre Wedding Where AI Agents Kissed, Danced and Got Back to Work",
+        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNQjIyWHFVNXpqeFJQblo5eFd6QXp4UzB1ME1hRkZFZlBSWkVvRzZOd3EyRkZKbGFoUTBRbHIzSlE4Mm9XVlJmQTJsMlFTd0JjdUllVHRVSTdHMk81V0UzajdrbUw3SG1UU2dWbmpWUlNKc3k1bWpkbEJ0NldIRGZOdEk4d29FekRKU1VsRk1NX1p2SDdWc0JrU1ZvTVVuOC1rNnZET0JSVUZnRGM?oc=5"
+      },
+      "queued_at": "2026-12-28T03:16:28.257889+00:00",
+      "score": 7.0,
+      "why": "Details on autonomous AI agent experiments from major lab."
+    },
+    {
+      "headline": "Singapore becomes first country to charge Megaspeed in Nvidia scandal",
+      "post": {
+        "created_at": "2026-12-28T02:47:31+00:00",
+        "handle": "News: Global chips",
+        "id": "1798426051632",
+        "is_reply": false,
+        "is_repost": false,
+        "likes": 0,
+        "origin": "BBC",
+        "reposts": 0,
+        "text": "Megaspeed: Singapore becomes first country to charge firm in Nvidia scandal",
+        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNbEF5QmE4TGZSZkxONk02dHJYVnhZSm1iVDJRTGZPYlp5cHFENDJXQ0NJVHV4TEdJNmFMcmlvSDhkNFhkR0ZRbUZiczFZcnp4VG1ZSC1Fa2xiRU9vNGc1RVNDUzZkSnB2MnRDUS1wT0hYS09QTUNiMVdzRGhGc3AzV0NlYXg4dw?oc=5"
+      },
+      "queued_at": "2026-12-28T03:16:28.257889+00:00",
+      "score": 7.0,
+      "why": "International chip smuggling enforcement involving Nvidia."
     }
   ],
   "page_links": {
@@ -42281,9 +42329,9 @@
     "naukri": 1798017000592,
     "news: big tech platforms": 1798424160747,
     "news: consumer internet india": 1798424178892,
-    "news: global ai": 1798425275737,
-    "news: global chips": 1798426051535,
-    "news: global it services": 1798417811624,
+    "news: global ai": 1798425837366,
+    "news: global chips": 1798427197453,
+    "news: global it services": 1798426806420,
     "news: india ai deeptech": 1798425033716,
     "news: india edtech gaming": 1798400390529,
     "news: india fintech": 1798425022405,
@@ -56507,7 +56555,7 @@
         ]
       }
     },
-    "at": "2026-12-28T08:36:46.362177+05:30",
+    "at": "2026-12-28T08:50:18.199376+05:30",
     "missing": {},
     "pending": []
   },
@@ -56530,7 +56578,7 @@
       "e-Gazette - MHA extraordinary",
       "e-Gazette - MeitY"
     ],
-    "last_server_run": "2026-12-28T03:01:57.515708+00:00",
+    "last_server_run": "2026-12-28T03:16:29.503693+00:00",
     "pages": {
       "https://www.enforcementdirectorate.gov.in/performance/performance-summary/": {
         "checked": "2026-12-28T03:03:10.084260+00:00",
@@ -71505,17 +71553,8 @@
     ],
     "gazette_scanned": [],
     "health": {},
-    "last_run": "2026-12-28T03:04:32.488274+00:00",
+    "last_run": "2026-12-28T03:18:49.352243+00:00",
     "seen": [
-      "x:2136038469436834242",
-      "x:2136038645291520066",
-      "x:2136038708453192183",
-      "x:2136039183768797247",
-      "x:2136039202387120631",
-      "x:2136039705128865886",
-      "x:2136039904945803634",
-      "x:2136040884403597334",
-      "x:2136040951009161496",
       "x:2136041106471276825",
       "x:2136041221470724336",
       "x:2136041413339177357",
@@ -74506,7 +74545,16 @@
       "x:2137382261008007552",
       "x:2137383036874285469",
       "x:2137383666020143549",
-      "x:2137383683317432536"
+      "x:2137383683317432536",
+      "x:2137383952709251472",
+      "x:2137385350117085449",
+      "x:2137386193763569940",
+      "x:2137386483179028546",
+      "x:2137386514225168882",
+      "x:2137386753514447217",
+      "x:2137387052773843246",
+      "x:2137387223301648666",
+      "x:2137387244696846673"
     ],
     "source_failures": {},
     "sources": []
