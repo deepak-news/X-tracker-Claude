@@ -1,6 +1,6 @@
 {
   "ai_last_fail": "2026-12-27T08:31:49.260322+00:00",
-  "ai_last_ok": "2026-12-28T17:06:38.152515+00:00",
+  "ai_last_ok": "2026-12-28T17:21:19.484572+00:00",
   "alerted": [
     {
       "at": "2026-12-18T09:31:58.219488+00:00",
@@ -7518,29 +7518,6 @@
   ],
   "bureau": {
     "alerted": [
-      {
-        "at": "2026-12-14T19:17:53.831354+00:00",
-        "handle": "MEA press releases",
-        "headline": "Prime Minister addresses G20 Leaders Summit opening plenary session in Miami",
-        "tier": 1,
-        "url": "https://www.mea.gov.in/press-releases?dtl/42063/Prime_Minister_addresses_the_Opening_Plenary_Session_of_G20_Leaders_Summit_in_Miami",
-        "words": [
-          "2026",
-          "addresses",
-          "december",
-          "g20",
-          "leaders",
-          "mea",
-          "miami",
-          "minister",
-          "opening",
-          "plenary",
-          "press",
-          "prime",
-          "releases",
-          "session"
-        ]
-      },
       {
         "at": "2026-12-14T21:33:10.840577+00:00",
         "handle": "PIB Ministry of Commerce & Industry",
@@ -16068,14 +16045,33 @@
           "prime",
           "published"
         ]
+      },
+      {
+        "at": "2026-12-28T17:21:21.681014+00:00",
+        "handle": "Gazette Ministry of Environment, Forest and Climate Change",
+        "headline": "Environment Ministry amends rules for genetically engineered organisms following Supreme Court directions",
+        "tier": 1,
+        "url": "https://egazette.gov.in/WriteReadData/2026/279114.pdf",
+        "words": [
+          "1989",
+          "change",
+          "climate",
+          "environment",
+          "export",
+          "extraordinary",
+          "forest",
+          "gazette",
+          "geo",
+          "hazardous",
+          "import",
+          "manufacture",
+          "microorganisms",
+          "ministry"
+        ]
       }
     ],
-    "gazette_mark": 279111,
+    "gazette_mark": 279114,
     "gazette_scanned": [
-      "CG-DL-E-10102026-277032",
-      "CG-MH-E-10102026-277016",
-      "SG-DL-E-10102026-277010",
-      "CG-DL-E-10102026-277038",
       "SG-DL-E-10102026-276983",
       "CG-DL-E-10102026-277031",
       "CG-DL-E-10102026-277033",
@@ -18071,21 +18067,20 @@
       "CG-DL-E-28122026-279105",
       "CG-HR-E-28122026-279104",
       "CG-OR-E-28122026-279106",
-      "CG-DL-E-28122026-279111"
+      "CG-DL-E-28122026-279111",
+      "CG-DL-E-28122026-279109",
+      "CG-DL-E-28122026-279110",
+      "CG-DL-E-28122026-279113",
+      "CG-DL-E-28122026-279114"
     ],
     "health": {
       "down": {
         "State: Telangana": "2026-12-28T05:23:03.208502+00:00"
       }
     },
-    "last_run": "2026-12-28T17:05:13.929397+00:00",
-    "pib_mark": 2356260,
+    "last_run": "2026-12-28T17:21:21.740212+00:00",
+    "pib_mark": 2356289,
     "seen": [
-      "pib:2348842",
-      "pib:2348848",
-      "pib:2348851",
-      "pib:2348860",
-      "pib:2348852",
       "pib:2348875",
       "pib:2348885",
       "pib:2348930",
@@ -20506,6 +20501,10 @@
       "gazette:CG-DL-E-24122026-279062",
       "gazette:CG-WB-E-24122026-279063",
       "page:https://www.pmindia.gov.in/en/news_updates/pm-to-chair-sixth-national-conference-of-chief-secretaries-in-delhi-on-26-27-december",
+      "gazette:CG-DL-E-24122026-279064",
+      "gazette:CG-DL-E-24122026-279066",
+      "gazette:CG-DL-E-24122026-279067",
+      "gazette:CG-DL-E-24122026-279065",
       "page:https://www.mha.gov.in/files/whats_new_documents/KGDPawrads_31102026_compressed.pdf",
       "page:https://www.mha.gov.in/files/whats_new_documents/AwardsrecomRD_10122026_compressed.pdf",
       "page:https://www.mha.gov.in/files/whats_new_documents/SecondmentPolice2_25112026_compressed.pdf",
@@ -20529,11 +20528,7 @@
       "page:https://irdai.gov.in/documents/37343/366347/%E0%A4%A6%E0%A5%82%E0%A4%B8%E0%A4%B0%E0%A4%BE+%E0%A4%A6%E0%A4%BF%E0%A4%A8+-+%E0%A4%AC%E0%A5%80%E0%A4%AE%E0%A4%BE+%E0%A4%B5%E0%A4%BF%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%AE%E0%A4%A8%E0%A4%95%E0%A4%B0%E0%A5%8D%E0%A4%A4%E0%A4%BE%E0%A4%93%E0%A4%82+%E0%A4%95%E0%A5%87+%E0%A4%8F%E0%A4%B6%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%88+%E0%A4%AB%E0%A5%8B%E0%A4%B0%E0%A4%AE+%28%E0%A4%8F%E0%A4%8F%E0%A4%AB%E0%A4%86%E0%A4%88%E0%A4%86%E0%A4%B0%29+%E0%A4%95%E0%A5%80+21%E0%A4%B5%E0%A5%80%E0%A4%82+%E0%A4%B5%E0%A4%BE%E0%A4%B0%E0%A5%8D%E0%A4%B7%E0%A4%BF%E0%A4%95+%E0%A4%AC%E0%A5%88%E0%A4%A0%E0%A4%95+%E0%A4%94%E0%A4%B0+%E0%A4%B8%E0%A4%AE%E0%A5%8D%E0%A4%AE%E0%A5%87%E0%A4%B2%E0%A4%A8++_+Second+day+-+21st+Annual+Meeting+and+Conference+of+the+Asian+Forum+of+Insurance+Regulators+%28AFIR%29.pdf/9819dbbd-8720-267f-2edc-3295699e5f86",
       "page:https://irdai.gov.in/documents/37343/366347/%E0%A4%AE%E0%A5%87%E0%A4%B8%E0%A4%B0%E0%A5%8D%E0%A4%B8+%E0%A4%87%E0%A4%82%E0%A4%A1%E0%A4%BF%E0%A4%AF%E0%A4%BE+%E0%A4%AB%E0%A4%B8%E0%A5%8D%E0%A4%9F+%E0%A4%B2%E0%A4%BE%E0%A4%87%E0%A4%AB+%E0%A4%87%E0%A4%82%E0%A4%B6%E0%A5%8D%E0%A4%AF%E0%A5%8B%E0%A4%B0%E0%A5%87%E0%A4%82%E0%A4%B8+%E0%A4%95%E0%A4%82%E0%A4%AA%E0%A4%A8%E0%A5%80+%E0%A4%B2%E0%A4%BF%E0%A4%AE%E0%A4%BF%E0%A4%9F%E0%A5%87%E0%A4%A1+%E0%A4%94%E0%A4%B0+%E0%A4%AE%E0%A5%87%E0%A4%B8%E0%A4%B0%E0%A5%8D%E0%A4%B8+%E0%A4%8F%E0%A4%9A%E0%A4%A1%E0%A5%80%E0%A4%8F%E0%A4%AB%E0%A4%B8%E0%A5%80+%E0%A4%B8%E0%A5%87%E0%A4%B2%E0%A5%8D%E0%A4%B8+%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%BE%E0%A4%87%E0%A4%B5%E0%A5%87%E0%A4%9F+%E0%A4%B2%E0%A4%BF%E0%A4%AE%E0%A4%BF%E0%A4%9F%E0%A5%87%E0%A4%A1+%E0%A4%95%E0%A5%87+%E0%A4%AE%E0%A4%BE%E0%A4%AE%E0%A4%B2%E0%A5%8B%E0%A4%82+%E0%A4%AE%E0%A5%87%E0%A4%82+%E0%A4%86%E0%A4%A6%E0%A5%87%E0%A4%B6+_+Orders+in+the+matter+of+Ms+India+First+Life+Insurance+Company+Ltd.+and+Ms+HDFC+Sales+Private+Limited.pdf/9fefb510-0276-65f2-8e8a-c7c056bb70e9",
       "page:https://irdai.gov.in/documents/37343/366347/%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A5%87%E0%A4%B8+%E0%A4%B5%E0%A4%BF%E0%A4%9C%E0%A5%8D%E0%A4%9E%E0%A4%AA%E0%A5%8D%E0%A4%A4%E0%A4%BF+%E0%A4%AE%E0%A5%88%E0%A4%B8%E0%A4%B0%E0%A5%8D%E0%A4%B8+%E0%A4%AC%E0%A4%9C%E0%A4%BE%E0%A4%9C+%E0%A4%9C%E0%A4%A8%E0%A4%B0%E0%A4%B2+%E0%A4%87%E0%A4%82%E0%A4%B6%E0%A5%8D%E0%A4%AF%E0%A5%8B%E0%A4%B0%E0%A5%87%E0%A4%82%E0%A4%B8+%E0%A4%95%E0%A5%87+%E0%A4%AE%E0%A4%BE%E0%A4%AE%E0%A4%B2%E0%A5%87+%E0%A4%AE%E0%A5%87%E0%A4%82+%E0%A4%86%E0%A4%A6%E0%A5%87%E0%A4%B6++++Press+release+Order+in+the+matter+of+Ms+Bajaj+General+Insurance.pdf/77c25e87-299b-71d5-d241-0689a2892a8f",
-      "gazette:CG-DL-E-24122026-279064",
-      "gazette:CG-DL-E-24122026-279066",
-      "gazette:CG-DL-E-24122026-279067",
       "gazette:CG-DL-E-24122026-279068",
-      "gazette:CG-DL-E-24122026-279065",
       "gazette:CG-DL-E-24122026-279070",
       "gazette:CG-DL-E-24122026-279071",
       "gazette:CG-DL-E-24122026-279069",
@@ -21080,7 +21075,12 @@
       "gazette:CG-OR-E-28122026-279106",
       "pib:2356260",
       "page:https://www.pmindia.gov.in/en/news_updates/pm-chairs-meeting-with-the-economic-advisory-council-to-the-prime-minister-eac-pm",
-      "gazette:CG-DL-E-28122026-279111"
+      "gazette:CG-DL-E-28122026-279111",
+      "gazette:CG-DL-E-28122026-279114",
+      "gazette:CG-DL-E-28122026-279110",
+      "gazette:CG-DL-E-28122026-279109",
+      "pib:2356289",
+      "gazette:CG-DL-E-28122026-279113"
     ],
     "source_failures": {
       "State: Telangana": {
@@ -21180,10 +21180,6 @@
     "nano-banana-pro-preview": "2026-12-08T05:20:02.404319+00:00"
   },
   "handled": [
-    "1797655680360",
-    "1797655722054",
-    "1797657549994",
-    "1797670143869",
     "1797680220716",
     "1797682516243",
     "1797657244097",
@@ -25587,7 +25583,6 @@
     "1798386112377",
     "1798422340127",
     "1798425022405",
-    "1798434104246",
     "1798448210221",
     "1798458280656",
     "1798458895946",
@@ -25616,7 +25611,6 @@
     "1798464495574",
     "1798464695107",
     "1798389356329",
-    "1798431187769",
     "1798443890196",
     "1798447003223",
     "1798456794010",
@@ -25627,14 +25621,16 @@
     "1798389991993",
     "1798390676906",
     "1798417811114",
-    "1798426806420",
     "1798438155220",
     "1798446418228",
     "1798451071582",
-    "1798453223995",
-    "1798454678757",
-    "1798461006851",
-    "1798472522671",
+    "1798427876670",
+    "1798434011246",
+    "1798441800312",
+    "1798445927277",
+    "1798446199754",
+    "1798460446369",
+    "1798472040783",
     "1752163200631",
     "1752580800211",
     "1752753600530",
@@ -26860,7 +26856,7 @@
     "1798425506287",
     "1798425768304",
     "1798425804011",
-    "1798427876670",
+    "1798426806420",
     "1798428141001",
     "1798428612962",
     "1798429058396",
@@ -26873,6 +26869,7 @@
     "1798430215322",
     "1798430403543",
     "1798431120687",
+    "1798431187769",
     "1798431390498",
     "1798431582520",
     "1798431970004",
@@ -26883,8 +26880,8 @@
     "1798433444528",
     "1798433728973",
     "1798433764111",
-    "1798434011246",
     "1798434074509",
+    "1798434104246",
     "1798434134844",
     "1798434627741",
     "1798434701373",
@@ -26919,7 +26916,6 @@
     "1798441053010",
     "1798441336576",
     "1798441600195",
-    "1798441800312",
     "1798442149074",
     "1798442467880",
     "1798442653089",
@@ -26937,10 +26933,8 @@
     "1798445391636",
     "1798445760790",
     "1798445919872",
-    "1798445927277",
     "1798445980386",
     "1798446017512",
-    "1798446199754",
     "1798446546914",
     "1798446551902",
     "1798446560459",
@@ -26969,6 +26963,7 @@
     "1798452804377",
     "1798452819618",
     "1798453192231",
+    "1798453223995",
     "1798453250967",
     "1798453384846",
     "1798453393759",
@@ -26985,9 +26980,11 @@
     "1798454223937",
     "1798454443489",
     "1798454462990",
+    "1798454678757",
     "1798454887140",
     "1798455091876",
     "1798455386210",
+    "1798455669474",
     "1798455833292",
     "1798456800167",
     "1798457002979",
@@ -27000,9 +26997,9 @@
     "1798459659793",
     "1798459778536",
     "1798460309907",
-    "1798460446369",
     "1798460823847",
     "1798460846674",
+    "1798461006851",
     "1798461428022",
     "1798461484295",
     "1798461568648",
@@ -27051,7 +27048,7 @@
     "1798471669390",
     "1798471800065",
     "1798471908672",
-    "1798472040783",
+    "1798472522671",
     "1798472551647",
     "1798472696016",
     "1798473098121",
@@ -27065,6 +27062,9 @@
     "1798475460561",
     "1798475613218",
     "1798476720322",
+    "1798477161398",
+    "1798477454987",
+    "1798477669147",
     "2344201",
     "2344284",
     "2344307",
@@ -27182,7 +27182,7 @@
     "2356039"
   ],
   "last_digest_hour": "2026-12-28T22",
-  "last_success": "2026-12-28T17:02:08.088545+00:00",
+  "last_success": "2026-12-28T17:16:45.728130+00:00",
   "national": {
     "alerted": [
       {
@@ -35859,12 +35859,8 @@
         ]
       }
     ],
-    "gazette_mark": 279111,
+    "gazette_mark": 279114,
     "gazette_scanned": [
-      "CG-DL-E-10102026-277032",
-      "CG-MH-E-10102026-277016",
-      "SG-DL-E-10102026-277010",
-      "CG-DL-E-10102026-277038",
       "SG-DL-E-10102026-276983",
       "CG-DL-E-10102026-277031",
       "CG-DL-E-10102026-277033",
@@ -37860,22 +37856,20 @@
       "CG-DL-E-28122026-279105",
       "CG-HR-E-28122026-279104",
       "CG-OR-E-28122026-279106",
-      "CG-DL-E-28122026-279111"
+      "CG-DL-E-28122026-279111",
+      "CG-DL-E-28122026-279109",
+      "CG-DL-E-28122026-279110",
+      "CG-DL-E-28122026-279113",
+      "CG-DL-E-28122026-279114"
     ],
     "health": {
       "down": {
-        "NPCI": "2026-12-28T17:04:08.139292+00:00",
         "State: Telangana": "2026-12-28T05:21:20.425321+00:00"
       }
     },
-    "last_run": "2026-12-28T17:04:41.178061+00:00",
-    "pib_mark": 2356260,
+    "last_run": "2026-12-28T17:20:35.679198+00:00",
+    "pib_mark": 2356289,
     "seen": [
-      "quake:usgs:us7000u61t",
-      "mea:41964",
-      "page:https://www.pmindia.gov.in/en/news_updates/list-of-outcomes-pms-visit-to-canada",
-      "feed:http://www.presidentofindia.gov.in/speeches/bhaarata-kai-raasatarapatai-saraimatai-daraaupadai-mauramau-kaa-atala-baihaarai-0",
-      "feed:https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/notice-of-demand-under-recovery-certificate-number-9333-of-2026-dated-december-08-2026-issued-to-madhukar-dubey-its-proprietorship-firm-viz-alliance-traders-n-v-sales-corporation-a-one-furniture-mag-_106143.html",
       "feed:https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/completion-of-recovery-certificate-no-8963-of-2025-dated-december-01-2025-issued-to-nitin-kumar-garg-defaulter-pan-aixpg1991k-in-the-matter-of-suspected-insider-trading-activity-of-certain-enti-_106145.html",
       "feed:https://www.sebi.gov.in/media-and-notifications/press-releases/dec-2026/sebi-holds-interaction-with-csr-heads-to-promote-participation-in-the-sse-framework_106147.html",
       "mea:41968",
@@ -40250,6 +40244,10 @@
       "gazette:CG-DL-E-24122026-279062",
       "gazette:CG-WB-E-24122026-279063",
       "page:https://www.pmindia.gov.in/en/news_updates/pm-to-chair-sixth-national-conference-of-chief-secretaries-in-delhi-on-26-27-december",
+      "gazette:CG-DL-E-24122026-279064",
+      "gazette:CG-DL-E-24122026-279066",
+      "gazette:CG-DL-E-24122026-279067",
+      "gazette:CG-DL-E-24122026-279065",
       "page:https://www.mha.gov.in/files/whats_new_documents/SecondmentPolice2_25112026_compressed.pdf",
       "page:https://www.mha.gov.in/files/whats_new_documents/AwardsrecomRD_10122026_compressed.pdf",
       "page:https://www.mha.gov.in/files/whats_new_documents/KGDPawrads_31102026_compressed.pdf",
@@ -40273,10 +40271,6 @@
       "page:https://irdai.gov.in/documents/37343/366347/%E0%A4%A6%E0%A5%82%E0%A4%B8%E0%A4%B0%E0%A4%BE+%E0%A4%A6%E0%A4%BF%E0%A4%A8+-+%E0%A4%AC%E0%A5%80%E0%A4%AE%E0%A4%BE+%E0%A4%B5%E0%A4%BF%E0%A4%A8%E0%A4%BF%E0%A4%AF%E0%A4%AE%E0%A4%A8%E0%A4%95%E0%A4%B0%E0%A5%8D%E0%A4%A4%E0%A4%BE%E0%A4%93%E0%A4%82+%E0%A4%95%E0%A5%87+%E0%A4%8F%E0%A4%B6%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%88+%E0%A4%AB%E0%A5%8B%E0%A4%B0%E0%A4%AE+%28%E0%A4%8F%E0%A4%8F%E0%A4%AB%E0%A4%86%E0%A4%88%E0%A4%86%E0%A4%B0%29+%E0%A4%95%E0%A5%80+21%E0%A4%B5%E0%A5%80%E0%A4%82+%E0%A4%B5%E0%A4%BE%E0%A4%B0%E0%A5%8D%E0%A4%B7%E0%A4%BF%E0%A4%95+%E0%A4%AC%E0%A5%88%E0%A4%A0%E0%A4%95+%E0%A4%94%E0%A4%B0+%E0%A4%B8%E0%A4%AE%E0%A5%8D%E0%A4%AE%E0%A5%87%E0%A4%B2%E0%A4%A8++_+Second+day+-+21st+Annual+Meeting+and+Conference+of+the+Asian+Forum+of+Insurance+Regulators+%28AFIR%29.pdf/9819dbbd-8720-267f-2edc-3295699e5f86",
       "page:https://irdai.gov.in/documents/37343/366347/%E0%A4%AE%E0%A5%87%E0%A4%B8%E0%A4%B0%E0%A5%8D%E0%A4%B8+%E0%A4%87%E0%A4%82%E0%A4%A1%E0%A4%BF%E0%A4%AF%E0%A4%BE+%E0%A4%AB%E0%A4%B8%E0%A5%8D%E0%A4%9F+%E0%A4%B2%E0%A4%BE%E0%A4%87%E0%A4%AB+%E0%A4%87%E0%A4%82%E0%A4%B6%E0%A5%8D%E0%A4%AF%E0%A5%8B%E0%A4%B0%E0%A5%87%E0%A4%82%E0%A4%B8+%E0%A4%95%E0%A4%82%E0%A4%AA%E0%A4%A8%E0%A5%80+%E0%A4%B2%E0%A4%BF%E0%A4%AE%E0%A4%BF%E0%A4%9F%E0%A5%87%E0%A4%A1+%E0%A4%94%E0%A4%B0+%E0%A4%AE%E0%A5%87%E0%A4%B8%E0%A4%B0%E0%A5%8D%E0%A4%B8+%E0%A4%8F%E0%A4%9A%E0%A4%A1%E0%A5%80%E0%A4%8F%E0%A4%AB%E0%A4%B8%E0%A5%80+%E0%A4%B8%E0%A5%87%E0%A4%B2%E0%A5%8D%E0%A4%B8+%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%BE%E0%A4%87%E0%A4%B5%E0%A5%87%E0%A4%9F+%E0%A4%B2%E0%A4%BF%E0%A4%AE%E0%A4%BF%E0%A4%9F%E0%A5%87%E0%A4%A1+%E0%A4%95%E0%A5%87+%E0%A4%AE%E0%A4%BE%E0%A4%AE%E0%A4%B2%E0%A5%8B%E0%A4%82+%E0%A4%AE%E0%A5%87%E0%A4%82+%E0%A4%86%E0%A4%A6%E0%A5%87%E0%A4%B6+_+Orders+in+the+matter+of+Ms+India+First+Life+Insurance+Company+Ltd.+and+Ms+HDFC+Sales+Private+Limited.pdf/9fefb510-0276-65f2-8e8a-c7c056bb70e9",
       "page:https://irdai.gov.in/documents/37343/366347/%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A5%87%E0%A4%B8+%E0%A4%B5%E0%A4%BF%E0%A4%9C%E0%A5%8D%E0%A4%9E%E0%A4%AA%E0%A5%8D%E0%A4%A4%E0%A4%BF+%E0%A4%AE%E0%A5%88%E0%A4%B8%E0%A4%B0%E0%A5%8D%E0%A4%B8+%E0%A4%AC%E0%A4%9C%E0%A4%BE%E0%A4%9C+%E0%A4%9C%E0%A4%A8%E0%A4%B0%E0%A4%B2+%E0%A4%87%E0%A4%82%E0%A4%B6%E0%A5%8D%E0%A4%AF%E0%A5%8B%E0%A4%B0%E0%A5%87%E0%A4%82%E0%A4%B8+%E0%A4%95%E0%A5%87+%E0%A4%AE%E0%A4%BE%E0%A4%AE%E0%A4%B2%E0%A5%87+%E0%A4%AE%E0%A5%87%E0%A4%82+%E0%A4%86%E0%A4%A6%E0%A5%87%E0%A4%B6++++Press+release+Order+in+the+matter+of+Ms+Bajaj+General+Insurance.pdf/77c25e87-299b-71d5-d241-0689a2892a8f",
-      "gazette:CG-DL-E-24122026-279064",
-      "gazette:CG-DL-E-24122026-279066",
-      "gazette:CG-DL-E-24122026-279067",
-      "gazette:CG-DL-E-24122026-279065",
       "gazette:CG-DL-E-24122026-279068",
       "gazette:CG-DL-E-24122026-279070",
       "gazette:CG-DL-E-24122026-279071",
@@ -40870,12 +40864,14 @@
       "pib:2356256",
       "pib:2356260",
       "page:https://www.pmindia.gov.in/en/news_updates/pm-chairs-meeting-with-the-economic-advisory-council-to-the-prime-minister-eac-pm",
-      "gazette:CG-DL-E-28122026-279111"
+      "gazette:CG-DL-E-28122026-279111",
+      "gazette:CG-DL-E-28122026-279113",
+      "gazette:CG-DL-E-28122026-279114",
+      "pib:2356289",
+      "gazette:CG-DL-E-28122026-279110",
+      "gazette:CG-DL-E-28122026-279109"
     ],
     "source_failures": {
-      "NPCI": {
-        "count": 1
-      },
       "State: Telangana": {
         "count": 4,
         "until": "2026-12-28T18:03:00.869322+00:00"
@@ -40937,7 +40933,26 @@
       "site: WTO"
     ]
   },
-  "news_queue": [],
+  "news_queue": [
+    {
+      "headline": "Court documents reveal former AI researchers tried lowering safety standards",
+      "post": {
+        "created_at": "2026-12-28T17:07:49+00:00",
+        "handle": "News: Global AI",
+        "id": "1798477669147",
+        "is_reply": false,
+        "is_repost": false,
+        "likes": 0,
+        "origin": "Reuters",
+        "reposts": 0,
+        "text": "Former OpenAI, Anthropic researchers detail effort to lower safety standards, court documents show",
+        "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPdGEtejJNeHlDd2I2clJMakdCaHlLWFFtdW95UnNzR1pEelU0cUYwbWZqUHJLZ3pGWUpnNWRBTTlIS1ZRZ1UzVVlZeENWWFhzM1E1TVU3dlE3Y05mdUN6ZHgzeXRSXzVaOVdHc2tUNEw0bW9sXzJXYkppOHU1TjF5R0UyVWZ2RkQ1OWtwQno0dDd4ZXRiVmE5Rjk0NlB0UnNJRTU5VlI3a1JOMEpCdUw4OTE4bzJyR09YbWpLd0VDT01jLXYwM1E1UjBkaw?oc=5"
+      },
+      "queued_at": "2026-12-28T17:16:45.650365+00:00",
+      "score": 7.0,
+      "why": "This is a disclosure involving major AI labs regarding safety and governance, which is a wire story."
+    }
+  ],
   "page_links": {
     "Airtel": {
       "https://www.airtel.in/press-release/01-2016/airtel-expands-its-4g-footprint-across-15-towns-in-punjab-for-mobile-customers": "2026-09-17T07:46:50.716356+00:00",
@@ -42241,15 +42256,15 @@
     "naukri": 1798017000592,
     "news: big tech platforms": 1798476720322,
     "news: consumer internet india": 1798472551647,
-    "news: global ai": 1798474188942,
-    "news: global chips": 1798475613218,
+    "news: global ai": 1798477669147,
+    "news: global chips": 1798477161398,
     "news: global it services": 1798461006851,
     "news: india ai deeptech": 1798453474843,
     "news: india edtech gaming": 1798467374399,
     "news: india fintech": 1798474724837,
     "news: india semiconductors": 1798424775050,
     "news: india tech policy": 1798467654010,
-    "news: india telecom": 1798470398722,
+    "news: india telecom": 1798477454987,
     "news: indian it majors": 1798472522671,
     "news: indian it midcaps": 1798470398722,
     "news: pib releases": 1790159940641,
@@ -42280,10 +42295,7 @@
     "zoho": 1798134848291
   },
   "source_health": {
-    "down": {
-      "News: Global IT services": "2026-12-28T17:02:02.768295+00:00",
-      "REG NPCI": "2026-12-28T16:46:22.018682+00:00"
-    }
+    "down": {}
   },
   "starlink_faq": {
     "articles": {
@@ -56467,7 +56479,7 @@
         ]
       }
     },
-    "at": "2026-12-28T22:36:15.176848+05:30",
+    "at": "2026-12-28T22:52:23.213972+05:30",
     "missing": {},
     "pending": [
       {
@@ -56499,7 +56511,7 @@
       "e-Gazette - MHA extraordinary",
       "e-Gazette - MeitY"
     ],
-    "last_server_run": "2026-12-28T17:02:09.404622+00:00",
+    "last_server_run": "2026-12-28T17:16:47.210456+00:00",
     "pages": {
       "https://www.enforcementdirectorate.gov.in/performance/performance-summary/": {
         "checked": "2026-12-28T16:04:09.484249+00:00",
@@ -56628,7 +56640,7 @@
     },
     "sansad": {
       "calendar": {
-        "at": "2026-12-28T11:05:53.011772+00:00",
+        "at": "2026-12-28T17:19:00.193453+00:00",
         "ls": {
           "loksabha": 18,
           "session": 9
@@ -56638,7 +56650,7 @@
         }
       },
       "last": {
-        "calendar": "2026-12-28T11:05:55.683018+00:00",
+        "calendar": "2026-12-28T17:19:03.294816+00:00",
         "ls_reports": "2026-12-28T16:03:41.413472+00:00",
         "rs_committee_press": "2026-12-28T16:03:54.105467+00:00",
         "rs_press": "2026-12-28T16:03:48.813415+00:00",
@@ -56647,10 +56659,6 @@
       }
     },
     "scanned": [
-      "CG-DL-E-11122026-278613",
-      "CG-DL-E-11122026-278614",
-      "CG-DL-E-11122026-278615",
-      "CG-DL-E-11122026-278619",
       "CG-DL-E-11122026-278622",
       "CG-DL-E-11122026-278624",
       "CG-DL-E-11122026-278625",
@@ -57732,7 +57740,11 @@
       "CG-DL-E-28112026-278268",
       "CG-DL-E-28112026-278269",
       "CG-DL-E-28122026-279105",
+      "CG-DL-E-28122026-279109",
+      "CG-DL-E-28122026-279110",
       "CG-DL-E-28122026-279111",
+      "CG-DL-E-28122026-279113",
+      "CG-DL-E-28122026-279114",
       "CG-DL-E-29092026-276574",
       "CG-DL-E-29092026-276575",
       "CG-DL-E-29092026-276576",
@@ -60151,7 +60163,12 @@
       "bulletin:RS|2026-12-28|Bulletin Part-I",
       "gazette:CG-DL-E-28122026-279111",
       "gazette:CG-DL-E-28122026-279111|GAZETTE_MAIL_TO",
-      "gazette:CG-DL-E-28122026-279111|MHA_FINANCE_MAIL_TO"
+      "gazette:CG-DL-E-28122026-279111|MHA_FINANCE_MAIL_TO",
+      "gazette:CG-DL-E-28122026-279110",
+      "gazette:CG-DL-E-28122026-279110|GAZETTE_MAIL_TO",
+      "gazette:CG-DL-E-28122026-279109|GAZETTE_MAIL_TO",
+      "gazette:CG-DL-E-28122026-279110|MHA_FINANCE_MAIL_TO",
+      "gazette:CG-DL-E-28122026-279109|MHA_FINANCE_MAIL_TO"
     ]
   },
   "x_test": {
@@ -71625,13 +71642,8 @@
     ],
     "gazette_scanned": [],
     "health": {},
-    "last_run": "2026-12-28T17:04:54.640709+00:00",
+    "last_run": "2026-12-28T17:20:46.460844+00:00",
     "seen": [
-      "x:2136326963757510898",
-      "x:2136327328947200472",
-      "x:2136327528159834532",
-      "x:2136327995073912971",
-      "x:2136328236078670043",
       "x:2136328415955554310",
       "x:2136328622378299526",
       "x:2136328802984980616",
@@ -74626,7 +74638,12 @@
       "x:2137592675494989974",
       "x:2137592850598731981",
       "x:2137594433600127477",
-      "x:2137595118073032786"
+      "x:2137595118073032786",
+      "x:2137595340593484268",
+      "x:2137595743766757689",
+      "x:2137595863501525262",
+      "x:2137596311637831952",
+      "x:2137596368936186031"
     ],
     "source_failures": {},
     "sources": []
