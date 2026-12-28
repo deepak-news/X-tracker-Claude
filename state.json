@@ -1,6 +1,6 @@
 {
   "ai_last_fail": "2026-12-27T08:31:49.260322+00:00",
-  "ai_last_ok": "2026-12-28T04:07:04.818574+00:00",
+  "ai_last_ok": "2026-12-28T04:17:47.103195+00:00",
   "alerted": [
     {
       "at": "2026-12-17T18:32:04.896766+00:00",
@@ -18059,14 +18059,11 @@
       "CG-DL-E-26122026-279103"
     ],
     "health": {
-      "down": {
-        "IRDAI": "2026-12-28T04:05:56.019668+00:00"
-      }
+      "down": {}
     },
-    "last_run": "2026-12-28T04:05:57.025246+00:00",
-    "pib_mark": 2355742,
+    "last_run": "2026-12-28T04:17:48.935411+00:00",
+    "pib_mark": 2355777,
     "seen": [
-      "feed:http://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64177",
       "feed:http://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64176",
       "feed:http://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64179",
       "feed:http://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64178",
@@ -21065,13 +21062,10 @@
       "watch:papers:LS|2026-12-28|Papers To Be Laid",
       "site:ai:UN News|https://news.un.org/feed/view/en/story/2026/12/1169076",
       "site:ai:UN News|https://news.un.org/feed/view/en/story/2026/12/1169077",
-      "feed:https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64257"
+      "feed:https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64257",
+      "pib:2355777"
     ],
-    "source_failures": {
-      "IRDAI": {
-        "count": 1
-      }
-    },
+    "source_failures": {},
     "sources": [
       "CCI",
       "CERT-In",
@@ -21164,13 +21158,6 @@
     "nano-banana-pro-preview": "2026-12-08T05:20:02.404319+00:00"
   },
   "handled": [
-    "1797560580633",
-    "1797609445035",
-    "1797619693130",
-    "1797619966561",
-    "1797559800937",
-    "1797580461763",
-    "1797588009668",
     "1797598620099",
     "1797600101765",
     "1797609382080",
@@ -25709,13 +25696,19 @@
     "1798342713374",
     "1798389991993",
     "1798356008654",
-    "1798385312819",
     "1798401919393",
     "1798418986508",
     "1798424940904",
     "1798425009125",
     "1798426294386",
-    "1798428393950",
+    "1798351979197",
+    "1798359840701",
+    "1798372620955",
+    "1798372643327",
+    "1798382475903",
+    "1798424041050",
+    "1798426051868",
+    "1798428393016",
     "1752163200631",
     "1752580800211",
     "1752753600530",
@@ -26925,7 +26918,6 @@
     "1798348782991",
     "1798351677143",
     "1798351759397",
-    "1798351979197",
     "1798352760587",
     "1798353044559",
     "1798354750538",
@@ -26935,7 +26927,6 @@
     "1798356720910",
     "1798357176258",
     "1798357553804",
-    "1798359840701",
     "1798359946819",
     "1798359998992",
     "1798360482509",
@@ -26950,8 +26941,6 @@
     "1798368896792",
     "1798369492752",
     "1798371003509",
-    "1798372620955",
-    "1798372643327",
     "1798372684338",
     "1798374106248",
     "1798377071595",
@@ -26965,9 +26954,9 @@
     "1798381560947",
     "1798381581126",
     "1798381740957",
-    "1798382475903",
     "1798383031229",
     "1798384272173",
+    "1798385312819",
     "1798385413956",
     "1798386112377",
     "1798387200303",
@@ -27019,8 +27008,8 @@
     "1798422305519",
     "1798422322391",
     "1798422340127",
+    "1798423206837",
     "1798423353579",
-    "1798424041050",
     "1798424080023",
     "1798424160747",
     "1798424178892",
@@ -27041,18 +27030,23 @@
     "1798425804011",
     "1798425837366",
     "1798426051632",
-    "1798426051868",
     "1798426806420",
+    "1798426912403",
     "1798427197453",
+    "1798427239877",
     "1798427558892",
-    "1798428393016",
+    "1798428393950",
     "1798428449499",
     "1798428500439",
     "1798428612962",
+    "1798428935111",
     "1798429058396",
     "1798429860661",
     "1798429997386",
     "1798430136468",
+    "1798430143497",
+    "1798430543312",
+    "1798430618295",
     "1798444800081",
     "1798444800724",
     "2344201",
@@ -27166,7 +27160,7 @@
     "2355669"
   ],
   "last_digest_hour": "2026-12-28T09",
-  "last_success": "2026-12-28T04:02:01.726318+00:00",
+  "last_success": "2026-12-28T04:16:23.900776+00:00",
   "national": {
     "alerted": [
       {
@@ -37874,14 +37868,12 @@
     ],
     "health": {
       "down": {
-        "IRDAI": "2026-12-28T04:04:17.362676+00:00",
         "NPCI": "2026-12-27T13:03:10.685987+00:00"
       }
     },
-    "last_run": "2026-12-28T04:04:18.301632+00:00",
-    "pib_mark": 2355742,
+    "last_run": "2026-12-28T04:17:25.947639+00:00",
+    "pib_mark": 2355777,
     "seen": [
-      "pib:2348763",
       "pib:2348781",
       "pib:2348782",
       "pib:2348779",
@@ -40880,12 +40872,10 @@
       "quake:ncs:eHJ0bzcrWk9ZVGY0eUJWamN1dkREdz09",
       "quake:ncs:THQ0VEJsbVM0d2JUVUc3RXYvMno5UT09",
       "site:ai:UN News|https://news.un.org/feed/view/en/story/2026/12/1169077",
-      "feed:https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64257"
+      "feed:https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64257",
+      "pib:2355777"
     ],
     "source_failures": {
-      "IRDAI": {
-        "count": 1
-      },
       "NPCI": {
         "count": 5,
         "until": "2026-12-28T07:47:51.162615+00:00"
@@ -40965,6 +40955,24 @@
       "queued_at": "2026-12-28T04:02:01.635705+00:00",
       "score": 7.0,
       "why": "A significant cybersecurity incident involving a major electronics manufacturer."
+    },
+    {
+      "headline": "Axis Bank reports cybersecurity incident and launches investigation",
+      "post": {
+        "created_at": "2026-12-28T03:01:52+00:00",
+        "handle": "News: India telecom",
+        "id": "1798426912403",
+        "is_reply": false,
+        "is_repost": false,
+        "likes": 0,
+        "origin": "India Today",
+        "reposts": 0,
+        "text": "Axis Bank reports cybersecurity incident, says investigation is underway",
+        "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPZWE0M1U0QlJlcldQLTZXaWdlMm41UkZQZV9tWjRXNWpBQUxYbjZWdDhYNml4M3dKVDBMamtRaldWTXBmUWdQQ3NYZmkzMlBJSGN1OGxTcERZR0xSWnVBTUNyZFJJRnhZTkhBM2EtRDlSX1JPcU5SWHNzcjBRM2VESlpmLUlPUEhXQ1oyTlRRb3l2RUp0QVpTMkZ4Qk0tN2k4azRKLUNoeTBaWVNyWnI5V0h0Y0dMTldwcUE0bnc4UXFQaEV1Ql9LVUxxY1laaXRXMVdfQ2V6T3VXd9IB2gFBVV95cUxPZWE0M1U0QlJlcldQLTZXaWdlMm41UkZQZV9tWjRXNWpBQUxYbjZWdDhYNml4M3dKVDBMamtRaldWTXBmUWdQQ3NYZmkzMlBJSGN1OGxTcERZR0xSWnVBTUNyZFJJRnhZTkhBM2EtRDlSX1JPcU5SWHNzcjBRM2VESlpmLUlPUEhXQ1oyTlRRb3l2RUp0QVpTMkZ4Qk0tN2k4azRKLUNoeTBaWVNyWnI5V0h0Y0dMTldwcUE0bnc4UXFQaEV1Ql9LVUxxY1laaXRXMVdfQ2V6T3VXdw?oc=5"
+      },
+      "queued_at": "2026-12-28T04:16:23.820654+00:00",
+      "score": 8.0,
+      "why": "A major Indian bank reporting a cybersecurity incident is a critical security development."
     }
   ],
   "page_links": {
@@ -42279,9 +42287,9 @@
     "mistral ai": 1797940842600,
     "naukri": 1798017000592,
     "news: big tech platforms": 1798429860661,
-    "news: consumer internet india": 1798429058396,
+    "news: consumer internet india": 1798430618295,
     "news: global ai": 1798430136468,
-    "news: global chips": 1798427558892,
+    "news: global chips": 1798430543312,
     "news: global it services": 1798426806420,
     "news: india ai deeptech": 1798425033716,
     "news: india edtech gaming": 1798400390529,
@@ -56506,7 +56514,7 @@
         ]
       }
     },
-    "at": "2026-12-28T09:36:49.294172+05:30",
+    "at": "2026-12-28T09:48:36.581397+05:30",
     "missing": {},
     "pending": []
   },
@@ -56529,7 +56537,7 @@
       "e-Gazette - MHA extraordinary",
       "e-Gazette - MeitY"
     ],
-    "last_server_run": "2026-12-28T04:02:03.042190+00:00",
+    "last_server_run": "2026-12-28T04:16:25.092283+00:00",
     "pages": {
       "https://www.enforcementdirectorate.gov.in/performance/performance-summary/": {
         "checked": "2026-12-28T03:03:10.084260+00:00",
@@ -71507,17 +71515,8 @@
     ],
     "gazette_scanned": [],
     "health": {},
-    "last_run": "2026-12-28T04:04:28.524659+00:00",
+    "last_run": "2026-12-28T04:17:37.353815+00:00",
     "seen": [
-      "x:2136047941651743024",
-      "x:2136048051659940246",
-      "x:2136048158287499565",
-      "x:2136048178051047655",
-      "x:2136048517265371175",
-      "x:2136048690091721089",
-      "x:2136048852818178440",
-      "x:2136049163502551043",
-      "x:2136049646376296462",
       "x:2136049863892812158",
       "x:2136050154188796140",
       "x:2136050502656049191",
@@ -74508,7 +74507,16 @@
       "x:2137398134879781137",
       "x:2137398139657306530",
       "x:2137398142815592843",
-      "x:2137398693963932065"
+      "x:2137398693963932065",
+      "x:2137399024621961567",
+      "x:2137399434166300886",
+      "x:2137400063853031875",
+      "x:2137400086795813174",
+      "x:2137400199249318199",
+      "x:2137400484101300546",
+      "x:2137401117202120935",
+      "x:2137401387533443177",
+      "x:2137401401588515197"
     ],
     "source_failures": {},
     "sources": []
