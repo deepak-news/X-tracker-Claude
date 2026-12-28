@@ -1,6 +1,6 @@
 {
   "ai_last_fail": "2026-12-27T08:31:49.260322+00:00",
-  "ai_last_ok": "2026-12-28T03:48:27.829369+00:00",
+  "ai_last_ok": "2026-12-28T04:07:04.818574+00:00",
   "alerted": [
     {
       "at": "2026-12-17T18:32:04.896766+00:00",
@@ -18059,9 +18059,11 @@
       "CG-DL-E-26122026-279103"
     ],
     "health": {
-      "down": {}
+      "down": {
+        "IRDAI": "2026-12-28T04:05:56.019668+00:00"
+      }
     },
-    "last_run": "2026-12-28T03:48:39.000224+00:00",
+    "last_run": "2026-12-28T04:05:57.025246+00:00",
     "pib_mark": 2355742,
     "seen": [
       "feed:http://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64177",
@@ -21065,7 +21067,11 @@
       "site:ai:UN News|https://news.un.org/feed/view/en/story/2026/12/1169077",
       "feed:https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64257"
     ],
-    "source_failures": {},
+    "source_failures": {
+      "IRDAI": {
+        "count": 1
+      }
+    },
     "sources": [
       "CCI",
       "CERT-In",
@@ -21158,14 +21164,6 @@
     "nano-banana-pro-preview": "2026-12-08T05:20:02.404319+00:00"
   },
   "handled": [
-    "1797606909506",
-    "1797607020873",
-    "1797608868445",
-    "1797618248958",
-    "1797627812318",
-    "1797629579707",
-    "1797630444673",
-    "1797550201553",
     "1797560580633",
     "1797609445035",
     "1797619693130",
@@ -25670,7 +25668,6 @@
     "1798408368949",
     "1798345980141",
     "1798364194184",
-    "1798382475903",
     "1798387500916",
     "1798392865086",
     "1798409995508",
@@ -25710,9 +25707,15 @@
     "1798425768897",
     "1798342396200",
     "1798342713374",
-    "1798357176258",
     "1798389991993",
-    "1798393419523",
+    "1798356008654",
+    "1798385312819",
+    "1798401919393",
+    "1798418986508",
+    "1798424940904",
+    "1798425009125",
+    "1798426294386",
+    "1798428393950",
     "1752163200631",
     "1752580800211",
     "1752753600530",
@@ -26928,9 +26931,9 @@
     "1798354750538",
     "1798354803753",
     "1798355220118",
-    "1798356008654",
     "1798356548212",
     "1798356720910",
+    "1798357176258",
     "1798357553804",
     "1798359840701",
     "1798359946819",
@@ -26962,9 +26965,9 @@
     "1798381560947",
     "1798381581126",
     "1798381740957",
+    "1798382475903",
     "1798383031229",
     "1798384272173",
-    "1798385312819",
     "1798385413956",
     "1798386112377",
     "1798387200303",
@@ -26979,6 +26982,7 @@
     "1798391198786",
     "1798392420838",
     "1798393331229",
+    "1798393419523",
     "1798393481822",
     "1798393519334",
     "1798396201604",
@@ -26988,7 +26992,6 @@
     "1798398052062",
     "1798400390529",
     "1798401421863",
-    "1798401919393",
     "1798402543383",
     "1798403220923",
     "1798404180100",
@@ -27005,7 +27008,6 @@
     "1798417811114",
     "1798418340342",
     "1798418901891",
-    "1798418986508",
     "1798420187507",
     "1798420638804",
     "1798420680480",
@@ -27018,14 +27020,14 @@
     "1798422322391",
     "1798422340127",
     "1798423353579",
+    "1798424041050",
+    "1798424080023",
     "1798424160747",
     "1798424178892",
     "1798424214905",
     "1798424400673",
     "1798424457010",
     "1798424637474",
-    "1798424940904",
-    "1798425009125",
     "1798425022405",
     "1798425029125",
     "1798425033716",
@@ -27039,14 +27041,18 @@
     "1798425804011",
     "1798425837366",
     "1798426051632",
-    "1798426294386",
+    "1798426051868",
     "1798426806420",
     "1798427197453",
     "1798427558892",
-    "1798428393950",
+    "1798428393016",
     "1798428449499",
     "1798428500439",
     "1798428612962",
+    "1798429058396",
+    "1798429860661",
+    "1798429997386",
+    "1798430136468",
     "1798444800081",
     "1798444800724",
     "2344201",
@@ -27160,7 +27166,7 @@
     "2355669"
   ],
   "last_digest_hour": "2026-12-28T09",
-  "last_success": "2026-12-28T03:46:44.133367+00:00",
+  "last_success": "2026-12-28T04:02:01.726318+00:00",
   "national": {
     "alerted": [
       {
@@ -37868,10 +37874,11 @@
     ],
     "health": {
       "down": {
+        "IRDAI": "2026-12-28T04:04:17.362676+00:00",
         "NPCI": "2026-12-27T13:03:10.685987+00:00"
       }
     },
-    "last_run": "2026-12-28T03:48:21.785222+00:00",
+    "last_run": "2026-12-28T04:04:18.301632+00:00",
     "pib_mark": 2355742,
     "seen": [
       "pib:2348763",
@@ -40876,6 +40883,9 @@
       "feed:https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64257"
     ],
     "source_failures": {
+      "IRDAI": {
+        "count": 1
+      },
       "NPCI": {
         "count": 5,
         "until": "2026-12-28T07:47:51.162615+00:00"
@@ -40937,7 +40947,26 @@
       "site: WTO"
     ]
   },
-  "news_queue": [],
+  "news_queue": [
+    {
+      "headline": "Hackers breach Samsung Electronics systems via vendor infiltration",
+      "post": {
+        "created_at": "2026-12-28T02:14:01+00:00",
+        "handle": "News: India semiconductors",
+        "id": "1798424041050",
+        "is_reply": false,
+        "is_repost": false,
+        "likes": 0,
+        "origin": "Electronics",
+        "reposts": 0,
+        "text": "Hackers breached Samsung Electronics' systems by infiltrating vendor, MP says",
+        "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOT1VDTndNTXdPQXBQVmpEZzNvbFc5UWJaU1hRbzdKS1VBakZfWUNtZXRudmhNU183Nlo3dVNTSTROSnpOaEk2d0F6SHBsdG13OW5HSENSTUlyVlpfd0J1a3p5US1ad3ZNYWlWdGhmTWRwMU1jRUtMZjVUazZBM045OFF0bkNZblJ5NDBDRVV3SXowN3ptXy1nNENtYlpkVDV5dU1VR085cGZkTmlQMnNPSWhyU2hrRlJuUFZreThwMXprckJmSmlTQ2xoYnJtem9UdWhvT2NtY0FLeHg2UXdjcU5CVGpIYnVqbWfSAe8BQVVfeXFMUDlhaGF5RzdIMmNva21Xa0tNc3BMaUpMRTYxRlZjZkctZG96V3V3OEU5elF0NXpoamxhMmE3Mi15RzZldEp2T0RkWHByQ21mTnVRQ1RxWGdnMU4tbEdmM2R1X24zeTktaVRxYWFtdzlOVFZDdTBpMm1manlzbXhrblRfbEdrNjBWR3dEMnAyOUN3d1lHTGY2eGQxZThTWlNvcjdSaGRxUUxvSnEzNkN2ODJvQzdDdEhVdVRXMUJaWGVvQkc1cmtDY2toVXhqRHhyU1VoUXFWWnBHaENaZ1FKRzdUUGNVZEw3T2RyS3JPVkk?oc=5"
+      },
+      "queued_at": "2026-12-28T04:02:01.635705+00:00",
+      "score": 7.0,
+      "why": "A significant cybersecurity incident involving a major electronics manufacturer."
+    }
+  ],
   "page_links": {
     "Airtel": {
       "https://www.airtel.in/press-release/01-2016/airtel-expands-its-4g-footprint-across-15-towns-in-punjab-for-mobile-customers": "2026-09-17T07:46:50.716356+00:00",
@@ -42249,15 +42278,15 @@
     "microsoft service status": 1797260489873,
     "mistral ai": 1797940842600,
     "naukri": 1798017000592,
-    "news: big tech platforms": 1798428393950,
-    "news: consumer internet india": 1798424178892,
-    "news: global ai": 1798428500439,
+    "news: big tech platforms": 1798429860661,
+    "news: consumer internet india": 1798429058396,
+    "news: global ai": 1798430136468,
     "news: global chips": 1798427558892,
     "news: global it services": 1798426806420,
     "news: india ai deeptech": 1798425033716,
     "news: india edtech gaming": 1798400390529,
     "news: india fintech": 1798425022405,
-    "news: india semiconductors": 1798394626608,
+    "news: india semiconductors": 1798424041050,
     "news: india tech policy": 1798424457010,
     "news: india telecom": 1798428612962,
     "news: indian it majors": 1798425768897,
@@ -42290,10 +42319,7 @@
     "zoho": 1798134848291
   },
   "source_health": {
-    "down": {
-      "News: India semiconductors": "2026-12-28T03:46:38.311651+00:00",
-      "REG NPCI": "2026-12-28T03:31:35.593440+00:00"
-    }
+    "down": {}
   },
   "starlink_faq": {
     "articles": {
@@ -56480,7 +56506,7 @@
         ]
       }
     },
-    "at": "2026-12-28T09:19:27.210810+05:30",
+    "at": "2026-12-28T09:36:49.294172+05:30",
     "missing": {},
     "pending": []
   },
@@ -56503,7 +56529,7 @@
       "e-Gazette - MHA extraordinary",
       "e-Gazette - MeitY"
     ],
-    "last_server_run": "2026-12-28T03:46:45.512593+00:00",
+    "last_server_run": "2026-12-28T04:02:03.042190+00:00",
     "pages": {
       "https://www.enforcementdirectorate.gov.in/performance/performance-summary/": {
         "checked": "2026-12-28T03:03:10.084260+00:00",
@@ -60128,30 +60154,6 @@
   },
   "x_test": {
     "alerted": [
-      {
-        "at": "2026-12-21T12:48:24.047937+00:00",
-        "headline": "Madras HC rejects bail plea of publishing house owner in TN Libraries Scam",
-        "url": "https://x.com/LiveLawIndia/status/2134991171965599922",
-        "words": [
-          "563546",
-          "bail",
-          "court",
-          "dismissed",
-          "high",
-          "house",
-          "https",
-          "libraries",
-          "library",
-          "livelaw",
-          "madras",
-          "owner",
-          "plea",
-          "publishing",
-          "rejects",
-          "scam",
-          "www"
-        ]
-      },
       {
         "at": "2026-12-21T12:48:24.047937+00:00",
         "headline": "Delhi minister visits accident victims, orders probe into bus crash",
@@ -71465,25 +71467,48 @@
           "selection",
           "www"
         ]
+      },
+      {
+        "at": "2026-12-28T04:04:28.524340+00:00",
+        "headline": "Government invites public suggestions on AI personation concerns until January 31",
+        "url": "https://x.com/GoI_MeitY/status/2137394900769632264",
+        "words": [
+          "2027",
+          "31st",
+          "action",
+          "appropriate",
+          "around",
+          "ashwinivaishnaw",
+          "ble",
+          "concerns",
+          "emphasised",
+          "enabled",
+          "growing",
+          "highlighted",
+          "hon",
+          "https",
+          "innovateindia",
+          "investigation",
+          "january",
+          "link",
+          "minister",
+          "mygov",
+          "need",
+          "online",
+          "personation",
+          "proper",
+          "safety",
+          "shri",
+          "suggestions",
+          "union",
+          "your"
+        ]
       }
     ],
     "gazette_scanned": [],
     "health": {},
-    "last_run": "2026-12-28T03:48:30.166191+00:00",
+    "last_run": "2026-12-28T04:04:28.524659+00:00",
     "seen": [
-      "x:2136042872982077731",
-      "x:2136043245872546275",
-      "x:2136043388294299833",
-      "x:2136043593634885934",
-      "x:2136045032369205718",
-      "x:2136045196341366825",
-      "x:2136045332626882737",
-      "x:2136045530660925862",
-      "x:2136045761825788148",
-      "x:2136045865135743134",
-      "x:2136046476983668866",
-      "x:2136046733750907067",
-      "x:2136047109413699890",
       "x:2136047941651743024",
       "x:2136048051659940246",
       "x:2136048158287499565",
@@ -74470,7 +74495,20 @@
       "x:2137390583622795374",
       "x:2137391105591369873",
       "x:2137391840785572026",
-      "x:2137393098544030144"
+      "x:2137393098544030144",
+      "x:2137394236790370747",
+      "x:2137394900769632264",
+      "x:2137395615625552044",
+      "x:2137395891958898919",
+      "x:2137396399893631282",
+      "x:2137397465645297920",
+      "x:2137397556930109858",
+      "x:2137397783531528572",
+      "x:2137398075799011370",
+      "x:2137398134879781137",
+      "x:2137398139657306530",
+      "x:2137398142815592843",
+      "x:2137398693963932065"
     ],
     "source_failures": {},
     "sources": []
