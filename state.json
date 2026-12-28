@@ -1,154 +1,7 @@
 {
   "ai_last_fail": "2026-12-27T08:31:49.260322+00:00",
-  "ai_last_ok": "2026-12-28T05:23:05.256221+00:00",
+  "ai_last_ok": "2026-12-28T05:40:34.902527+00:00",
   "alerted": [
-    {
-      "at": "2026-12-17T18:32:04.896766+00:00",
-      "handle": "News: Big tech platforms",
-      "headline": "Meta rolls out Muse voice and app integration features",
-      "tier": 0,
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQY1Mxc2c5bmFQUDM5Qkd3OElYeVJJQVo0dTh2MlBreE1XOE92Z01rUnhZMkZYYlI3TG5sVkMyN056UHllM211S3NOcFZhdnhrQmpfQkpwNnVnU1FreHZDYWItOXY4UkxGS0ctRFhnc3dRR3J2YTg5R3A5QkptSDZsRGFqNFJTZw?oc=5",
-      "words": [
-        "app",
-        "meta",
-        "muse",
-        "voice",
-        "wants",
-        "your"
-      ]
-    },
-    {
-      "at": "2026-12-17T18:32:04.896766+00:00",
-      "handle": "News: Global AI",
-      "headline": "Anthropic rolls out desktop dictation tool and expanded languages",
-      "tier": 0,
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOSjZFbFN3SkxqbFZLclZWam5sa3JaYmdJcWMxZGtYOE4xOTJxU2Uxb0hJYUdVUkxkUl9wMXhhV0FyNElyZldRb1JqNG1wYUx2WEh2YWRDMndicXlOazdsOGxma0Z4OTdvOWVCaHd4cXJXZHRkWGE4T292aGZVY1hJWmlHdXFEWXdvaTN5YktwTjVWTlZrcWQ1cnZuX1JYVWJXQllScmxNZWNNSkhodWU5b1k4bXQ?oc=5",
-      "words": [
-        "anthropic",
-        "desktop",
-        "dictation",
-        "expands",
-        "language",
-        "out",
-        "rolls",
-        "support",
-        "tool"
-      ]
-    },
-    {
-      "at": "2026-12-17T18:32:04.896766+00:00",
-      "handle": "News: Global chips",
-      "headline": "Micron to invest $25 billion in New York chip facility",
-      "tier": 0,
-      "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPQjZicU5TTThZN2ZQX2V3TVlES1hpYmR3TVNHYzBmQmNxX0pseWh4eW90bEk3S213SWhkbEtPbE02Z0NjV3hZb1Bnd0RjSlg0OHdnUXNNYmk1VmpfVjBWOWcxLXRLRTM1cnBSVmNkRTFIVXdUNlk4U2NJNnBvdEoyTVVPM0N1Ylh2bnNncHI0MFZleUM3RmstLXRfQWYtYVlBbmRva2tFc28zcjBfMF9JZXFCcVE0aWhzZlljQzh4Tm5MQWlpM0FrVzF2ODAyU1NCdXFqb2dRWUlma3VRTEx0RHNtMUpBQURLY210REhSc09MQ01Wc2t0Um1zMGt6eDdz0gGGAkFVX3lxTFBtak1Pa2RDemVaTlFtOHRqNG1SWDJJd0tBbDdjdXp4bzRqNDNpalplaE1zLWQ2enR2ZUtLNllMbWtvMXBYR19raEdrVFdfSHVfRVByV2NtTkRwTGUzXzkxZW1pLUlMdGlmRTZNUFNIem9Md1lUS3BwOFFwT3l4TFEydVdMT3gySDE3M1Z5UDNHY3pmNnhpUEtIVUNFem9QeTdEUldJVGp4cmQ1VmVadUwxN3RUUnJ0TW45MEpaUUtSSUhUeXRVczJxZjV6UFBpRlFoTVQzVkNRZ2hSYXE1SkNCcGtqVkkwVHdZcEF5QS1XYzY3V1Nld21lX1lOcTNjVUhfbmstanc?oc=5",
-      "words": [
-        "000",
-        "billion",
-        "chip",
-        "create",
-        "direct",
-        "facility",
-        "hindustan",
-        "including",
-        "invest",
-        "jobs",
-        "micron",
-        "times",
-        "york"
-      ]
-    },
-    {
-      "at": "2026-12-17T19:31:55.283759+00:00",
-      "handle": "News: Global AI",
-      "headline": "Anthropic adds Quick Write voice typing and upgraded voice mode",
-      "tier": 0,
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQWHZPTnpwTnI1UzhnNG8wTUEyZ3VrWUNmMVBWZVlOYmh3aTAwd3RTa1F5aTdpV0o0Vkh4NDFJMjdMWXd0SzBVVTllbGZVczV4WWR0dGdFUDhUQm9wNDM0a1c2a0NfNFlHUlhnSXpFeGplUVJaUldhSjhtMGt4Wk5Jd1ExMkVnM0ZVZGRvQllFVWYyV1N2dGp5Q2NuY2VEbkR5VzRpZHlDNWE2UnZmS1pQWDhIRU5nVXM0MDNEVGRkTThGSkxjdHUwZUh1SlZTWXhPSTBvVdIB2gFBVV95cUxOUFNCN3V4NmhDWlMxOEpmLTRSY2VwNnJtd3RTdFJPVlQyZGx1Q0dGU2hsZjVmS3ZWdXVKZnFBaUNvd2RwbHJzczFJS3VjMDVxSmgxODYwWU9BbEJ6X25jUXZPdkNERTBTcWtHSWl4NUZqUHBFbVhIaE9id3pHdmF3VkozWnd1SmdIT3Fhc1l3UWxFYmN5bTE3cjhhQW9YY3lqalVwYUFKUjdkeXd1RTBVZy02a2pKUmxxU1RLZk1uZEI2RHZKd1JGazR5QnB2ZW1pa0Rhb0FpZENCUQ?oc=5",
-      "words": [
-        "anthropic",
-        "claude",
-        "expands",
-        "features",
-        "gets",
-        "mode",
-        "quick",
-        "typing",
-        "upgraded",
-        "voice",
-        "write"
-      ]
-    },
-    {
-      "at": "2026-12-17T19:31:55.283759+00:00",
-      "handle": "News: Global chips",
-      "headline": "Nvidia Touts $13 Billion Hugging Face Deal Amid Huang Scrutiny",
-      "tier": 0,
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPdjd5dDEzaWpSbGYtNXNGQ1l2Z3poTjJFUE1qMGdOYmFrZGxxbWVENWhuaWdEZ09zb2FYNUlURWVsclMzR01QY1hvS3FVOWx4STRwTGFyc3JKaDZMRjRvVmhQbnR5NkZSQ0lZQ3BqRmhMTmVhQW1vZlo5RzRaM2VSQlU5Mm9aaVJ4emE2d09tWUhseXR2SmFwb1ZPUGxoRVlVeFRzWGFSYUNKaFVEOUFmaUxB?oc=5",
-      "words": [
-        "billion",
-        "deal",
-        "face",
-        "huang",
-        "hugging",
-        "nvidia",
-        "scrutiny",
-        "touts"
-      ]
-    },
-    {
-      "at": "2026-12-17T20:31:53.904578+00:00",
-      "handle": "News: Global AI",
-      "headline": "OpenAI tried and failed to stop risky AI training, former staffer says",
-      "tier": 0,
-      "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQSG9VZUh0LVItYnJ0UV9HMUdKRVJfQ2pFamZjQUFqSkFVb0ZXekQ2UkJwNlRGSUVQVUdONENGYW1lek96RlkwQ18wcGxSQnpVLXhVR3dyaGlsd1dqTmtubzBDV3p6emxuWG00TjBtUlJyOWVvQXdTclJkRGpMWjR2MDhTNXZpc3RKbEdGVWFrd2lXVl9HVlctWDUxQlpJRFRTaGNVTzMxWnFTY2NTYU5WZ0QtcFgzQTJxcHozMzVqcHkzWG4tclhzOVhuV3hDaS1RT3JYNVBxdXMzN0N5Xzc0MFJsN1d5SXZmXzhOUEh2TmVMY1UwSVpNbXd6RlJiRjhpUXc2UXk4M2c?oc=5",
-      "words": [
-        "before",
-        "days",
-        "face",
-        "failed",
-        "former",
-        "hack",
-        "hugging",
-        "openai",
-        "risky",
-        "staffer",
-        "stop",
-        "training",
-        "tried"
-      ]
-    },
-    {
-      "at": "2026-12-17T20:31:53.904578+00:00",
-      "handle": "News: Global AI",
-      "headline": "Anthropic unveils new dictation tool for Claude",
-      "tier": 0,
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOa0NKUEZaay1lVElwME1uRUpVT2V4TWo2cFNhNmFJb0lvdG5WaUwyZU9xYklJaFp1YjN4dmJ0UWhBa0tURmltS2ZycTJ6amhxWnFXZzNnU1FvQ0JBTEhndWxaS1N0Qm1fTURmcjc3b3lzNXdIbHI3cGpGYXVCQjNQNHd1ejc4MVp4SUIzVjBmYll5dlpMVE5aSmxjQTVyb3I1T3VueXVhazEyeVZrdXctUjNZamVCOEFqZkt6NA?oc=5",
-      "words": [
-        "anthropic",
-        "claude",
-        "dictation",
-        "launches",
-        "openai",
-        "skydive",
-        "tool",
-        "unveils"
-      ]
-    },
-    {
-      "at": "2026-12-17T20:31:53.904578+00:00",
-      "handle": "News: Global chips",
-      "headline": "Nvidia proposes new revenue-sharing terms to cloud providers",
-      "tier": 0,
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQNFBuUlZBanYyazdCU0ZSbjJrUXprWFdPQnE1c3RLZTZJYVczMnpWY0l0dXpIbWFiUVcxNHFMTC1XMFJSTzRiMlBWWUxpVlFiaDNXbzVUZ01Ja09oN250VXNlbXNlbUdveHg1d1BjRTY0aTB3dDNUR21CcnkwTFpHcHYtY2Z6Ymt2ZDBDcjlJbm1CREVhNmgtUjdCQk81UldRdVhkMHh1NkdkTkJ4SDVrZQ?oc=5",
-      "words": [
-        "cloud",
-        "nvidia",
-        "proposes",
-        "providers",
-        "revenue",
-        "sharing",
-        "terms"
-      ]
-    },
     {
       "at": "2026-12-17T20:31:53.904578+00:00",
       "handle": "News: Big tech platforms",
@@ -7486,33 +7339,155 @@
         "wall",
         "worries"
       ]
+    },
+    {
+      "at": "2026-12-28T05:32:03.472455+00:00",
+      "handle": "News: Indian IT midcaps",
+      "headline": "Anjali Labtech lists at 50 percent premium over IPO price",
+      "tier": 0,
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNR3YwTkZHQTZoN3o2VGw0cV9QSHhLMWFKUWhVR1l2RjI5elFUa3NZUEFUWjFOSTNTY3RaYmlHMnZOM1g3SG9JQmVQZUV4X3RMYVQ0cF94Z2w3OUszT25GYUNBM0tnSW40X2lyZWRKMG9XVnpaRXJBQXJvNTRFTW9PVzl0c2F2LWVnS1BxeEdSejRNTGxUVW12ajd4ZnlpZG9HNlRXNXp4VkRDamR2bXpaaERvMnpKNDA0aGZDX0FXbktnWTFOT1ZzSmhGS0ZIZk1oVkHSAdcBQVVfeXFMUGd3VlI0QTc5TXY3ckdlZ0VkYi1PdEV4NmlBM1hrSnhBaHpsQWtsTFJDQWVpS013amVkcGQ2eEgxNjk2UDZYUzZBQlV6anh4a3JuOVUwNHpkOTNGNXZ5MW5CUmo5TWI5UDl2TmczYk5nVklDT0I0U2hib3NPWGw1X3pSODNwZzdsQUI3MkdCZ3FPamJzTUo2MUNIMnc4emk3YnlPRUJmM1ZFWmE2LWZPQnhfeWpQV2huRUt4ZHZneW9HMUt5ZldmaFIxbHlTbmt0V2gzaGhEaTA?oc=5",
+      "words": [
+        "anjali",
+        "debut",
+        "ipo",
+        "labtech",
+        "lists",
+        "makes",
+        "premium",
+        "price",
+        "stellar"
+      ]
+    },
+    {
+      "at": "2026-12-28T05:32:03.472455+00:00",
+      "handle": "News: Global AI",
+      "headline": "Anthropic turns off Claude Desktop feature after checking PC details",
+      "tier": 0,
+      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNT1lNWkhuNjJENm0yb29IRU5qTzBPWFlKZlFQUDBPRFgwempQMzNQck5LZ2x1dFhnSjVlZFhwdkNTSWZsNUhHQnNkNEhfUG9zcGlYaG1mOGljYWZ0WndlUVdYWkFnZ2w2TTlDa1FpUG95alp3QVFCU0dUTHFLSDNHUEVsWFMwSkt3by1jejlfOW1YSjcweklpNGRpa0hPc3QzVExtVU83bklPOFRPWWhFbW9BZlVTYkUtcThWaXFzeG83UzBQT3JpeVlCTWdab1NENC1OLWZaZHNXZVRKRHM3NHB3ejZfTmtYNDFj0gHwAUFVX3lxTE4wMmhaUzE2Um9jX1hQQm5zSzFUOUpvODZyUkhIdTZkS1ZqMmQ5aHU5b0VCc3ZVMWZsTVJ5M3hLY0szYmZaUzlhMmJjNThlSzQ3YkhJWGJDbEg5cDhUVU9wR3BWc21kNnBXSlJHZ0VLTXg4QUp2aHdjSWoydU9saXJ4VlU1M0ZjUE1lSDZHX1ZSRzFKTGtheEdaUGcxalpXWV9ZYWZoWXkxMWhfLVVXU3ZQSDJJX2p4MGhpbnJmNElfM0xtNHY3VFd5ekVQa3pCeFU4M2FnVXJJaDNuQWNDamdFb011NXozd29XTmpNZC1WLQ?oc=5",
+      "words": [
+        "130",
+        "anthropic",
+        "caught",
+        "checking",
+        "claude",
+        "desktop",
+        "details",
+        "now",
+        "off",
+        "secretly",
+        "turns"
+      ]
+    },
+    {
+      "at": "2026-12-28T05:32:03.472455+00:00",
+      "handle": "News: India AI deeptech",
+      "headline": "India sets sights on its first trillion-parameter AI model",
+      "tier": 0,
+      "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxORGdrNVl6ZGR4OFpxMUZqZzMxZ3dNc2ZaRm5KX3N3bnc4cS11OTlyRlB4al9EQVk4UzZNOUtIZlNTY1d2enhTeGs3eFlkQXlHRlBHSlN0SmwxUFJBM1BIa1JFWHZ2TV9GMWRYVHFxMUUtXzNhdjUtMER2d1VwLWo2WG96bWJXMjlPZVBBYkYzZnRpSUhVNDg0Y0xLdHFDdExSLWc3ZTZLRTdEVTZUUGpWckxmNVpVOGI4VkJsRWh1N0xOcHNqNUhDU1hlNFEwM25TUF85Rk9keG1naGZwMDN1cVU2cktrY09mQnB1Zm5SSXlBWEd3WDVzX2JxOUt4Sjd3RDNr0gGIAkFVX3lxTE5PSWtHRVU2eFUwS2dBUXNyNVhYY2lUSGZIc0VVNC1TZXd4eUNxb1dXM1lqXzRPcVFtV1Q1ZVBXdjg5eGUwY01pMUVGRkZPamNEaGhHZGsxSXFwTEZBRmRDUXlNZldETi1iZkZZZUFyTkRKdTBxeTdGRWxYRkQzTmZzZlJSZ29sdlA4VzI1VUMtNkhKaS1PbDhEaU4yaG95V2I1d3kyazl2b1dtUFhtWUwtZ0RwcE1uWjVrajRYb0dPcFlsa2Z6Q3ljOTQ1ZGlFd0RvOFFuelAzb2NoSmQ0VHBnVDg0QkV2QzUzWHB2aUt4NEhKc0Y4aHl1YTFHZW1lMXNES0p1ZXRHVg?oc=5",
+      "words": [
+        "back",
+        "centre",
+        "firms",
+        "first",
+        "least",
+        "looks",
+        "model",
+        "parameter",
+        "sets",
+        "sights",
+        "trillion",
+        "two"
+      ]
+    },
+    {
+      "at": "2026-12-28T05:32:03.472455+00:00",
+      "handle": "News: Global chips",
+      "headline": "L&T's Vyoma.AI launches Nvidia-backed AI computing platform in India",
+      "tier": 0,
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNQkl3SERPaFlFRTdleDE3NjBud2F3dWhrel9WQWFYVnNJclpKVE5DdWZqNnBUOWZtbENzanBvcndEbXllZFB6c2VzYU5PVldFOS1vQTdJanFsdkdSaW5FblB6TUhPZXp1NGtxaGFMbFZqTzNSMEZfeE1QVEFpQTVQX3g5dmZOTVRZaHJHbVJUMEx1Y2ZSeExKYThMeTZUQWVDcnFwb3hPRGhEMFpiYWlwTWFTekhzRzhqV18tTWNpUzNwTWc5NjF5SlBVONIB0AFBVV95cUxORmV2OHpOb01yNmRic1dQbGw2TnlQWUxfQUlIQjg2MXVXbVktYWVrZngzSjIxMnVjSWZVMTlYVmdTdTVOZjlOSUN1d2cyZFJLQ3hzZk5NNF9nM2JTekRBOHVTa193dU9SOF85M2x6NnA3S3JsdFdzU0dRbEdNNTl1VEs5X1NFVTNzZVBOWDFCUVFlWGwyX1ctOTdvTjNvcGc4T3NDRVU5eTBSejNuS0dpb090SmZMVUxlVy1lYUtfVmItdG5tdzlKZlJUS2xmWlZw?oc=5",
+      "words": [
+        "backed",
+        "computing",
+        "launches",
+        "nvidia",
+        "platform",
+        "vyoma"
+      ]
+    },
+    {
+      "at": "2026-12-28T05:32:03.472455+00:00",
+      "handle": "News: India telecom",
+      "headline": "Reliance Jio Defence plans 400 acre Bharat Propulsion Complex",
+      "tier": 0,
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNQzNoVXllSmRpYXdDSnFwRnhCRTdfdUtTZFI2WktOZzFlSTJOVDJRb3dMTjZoMzczVmlrbVlQQjNBSnhUVloxMWlsMW1VcVk3V3h2ZjI4ZFlLVXp5Q3N2eVM3ckFTT3JOYzdjZWhfcVEwT0Jnb1QzWFpiX1NXTFpURG5tMXVsTGljbnZaX1V6RU0zeWxubDlkb01OQm1Pbm5aQmg3N2Z1a3FTSzZqQTI0OFM0TTlSQTl1TG00WVM2SDdfVlpsazhCUU95emcxWk00emhIV0VlMNIB1wFBVV95cUxNQzNoVXllSmRpYXdDSnFwRnhCRTdfdUtTZFI2WktOZzFlSTJOVDJRb3dMTjZoMzczVmlrbVlQQjNBSnhUVloxMWlsMW1VcVk3V3h2ZjI4ZFlLVXp5Q3N2eVM3ckFTT3JOYzdjZWhfcVEwT0Jnb1QzWFpiX1NXTFpURG5tMXVsTGljbnZaX1V6RU0zeWxubDlkb01OQm1Pbm5aQmg3N2Z1a3FTSzZqQTI0OFM0TTlSQTl1TG00WVM2SDdfVlpsazhCUU95emcxWk00emhIV0VlMA?oc=5",
+      "words": [
+        "400",
+        "acre",
+        "andhra",
+        "bharat",
+        "complex",
+        "defence",
+        "jio",
+        "plans",
+        "pradesh",
+        "propulsion",
+        "reliance"
+      ]
+    },
+    {
+      "at": "2026-12-28T05:32:03.472455+00:00",
+      "handle": "News: Global AI",
+      "headline": "Anthropic engineer discusses ethical boundaries for AI autonomy",
+      "tier": 0,
+      "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNa1hLanFMV2x2SW45TFg2OFNGd2JfT2pjZUkwaXU5alp1QktZSXdjbk02WjRkMDM0eC1FTWQ2SkRockh6dHdLdk1YN1dBVVo2NWpXQ0xmMlVRNFZwNDA4TGlEbkU0V0YzYUFrY01QRE1NRlMyNThxdXJKMFFFaVJBNm5DZFNNdGRmNkNoM1NxUi14aUZZTzg4b2xZY25QX3V1ajEybGFZZGVKZ1dhWEM0WThNOUFEb3hQY01MQnJ4U1RUNlFicTNyZ2hIRVRpTy02czNnaTZXVFZqT25RX0NvcVRSdUNSZXVMTUlNTlM1S293Vk5UVjIw0gH3AUFVX3lxTE1rWEtqcUxXbHZJbjlMWDY4U0Z3Yl9PamNlSTBpdTlqWnVCS1lJd2NuTTZaNGQwMzR4LUVNZDZKRGhySHp0d0t2TVg3V0FVWjY1aldDTGYyVVE0VnA0MDhMaURuRTRXRjNhQWtjTVBETU1GUzI1OHF1ckowUUVpUkE2bkNkU010ZGY2Q2gzU3FSLXhpRllPODhvbFljblBfdXVqMTJsYVlkZUpnV2FYQzRZOE05QURveFBjTUxCcnhTVFQ2UWJxM3JnaEhFVGlPLTZzM2dpNldUVmpPblFfQ29xVFJ1Q1JldUxNSU1OUzVLb3dWTlRWMjA?oc=5",
+      "words": [
+        "allowed",
+        "anthropic",
+        "cases",
+        "claude",
+        "engineer",
+        "kill",
+        "license",
+        "should",
+        "some"
+      ]
+    },
+    {
+      "at": "2026-12-28T05:32:03.472455+00:00",
+      "handle": "News: Global AI",
+      "headline": "OpenAI introduces GPT-6.2 Cyber model for exploit detection",
+      "tier": 0,
+      "url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxPUkdWQUYyaGVBODdMczkwdmVDMGFZSUFmdUxnSUNQV0Y3cy1CNmNXWDAzclhDVkd2VlVQNTlnM3hZZ2hqT09MUk82c2NDM055SS1iS1FiTDFKcTRwZk1fZlBhQmRzd3VfOVlEcV83aWlVcy10Q3pldHV1cVM3TlhTZlhTczI4WWxBZnMwajU2VWxNYVBfQXQySWd5WlkzVFRYZDluemJxOGpwNFdmRjNBM0xpdHk0M3c5REVZbWFYdXpobjlxSkRCcm5lVGFKYnNmZHFOVWZCTnJuaGtYVU9DemE0WTB6aWxVSV9TZ0lua3ZpZDRzWWFKUDVGTk1rNFFMNFNwdzg3QkM0MjRmNmVycmIxT0tlZXZDVXfSAeMBQVVfeXFMUEU4NUxZc2tvaDJFT0ZsMFotOEU5RUhfOHpOWWlwTS1HQjYzdExIcFV1V29JY3FFSXYzcHBIekpsSVdtN21qSzdlY2NYdWtQeVNaTnpLT0otWlNwUHV1Sk1UeUgxbThObFBtdS0zTVRsQllGY0s0Rm5YNVQ1UWlFOVRJNmU5akRJeXF5d1ROSW5GNWNnTDFrRkpHZkFlaGE1cThmNUhUQ1hhMjRER2ZSbnpVOExUM2Fxc0VDOFFUbEFrYTJDckhENkYwYWpUZUNjNTNqdHNaTlVmLWFnakZqRGdfS0k?oc=5",
+      "words": [
+        "cyber",
+        "detection",
+        "exploit",
+        "gpt",
+        "introduces",
+        "model",
+        "openai"
+      ]
+    },
+    {
+      "at": "2026-12-28T05:32:03.472455+00:00",
+      "handle": "News: India fintech",
+      "headline": "Arrcus ArcOS powers NPCI data center network for UPI infrastructure",
+      "tier": 0,
+      "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxOZHdQdXdXaEtKN0ZmbXNLY2JoU2N6V1gtS2swVEhxdjkxcDVBSTBRd1lrOG82bVo4UDBmVm16TnhtOGxXWTI2WnBmcUV2WGtDQUFCWkxjUkJUN09SRi1qYWVMdDhneXpyNUNGcUZIeWxoLU9fazlCVjVma1dDQW00Y2k1MjJwYkNXQkJWUTdCa3NvRVVQMUtsVzFMQl82TFItQnRpMTliaEt1SmJoVkFpS29WNndnMlN1MThHYW5WdTdid3czZVdSM0JWU0xzWmQ2RE9IUkEzbk1lVGtSbVJhSXpEM0ZzQU1mZE5uT1FoN1Z6MUQ1WmthWDFMWUVCWmJQTWJvalVmTW5TS0nSAdQBQVVfeXFMTjJEeEhHcGVYazlPNmdZNzA4RWJBcGdoZDFKdlJzb3paSWRtSlhBYnhEdDFMRXlDNVZjaFBtSnZPcVpEREVyMjd1MEZTUWRGUzRjMHFZNDZEZm42OURMMVdjcWxOSElFcDhpNzlUMWxFU0UtcFNYU0NQZmlqay14b21jUUd3cFJ5ZHh2YzRVWjZKdGx4Y1BDZl9MWTRILW5jaU5HSDJmWURZWW5XbE4xX0otTm5TVzFVVjlzMTM1Y0lrTnNDN2dMSGZPRkU2RUZsY01yNXc?oc=5",
+      "words": [
+        "arcos",
+        "arrcus",
+        "center",
+        "data",
+        "network",
+        "npci",
+        "powers",
+        "upi"
+      ]
     }
   ],
   "bureau": {
     "alerted": [
-      {
-        "at": "2026-12-13T09:48:03.308421+00:00",
-        "handle": "Delhi Police press releases",
-        "headline": "Delhi Police arrests 41 in nationwide crackdown on 84 crore cyber fraud",
-        "tier": 1,
-        "url": "https://delhipolice.gov.in/Images/newpressrelease/29927_13%2012%2026%20IFSO%20NBFC%20%20CYBER%20FRAUDSTERS.pdf",
-        "words": [
-          "accused",
-          "against",
-          "all",
-          "arrests",
-          "cases",
-          "cyber",
-          "delhi",
-          "fraud",
-          "fraudst",
-          "frozen",
-          "ifso",
-          "involving",
-          "nationwide",
-          "nbfcs"
-        ]
-      },
       {
         "at": "2026-12-13T13:02:50.448153+00:00",
         "handle": "PIB Ministry of Defence",
@@ -16051,6 +16026,29 @@
           "sixth",
           "whole"
         ]
+      },
+      {
+        "at": "2026-12-28T05:39:00.084146+00:00",
+        "handle": "Parliament",
+        "headline": "Government lists Trade Marks and other intellectual property amendment bills in Rajya Sabha",
+        "tier": 1,
+        "url": "https://sansad.in/getFile/dms/fetch/890c52ed-209d-4eb8-a0fa-ca40a8ef7381?source=dsp2rs",
+        "words": [
+          "150",
+          "2026",
+          "agenda",
+          "article",
+          "bulletins",
+          "business",
+          "dec",
+          "december",
+          "gover",
+          "list",
+          "monday",
+          "parliament",
+          "rajya",
+          "sabha"
+        ]
       }
     ],
     "gazette_mark": 279103,
@@ -18061,11 +18059,9 @@
         "State: Telangana": "2026-12-28T05:23:03.208502+00:00"
       }
     },
-    "last_run": "2026-12-28T05:23:06.306996+00:00",
+    "last_run": "2026-12-28T05:39:00.135267+00:00",
     "pib_mark": 2355782,
     "seen": [
-      "feed:http://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64174",
-      "feed:http://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64172",
       "feed:http://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64175",
       "feed:http://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64170",
       "page:https://internal.imd.gov.in/press_release/20261103_pr_5463.pdf",
@@ -20612,6 +20608,7 @@
       "feed:https://www.telangana.gov.in/videos/2026/12/honble-cm-sri-a-revanth-reddy-participates-in-india-today-telangana-roundtable-on-the-road-ahead-for-telangana-in-hyderabad-2/",
       "feed:https://www.telangana.gov.in/videos/2026/12/%e0%b0%b9%e0%b1%88%e0%b0%a6%e0%b0%b0%e0%b0%be%e0%b0%ac%e0%b0%be%e0%b0%a6%e0%b1%8d%e0%b0%b2%e0%b1%8b%e0%b0%a8%e0%b0%bf-%e0%b0%97%e0%b0%9a%e0%b1%8d%e0%b0%9a%e0%b0%bf%e0%b0%ac%e0%b1%8c%e0%b0%b2-2/",
       "page:https://www.pmindia.gov.in/en/news_updates/pm-pays-tribute-to-bharat-ratna-mahamana-pandit-madan-mohan-malaviya-on-his-birth-anniversary",
+      "feed:https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64248",
       "page:https://irdai.gov.in/documents/37343/366347/%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A5%87%E0%A4%B8+%E0%A4%B5%E0%A4%BF%E0%A4%9C%E0%A5%8D%E0%A4%9E%E0%A4%AA%E0%A5%8D%E0%A4%A4%E0%A4%BF+-+%E0%A4%B2%E0%A5%8B%E0%A4%95+%E0%A4%AC%E0%A5%80%E0%A4%AE%E0%A4%BE+%E0%A4%B0%E0%A4%9C%E0%A4%BF%E0%A4%B8%E0%A5%8D%E0%A4%9F%E0%A5%8D%E0%A4%B0%E0%A5%80+%28%E0%A4%AA%E0%A5%80%E0%A4%86%E0%A4%88%E0%A4%86%E0%A4%B0%29+%E0%A4%AA%E0%A4%B0+%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%A4%E0%A4%BF%E0%A4%B8%E0%A5%82%E0%A4%9A%E0%A4%A8%E0%A4%BE+%28%E0%A4%AB%E0%A5%80%E0%A4%A1%E0%A4%AC%E0%A5%88%E0%A4%95%29+%E0%A4%95%E0%A5%87+%E0%A4%B8%E0%A4%82%E0%A4%AC%E0%A4%82%E0%A4%A7+%E0%A4%AE%E0%A5%87%E0%A4%82+%E0%A4%85%E0%A4%A8%E0%A5%81%E0%A4%B8%E0%A5%8D%E0%A4%AE%E0%A4%BE%E0%A4%B0%E0%A4%95+_+Press+Release+-+Reminder+on+Public+Insurance+Registry+%28PIR%29+Feedback.pdf/e8d45c02-062d-eaa2-4c6c-06c096b01a75",
       "page:https://irdai.gov.in/documents/37343/366347/%E0%A4%B5%E0%A4%BF%E0%A4%A4%E0%A4%B0%E0%A4%A3+%E0%A4%B8%E0%A5%81%E0%A4%A7%E0%A4%BE%E0%A4%B0%E0%A5%8B%E0%A4%82+%E0%A4%B8%E0%A4%82%E0%A4%AC%E0%A4%82%E0%A4%A7%E0%A5%80+%E0%A4%AA%E0%A4%B0%E0%A4%BE%E0%A4%AE%E0%A4%B0%E0%A5%8D%E0%A4%B6-%E0%A4%AA%E0%A4%A4%E0%A5%8D%E0%A4%B0+%E0%A4%AA%E0%A4%B0+%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%A4%E0%A4%BF%E0%A4%B8%E0%A5%82%E0%A4%9A%E0%A4%A8%E0%A4%BE+%28%E0%A4%AB%E0%A5%80%E0%A4%A1%E0%A4%AC%E0%A5%88%E0%A4%95%29+%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%B8%E0%A5%8D%E0%A4%A4%E0%A5%81%E0%A4%A4+%E0%A4%95%E0%A4%B0%E0%A4%A8%E0%A5%87+%E0%A4%95%E0%A5%87+%E0%A4%B2%E0%A4%BF%E0%A4%8F+%E0%A4%85%E0%A4%82%E0%A4%A4%E0%A4%BF%E0%A4%AE+%E0%A4%A4%E0%A4%BE%E0%A4%B0%E0%A5%80%E0%A4%96+%E0%A4%95%E0%A4%BE+31+%E0%A4%85%E0%A4%95%E0%A5%8D%E0%A4%A4%E0%A5%82%E0%A4%AC%E0%A4%B0+2026+%E0%A4%A4%E0%A4%95+%E0%A4%B8%E0%A4%AE%E0%A4%AF-%E0%A4%B5%E0%A4%BF%E0%A4%B8%E0%A5%8D%E0%A4%A4%E0%A4%BE%E0%A4%B0+_+Extension+of+Last+Date+for+Submission+of+Feedback+on+the+Consultation+Paper+on+Distribution+Reforms+till+31st+October+2026.pdf/3b80fbba-b3e6-937a-bd06-b1dbed936ed2",
       "page:https://irdai.gov.in/documents/37343/366347/%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A5%87%E0%A4%B8+%E0%A4%B5%E0%A4%BF%E0%A4%9C%E0%A5%8D%E0%A4%9E%E0%A4%AA%E0%A5%8D%E0%A4%A4%E0%A4%BF+-+%E0%A4%B8%E0%A4%A6%E0%A4%B8%E0%A5%8D%E0%A4%AF+%28%E0%A4%AC%E0%A5%80%E0%A4%AE%E0%A4%BE%E0%A4%82%E0%A4%95%E0%A4%95%29+%E0%A4%95%E0%A5%87+%E0%A4%B0%E0%A5%82%E0%A4%AA+%E0%A4%AE%E0%A5%87%E0%A4%82+%E0%A4%B6%E0%A5%8D%E0%A4%B0%E0%A5%80+%E0%A4%A6%E0%A4%BF%E0%A4%A8%E0%A5%87%E0%A4%B6+%E0%A4%AA%E0%A4%82%E0%A4%A4+%E0%A4%A6%E0%A5%8D%E0%A4%B5%E0%A4%BE%E0%A4%B0%E0%A4%BE+%E0%A4%95%E0%A4%BE%E0%A4%B0%E0%A5%8D%E0%A4%AF%E0%A4%AD%E0%A4%BE%E0%A4%B0+%E0%A4%97%E0%A5%8D%E0%A4%B0%E0%A4%B9%E0%A4%A3+_+Press+Release+-+Joining+of+Member+%28Actuary%29+-+Shri.+Dinesh+Pant.pdf/213483de-df84-0395-ac23-c276230ffd5e",
@@ -20686,7 +20683,6 @@
       "feed:https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13806&Mode=0",
       "feed:https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13807&Mode=0",
       "feed:https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13808&Mode=0",
-      "feed:https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64248",
       "feed:https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64249",
       "feed:https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64250",
       "feed:https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64251",
@@ -21063,11 +21059,13 @@
       "pib:2355777",
       "page:https://www.pmindia.gov.in/en/news_updates/pm-shares-a-sanskrit-subhashitam-underscoring-that-governance-and-policy-making-should-always-prioritise-public-good-over-personal-interest",
       "pib:2355782",
-      "page:https://www.pmindia.gov.in/en/news_updates/pm-condoles-loss-of-lives-in-a-mishap-in-kurnool-district-andhra-pradesh"
+      "page:https://www.pmindia.gov.in/en/news_updates/pm-condoles-loss-of-lives-in-a-mishap-in-kurnool-district-andhra-pradesh",
+      "watch:lob:RS|2026-12-28|Supplementary List of Business-1",
+      "feed:https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64258"
     ],
     "source_failures": {
       "State: Telangana": {
-        "count": 1
+        "count": 2
       }
     },
     "sources": [
@@ -21162,22 +21160,6 @@
     "nano-banana-pro-preview": "2026-12-08T05:20:02.404319+00:00"
   },
   "handled": [
-    "1797580855297",
-    "1797617293476",
-    "1797560839637",
-    "1797583704683",
-    "1797607972082",
-    "1797612240226",
-    "1797614678739",
-    "1797617210344",
-    "1797561358891",
-    "1797622456177",
-    "1797636222648",
-    "1797645703994",
-    "1797561969862",
-    "1797562892312",
-    "1797577564151",
-    "1797587858609",
     "1797604053130",
     "1797609360265",
     "1797631860108",
@@ -25677,23 +25659,34 @@
     "1798401421863",
     "1798412266682",
     "1798424041202",
-    "1798425083870",
     "1798426051632",
     "1798428935111",
     "1798429997386",
     "1798361957412",
     "1798381061663",
-    "1798386112377",
-    "1798387200303",
-    "1798393331229",
-    "1798400390529",
     "1798401919393",
-    "1798405635202",
     "1798424080023",
-    "1798430382242",
     "1798431237366",
     "1798431306143",
     "1798431574195",
+    "1798348589001",
+    "1798348782991",
+    "1798369492752",
+    "1798381146459",
+    "1798384272173",
+    "1798389660196",
+    "1798424400673",
+    "1798424457010",
+    "1798424775050",
+    "1798424775138",
+    "1798425009125",
+    "1798425505383",
+    "1798425837366",
+    "1798431668430",
+    "1798432157115",
+    "1798433644596",
+    "1798434104246",
+    "1798434110866",
     "1752163200631",
     "1752580800211",
     "1752753600530",
@@ -26897,8 +26890,6 @@
     "1798283489711",
     "1798283490130",
     "1798283492031",
-    "1798348589001",
-    "1798348782991",
     "1798351677143",
     "1798351759397",
     "1798352760587",
@@ -26920,7 +26911,6 @@
     "1798368744700",
     "1798368883721",
     "1798368896792",
-    "1798369492752",
     "1798371003509",
     "1798372684338",
     "1798374106248",
@@ -26930,22 +26920,22 @@
     "1798378980138",
     "1798380311190",
     "1798380327403",
-    "1798381146459",
     "1798381560947",
     "1798381581126",
     "1798381740957",
     "1798383031229",
-    "1798384272173",
     "1798385413956",
+    "1798386112377",
+    "1798387200303",
     "1798387227960",
     "1798389173756",
     "1798389356329",
     "1798389540382",
     "1798389600285",
-    "1798389660196",
     "1798390676906",
     "1798390736240",
     "1798392420838",
+    "1798393331229",
     "1798393419523",
     "1798393481822",
     "1798393519334",
@@ -26954,9 +26944,11 @@
     "1798397465511",
     "1798397940050",
     "1798398052062",
+    "1798400390529",
     "1798402543383",
     "1798403220923",
     "1798404180100",
+    "1798405635202",
     "1798409700185",
     "1798410391478",
     "1798410408290",
@@ -26985,24 +26977,18 @@
     "1798424160747",
     "1798424178892",
     "1798424214905",
-    "1798424400673",
-    "1798424457010",
     "1798424637474",
-    "1798424775050",
-    "1798424775138",
-    "1798425009125",
     "1798425022405",
     "1798425029125",
     "1798425033716",
     "1798425034628",
     "1798425060327",
+    "1798425083870",
     "1798425275737",
     "1798425413670",
-    "1798425505383",
     "1798425506767",
     "1798425768304",
     "1798425804011",
-    "1798425837366",
     "1798426051868",
     "1798426806420",
     "1798426912403",
@@ -27017,20 +27003,22 @@
     "1798429058396",
     "1798429508099",
     "1798429718041",
+    "1798429837488",
     "1798429860661",
     "1798429965992",
     "1798430136468",
     "1798430143497",
+    "1798430382242",
     "1798430543312",
     "1798430640111",
     "1798430855295",
     "1798431120687",
     "1798431368975",
     "1798431390498",
-    "1798431668430",
+    "1798431680722",
     "1798431970004",
     "1798432098158",
-    "1798432157115",
+    "1798432157512",
     "1798432221620",
     "1798432252730",
     "1798432564776",
@@ -27040,17 +27028,27 @@
     "1798433302186",
     "1798433444528",
     "1798433561682",
-    "1798433644596",
+    "1798433564908",
     "1798433728283",
     "1798433729294",
     "1798433764958",
+    "1798434011246",
     "1798434074509",
     "1798434093736",
-    "1798434104246",
-    "1798434110866",
+    "1798434134844",
     "1798434163788",
+    "1798434225596",
     "1798434405669",
     "1798434701373",
+    "1798434720673",
+    "1798435075345",
+    "1798435075568",
+    "1798435077524",
+    "1798435168116",
+    "1798435202010",
+    "1798435338861",
+    "1798435445313",
+    "1798435659987",
     "1798444800081",
     "1798444800724",
     "2344201",
@@ -27163,8 +27161,8 @@
     "2355646",
     "2355669"
   ],
-  "last_digest_hour": "2026-12-28T10",
-  "last_success": "2026-12-28T05:16:27.911801+00:00",
+  "last_digest_hour": "2026-12-28T11",
+  "last_success": "2026-12-28T05:32:03.558977+00:00",
   "national": {
     "alerted": [
       {
@@ -37876,10 +37874,9 @@
         "State: Telangana": "2026-12-28T05:21:20.425321+00:00"
       }
     },
-    "last_run": "2026-12-28T05:21:27.206210+00:00",
+    "last_run": "2026-12-28T05:37:12.901768+00:00",
     "pib_mark": 2355782,
     "seen": [
-      "pib:2348778",
       "pib:2348807",
       "pib:2348809",
       "pib:2348812",
@@ -40878,7 +40875,8 @@
       "pib:2355777",
       "page:https://www.pmindia.gov.in/en/news_updates/pm-shares-a-sanskrit-subhashitam-underscoring-that-governance-and-policy-making-should-always-prioritise-public-good-over-personal-interest",
       "pib:2355782",
-      "page:https://www.pmindia.gov.in/en/news_updates/pm-condoles-loss-of-lives-in-a-mishap-in-kurnool-district-andhra-pradesh"
+      "page:https://www.pmindia.gov.in/en/news_updates/pm-condoles-loss-of-lives-in-a-mishap-in-kurnool-district-andhra-pradesh",
+      "watch:lob:RS|2026-12-28|Supplementary List of Business-1"
     ],
     "source_failures": {
       "NPCI": {
@@ -40886,7 +40884,7 @@
         "until": "2026-12-28T07:47:51.162615+00:00"
       },
       "State: Telangana": {
-        "count": 1
+        "count": 2
       }
     },
     "sources": [
@@ -40945,116 +40943,7 @@
       "site: WTO"
     ]
   },
-  "news_queue": [
-    {
-      "headline": "Anjali Labtech lists at 50 percent premium over IPO price",
-      "post": {
-        "created_at": "2026-12-28T04:30:21+00:00",
-        "handle": "News: Indian IT midcaps",
-        "id": "1798432221620",
-        "is_reply": false,
-        "is_repost": false,
-        "likes": 0,
-        "origin": "Business Standard",
-        "reposts": 0,
-        "text": "Anjali Labtech makes stellar debut, lists at 50% premium over IPO price",
-        "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNR3YwTkZHQTZoN3o2VGw0cV9QSHhLMWFKUWhVR1l2RjI5elFUa3NZUEFUWjFOSTNTY3RaYmlHMnZOM1g3SG9JQmVQZUV4X3RMYVQ0cF94Z2w3OUszT25GYUNBM0tnSW40X2lyZWRKMG9XVnpaRXJBQXJvNTRFTW9PVzl0c2F2LWVnS1BxeEdSejRNTGxUVW12ajd4ZnlpZG9HNlRXNXp4VkRDamR2bXpaaERvMnpKNDA0aGZDX0FXbktnWTFOT1ZzSmhGS0ZIZk1oVkHSAdcBQVVfeXFMUGd3VlI0QTc5TXY3ckdlZ0VkYi1PdEV4NmlBM1hrSnhBaHpsQWtsTFJDQWVpS013amVkcGQ2eEgxNjk2UDZYUzZBQlV6anh4a3JuOVUwNHpkOTNGNXZ5MW5CUmo5TWI5UDl2TmczYk5nVklDT0I0U2hib3NPWGw1X3pSODNwZzdsQUI3MkdCZ3FPamJzTUo2MUNIMnc4emk3YnlPRUJmM1ZFWmE2LWZPQnhfeWpQV2huRUt4ZHZneW9HMUt5ZldmaFIxbHlTbmt0V2gzaGhEaTA?oc=5"
-      },
-      "queued_at": "2026-12-28T04:46:24.343614+00:00",
-      "score": 8.0,
-      "why": "IPO filings and listings are explicitly targeted for alerts."
-    },
-    {
-      "headline": "Anthropic turns off Claude Desktop feature after checking PC details",
-      "post": {
-        "created_at": "2026-12-28T04:55:29+00:00",
-        "handle": "News: Global AI",
-        "id": "1798433729294",
-        "is_reply": false,
-        "is_repost": false,
-        "likes": 0,
-        "origin": "India Today",
-        "reposts": 0,
-        "text": "Anthropic caught secretly checking 130 PC details on Claude Desktop and now turns it off",
-        "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNT1lNWkhuNjJENm0yb29IRU5qTzBPWFlKZlFQUDBPRFgwempQMzNQck5LZ2x1dFhnSjVlZFhwdkNTSWZsNUhHQnNkNEhfUG9zcGlYaG1mOGljYWZ0WndlUVdYWkFnZ2w2TTlDa1FpUG95alp3QVFCU0dUTHFLSDNHUEVsWFMwSkt3by1jejlfOW1YSjcweklpNGRpa0hPc3QzVExtVU83bklPOFRPWWhFbW9BZlVTYkUtcThWaXFzeG83UzBQT3JpeVlCTWdab1NENC1OLWZaZHNXZVRKRHM3NHB3ejZfTmtYNDFj0gHwAUFVX3lxTE4wMmhaUzE2Um9jX1hQQm5zSzFUOUpvODZyUkhIdTZkS1ZqMmQ5aHU5b0VCc3ZVMWZsTVJ5M3hLY0szYmZaUzlhMmJjNThlSzQ3YkhJWGJDbEg5cDhUVU9wR3BWc21kNnBXSlJHZ0VLTXg4QUp2aHdjSWoydU9saXJ4VlU1M0ZjUE1lSDZHX1ZSRzFKTGtheEdaUGcxalpXWV9ZYWZoWXkxMWhfLVVXU3ZQSDJJX2p4MGhpbnJmNElfM0xtNHY3VFd5ekVQa3pCeFU4M2FnVXJJaDNuQWNDamdFb011NXozd29XTmpNZC1WLQ?oc=5"
-      },
-      "queued_at": "2026-12-28T05:01:58.003517+00:00",
-      "score": 8.0,
-      "why": "A major AI safety and privacy disclosure by Anthropic regarding its desktop application."
-    },
-    {
-      "headline": "L&T's Vyoma.AI launches Nvidia-backed AI computing platform in India",
-      "post": {
-        "created_at": "2026-12-28T04:44:47+00:00",
-        "handle": "News: Global chips",
-        "id": "1798433087604",
-        "is_reply": false,
-        "is_repost": false,
-        "likes": 0,
-        "origin": "Business Standard",
-        "reposts": 0,
-        "text": "L&T's Vyoma.AI launches Nvidia-backed AI computing platform in India",
-        "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNQkl3SERPaFlFRTdleDE3NjBud2F3dWhrel9WQWFYVnNJclpKVE5DdWZqNnBUOWZtbENzanBvcndEbXllZFB6c2VzYU5PVldFOS1vQTdJanFsdkdSaW5FblB6TUhPZXp1NGtxaGFMbFZqTzNSMEZfeE1QVEFpQTVQX3g5dmZOTVRZaHJHbVJUMEx1Y2ZSeExKYThMeTZUQWVDcnFwb3hPRGhEMFpiYWlwTWFTekhzRzhqV18tTWNpUzNwTWc5NjF5SlBVONIB0AFBVV95cUxORmV2OHpOb01yNmRic1dQbGw2TnlQWUxfQUlIQjg2MXVXbVktYWVrZngzSjIxMnVjSWZVMTlYVmdTdTVOZjlOSUN1d2cyZFJLQ3hzZk5NNF9nM2JTekRBOHVTa193dU9SOF85M2x6NnA3S3JsdFdzU0dRbEdNNTl1VEs5X1NFVTNzZVBOWDFCUVFlWGwyX1ctOTdvTjNvcGc4T3NDRVU5eTBSejNuS0dpb090SmZMVUxlVy1lYUtfVmItdG5tdzlKZlJUS2xmWlZw?oc=5"
-      },
-      "queued_at": "2026-12-28T05:01:58.003517+00:00",
-      "score": 7.0,
-      "why": "A significant local AI platform launch backed by Nvidia and an Indian engineering major counts as a core wire story."
-    },
-    {
-      "headline": "India sets sights on its first trillion-parameter AI model",
-      "post": {
-        "created_at": "2026-12-28T04:56:04+00:00",
-        "handle": "News: India AI deeptech",
-        "id": "1798433764958",
-        "is_reply": false,
-        "is_repost": false,
-        "likes": 0,
-        "origin": "Moneycontrol",
-        "reposts": 0,
-        "text": "India sets sights on its first trillion-parameter AI model, Centre looks to back at least two firms",
-        "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxORGdrNVl6ZGR4OFpxMUZqZzMxZ3dNc2ZaRm5KX3N3bnc4cS11OTlyRlB4al9EQVk4UzZNOUtIZlNTY1d2enhTeGs3eFlkQXlHRlBHSlN0SmwxUFJBM1BIa1JFWHZ2TV9GMWRYVHFxMUUtXzNhdjUtMER2d1VwLWo2WG96bWJXMjlPZVBBYkYzZnRpSUhVNDg0Y0xLdHFDdExSLWc3ZTZLRTdEVTZUUGpWckxmNVpVOGI4VkJsRWh1N0xOcHNqNUhDU1hlNFEwM25TUF85Rk9keG1naGZwMDN1cVU2cktrY09mQnB1Zm5SSXlBWEd3WDVzX2JxOUt4Sjd3RDNr0gGIAkFVX3lxTE5PSWtHRVU2eFUwS2dBUXNyNVhYY2lUSGZIc0VVNC1TZXd4eUNxb1dXM1lqXzRPcVFtV1Q1ZVBXdjg5eGUwY01pMUVGRkZPamNEaGhHZGsxSXFwTEZBRmRDUXlNZldETi1iZkZZZUFyTkRKdTBxeTdGRWxYRkQzTmZzZlJSZ29sdlA4VzI1VUMtNkhKaS1PbDhEaU4yaG95V2I1d3kyazl2b1dtUFhtWUwtZ0RwcE1uWjVrajRYb0dPcFlsa2Z6Q3ljOTQ1ZGlFd0RvOFFuelAzb2NoSmQ0VHBnVDg0QkV2QzUzWHB2aUt4NEhKc0Y4aHl1YTFHZW1lMXNES0p1ZXRHVg?oc=5"
-      },
-      "queued_at": "2026-12-28T05:16:27.819040+00:00",
-      "score": 8.0,
-      "why": "Government policy and funding initiative for domestic large-scale artificial intelligence models."
-    },
-    {
-      "headline": "Reliance Jio Defence plans 400 acre Bharat Propulsion Complex",
-      "post": {
-        "created_at": "2026-12-28T04:55:28+00:00",
-        "handle": "News: India telecom",
-        "id": "1798433728283",
-        "is_reply": false,
-        "is_repost": false,
-        "likes": 0,
-        "origin": "Moneycontrol",
-        "reposts": 0,
-        "text": "Reliance Jio Defence plans 400 acre Bharat Propulsion Complex in Andhra Pradesh",
-        "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNQzNoVXllSmRpYXdDSnFwRnhCRTdfdUtTZFI2WktOZzFlSTJOVDJRb3dMTjZoMzczVmlrbVlQQjNBSnhUVloxMWlsMW1VcVk3V3h2ZjI4ZFlLVXp5Q3N2eVM3ckFTT3JOYzdjZWhfcVEwT0Jnb1QzWFpiX1NXTFpURG5tMXVsTGljbnZaX1V6RU0zeWxubDlkb01OQm1Pbm5aQmg3N2Z1a3FTSzZqQTI0OFM0TTlSQTl1TG00WVM2SDdfVlpsazhCUU95emcxWk00emhIV0VlMNIB1wFBVV95cUxNQzNoVXllSmRpYXdDSnFwRnhCRTdfdUtTZFI2WktOZzFlSTJOVDJRb3dMTjZoMzczVmlrbVlQQjNBSnhUVloxMWlsMW1VcVk3V3h2ZjI4ZFlLVXp5Q3N2eVM3ckFTT3JOYzdjZWhfcVEwT0Jnb1QzWFpiX1NXTFpURG5tMXVsTGljbnZaX1V6RU0zeWxubDlkb01OQm1Pbm5aQmg3N2Z1a3FTSzZqQTI0OFM0TTlSQTl1TG00WVM2SDdfVlpsazhCUU95emcxWk00emhIV0VlMA?oc=5"
-      },
-      "queued_at": "2026-12-28T05:16:27.819040+00:00",
-      "score": 7.0,
-      "why": "Major capex commitment and new manufacturing project by a major Indian company in the defence sector."
-    },
-    {
-      "headline": "Anthropic engineer discusses ethical boundaries for AI autonomy",
-      "post": {
-        "created_at": "2026-12-28T05:02:43+00:00",
-        "handle": "News: Global AI",
-        "id": "1798434163788",
-        "is_reply": false,
-        "is_repost": false,
-        "likes": 0,
-        "origin": "India Today",
-        "reposts": 0,
-        "text": "License to kill for AI? Anthropic engineer says Claude should be allowed to kill in some cases",
-        "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNa1hLanFMV2x2SW45TFg2OFNGd2JfT2pjZUkwaXU5alp1QktZSXdjbk02WjRkMDM0eC1FTWQ2SkRockh6dHdLdk1YN1dBVVo2NWpXQ0xmMlVRNFZwNDA4TGlEbkU0V0YzYUFrY01QRE1NRlMyNThxdXJKMFFFaVJBNm5DZFNNdGRmNkNoM1NxUi14aUZZTzg4b2xZY25QX3V1ajEybGFZZGVKZ1dhWEM0WThNOUFEb3hQY01MQnJ4U1RUNlFicTNyZ2hIRVRpTy02czNnaTZXVFZqT25RX0NvcVRSdUNSZXVMTUlNTlM1S293Vk5UVjIw0gH3AUFVX3lxTE1rWEtqcUxXbHZJbjlMWDY4U0Z3Yl9PamNlSTBpdTlqWnVCS1lJd2NuTTZaNGQwMzR4LUVNZDZKRGhySHp0d0t2TVg3V0FVWjY1aldDTGYyVVE0VnA0MDhMaURuRTRXRjNhQWtjTVBETU1GUzI1OHF1ckowUUVpUkE2bkNkU010ZGY2Q2gzU3FSLXhpRllPODhvbFljblBfdXVqMTJsYVlkZUpnV2FYQzRZOE05QURveFBjTUxCcnhTVFQ2UWJxM3JnaEhFVGlPLTZzM2dpNldUVmpPblFfQ29xVFJ1Q1JldUxNSU1OUzVLb3dWTlRWMjA?oc=5"
-      },
-      "queued_at": "2026-12-28T05:16:27.819040+00:00",
-      "score": 7.0,
-      "why": "Disclosures and safety debates surrounding AI capabilities from a major AI firm."
-    }
-  ],
+  "news_queue": [],
   "page_links": {
     "Airtel": {
       "https://www.airtel.in/press-release/01-2016/airtel-expands-its-4g-footprint-across-15-towns-in-punjab-for-mobile-customers": "2026-09-17T07:46:50.716356+00:00",
@@ -42366,19 +42255,19 @@
     "microsoft service status": 1797260489873,
     "mistral ai": 1797940842600,
     "naukri": 1798017000592,
-    "news: big tech platforms": 1798429860661,
-    "news: consumer internet india": 1798434110866,
-    "news: global ai": 1798434405669,
-    "news: global chips": 1798434093736,
+    "news: big tech platforms": 1798435075345,
+    "news: consumer internet india": 1798435659987,
+    "news: global ai": 1798435077524,
+    "news: global chips": 1798435075568,
     "news: global it services": 1798426806420,
     "news: india ai deeptech": 1798433764958,
-    "news: india edtech gaming": 1798400390529,
-    "news: india fintech": 1798429718041,
+    "news: india edtech gaming": 1798434134844,
+    "news: india fintech": 1798435445313,
     "news: india semiconductors": 1798424775050,
-    "news: india tech policy": 1798424457010,
-    "news: india telecom": 1798433728283,
-    "news: indian it majors": 1798433644596,
-    "news: indian it midcaps": 1798434701373,
+    "news: india tech policy": 1798435202010,
+    "news: india telecom": 1798435338861,
+    "news: indian it majors": 1798434225596,
+    "news: indian it midcaps": 1798435168116,
     "news: pib releases": 1790159940641,
     "news: tech leaders": 1798433302186,
     "nvidia": 1797267657467,
@@ -42408,7 +42297,7 @@
   },
   "source_health": {
     "down": {
-      "News: India edtech gaming": "2026-12-28T05:16:23.199331+00:00"
+      "REG NPCI": "2026-12-28T05:31:52.474182+00:00"
     }
   },
   "starlink_faq": {
@@ -56596,7 +56485,7 @@
         ]
       }
     },
-    "at": "2026-12-28T10:53:53.756171+05:30",
+    "at": "2026-12-28T11:09:49.384640+05:30",
     "missing": {},
     "pending": []
   },
@@ -56626,7 +56515,7 @@
       "e-Gazette - MHA extraordinary",
       "e-Gazette - MeitY"
     ],
-    "last_server_run": "2026-12-28T05:16:29.195916+00:00",
+    "last_server_run": "2026-12-28T05:32:04.928886+00:00",
     "pages": {
       "https://www.enforcementdirectorate.gov.in/performance/performance-summary/": {
         "checked": "2026-12-28T05:05:54.300421+00:00",
@@ -60246,7 +60135,8 @@
       "lob:LS|2026-12-28|Revised List of Business",
       "papers:LS|2026-12-28|Papers To Be Laid",
       "lob:RS|2026-12-28|List of Business",
-      "papers:RS|2026-12-28|Papers To Be Laid"
+      "papers:RS|2026-12-28|Papers To Be Laid",
+      "lob:RS|2026-12-28|Supplementary List of Business-1"
     ]
   },
   "x_test": {
@@ -71635,23 +71525,8 @@
     ],
     "gazette_scanned": [],
     "health": {},
-    "last_run": "2026-12-28T05:21:37.443422+00:00",
+    "last_run": "2026-12-28T05:37:27.575515+00:00",
     "seen": [
-      "x:2136060146250084669",
-      "x:2136060247513194805",
-      "x:2136060623423427060",
-      "x:2136060727505105077",
-      "x:2136060801316499850",
-      "x:2136061555133575428",
-      "x:2136061836571361367",
-      "x:2136062242257097091",
-      "x:2136062430937755921",
-      "x:2136062672223486036",
-      "x:2136062675780259914",
-      "x:2136062950272319729",
-      "x:2136063352896204997",
-      "x:2136063584061059371",
-      "x:2136063683369533836",
       "x:2136063754102345917",
       "x:2136063942787310074",
       "x:2136064249520918560",
@@ -74636,7 +74511,22 @@
       "x:2137416439078551941",
       "x:2137416970987577635",
       "x:2137417209605722345",
-      "x:2137417747483234533"
+      "x:2137417747483234533",
+      "x:2137418045413109858",
+      "x:2137418590923936089",
+      "x:2137419195482804665",
+      "x:2137419213749023119",
+      "x:2137419598849032446",
+      "x:2137419626489479591",
+      "x:2137419691710976373",
+      "x:2137420131852828888",
+      "x:2137420511663771724",
+      "x:2137420585101828470",
+      "x:2137420858042036560",
+      "x:2137420970411671697",
+      "x:2137421293633073510",
+      "x:2137421487292457151",
+      "x:2137421623947071782"
     ],
     "source_failures": {},
     "sources": []
