@@ -1,6 +1,6 @@
 {
   "ai_last_fail": "2026-12-27T08:31:49.260322+00:00",
-  "ai_last_ok": "2026-12-28T19:03:44.227276+00:00",
+  "ai_last_ok": "2026-12-28T19:19:36.378284+00:00",
   "alerted": [
     {
       "at": "2026-12-18T10:31:55.726152+00:00",
@@ -18090,7 +18090,7 @@
         "State: Telangana": "2026-12-28T05:23:03.208502+00:00"
       }
     },
-    "last_run": "2026-12-28T19:03:54.505037+00:00",
+    "last_run": "2026-12-28T19:18:08.059642+00:00",
     "pib_mark": 2356289,
     "seen": [
       "mea:41738",
@@ -21192,9 +21192,6 @@
     "nano-banana-pro-preview": "2026-12-08T05:20:02.404319+00:00"
   },
   "handled": [
-    "1797668100491",
-    "1797687060535",
-    "1797698820004",
     "1797724189595",
     "1797668939242",
     "1797669004585",
@@ -25632,7 +25629,6 @@
     "1798469895574",
     "1798470000283",
     "1798396201604",
-    "1798431187769",
     "1798434104246",
     "1798435240673",
     "1798438155220",
@@ -25653,38 +25649,21 @@
     "1798458612441",
     "1798467654010",
     "1798480098963",
-    "1798050747305",
-    "1798103382254",
-    "1798104846985",
-    "1798111522861",
     "1798397465511",
-    "1798429718041",
-    "1798430175571",
-    "1798430215322",
     "1798430591305",
-    "1798434627741",
-    "1798439647457",
-    "1798439679965",
-    "1798440288582",
-    "1798442467880",
-    "1798442653089",
-    "1798442814971",
-    "1798443424149",
-    "1798443829830",
-    "1798445760790",
-    "1798448463218",
-    "1798449923473",
     "1798452420702",
     "1798454462990",
     "1798455669474",
-    "1798457002979",
-    "1798457591411",
-    "1798465146230",
-    "1798472040783",
     "1798472696016",
-    "1798474724837",
-    "1798476297142",
-    "1798480098463",
+    "1793107207312",
+    "1794239870107",
+    "1795517725437",
+    "1795753481976",
+    "1796286609745",
+    "1796818498050",
+    "1798446563682",
+    "1798478360147",
+    "1798479331142",
     "1752163200631",
     "1752580800211",
     "1752753600530",
@@ -26324,7 +26303,6 @@
     "1793082675043",
     "1793106953845",
     "1793107200481",
-    "1793107207312",
     "1793116800705",
     "1793116898043",
     "1793116898363",
@@ -26401,7 +26379,6 @@
     "1794211200808",
     "1794229200376",
     "1794232837223",
-    "1794239870107",
     "1794246926161",
     "1794251750119",
     "1794253907243",
@@ -26484,7 +26461,6 @@
     "1795469400465",
     "1795471200053",
     "1795510844914",
-    "1795517725437",
     "1795521304123",
     "1795525673591",
     "1795534799727",
@@ -26497,7 +26473,6 @@
     "1795680621267",
     "1795683602638",
     "1795726800304",
-    "1795753481976",
     "1796025600772",
     "1796040018835",
     "1796043551975",
@@ -26562,7 +26537,6 @@
     "1796284800182",
     "1796284800237",
     "1796284800803",
-    "1796286609745",
     "1796288519005",
     "1796295581545",
     "1796299200056",
@@ -26615,7 +26589,6 @@
     "1796806800465",
     "1796810400441",
     "1796815500983",
-    "1796818498050",
     "1796821200905",
     "1796823116921",
     "1796824855248",
@@ -26848,9 +26821,12 @@
     "1798023944294",
     "1798035539211",
     "1798043689134",
+    "1798050747305",
     "1798091155578",
     "1798099200005",
     "1798100293698",
+    "1798103382254",
+    "1798104846985",
     "1798106992613",
     "1798107076371",
     "1798107105031",
@@ -26859,6 +26835,7 @@
     "1798108849304",
     "1798108974254",
     "1798109748869",
+    "1798111522861",
     "1798111759696",
     "1798115051688",
     "1798115776040",
@@ -26895,9 +26872,13 @@
     "1798429058396",
     "1798429078868",
     "1798429508099",
+    "1798429718041",
     "1798429837874",
     "1798429927224",
+    "1798430175571",
+    "1798430215322",
     "1798431120687",
+    "1798431187769",
     "1798431390498",
     "1798431582520",
     "1798431970004",
@@ -26911,6 +26892,7 @@
     "1798434011246",
     "1798434074509",
     "1798434134844",
+    "1798434627741",
     "1798434701373",
     "1798434720673",
     "1798435118596",
@@ -26932,37 +26914,47 @@
     "1798439116695",
     "1798439144783",
     "1798439160602",
+    "1798439647457",
+    "1798439679965",
     "1798440058227",
     "1798440096049",
     "1798440176219",
+    "1798440288582",
     "1798440720876",
     "1798440914731",
     "1798441053010",
     "1798441336576",
     "1798441600195",
     "1798442149074",
+    "1798442467880",
+    "1798442653089",
+    "1798442814971",
     "1798443134726",
+    "1798443424149",
     "1798443552675",
     "1798443603642",
+    "1798443829830",
     "1798443832375",
     "1798443840029",
     "1798444140540",
     "1798444800081",
     "1798444800724",
     "1798445391636",
+    "1798445760790",
     "1798445919872",
     "1798445980386",
     "1798446017512",
     "1798446546914",
     "1798446551902",
     "1798446560459",
-    "1798446563682",
     "1798446672064",
     "1798447020707",
     "1798447045162",
     "1798447178788",
     "1798448222335",
+    "1798448463218",
     "1798449118307",
+    "1798449923473",
     "1798450031145",
     "1798450045738",
     "1798450141448",
@@ -26989,6 +26981,8 @@
     "1798455386210",
     "1798455833292",
     "1798456800167",
+    "1798457002979",
+    "1798457591411",
     "1798457848426",
     "1798458553002",
     "1798459233630",
@@ -27016,6 +27010,7 @@
     "1798464170248",
     "1798464190792",
     "1798464465700",
+    "1798465146230",
     "1798465440869",
     "1798465560807",
     "1798465586200",
@@ -27046,6 +27041,7 @@
     "1798471636390",
     "1798471800065",
     "1798471908672",
+    "1798472040783",
     "1798472522671",
     "1798472551647",
     "1798473098121",
@@ -27055,28 +27051,32 @@
     "1798474188942",
     "1798474260290",
     "1798474657196",
+    "1798474724837",
     "1798475100056",
     "1798475134312",
     "1798475134973",
     "1798475460561",
     "1798475613218",
     "1798475980008",
+    "1798476297142",
     "1798476720322",
     "1798477161398",
+    "1798477359677",
     "1798477397195",
     "1798477454987",
     "1798478166022",
-    "1798478360147",
     "1798478493010",
     "1798478599787",
     "1798478608160",
     "1798478760342",
-    "1798479331142",
+    "1798479749147",
     "1798480040554",
+    "1798480098463",
     "1798480905969",
     "1798481048238",
     "1798482760656",
     "1798483445432",
+    "1798483704632",
     "2344201",
     "2344284",
     "2344307",
@@ -27194,7 +27194,7 @@
     "2356039"
   ],
   "last_digest_hour": "2026-12-29T00",
-  "last_success": "2026-12-28T19:02:14.813003+00:00",
+  "last_success": "2026-12-28T19:16:39.572861+00:00",
   "national": {
     "alerted": [
       {
@@ -37883,10 +37883,11 @@
     ],
     "health": {
       "down": {
+        "NPCI": "2026-12-28T19:17:52.003883+00:00",
         "State: Telangana": "2026-12-28T05:21:20.425321+00:00"
       }
     },
-    "last_run": "2026-12-28T19:03:30.631443+00:00",
+    "last_run": "2026-12-28T19:17:52.949908+00:00",
     "pib_mark": 2356289,
     "seen": [
       "pib:2349283",
@@ -40891,6 +40892,9 @@
       "watch:papers:RS|2026-12-29|Papers To Be Laid"
     ],
     "source_failures": {
+      "NPCI": {
+        "count": 1
+      },
       "State: Telangana": {
         "count": 5,
         "until": "2026-12-29T00:03:10.778232+00:00"
@@ -40952,7 +40956,26 @@
       "site: WTO"
     ]
   },
-  "news_queue": [],
+  "news_queue": [
+    {
+      "headline": "Info Edge reports cybersecurity incidents at Jeevansathi and Zwayam",
+      "post": {
+        "created_at": "2026-12-28T18:48:24+00:00",
+        "handle": "News: India edtech gaming",
+        "id": "1798483704632",
+        "is_reply": false,
+        "is_repost": false,
+        "likes": 0,
+        "origin": "The Economic Times",
+        "reposts": 0,
+        "text": "Info Edge flags cybersecurity incidents at Jeevansathi, Zwayam; Naukri unaffected",
+        "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOc0h4ekd5WXJnUnViR1FhdTNYekp3Si1SSkdGWXlONmdueV9ldElNT1plMUxFQW9FYVdFZnRlemV4S2VrSVJ1RC1iMUVhOTFQbl95ZHVpVG1aamFkcTN4ZVZydUxuRm4tSlJiRGpPQWYtT0pZYUVXZWE5TERxMnBFOWhvY2ZvZ3pOTUh5ODU5VDJvbmxhU3ZjMEh3MU41ZzZTUWQzSjZGaWtDNEN5WjJsR19QLXdVWFltYm13eUhoZGhPZ0FaQkN2U0p6a3B6ZFlGQkFxWkpFYmZvcGFoY19yTXdScldnLWNTX2VFLTB2Y9IB6AFBVV95cUxQM3FGNy05SkxnQjg5SnhjZWdTWXBuWi0tQTJDRWg2ajh3Uzc5YXRESllQaFFUVkJhSk5hT1o2QzdjU0FsSWFfY1M5aUlrRzQzTDljZFhIcWFqV2U2SGdmeG9PRkdZdnJmWUZQZ09hWGNQVVcyUWtiS2ktU213MzFEaF9rZ2JtcFRSdnlOQnNpT3ZDbmstSENNR1VVMUU1MzRDNkk2SlJQVFRvSlJ2XzJNWU8zV09VM2QwUlRHR2ZvYTJYSG9NZzNOc3Nqel9WMVJ3MVdRbXVZYzJnMjItdkRwTjJhUXhIN3Zk?oc=5"
+      },
+      "queued_at": "2026-12-28T19:16:39.511270+00:00",
+      "score": 7.0,
+      "why": "A cybersecurity incident at major internet platforms is a filable story."
+    }
+  ],
   "page_links": {
     "Airtel": {
       "https://www.airtel.in/press-release/01-2016/airtel-expands-its-4g-footprint-across-15-towns-in-punjab-for-mobile-customers": "2026-09-17T07:46:50.716356+00:00",
@@ -42255,17 +42278,17 @@
     "mistral ai": 1797940842600,
     "naukri": 1798017000592,
     "news: big tech platforms": 1798480040554,
-    "news: consumer internet india": 1798472551647,
+    "news: consumer internet india": 1798477359677,
     "news: global ai": 1798483445432,
     "news: global chips": 1798479331142,
     "news: global it services": 1798471098230,
     "news: india ai deeptech": 1798453474843,
-    "news: india edtech gaming": 1798467374399,
+    "news: india edtech gaming": 1798483704632,
     "news: india fintech": 1798480098963,
     "news: india semiconductors": 1798478608676,
     "news: india tech policy": 1798478493010,
     "news: india telecom": 1798482760656,
-    "news: indian it majors": 1798472522671,
+    "news: indian it majors": 1798478599787,
     "news: indian it midcaps": 1798470398722,
     "news: pib releases": 1790159940641,
     "news: tech leaders": 1798474260290,
@@ -42297,7 +42320,7 @@
   "source_health": {
     "down": {
       "Naukri": "2026-12-28T18:16:37.117721+00:00",
-      "News: India fintech": "2026-12-28T19:02:09.379316+00:00"
+      "REG NPCI": "2026-12-28T19:16:34.176018+00:00"
     }
   },
   "starlink_faq": {
@@ -45086,8 +45109,9 @@
           "Download for iOS",
           "Download for Android",
           "Select a Location",
-          "Starlink works best with a clear view of the sky.",
-          "A partial view is often enough.",
+          "Starlink must be installed outside with a clear view of the sky.",
+          "It will not work reliably indoors, in a window, or under a roof, porch, or other cover.",
+          "Trees, walls, and roofs between the Starlink and the sky can cause outages.",
           "Your Starlink needs a clear view of the sky so it can stay connected with satellites as they move overhead.",
           "Starlink switches between satellites.",
           "Some obstructions may not be noticeable.",
@@ -45101,7 +45125,7 @@
           "Do not place the dish beside a wall or other structure that blocks the sky.",
           "Do not install under a covered outdoor area.",
           "A roof, pole, or wall mount is fine when the dish sits above the obstruction and the field of view stays clear.",
-          "Consider an elevated install (for example, on a pedestal, post, or rooftop) as the height improves the chances of clearing nearby obstructions."
+          "Consider an elevated install (such as on a pedestal, post, or rooftop) as the height improves the chances of clearing nearby obstructions."
         ]
       },
       "40c295f6-ad85-f70d-781d-1aecc4214223": {
@@ -46837,9 +46861,12 @@
         "s": [
           "Starlink works best with a clear view of the sky.",
           "A partial view is often enough.",
-          "Many customers find that a permanent mount in an elevated location, like a roof or pole, provides the best installation and service.",
-          "A wall mount is fine when the dish sits above the wall and the field of view stays clear.",
-          "Do not place the dish beside a wall or under a cover that blocks the sky.",
+          "Starlink must be installed outside.",
+          "It will not work reliably indoors, in a window, or under a roof, porch, or other cover.",
+          "Trees, walls, and roofs between Starlink and the sky can cause outages.",
+          "Many customers find that a permanent mount in an elevated location, such as a roof or pole, provides the best installation and service.",
+          "A wall mount is fine when Starlink sits above the wall and the field of view stays clear.",
+          "Do not place Starlink beside a wall or under a cover that blocks the sky.",
           "Click here to learn how to permanently install Starlink, which is recommended for best performance, cable protection and long-term reliability.",
           "Additional mounts and accessories are available for purchase on the Starlink Shop once your Starlink Kit is ready to ship."
         ]
@@ -55017,25 +55044,21 @@
       "d79d6c7f-b871-78fb-8083-a11f41b45eeb": {
         "q": "How do obstructions affect my Starlink connection?",
         "s": [
-          "Starlink is built to deliver reliable high-speed internet, even when a customer's view of the sky is not perfect.",
-          "Trees, buildings, and other obstacles can temporarily block the connection to a given satellite.",
-          "A brief satellite switch is often not noticed.",
-          "An obstruction that stays in the field of view can still cause intermittent outages, dropped packets, and lower speeds.",
-          "Starlink works best with a clear view of the sky.",
-          "A partial view is often enough.",
-          "A given user terminal in the United States, for example, has tens of satellites in view, providing diversity to route traffic via a satellite with a stable and unobstructed connection.",
-          "Starlink terminals automatically switch between satellites in real time to address any degradation in the link.",
-          "This happens both proactively, for fixed installs, and reactively, for mobile terminals and unpredicted issues.",
-          "As a Starlink terminal communicates with satellites overhead, it continuously learns where the blockages are.",
-          "With this information, it can proactively select the best and most stable connection.",
-          "These proactive satellite switches occur many times per minute, and a brief switch is often not noticed.",
-          "With Starlink's low-Earth-orbit satellites moving across the sky, that switching is a natural part of the system.",
-          "For obstructions that move, such as those a mobile terminal encounters, the system switches in tens to hundreds of milliseconds so the connection can stay stable.",
-          "The dynamic nature of Starlink, combined with the many paths for the system to route traffic, provides a high degree of resiliency in obstructed and changing environments.",
-          "Starlink measures uptime at a 10 Hz rate from every terminal and reports any outage at 100 ms and above in the app.",
-          "As we continue to improve our software systems and launch more satellites, Starlink becomes even more robust.",
-          "With a denser satellite network, and increasingly advanced algorithms, our system has more paths to route around obstacles, making service more resilient, even in challenging environments.",
-          "Learn about Starlink beam switching here."
+          "Starlink works best with a clear view of the sky, though a partial view is often enough.",
+          "Starlink must be installed outside.",
+          "It will not work reliably indoors, in a window, or under a roof, porch, or other cover.",
+          "Trees, buildings, walls, roofs, and other obstacles between Starlink and the sky can temporarily block the connection to a given satellite.",
+          "An obstruction that stays in the field of view can cause intermittent outages, dropped packets, and lower speeds.",
+          "Starlink is built to deliver reliable high-speed internet, even when your view of the sky is not perfect.",
+          "In places such as the United States, a Starlink has tens of satellites in view.",
+          "It automatically switches between satellites in real time to find a stable and unobstructed connection.",
+          "This happens both proactively, for fixed installs, and reactively, for mobile use and unpredicted issues.",
+          "As your starlink.communicates with satellites overhead, it continuously learns where the blockages are, so it can select the best and most stable connection.",
+          "These switches happen many times per minute, and a brief switch is often not noticed.",
+          "For obstructions that move, such as those you pass while using Starlink on the move, the system switches in tens to hundreds of milliseconds so the connection can stay stable.",
+          "Starlink measures uptime at a 10 Hz rate and reports any outage of 100 ms and above in the Starlink app.",
+          "As we launch more satellites and improve our software, Starlink has more paths to route around obstacles, making service more resilient, even in challenging environments.",
+          "Learn about Starlink beam switching."
         ]
       },
       "d7ab4380-e486-7185-d293-7abc9bd82230": {
@@ -56482,7 +56505,7 @@
         ]
       }
     },
-    "at": "2026-12-29T00:34:45.941136+05:30",
+    "at": "2026-12-29T00:48:55.951480+05:30",
     "missing": {},
     "pending": [
       {
@@ -56492,6 +56515,30 @@
         "title": "Starlink changed a Help Centre answer: What are the differences between Starlink V4 and Starlink V5?",
         "until": "2026-12-29T22:36:15.176848+05:30",
         "url": "https://starlink.com/support/article/5465736f-fa8d-3ac1-dd3a-7a259d12fa8d"
+      },
+      {
+        "date": "2026-12-29",
+        "detail": "In Enterprise > Enterprise: Installation. Now says: \u201cStarlink must be installed outside with a clear view of the sky.\u201d \u201cIt will not work reliably indoors, in a window, or under a roof, porch, or other cover.\u201d \u201cTrees, walls, and roofs between the Starlink and the sky can cause outages.\u201d \u201cConsider an elevated install (such as on a pedestal, post, or rooftop) as the height improves the chances of clearing nearby obstructions.\u201d | No longer says: \u201cStarlink works best with a clear view of the sky.\u201d \u201cA partial view is often enough.\u201d \u201cConsider an elevated install (for example, on a pedestal, post, or rooftop) as the height improves the chances of clearing nearby obstructions.\u201d",
+        "key": "starlink-faq:f3d7930dafb4add1",
+        "title": "Starlink changed a Help Centre answer: Prepare for Install and Select a Location",
+        "until": "2026-12-30T00:48:55.951480+05:30",
+        "url": "https://starlink.com/support/article/3fbaf3ce-31f8-9f69-389f-3f1a120dd81d"
+      },
+      {
+        "date": "2026-12-29",
+        "detail": "In Setup & Install > Obstructions. Now says: \u201cStarlink works best with a clear view of the sky, though a partial view is often enough.\u201d \u201cStarlink must be installed outside.\u201d \u201cIt will not work reliably indoors, in a window, or under a roof, porch, or other cover.\u201d \u201cTrees, buildings, walls, roofs, and other obstacles between Starlink and the sky can temporarily block the connection to a given satellite.\u201d \u201cAn obstruction that stays in the field of view can cause intermittent outages, dropped packets, and lower speeds.\u201d \u201cStarlink is built to deliver reliable high-speed internet, even when your view of the sky is not perfect.\u201d \u201cIn places such as the United States, a Starlink has tens of satellites in view.\u201d \u201cIt automatically switches between satellites in real time to find a stable and unobstructed connection.\u201d \u201cThis happens both proactively, for fixed installs, and reactively, for mobile use and unpredicted issues.\u201d \u201cAs your starlink.communicates with satellites overhead, it continuously learns where the blockages are, so it can select the best and most stable connection.\u201d \u201cThese switches happen many times per minute, and a brief switch is often not noticed.\u201d \u201cFor obstructions that move, such as those you pass while using Starlink on the move, the system switches in tens to hundreds of milliseconds so the connection can stay stable.\u201d \u201cStarlink measures uptime at a 10 Hz rate and reports any outage of 100 ms and above in the Starlink app.\u201d \u201cAs we launch more satellites and improve",
+        "key": "starlink-faq:d823d1354541a2af",
+        "title": "Starlink changed a Help Centre answer: How do obstructions affect my Starlink connection?",
+        "until": "2026-12-30T00:48:55.951480+05:30",
+        "url": "https://starlink.com/support/article/d79d6c7f-b871-78fb-8083-a11f41b45eeb"
+      },
+      {
+        "date": "2026-12-29",
+        "detail": "In Setup & Install > General Install Guidance. Now says: \u201cStarlink must be installed outside.\u201d \u201cIt will not work reliably indoors, in a window, or under a roof, porch, or other cover.\u201d \u201cTrees, walls, and roofs between Starlink and the sky can cause outages.\u201d \u201cMany customers find that a permanent mount in an elevated location, such as a roof or pole, provides the best installation and service.\u201d \u201cA wall mount is fine when Starlink sits above the wall and the field of view stays clear.\u201d \u201cDo not place Starlink beside a wall or under a cover that blocks the sky.\u201d | No longer says: \u201cMany customers find that a permanent mount in an elevated location, like a roof or pole, provides the best installation and service.\u201d \u201cA wall mount is fine when the dish sits above the wall and the field of view stays clear.\u201d \u201cDo not place the dish beside a wall or under a cover that blocks the sky.\u201d",
+        "key": "starlink-faq:9eed4ec1db30d9e4",
+        "title": "Starlink changed a Help Centre answer: Where should I install my Starlink?",
+        "until": "2026-12-30T00:48:55.951480+05:30",
+        "url": "https://starlink.com/support/article/5aec169f-4cbb-72a1-60eb-14a49cbd2858"
       }
     ]
   },
@@ -56514,7 +56561,7 @@
       "e-Gazette - MHA extraordinary",
       "e-Gazette - MeitY"
     ],
-    "last_server_run": "2026-12-28T19:02:16.054777+00:00",
+    "last_server_run": "2026-12-28T19:16:40.759704+00:00",
     "pages": {
       "https://www.enforcementdirectorate.gov.in/performance/performance-summary/": {
         "checked": "2026-12-28T18:18:14.404926+00:00",
@@ -71662,11 +71709,8 @@
     ],
     "gazette_scanned": [],
     "health": {},
-    "last_run": "2026-12-28T19:03:45.377109+00:00",
+    "last_run": "2026-12-28T19:17:59.680336+00:00",
     "seen": [
-      "x:2136331935052161089",
-      "x:2136332539711381553",
-      "x:2136332665305600499",
       "x:2136332721198895613",
       "x:2136332929756545030",
       "x:2136333206664474628",
@@ -74663,7 +74707,10 @@
       "x:",
       "x:2137621737206657087",
       "x:2137623377330507866",
-      "x:2137624176534135099"
+      "x:2137624176534135099",
+      "x:2137624322357489855",
+      "x:2137624763870929021",
+      "x:2137626162100949078"
     ],
     "source_failures": {},
     "sources": []
