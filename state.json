@@ -1,25 +1,7 @@
 {
   "ai_last_fail": "2026-12-27T08:31:49.260322+00:00",
-  "ai_last_ok": "2026-12-28T21:16:38.912002+00:00",
+  "ai_last_ok": "2026-12-28T21:36:17.712674+00:00",
   "alerted": [
-    {
-      "at": "2026-12-18T10:31:55.726152+00:00",
-      "handle": "News: India semiconductors",
-      "headline": "Govt to co-invest in chip startups under Semicon 2.0",
-      "tier": 0,
-      "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNU0hTU1BVUHIzM0dwSmhpRjZ5TkxXaEM3dnBtUXlSWmpTQ29kWXpqdUc5YnhxemI2NGNZOGREU3hMb3RINXRvZEFqSEZVM1YyOFZRY2xwOFBOcXI3LXBPX3JVaW55Um5OX1Q2cWhHQWU3Mmh5VUJkTzFDdWRxM2M5VkZNSjhRLS1qbG5YS3l6M00yNDhNODVSX28wQ0hNS2ZZZnloWWZJaDRjeWVucWZGZXM0VDBGM2szN1ZQNjI3azN0V2JOeVJJMHNMUEMyeG1VWjhLN2V6ZjUySzJveWFpVEk2T2p2MnZ1WUJ5MkZlMzJSRmJ4RkVOMnFXTHPSAYICQVVfeXFMTjg2OFBSTndzMThZVmlZbXFIbkIxUHlrYVZPa1c5VmNmdzF1Z0dCNWN2bmRDMHMyRlJyb2Q1dFhwYmtsejhKWU00d1poTkE0Ukt2ZFhUem5OOU1hcUF4SUJMN2FXdDhoeWNqTmZaSVFWWTBzVUNKYXNERHJ2bmJXa0V0M2lzc0hUVnROZHZGMmU5Yko4VDR1MlotWkdKay05MGZZMmZVeEJXZ0NQQ0lKRFJzaGFQUmpGMW5KeE9rNlFHMjZMdUZsVHJ6Nnd0WktLeGh6R3pLSmM3MGQ4X29iY0RLem81LUhmVFRRYi1GR1hGeTZmQ2t3NUc0WVlZdlV0LWJR?oc=5",
-      "words": [
-        "capital",
-        "chip",
-        "firms",
-        "govt",
-        "invest",
-        "semicon",
-        "startups",
-        "under",
-        "venture"
-      ]
-    },
     {
       "at": "2026-12-18T10:31:55.726152+00:00",
       "handle": "News: India semiconductors",
@@ -7520,33 +7502,26 @@
         "unaffected",
         "zwayam"
       ]
+    },
+    {
+      "at": "2026-12-28T21:31:56.890266+00:00",
+      "handle": "News: India tech policy",
+      "headline": "Banks seek MeitY cybersecurity support following recent wave of attacks",
+      "tier": 0,
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxObUF3MXE2RTlRV2RWa3ZWczFkU054VmpESDl6ak5KbU9NYm5zTlBDX0RaMWFnV09YOE54c3hxMHhLMkZjTk1IbjduQzIzX1pFUlB3WHYwZkY0VFd6S0gtUEJYc0ZqSzhmQzl6bWNESzJjZGN6SmpUZEpRNVFMT1RsT0Z4ZjNQTVNzM1VYcFRCeHRaQmcxUF85dDZWZWVuWGllOXo2b3pYdzJuQ3FxNmljcVVLMWdSOFZMb0c5cXNLUTBnck1nR1NIWENHX03SAcwBQVVfeXFMTm1BdzFxNkU5UVdkVmt2VnMxZFNOeFZqREg5empOSm1PTWJuc05QQ19EWjFhZ1dPWDhOeHN4cTB4SzJGY05NSG43bkMyM19aRVJQd1h2MGZGNFRXektILVBCWHNGaks4ZkM5em1jREsyY2RjekpqVGRKUTVRTE9UbE9GeGYzUE1TczNVWHBUQnh0WkJnMVBfOXQ2VmVlblhpZTl6Nm96WHcybkNxcTZpY3FVSzFnUjhWTG9HOXFzS1EwZ3JNZ0dTSFhDR19N?oc=5",
+      "words": [
+        "attacks",
+        "banks",
+        "cybersecurity",
+        "meity",
+        "spate",
+        "support",
+        "turn"
+      ]
     }
   ],
   "bureau": {
     "alerted": [
-      {
-        "at": "2026-12-15T06:39:50.774224+00:00",
-        "handle": "Gazette Ministry of Commerce and Industry",
-        "headline": "Government exempts certain European countries from rice export inspection certificate till April",
-        "tier": 1,
-        "url": "https://egazette.gov.in/WriteReadData/2026/278782.pdf",
-        "words": [
-          "1006",
-          "2022",
-          "amendment",
-          "commerce",
-          "condition",
-          "export",
-          "extraordinary",
-          "gazette",
-          "hsn",
-          "industry",
-          "itc",
-          "ministry",
-          "policy",
-          "regarding"
-        ]
-      },
       {
         "at": "2026-12-15T07:35:06.405102+00:00",
         "handle": "Gazette Ministry of Commerce and Industry",
@@ -16081,6 +16056,29 @@
           "quest",
           "sabha"
         ]
+      },
+      {
+        "at": "2026-12-28T21:34:21.627585+00:00",
+        "handle": "Parliament",
+        "headline": "Lok Sabha discusses National Highways Amendment Bill regarding land compensation appeals",
+        "tier": 1,
+        "url": "https://sansad.in/getFile/dms/fetch/ee83433e-e1fd-46a7-90ba-27fa869ea47e?source=dsp2",
+        "words": [
+          "2026",
+          "agenda",
+          "answers",
+          "article",
+          "bulletins",
+          "debates",
+          "dec",
+          "lok",
+          "members",
+          "only",
+          "other",
+          "parliament",
+          "proceedings",
+          "publication"
+        ]
       }
     ],
     "gazette_mark": 279122,
@@ -18091,10 +18089,9 @@
         "State: Telangana": "2026-12-28T05:23:03.208502+00:00"
       }
     },
-    "last_run": "2026-12-28T21:18:56.976960+00:00",
+    "last_run": "2026-12-28T21:34:21.689455+00:00",
     "pib_mark": 2356289,
     "seen": [
-      "page:https://www.pmindia.gov.in/en/news_updates/india-czech-republic-joint-statement",
       "page:https://www.pmindia.gov.in/en/news_updates/pm-meets-with-prime-minister-of-the-czech-republic",
       "page:https://www.pmindia.gov.in/en/news_updates/pm-pays-homage-to-mahakavi-subramania-bharati-on-his-jayanti",
       "page:https://www.pmindia.gov.in/en/news_updates/pm-congratulates-mr-gadi-eisenkot-on-becoming-the-prime-minister-of-israel",
@@ -21093,7 +21090,8 @@
       "watch:lob:RS|2026-12-29|Revised List of Business",
       "watch:papers:RS|2026-12-29|Papers To Be Laid",
       "watch:lob:LS|2026-12-29|Revised List of Business",
-      "watch:bulletin:LS|2026-12-28|Bulletin-I"
+      "watch:bulletin:LS|2026-12-28|Bulletin-I",
+      "watch:synopsis:LS|2026-12-28|Synopsis"
     ],
     "source_failures": {
       "State: Telangana": {
@@ -21193,7 +21191,6 @@
     "nano-banana-pro-preview": "2026-12-08T05:20:02.404319+00:00"
   },
   "handled": [
-    "1797676138247",
     "1797676920173",
     "1797692904389",
     "1797708840194",
@@ -25669,6 +25666,9 @@
     "1798475134973",
     "1798479141554",
     "1798486448238",
+    "1798452420702",
+    "1798461428022",
+    "1798462737953",
     "1752163200631",
     "1752580800211",
     "1752753600530",
@@ -26963,7 +26963,6 @@
     "1798450305727",
     "1798451340454",
     "1798451897880",
-    "1798452420702",
     "1798452804377",
     "1798452819618",
     "1798453192231",
@@ -26993,14 +26992,12 @@
     "1798460823847",
     "1798460846674",
     "1798461006851",
-    "1798461428022",
     "1798461484295",
     "1798461568648",
     "1798461668494",
     "1798461830168",
     "1798461900126",
     "1798462201069",
-    "1798462737953",
     "1798463002941",
     "1798463329325",
     "1798463395627",
@@ -27078,6 +27075,7 @@
     "1798489981266",
     "1798490096934",
     "1798491848238",
+    "1798492399887",
     "2344201",
     "2344284",
     "2344307",
@@ -27194,8 +27192,8 @@
     "2355951",
     "2356039"
   ],
-  "last_digest_hour": "2026-12-29T02",
-  "last_success": "2026-12-28T21:16:40.819771+00:00",
+  "last_digest_hour": "2026-12-29T03",
+  "last_success": "2026-12-28T21:31:56.958840+00:00",
   "national": {
     "alerted": [
       {
@@ -37888,10 +37886,9 @@
         "State: Telangana": "2026-12-28T05:21:20.425321+00:00"
       }
     },
-    "last_run": "2026-12-28T21:18:38.441728+00:00",
+    "last_run": "2026-12-28T21:34:03.453779+00:00",
     "pib_mark": 2356289,
     "seen": [
-      "pib:2349309",
       "pib:2349319",
       "pib:2349330",
       "pib:2349333",
@@ -40890,7 +40887,8 @@
       "watch:lob:LS|2026-12-29|List Of Business",
       "watch:papers:RS|2026-12-29|Papers To Be Laid",
       "watch:lob:LS|2026-12-29|Revised List of Business",
-      "watch:bulletin:LS|2026-12-28|Bulletin-I"
+      "watch:bulletin:LS|2026-12-28|Bulletin-I",
+      "watch:synopsis:LS|2026-12-28|Synopsis"
     ],
     "source_failures": {
       "NPCI": {
@@ -40958,26 +40956,7 @@
       "site: WTO"
     ]
   },
-  "news_queue": [
-    {
-      "headline": "Banks seek MeitY cybersecurity support following recent wave of attacks",
-      "post": {
-        "created_at": "2026-12-28T19:38:12+00:00",
-        "handle": "News: India tech policy",
-        "id": "1798486692222",
-        "is_reply": false,
-        "is_repost": false,
-        "likes": 0,
-        "origin": "Bfsi",
-        "reposts": 0,
-        "text": "Banks turn to MeitY for cybersecurity support amid spate of attacks",
-        "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxObUF3MXE2RTlRV2RWa3ZWczFkU054VmpESDl6ak5KbU9NYm5zTlBDX0RaMWFnV09YOE54c3hxMHhLMkZjTk1IbjduQzIzX1pFUlB3WHYwZkY0VFd6S0gtUEJYc0ZqSzhmQzl6bWNESzJjZGN6SmpUZEpRNVFMT1RsT0Z4ZjNQTVNzM1VYcFRCeHRaQmcxUF85dDZWZWVuWGllOXo2b3pYdzJuQ3FxNmljcVVLMWdSOFZMb0c5cXNLUTBnck1nR1NIWENHX03SAcwBQVVfeXFMTm1BdzFxNkU5UVdkVmt2VnMxZFNOeFZqREg5empOSm1PTWJuc05QQ19EWjFhZ1dPWDhOeHN4cTB4SzJGY05NSG43bkMyM19aRVJQd1h2MGZGNFRXektILVBCWHNGaks4ZkM5em1jREsyY2RjekpqVGRKUTVRTE9UbE9GeGYzUE1TczNVWHBUQnh0WkJnMVBfOXQ2VmVlblhpZTl6Nm96WHcybkNxcTZpY3FVSzFnUjhWTG9HOXFzS1EwZ3JNZ0dTSFhDR19N?oc=5"
-      },
-      "queued_at": "2026-12-28T21:16:40.758929+00:00",
-      "score": 7.0,
-      "why": "It reports a significant cybersecurity development involving multiple banks and MeitY."
-    }
-  ],
+  "news_queue": [],
   "page_links": {
     "Airtel": {
       "https://www.airtel.in/press-release/01-2016/airtel-expands-its-4g-footprint-across-15-towns-in-punjab-for-mobile-customers": "2026-09-17T07:46:50.716356+00:00",
@@ -42282,7 +42261,7 @@
     "news: big tech platforms": 1798489358149,
     "news: consumer internet india": 1798477359677,
     "news: global ai": 1798491848238,
-    "news: global chips": 1798484594328,
+    "news: global chips": 1798492399887,
     "news: global it services": 1798472221013,
     "news: india ai deeptech": 1798453474843,
     "news: india edtech gaming": 1798485237615,
@@ -56507,7 +56486,7 @@
         ]
       }
     },
-    "at": "2026-12-29T02:49:49.549450+05:30",
+    "at": "2026-12-29T03:05:25.546248+05:30",
     "missing": {},
     "pending": [
       {
@@ -56563,7 +56542,7 @@
       "e-Gazette - MHA extraordinary",
       "e-Gazette - MeitY"
     ],
-    "last_server_run": "2026-12-28T21:16:41.974253+00:00",
+    "last_server_run": "2026-12-28T21:31:58.189431+00:00",
     "pages": {
       "https://www.enforcementdirectorate.gov.in/performance/performance-summary/": {
         "checked": "2026-12-28T20:18:39.954579+00:00",
@@ -60239,7 +60218,8 @@
       "lob:RS|2026-12-29|Revised List of Business",
       "papers:RS|2026-12-29|Papers To Be Laid",
       "lob:LS|2026-12-29|Revised List of Business",
-      "bulletin:LS|2026-12-28|Bulletin-I"
+      "bulletin:LS|2026-12-28|Bulletin-I",
+      "synopsis:LS|2026-12-28|Synopsis"
     ]
   },
   "x_test": {
@@ -71713,9 +71693,8 @@
     ],
     "gazette_scanned": [],
     "health": {},
-    "last_run": "2026-12-28T21:18:40.900789+00:00",
+    "last_run": "2026-12-28T21:34:06.795159+00:00",
     "seen": [
-      "x:2136333617299403047",
       "x:2136333617962082780",
       "x:2136333763844145451",
       "x:2136333777437900803",
@@ -74714,7 +74693,8 @@
       "x:2137628905909657648",
       "x:2137634262149107896",
       "x:2137634273675158003",
-      "x:2137639737708138688"
+      "x:2137639737708138688",
+      "x:2137662818120016039"
     ],
     "source_failures": {},
     "sources": []
