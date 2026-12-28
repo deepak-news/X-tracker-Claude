@@ -1,37 +1,7 @@
 {
   "ai_last_fail": "2026-12-27T08:31:49.260322+00:00",
-  "ai_last_ok": "2026-12-28T13:18:18.265099+00:00",
+  "ai_last_ok": "2026-12-28T13:35:53.184659+00:00",
   "alerted": [
-    {
-      "at": "2026-12-18T07:31:50.183919+00:00",
-      "handle": "News: Global AI",
-      "headline": "Anthropic expands language support for Indian languages in Claude",
-      "tier": 0,
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQZG4yeXB2YTVwNEtDb1NjNHdFN0pHZVg2T2RDT25ET2plRjJFTUtSZWF6YmZDc3ozY292cWFZdE82bHZGYVRPRXA3ZG9scmlZUDQxS25pWHlNN1Z0WkFkR0lEZW8yRHB0V1JPSmFjS1lGYy01Tl9fZVJoOERCVUQ5WklpTVhQYTdRZ0RQa2tZTVd6QmxmY2Q3YnV0N3BvdEtIUm9jang2LW5PaktxUXZQNlBBRFBVcFMteXVNYXlQeWlzNHpmN2VNRNIBzgFBVV95cUxNSThSTDRpN056cHpoQ3hqYl9BOGJ6NC1SUGFwbW1RLTlhTjJWT1FrdGJMY1ozRG43SWtrSjY1TUtKTnVDZGluUUYxRER4MkVnWkhaY3JGUWZ4TU5PMktnYWhncWlmQ19ISEh5bmVZNlFwWWd2SmFSMHBjMkZKdEx3NHB0QmhmelB0cEx3SDVfaE1uZnlpTC1PTHdNdmdmOGZ3TzVhYTJhU3BRYXo1aXhsWkxJM1VrZGlMSkRxT2ZxbDhjUXp4Q0t1TUthOThXQQ?oc=5",
-      "words": [
-        "anthropic",
-        "bet",
-        "bigger",
-        "claude",
-        "languages",
-        "makes"
-      ]
-    },
-    {
-      "at": "2026-12-18T08:32:01.163607+00:00",
-      "handle": "News: India semiconductors",
-      "headline": "MediaTek invests in TYLsemi to support AI chiplet ecosystem",
-      "tier": 0,
-      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQOENQZ3g5c2pTUHg1SlFCTmZvbkp0Mzd6aGZUNkRTNmpfOWZOSmUtRVdCQTJJUmk0R3pWUk15cGJQTDJYekwyZmswNDdCWFlKcTVIenQ0MWVhOEpWRng5bzNoQ3BSaDVZYmVOU1NnLXBEaldfVUJRS1R1STBHZkM4d3FHMG9oT05TSVpqdl8xd3Y0MklDN3lTbTFicTM3c2kyUU9pTkRvUHMyTkNCQktISmJ3YUpZU2VRclhQVFNBWDBLbDNlczJnVklleFV1WlpxajdTQ0Z3ONIB3AFBVV95cUxOY3hDdWxaX1BJOEhObjBLQXUzWEJYQnJyRHkzc0hvMDNIRkJEYjgtclVVSENiWktvTDVLVWNpM3NYYmE3Vl9SdGNkRjhQbVI4bHN3ZTdaZEQ4SFFqdjdfR3BObEN6eDZfQnFLNFlaUi1DcDVHWDlWWHZrVlhURVlyTGlnT2JkOHl5aUxQbGpXYlNPajVvZ1VCWnNmMUpjTG0tU3NUU1YzcnU0cTg0WlJsay1taXZPQS1kT2RQaFhyLXZlVDdZa3A0UnhzTjRmNFVtc1VVNFE1YXJxS0xj?oc=5",
-      "words": [
-        "chiplet",
-        "ecosystem",
-        "invests",
-        "mediatek",
-        "support",
-        "tylsemi"
-      ]
-    },
     {
       "at": "2026-12-18T08:32:01.163607+00:00",
       "handle": "News: Global chips",
@@ -7499,33 +7469,52 @@
         "time",
         "without"
       ]
+    },
+    {
+      "at": "2026-12-28T13:32:03.279899+00:00",
+      "handle": "News: India tech policy",
+      "headline": "MeitY raises concerns over Meta automated content takedowns and sets timeline",
+      "tier": 0,
+      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNUlBodlIxTk9RaVpOb2Vfb0NrNTIzdmIyam50R0p2ajVSYWNrRjBweG12blREbXYwaU0yQkV0Qnpwd2tjSGdBX3Z4cVhuc2k3SFNIZFdzYXozWnU4UGhnaEIxbHd0R3FnT2pMQkdWa3QtUjN4UnlKYzg1TnR3Qkh0UlVoSy1kNHNHQ0NqUGp2RXRYVUVzX09WTEVMQ1NIaGNBOTlNcXVaNG14bFNzd0dpT2VwRmNDMzMzR3hfWDNJcDMtUFRtYXBWanRlQXpXTk1NaDVvTm16SEZWdFFsZmYydDNET2xmSHBvck9KTlN30gHyAUFVX3lxTE9fcmFBbUpqQ19uVkdSMjAtbnVmb25hVjN5aEZidmFzR09hS2xZZFpPX1pLVmlPbjJneHZjbFU3MkM2MVVKekVybjhpbHVSa1lZdHB6QkdqakpGUlNIOUx1NXRhcTdRUklWZXVydDBtRFdqeFB6bG56UjZ3WjBzMml2eVl6ZWxOa3lqTVhKektkaEtLUXpMcWE5V0EzV2doSnZTWVZEOVUxVncwV2RiUzVBeXhsMGFYLXdQZkNPWHhQY09aNXpneU1OM29uMzMxSW5VQ24xLXBMVzBMUVVqOEdLZ3RYT2k1YkVTTU04UzBsTFhB?oc=5",
+      "words": [
+        "automated",
+        "concerns",
+        "content",
+        "corrective",
+        "govt",
+        "measures",
+        "meity",
+        "metas",
+        "raises",
+        "set",
+        "sources",
+        "takedowns",
+        "timeline"
+      ]
+    },
+    {
+      "at": "2026-12-28T13:32:03.279899+00:00",
+      "handle": "News: India tech policy",
+      "headline": "MeitY examines Meta's 5.4 million India takedowns and seeks human review",
+      "tier": 0,
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOV0VuRkI4YW1fRkUzVzRKM2d1WHFteW44aXZCMzdwNTdoTFlpZndYUk9nV21YYmZxVk5FTGc3OFhxal9CdEN3c19heHlrYnhseFphWjBVVGR3UFNlRGtSS28wWmQ1Mm91TV83Rm5HX2dpYzdmY0xpeHY3bEtkdWVhYkZvdndNVFBHZExueWF5aHp0Y09rN1F1ZTB6R0VFTjdfbmZSQXBLMXVZeUd3c3RNQVJUay1RZEF2clRXY3Rwa3hfMjFuLUs4?oc=5",
+      "words": [
+        "govt",
+        "human",
+        "lakh",
+        "lens",
+        "meity",
+        "meta",
+        "review",
+        "seeks",
+        "sources",
+        "takedowns",
+        "under"
+      ]
     }
   ],
   "bureau": {
     "alerted": [
-      {
-        "at": "2026-12-14T14:18:37.068302+00:00",
-        "handle": "PIB Ministry of Finance",
-        "headline": "Finance Minister Nirmala Sitharaman chairs pre-budget consultations with states and union territories",
-        "tier": 1,
-        "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2349542",
-        "words": [
-          "affairs",
-          "budget",
-          "chairs",
-          "consultation",
-          "corporate",
-          "delhi",
-          "finance",
-          "legislature",
-          "meeting",
-          "minister",
-          "ministry",
-          "nirmala",
-          "pre",
-          "sitharaman"
-        ]
-      },
       {
         "at": "2026-12-14T15:52:10.976057+00:00",
         "handle": "PIB Ministry of Commerce & Industry",
@@ -16079,6 +16068,20 @@
           "passed",
           "provisions"
         ]
+      },
+      {
+        "at": "2026-12-28T13:33:46.388887+00:00",
+        "handle": "MEA statements",
+        "headline": "Statement on developments in Cuba",
+        "tier": 1,
+        "url": "https://www.mea.gov.in/speeches-statements?dtl/42119/Statement_on_developments_in_Cuba",
+        "words": [
+          "cuba",
+          "developments",
+          "mea",
+          "statement",
+          "statements"
+        ]
       }
     ],
     "gazette_mark": 279105,
@@ -18089,16 +18092,9 @@
         "State: Telangana": "2026-12-28T05:23:03.208502+00:00"
       }
     },
-    "last_run": "2026-12-28T13:18:21.920099+00:00",
-    "pib_mark": 2356088,
+    "last_run": "2026-12-28T13:33:46.390377+00:00",
+    "pib_mark": 2356100,
     "seen": [
-      "site:Delhi Police press releases|dp-press:12/12/2026 12:00:00 AM|ALERT BEAT STAFF OF PS NAND NAGRI ARRESTED ONE ACCUSED WITH 3,350 QUARTERS OF ILLICIT COUNTRY MADE LIQUOR.",
-      "site:Delhi Police press releases|dp-press:12/12/2026 12:00:00 AM|THEFT CASE WORKED OUT BY PS HARSH VIHAR THREE BURGLARS ARRESTED IN ANOTHER THEFT CASE.",
-      "certin:CIAD-2026-0059",
-      "site:Delhi Police press releases|dp-press:12/12/2026 12:00:00 AM|OUTER NORTH DISTRICT POLICE SUCCESSFULLY COMPLETES 15 DAYS NIDAR NARI, SELF DEFENCE PROGRAMME AT A VIDYALAYA, ALIPUR, STUDENTS ALSO TAKE PLEDGE UNDER NASHA NOT COOL 2.0 CAMPAIGN.",
-      "site:Delhi Police press releases|dp-press:12/12/2026 12:00:00 AM|AUTO LIFTING GANG BUSTED, 03 ACCUSED ARRESTED AND 05 STOLEN TWO WHEELERS ALONG WITH A COUNTRY MADE PISTOL RECOVERED BY THE STAFF OF PS SARAI ROHILLA, NORTH DISTRICT.",
-      "pib:2348661",
-      "pib:2348665",
       "pib:2348667",
       "pib:2348686",
       "pib:2348685",
@@ -20542,6 +20538,7 @@
       "feed:https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64260",
       "feed:https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64261",
       "mea:42021",
+      "mea:42030",
       "page:https://www.mha.gov.in/files/whats_new_documents/KGDPawrads_31102026_compressed.pdf",
       "page:https://www.mha.gov.in/files/whats_new_documents/AwardsrecomRD_10122026_compressed.pdf",
       "page:https://www.mha.gov.in/files/whats_new_documents/SecondmentPolice2_25112026_compressed.pdf",
@@ -20874,7 +20871,6 @@
       "mea:42026",
       "mea:42027",
       "mea:42029",
-      "mea:42030",
       "mea:42031",
       "mea:42032",
       "mea:42034",
@@ -21091,7 +21087,14 @@
       "mea:42118",
       "watch:bill:C|2026|The National Capital Territory of Delhi Laws (Special Provis|passed-rs",
       "pib:2356088",
-      "pib:2356087"
+      "pib:2356087",
+      "watch:bill:165|2026|THE UNION TERRITORY GOODS AND SERVICES TAX (AMENDMENT) BILL,|passed-rs",
+      "watch:bill:163|2026|THE CENTRAL GOODS AND SERVICES TAX (AMENDMENT) BILL, 2026|passed-rs",
+      "pib:2356100",
+      "watch:bulletin:LS|2026-12-28|Bulletin-II",
+      "mea:42119",
+      "watch:bill:164|2026|THE INTEGRATED GOODS AND SERVICES TAX (AMENDMENT) BILL, 2026|passed-rs",
+      "watch:bill:170|2026|THE APPROPRIATION (NO. 4) BILL, 2026|passed-rs"
     ],
     "source_failures": {
       "State: Telangana": {
@@ -21191,11 +21194,6 @@
     "nano-banana-pro-preview": "2026-12-08T05:20:02.404319+00:00"
   },
   "handled": [
-    "1797639976318",
-    "1797648405650",
-    "1797651164824",
-    "1797684312900",
-    "1797701632495",
     "1797622511240",
     "1797622566655",
     "1797622620800",
@@ -25596,7 +25594,6 @@
     "1798374106248",
     "1798397940050",
     "1798428393950",
-    "1798430640111",
     "1798447888510",
     "1798450380236",
     "1798450560492",
@@ -25617,7 +25614,6 @@
     "1798449994888",
     "1798453474843",
     "1798459321238",
-    "1798401919393",
     "1798430215322",
     "1798431187769",
     "1798438270444",
@@ -25630,7 +25626,6 @@
     "1798430618295",
     "1798437120721",
     "1798451876463",
-    "1798456492054",
     "1798461006168",
     "1798461180546",
     "1798381146459",
@@ -25642,6 +25637,17 @@
     "1798453345319",
     "1798456028251",
     "1798461448208",
+    "1798377465039",
+    "1798430591305",
+    "1798430700523",
+    "1798437382427",
+    "1798443655425",
+    "1798448646274",
+    "1798451071582",
+    "1798453345183",
+    "1798455324360",
+    "1798457553605",
+    "1798458895946",
     "1752163200631",
     "1752580800211",
     "1752753600530",
@@ -26841,7 +26847,6 @@
     "1798283489711",
     "1798283490130",
     "1798283492031",
-    "1798377465039",
     "1798378440671",
     "1798380327403",
     "1798381560947",
@@ -26860,6 +26865,7 @@
     "1798396201604",
     "1798397465511",
     "1798400390529",
+    "1798401919393",
     "1798402543383",
     "1798410348882",
     "1798410408290",
@@ -26896,8 +26902,7 @@
     "1798430175571",
     "1798430382242",
     "1798430403543",
-    "1798430591305",
-    "1798430700523",
+    "1798430640111",
     "1798431120687",
     "1798431390498",
     "1798431582520",
@@ -26932,7 +26937,6 @@
     "1798437141896",
     "1798437171887",
     "1798437260517",
-    "1798437382427",
     "1798437458458",
     "1798437536515",
     "1798437600540",
@@ -26971,7 +26975,6 @@
     "1798443424149",
     "1798443552675",
     "1798443603642",
-    "1798443655425",
     "1798443704574",
     "1798443829830",
     "1798443832375",
@@ -27000,7 +27003,6 @@
     "1798448210221",
     "1798448222335",
     "1798448463218",
-    "1798448646274",
     "1798449118307",
     "1798449135342",
     "1798449442973",
@@ -27011,7 +27013,6 @@
     "1798450318727",
     "1798450847258",
     "1798450959665",
-    "1798451071582",
     "1798451340454",
     "1798451863239",
     "1798451897880",
@@ -27026,7 +27027,6 @@
     "1798453192231",
     "1798453223995",
     "1798453250967",
-    "1798453345183",
     "1798453384846",
     "1798453393759",
     "1798453440549",
@@ -27040,27 +27040,27 @@
     "1798454954505",
     "1798455091876",
     "1798455255919",
-    "1798455324360",
     "1798455795420",
     "1798456028226",
     "1798456054510",
+    "1798456492054",
     "1798456794010",
     "1798456800167",
     "1798456879183",
     "1798457002979",
-    "1798457553605",
     "1798457591411",
     "1798457848426",
     "1798458280656",
     "1798458553002",
-    "1798458895946",
     "1798459213054",
     "1798459233630",
     "1798459659793",
     "1798459671238",
     "1798459778536",
+    "1798460024529",
     "1798460258940",
     "1798460309907",
+    "1798460314654",
     "1798460446930",
     "1798460823847",
     "1798460846674",
@@ -27068,6 +27068,7 @@
     "1798461428022",
     "1798461568648",
     "1798461668494",
+    "1798461830168",
     "1798461900126",
     "1798462201069",
     "1798462737953",
@@ -27076,6 +27077,8 @@
     "1798463332325",
     "1798463395627",
     "1798463446033",
+    "1798463758196",
+    "1798464170248",
     "2344201",
     "2344284",
     "2344307",
@@ -27192,33 +27195,10 @@
     "2355951",
     "2356039"
   ],
-  "last_digest_hour": "2026-12-28T18",
-  "last_success": "2026-12-28T13:16:41.127207+00:00",
+  "last_digest_hour": "2026-12-28T19",
+  "last_success": "2026-12-28T13:32:03.363653+00:00",
   "national": {
     "alerted": [
-      {
-        "at": "2026-12-03T17:19:12.234632+00:00",
-        "handle": "Gazette Ministry of Finance",
-        "headline": "Government issues rules for fifty rupees commemorative coin for Indian Coast Guard golden jubilee",
-        "tier": 1,
-        "url": "https://egazette.gov.in/WriteReadData/2026/278400.pdf",
-        "words": [
-          "affairs",
-          "bharatiya",
-          "coin",
-          "commemorative",
-          "department",
-          "economic",
-          "extraordinary",
-          "finance",
-          "gazette",
-          "issuance",
-          "jayanti",
-          "ministry",
-          "occasion",
-          "swarnim"
-        ]
-      },
       {
         "at": "2026-12-04T03:33:59.935915+00:00",
         "handle": "ISRO",
@@ -35870,6 +35850,20 @@
           "strengthen",
           "trade"
         ]
+      },
+      {
+        "at": "2026-12-28T13:33:14.795312+00:00",
+        "handle": "MEA statements",
+        "headline": "Statement on developments in Cuba",
+        "tier": 1,
+        "url": "https://www.mea.gov.in/speeches-statements?dtl/42119/Statement_on_developments_in_Cuba",
+        "words": [
+          "cuba",
+          "developments",
+          "mea",
+          "statement",
+          "statements"
+        ]
       }
     ],
     "gazette_mark": 279105,
@@ -37882,16 +37876,9 @@
       },
       "warned": "2026-12-28T13:17:40.195905+00:00"
     },
-    "last_run": "2026-12-28T13:17:48.907681+00:00",
-    "pib_mark": 2356088,
+    "last_run": "2026-12-28T13:33:14.796657+00:00",
+    "pib_mark": 2356100,
     "seen": [
-      "pib:2349169",
-      "pib:2349174",
-      "pib:2349176",
-      "pib:2349177",
-      "pib:2349179",
-      "watch:pr:LS|3322",
-      "site:ICC|release|phase-1-of-ticket-sales-to-icc-men-s-cricket-world-cup-2027-opens-on-14-december",
       "site:Delhi Police press releases|dp-press:12/13/2026 12:00:00 AM|Nationwide operation against cyber fraud on NBFCs, IFSO, Delhi Police arrests 41 accused from all over India in seven cases involving \u20b984 crore, \u20b927 crore frozen.",
       "site:Delhi Police press releases|dp-press:12/13/2026 12:00:00 AM|MAJOR CRACKDOWN ON STREET CRIME, NORTH WEST DISTRICT POLICE WORKS OUT ROBBERY AND SNATCHING CASES.",
       "site:ICC|release|paudel-fined-for-breaching-icc-code-of-conduct",
@@ -40289,6 +40276,7 @@
       "page:https://www.mha.gov.in/files/whats_new_documents/KGDPawrads_31102026.pdf",
       "mea:42021",
       "quake:ncs:THQ0VEJsbVM0d2JUVUc3RXYvMno5UT09",
+      "mea:42030",
       "page:https://www.mha.gov.in/files/whats_new_documents/SecondmentPolice2_25112026_compressed.pdf",
       "page:https://www.mha.gov.in/files/whats_new_documents/AwardsrecomRD_10122026_compressed.pdf",
       "page:https://www.mha.gov.in/files/whats_new_documents/KGDPawrads_31102026_compressed.pdf",
@@ -40645,7 +40633,6 @@
       "mea:42026",
       "mea:42027",
       "mea:42029",
-      "mea:42030",
       "mea:42031",
       "mea:42032",
       "mea:42034",
@@ -40884,7 +40871,14 @@
       "mea:42118",
       "watch:bill:C|2026|The National Capital Territory of Delhi Laws (Special Provis|passed-rs",
       "pib:2356088",
-      "pib:2356087"
+      "pib:2356087",
+      "pib:2356100",
+      "watch:bill:170|2026|THE APPROPRIATION (NO. 4) BILL, 2026|passed-rs",
+      "watch:bill:165|2026|THE UNION TERRITORY GOODS AND SERVICES TAX (AMENDMENT) BILL,|passed-rs",
+      "watch:bulletin:LS|2026-12-28|Bulletin-II",
+      "watch:bill:164|2026|THE INTEGRATED GOODS AND SERVICES TAX (AMENDMENT) BILL, 2026|passed-rs",
+      "mea:42119",
+      "watch:bill:163|2026|THE CENTRAL GOODS AND SERVICES TAX (AMENDMENT) BILL, 2026|passed-rs"
     ],
     "source_failures": {
       "NPCI": {
@@ -40952,44 +40946,7 @@
       "site: WTO"
     ]
   },
-  "news_queue": [
-    {
-      "headline": "MeitY raises concerns over Meta automated content takedowns and sets timeline",
-      "post": {
-        "created_at": "2026-12-28T12:37:28+00:00",
-        "handle": "News: India tech policy",
-        "id": "1798461448208",
-        "is_reply": false,
-        "is_repost": false,
-        "likes": 0,
-        "origin": "The Tribune",
-        "reposts": 0,
-        "text": "MeitY raises concerns over Metas automated content takedowns, to set timeline for corrective measures: Govt sources",
-        "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNUlBodlIxTk9RaVpOb2Vfb0NrNTIzdmIyam50R0p2ajVSYWNrRjBweG12blREbXYwaU0yQkV0Qnpwd2tjSGdBX3Z4cVhuc2k3SFNIZFdzYXozWnU4UGhnaEIxbHd0R3FnT2pMQkdWa3QtUjN4UnlKYzg1TnR3Qkh0UlVoSy1kNHNHQ0NqUGp2RXRYVUVzX09WTEVMQ1NIaGNBOTlNcXVaNG14bFNzd0dpT2VwRmNDMzMzR3hfWDNJcDMtUFRtYXBWanRlQXpXTk1NaDVvTm16SEZWdFFsZmYydDNET2xmSHBvck9KTlN30gHyAUFVX3lxTE9fcmFBbUpqQ19uVkdSMjAtbnVmb25hVjN5aEZidmFzR09hS2xZZFpPX1pLVmlPbjJneHZjbFU3MkM2MVVKekVybjhpbHVSa1lZdHB6QkdqakpGUlNIOUx1NXRhcTdRUklWZXVydDBtRFdqeFB6bG56UjZ3WjBzMml2eVl6ZWxOa3lqTVhKektkaEtLUXpMcWE5V0EzV2doSnZTWVZEOVUxVncwV2RiUzVBeXhsMGFYLXdQZkNPWHhQY09aNXpneU1OM29uMzMxSW5VQ24xLXBMVzBMUVVqOEdLZ3RYT2k1YkVTTU04UzBsTFhB?oc=5"
-      },
-      "queued_at": "2026-12-28T13:02:06.233250+00:00",
-      "score": 7.0,
-      "why": "Government regulatory move addressing platform content moderation practices in India."
-    },
-    {
-      "headline": "MeitY examines Meta's 5.4 million India takedowns and seeks human review",
-      "post": {
-        "created_at": "2026-12-28T13:03:22+00:00",
-        "handle": "News: India tech policy",
-        "id": "1798463002941",
-        "is_reply": false,
-        "is_repost": false,
-        "likes": 0,
-        "origin": "NDTV Profit",
-        "reposts": 0,
-        "text": "Meta's 54-Lakh Takedowns In India Under Govt Lens; MeitY Seeks Human Review: Sources",
-        "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOV0VuRkI4YW1fRkUzVzRKM2d1WHFteW44aXZCMzdwNTdoTFlpZndYUk9nV21YYmZxVk5FTGc3OFhxal9CdEN3c19heHlrYnhseFphWjBVVGR3UFNlRGtSS28wWmQ1Mm91TV83Rm5HX2dpYzdmY0xpeHY3bEtkdWVhYkZvdndNVFBHZExueWF5aHp0Y09rN1F1ZTB6R0VFTjdfbmZSQXBLMXVZeUd3c3RNQVJUay1RZEF2clRXY3Rwa3hfMjFuLUs4?oc=5"
-      },
-      "queued_at": "2026-12-28T13:16:41.066171+00:00",
-      "score": 7.0,
-      "why": "Government regulatory scrutiny on major tech platform content moderation policies."
-    }
-  ],
+  "news_queue": [],
   "page_links": {
     "Airtel": {
       "https://www.airtel.in/press-release/01-2016/airtel-expands-its-4g-footprint-across-15-towns-in-punjab-for-mobile-customers": "2026-09-17T07:46:50.716356+00:00",
@@ -42213,30 +42170,20 @@
   },
   "parliament_week": {
     "keys": [
-      "meeting:LS|22749",
-      "meeting:LS|22750",
-      "meeting:LS|22756",
-      "meeting:LS|22764",
       "meeting:LS|22784",
-      "meeting:LS|22786",
       "meeting:LS|22792",
       "meeting:LS|22793",
-      "meeting:LS|22796",
-      "meeting:LS|22797",
-      "meeting:LS|22798",
-      "meeting:LS|22799",
-      "meeting:LS|22800",
       "meeting:LS|22801",
-      "meeting:LS|22802",
       "meeting:LS|22803",
+      "meeting:LS|22804",
       "meeting:RS|2436",
-      "meeting:RS|2439",
       "meeting:RS|2442",
       "meeting:RS|2448",
+      "meeting:RS|2454",
       "meeting:RS|2457",
       "meeting:RS|2459"
     ],
-    "sent_on": "2026-12-27"
+    "sent_on": "2026-12-28"
   },
   "seen": {
     "airtel": 1797920159652,
@@ -42301,8 +42248,8 @@
     "microsoft service status": 1797260489873,
     "mistral ai": 1797940842600,
     "naukri": 1798017000592,
-    "news: big tech platforms": 1798462737953,
-    "news: consumer internet india": 1798463395627,
+    "news: big tech platforms": 1798463002941,
+    "news: consumer internet india": 1798463758196,
     "news: global ai": 1798462805056,
     "news: global chips": 1798463332325,
     "news: global it services": 1798461006851,
@@ -42310,7 +42257,7 @@
     "news: india edtech gaming": 1798434134844,
     "news: india fintech": 1798460258940,
     "news: india semiconductors": 1798424775050,
-    "news: india tech policy": 1798463002941,
+    "news: india tech policy": 1798464170248,
     "news: india telecom": 1798459778536,
     "news: indian it majors": 1798454443489,
     "news: indian it midcaps": 1798460846674,
@@ -42342,9 +42289,7 @@
     "zoho": 1798134848291
   },
   "source_health": {
-    "down": {
-      "REG NPCI": "2026-12-28T13:16:37.004042+00:00"
-    }
+    "down": {}
   },
   "starlink_faq": {
     "articles": {
@@ -56531,7 +56476,7 @@
         ]
       }
     },
-    "at": "2026-12-28T18:49:06.472796+05:30",
+    "at": "2026-12-28T19:04:44.650661+05:30",
     "missing": {},
     "pending": []
   },
@@ -56554,7 +56499,7 @@
       "e-Gazette - MHA extraordinary",
       "e-Gazette - MeitY"
     ],
-    "last_server_run": "2026-12-28T13:16:42.402434+00:00",
+    "last_server_run": "2026-12-28T13:32:04.707954+00:00",
     "pages": {
       "https://www.enforcementdirectorate.gov.in/performance/performance-summary/": {
         "checked": "2026-12-28T11:48:08.167320+00:00",
@@ -60194,48 +60139,16 @@
       "bill:CIX|2026|The Trade Marks (Amendment) Bill, 2026|introduced",
       "bill:CVII|2026|The Geographical Indications of Goods (Registration and Prot|introduced",
       "bill:CVIII|2026|The Designs (Amendment) Bill, 2026|introduced",
-      "bill:C|2026|The National Capital Territory of Delhi Laws (Special Provis|passed-rs"
+      "bill:C|2026|The National Capital Territory of Delhi Laws (Special Provis|passed-rs",
+      "bulletin:LS|2026-12-28|Bulletin-II",
+      "bill:170|2026|THE APPROPRIATION (NO. 4) BILL, 2026|passed-rs",
+      "bill:163|2026|THE CENTRAL GOODS AND SERVICES TAX (AMENDMENT) BILL, 2026|passed-rs",
+      "bill:164|2026|THE INTEGRATED GOODS AND SERVICES TAX (AMENDMENT) BILL, 2026|passed-rs",
+      "bill:165|2026|THE UNION TERRITORY GOODS AND SERVICES TAX (AMENDMENT) BILL,|passed-rs"
     ]
   },
   "x_test": {
     "alerted": [
-      {
-        "at": "2026-12-22T09:04:19.754428+00:00",
-        "headline": "Government expands rare diseases policy to cover 68 conditions with Rs 50 lakh aid.",
-        "url": "https://x.com/MoHFW_INDIA/status/2135298790043369903",
-        "words": [
-          "access",
-          "assistance",
-          "based",
-          "brought",
-          "care",
-          "conditions",
-          "cover",
-          "diseases",
-          "eligible",
-          "evidence",
-          "expanded",
-          "expansion",
-          "financial",
-          "five",
-          "get",
-          "government",
-          "lakh",
-          "more",
-          "national",
-          "notified",
-          "patients",
-          "policy",
-          "rare",
-          "scientific",
-          "specialised",
-          "strengthen",
-          "support",
-          "treatment",
-          "under",
-          "updated"
-        ]
-      },
       {
         "at": "2026-12-22T09:04:19.754428+00:00",
         "headline": "Cabinet approves Pradhan Mantri Viksit Gram Swaraj Yojana with Rs 7,395 crore outlay.",
@@ -71644,21 +71557,48 @@
           "president",
           "xo0fpubekb"
         ]
+      },
+      {
+        "at": "2026-12-28T13:33:30.725134+00:00",
+        "headline": "Government issues cyber fraud alert regarding fake free mobile recharge WhatsApp links",
+        "url": "https://x.com/PIB_India/status/2137539378318643608",
+        "words": [
+          "alert",
+          "being",
+          "beware",
+          "circulated",
+          "cyber",
+          "defraud",
+          "enticing",
+          "financial",
+          "follow",
+          "fraud",
+          "free",
+          "information",
+          "links",
+          "luring",
+          "may",
+          "mobile",
+          "obtain",
+          "offers",
+          "people",
+          "personal",
+          "pibfactcheck",
+          "recharge",
+          "safety",
+          "such",
+          "suspicious",
+          "their",
+          "these",
+          "used",
+          "whatsapp"
+        ]
       }
     ],
     "gazette_scanned": [],
     "health": {},
-    "last_run": "2026-12-28T13:18:08.175569+00:00",
+    "last_run": "2026-12-28T13:33:30.725426+00:00",
     "seen": [
-      "x:2136282834356822213",
-      "x:2136282849674408108",
-      "x:2136283294899814405",
-      "x:2136283364995051645",
-      "x:2136283887013941536",
-      "x:2136284211065786378",
-      "x:2136284476020085088",
-      "x:2136285665314980176",
-      "x:2136285802413818124",
       "x:2136285984186831105",
       "x:2136286014830411897",
       "x:2136286058593869828",
@@ -74649,7 +74589,16 @@
       "x:2137536114881913109",
       "x:2137536240878833678",
       "x:2137536544957165943",
-      "x:2137536928530771988"
+      "x:2137536928530771988",
+      "x:2137537705202585753",
+      "x:2137537982488080718",
+      "x:2137538031087436062",
+      "x:2137538702998200388",
+      "x:2137538703027527683",
+      "x:2137538834149560385",
+      "x:2137539378318643608",
+      "x:2137539603489804410",
+      "x:2137540730281406603"
     ],
     "source_failures": {},
     "sources": []
