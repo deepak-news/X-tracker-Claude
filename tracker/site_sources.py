@@ -53,6 +53,8 @@ More pages and feeds, added 2026-10-11, need no code of their own: each is one l
                      board's own release as "the same story" (ESPNcricinfo and Cricbuzz, 2026-12-08)
     soon: true       with "ai: true", judged on the run that finds it, not at the AI's hourly look: for a
                      source with a few rows a month, any of which may be urgent (added 2026-12-24)
+    any_date: true   a new row is news however old the date printed on it: for a source someone wants every
+                     entry of, which puts up papers late (NCPCR, added 2026-12-28)
     settle_before: "2026-11-23"
                      rows dated before this day (undated ones only until then) go in quietly, unjudged:
                      for a reader moved to the Mac or re-pointed at a rebuilt page, under a
@@ -1846,12 +1848,49 @@ def sci_press() -> list:
     return rows
 
 
+# NCPCR, the child rights commission: everything under What's New (added 2026-12-28, the user's choice).
+# One table: title, date, link. Titles repeat (the same vacancy again), links repeat (several entries lead
+# to its suggestions page) and the order is loose, so an entry is told by its date and title together.
+NCPCR = "https://www.ncpcr.gov.in/public/whats-new"
+
+
+def ncpcr_whats_new() -> list:
+    soup = BeautifulSoup(_get(NCPCR).text, "html.parser")
+    rows, met = [], {}
+    for tr in soup.select("table tr"):
+        cells = tr.find_all("td")
+        link = cells[1].find("a", href=True) if len(cells) >= 3 else None
+        if link is None:
+            continue
+        for part in link.select(".sr-only"):
+            part.decompose()
+        title, day = _clean(link.get_text(" ")), _day(_clean(cells[2].get_text(" ")), "%d-%m-%Y")
+        if not title:
+            continue
+        size = re.search(r"\d[\d.]* ?[KM]B", _clean(cells[3].get_text(" "))) if len(cells) > 3 else None
+        url = quote(urljoin(NCPCR, link["href"].strip()), safe=":/?=&%#+,;@()'!*~")
+        # the same title on the same day with another link is another entry; with the same link, the same one listed twice
+        links = met.setdefault((day, title.lower()), [])
+        if url in links:
+            continue
+        links.append(url)
+        name = hashlib.sha1(title.lower().encode()).hexdigest()[:16]
+        rows.append({"key": f"ncpcr:{day or ''}:{name}" + (f":{len(links)}" if len(links) > 1 else ""), "title": title,
+                     "detail": ". ".join(x for x in (f"Dated {day:%b} {day.day}, {day.year}" if day else "",
+                                                     f"PDF, {size.group(0)}" if size else "") if x),
+                     "url": url, "date": day})
+    if not rows:
+        raise RuntimeError("nothing in NCPCR's What's New (the site may have changed)")
+    return rows
+
+
 HOME_READERS = {"ofac_actions": ofac_actions, "civis_central": _civis(True), "civis_states": _civis(False), "eci": eci, "ncb": ncb, "lokpal": lokpal, "nse_filings": nse_filings, "mp_news": mp_news, "upsc": upsc_updates, "dgca_traffic": dgca_traffic, "dp_standing": dp_standing, "dp_circulars": dp_circulars,
                 "dp_notifications": dp_notifications, "dp_gazette": dp_gazette, "dp_press": dp_press, "dp_whatsnew": dp_whatsnew,
                 "cbic_gst": _cbic_reader(1000001), "cbic_customs": _cbic_reader(1000002), "cbic_excise": _cbic_reader(1000003),
                 "dipam_circulars": dipam_circulars, "starlink_faq": starlink_faq, "kerala_prd": kerala_prd, "cpcb_latest": cpcb_latest, "starlink_updates": starlink_updates, "income_tax_news": income_tax_news, "gst_advisories": gst_advisories,
                 "icc_releases": icc_releases,
                 "sci_press": sci_press,
+                "ncpcr_whats_new": ncpcr_whats_new,
     "cricinfo": cricinfo, "cricbuzz": cricbuzz,
                 "caqm": caqm, "delhi_traffic": delhi_traffic, "edudel_circulars": edudel_circulars, "ndmc_notices": ndmc_notices,
                 **{name: _dot_reader(cat) for name, cat in DOT_TABS.items()}}
@@ -1979,7 +2018,7 @@ def run(dry_run: bool = False) -> int:
                     "title": row["title"][:500], "body": row.get("detail", "")[:1500], "url": row.get("url", ""),
                     "issued": f"{row['date']:%b} {row['date'].day}, {row['date'].year}" if row.get("date") else "",
                     "date": row["date"].isoformat() if row.get("date") else "",
-                    "quiet": bool(row.get("settle") or (row.get("date") and row["date"] < old)),
+                    "quiet": bool(row.get("settle") or (row.get("date") and row["date"] < old and not m.get("any_date"))),
                     **({"settle": True} if row.get("settle") else {}), **({"doc": row["doc"]} if row.get("doc") else {}),
                     **({k: m[k] for k in ("rubric", "apart", "soon") if m.get(k)}),
                     **({"general_max": row["general_max"]} if "general_max" in row else {})}

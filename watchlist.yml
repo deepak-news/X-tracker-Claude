@@ -1314,6 +1314,7 @@ site:
     - {source: Law Commission, url: "https://lawcommissionofindia.nic.in/", match: "/document/|/uploads/20", exclude: "internship|consultant|CPIO|transparency officer", strip: "\\s+New!?$"}
     - {source: CAG, sub: Audit reports, url: "https://cag.gov.in/en/audit-report", match: "/en/audit-report/details/\\d+"}
     - {source: NHRC, url: "https://nhrc.nic.in/media/press-release", match: "/media/press-release/.", exclude: "internship"}
+    - {source: NCPCR, reader: ncpcr_whats_new, any_date: true}   # every entry (2026-12-28); vacancies too
     - {source: CIC, url: "https://cic.gov.in/", match: "cic\\.gov\\.in/(node/\\d+|circular|notice)", ai: true}
     # --- Health
     - {source: CDSCO, url: "https://cdsco.gov.in/opencms/opencms/en/Home/", match: "Pdf-documents/.+\\.pdf", ai: true, relay: true}   # refuses GitHub (Nov 4)
