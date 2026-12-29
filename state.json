@@ -1,6 +1,6 @@
 {
   "ai_last_fail": "2026-12-27T08:31:49.260322+00:00",
-  "ai_last_ok": "2026-12-29T19:05:48.086502+00:00",
+  "ai_last_ok": "2026-12-29T19:18:30.949194+00:00",
   "alerted": [
     {
       "at": "2026-12-19T04:31:47.350958+00:00",
@@ -18104,10 +18104,9 @@
       },
       "warned": "2026-12-29T05:34:23.542976+00:00"
     },
-    "last_run": "2026-12-29T19:04:05.564278+00:00",
+    "last_run": "2026-12-29T19:18:31.859199+00:00",
     "pib_mark": 2356832,
     "seen": [
-      "page:https://www.pmindia.gov.in/en/news_updates/pm-meets-prime-minister-of-the-united-kingdom-on-the-sidelines-of-the-g20-leaders-summit",
       "watch:meeting:LS|22770",
       "gazette:CG-DL-E-12122026-278700",
       "gazette:CG-DL-E-12122026-278701",
@@ -20516,6 +20515,12 @@
       "gazette:CG-DL-E-29122026-279133",
       "watch:meeting:LS|22805",
       "watch:bill:CVI|2026|The Railways (Amendment) Bill, 2026|passed-rs",
+      "watch:report:L|18|Committee on Government Assurances|16",
+      "watch:report:L|18|Estimates|11",
+      "watch:report:L|18|Committee on Government Assurances|14",
+      "watch:report:L|18|Joint Committee on Offices of Profit|3",
+      "watch:report:L|18|Committee on Government Assurances|15",
+      "watch:meeting:RS|2468",
       "page:https://irdai.gov.in/documents/37343/366347/%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A5%87%E0%A4%B8+%E0%A4%B5%E0%A4%BF%E0%A4%9C%E0%A5%8D%E0%A4%9E%E0%A4%AA%E0%A5%8D%E0%A4%A4%E0%A4%BF+-+%E0%A4%B2%E0%A5%8B%E0%A4%95+%E0%A4%AC%E0%A5%80%E0%A4%AE%E0%A4%BE+%E0%A4%B0%E0%A4%9C%E0%A4%BF%E0%A4%B8%E0%A5%8D%E0%A4%9F%E0%A5%8D%E0%A4%B0%E0%A5%80+%28%E0%A4%AA%E0%A5%80%E0%A4%86%E0%A4%88%E0%A4%86%E0%A4%B0%29+%E0%A4%AA%E0%A4%B0+%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%A4%E0%A4%BF%E0%A4%B8%E0%A5%82%E0%A4%9A%E0%A4%A8%E0%A4%BE+%28%E0%A4%AB%E0%A5%80%E0%A4%A1%E0%A4%AC%E0%A5%88%E0%A4%95%29+%E0%A4%95%E0%A5%87+%E0%A4%B8%E0%A4%82%E0%A4%AC%E0%A4%82%E0%A4%A7+%E0%A4%AE%E0%A5%87%E0%A4%82+%E0%A4%85%E0%A4%A8%E0%A5%81%E0%A4%B8%E0%A5%8D%E0%A4%AE%E0%A4%BE%E0%A4%B0%E0%A4%95+_+Press+Release+-+Reminder+on+Public+Insurance+Registry+%28PIR%29+Feedback.pdf/e8d45c02-062d-eaa2-4c6c-06c096b01a75",
       "page:https://irdai.gov.in/documents/37343/366347/%E0%A4%B5%E0%A4%BF%E0%A4%A4%E0%A4%B0%E0%A4%A3+%E0%A4%B8%E0%A5%81%E0%A4%A7%E0%A4%BE%E0%A4%B0%E0%A5%8B%E0%A4%82+%E0%A4%B8%E0%A4%82%E0%A4%AC%E0%A4%82%E0%A4%A7%E0%A5%80+%E0%A4%AA%E0%A4%B0%E0%A4%BE%E0%A4%AE%E0%A4%B0%E0%A5%8D%E0%A4%B6-%E0%A4%AA%E0%A4%A4%E0%A5%8D%E0%A4%B0+%E0%A4%AA%E0%A4%B0+%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%A4%E0%A4%BF%E0%A4%B8%E0%A5%82%E0%A4%9A%E0%A4%A8%E0%A4%BE+%28%E0%A4%AB%E0%A5%80%E0%A4%A1%E0%A4%AC%E0%A5%88%E0%A4%95%29+%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%B8%E0%A5%8D%E0%A4%A4%E0%A5%81%E0%A4%A4+%E0%A4%95%E0%A4%B0%E0%A4%A8%E0%A5%87+%E0%A4%95%E0%A5%87+%E0%A4%B2%E0%A4%BF%E0%A4%8F+%E0%A4%85%E0%A4%82%E0%A4%A4%E0%A4%BF%E0%A4%AE+%E0%A4%A4%E0%A4%BE%E0%A4%B0%E0%A5%80%E0%A4%96+%E0%A4%95%E0%A4%BE+31+%E0%A4%85%E0%A4%95%E0%A5%8D%E0%A4%A4%E0%A5%82%E0%A4%AC%E0%A4%B0+2026+%E0%A4%A4%E0%A4%95+%E0%A4%B8%E0%A4%AE%E0%A4%AF-%E0%A4%B5%E0%A4%BF%E0%A4%B8%E0%A5%8D%E0%A4%A4%E0%A4%BE%E0%A4%B0+_+Extension+of+Last+Date+for+Submission+of+Feedback+on+the+Consultation+Paper+on+Distribution+Reforms+till+31st+October+2026.pdf/3b80fbba-b3e6-937a-bd06-b1dbed936ed2",
       "page:https://irdai.gov.in/documents/37343/366347/%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A5%87%E0%A4%B8+%E0%A4%B5%E0%A4%BF%E0%A4%9C%E0%A5%8D%E0%A4%9E%E0%A4%AA%E0%A5%8D%E0%A4%A4%E0%A4%BF+-+%E0%A4%86%E0%A4%88%E0%A4%86%E0%A4%B0%E0%A4%A1%E0%A5%80%E0%A4%8F%E0%A4%86%E0%A4%88+%E0%A4%A8%E0%A5%87+%27%E0%A4%B6%E0%A4%BF%E0%A4%95%E0%A4%BE%E0%A4%AF%E0%A4%A4+%E0%A4%B8%E0%A4%AE%E0%A4%BE%E0%A4%A7%E0%A4%BE%E0%A4%A8+%E0%A4%AE%E0%A4%BE%E0%A4%B9+%E0%A4%95%E0%A5%80+%E0%A4%B6%E0%A5%81%E0%A4%B0%E0%A5%81%E0%A4%86%E0%A4%A4+%E0%A4%95%E0%A5%80+_+Press+release+-+IRDAI+launches+Grievance+Resolution+Month.pdf/8ce3c236-bcac-e322-b3dc-551eda474012",
@@ -20887,12 +20892,6 @@
       "pib:2356332",
       "pib:2356331",
       "pib:2356335",
-      "watch:report:L|18|Committee on Government Assurances|16",
-      "watch:report:L|18|Estimates|11",
-      "watch:report:L|18|Committee on Government Assurances|14",
-      "watch:report:L|18|Joint Committee on Offices of Profit|3",
-      "watch:report:L|18|Committee on Government Assurances|15",
-      "watch:meeting:RS|2468",
       "pib:2356340",
       "page:https://www.pmindia.gov.in/en/news_updates/pm-shares-sanskrit-subhashitam-emphasising-truth-as-the-greatest-strength-and-foundation-of-society",
       "pib:2356358",
@@ -21106,7 +21105,8 @@
       "watch:lob:LS|2026-12-30|Revised List of Business",
       "watch:lob:RS|2026-12-30|List of Business",
       "watch:papers:LS|2026-12-30|Papers To Be Laid",
-      "watch:lob:LS|2026-12-30|List Of Business"
+      "watch:lob:LS|2026-12-30|List Of Business",
+      "watch:synopsis:LS|2026-12-29|Synopsis"
     ],
     "source_failures": {
       "State: Telangana": {
@@ -21206,9 +21206,6 @@
     "nano-banana-pro-preview": "2026-12-08T05:20:02.404319+00:00"
   },
   "handled": [
-    "1797820222681",
-    "1797820361164",
-    "1797840983854",
     "1797848113270",
     "1797850592770",
     "1797855473384",
@@ -25359,7 +25356,6 @@
     "1798450713905",
     "1798455386210",
     "1798458818437",
-    "1798513560876",
     "1798526486546",
     "1798531099007",
     "1798451897880",
@@ -25553,7 +25549,6 @@
     "1798557720178",
     "1798479410871",
     "1798510794180",
-    "1798525398312",
     "1798527254189",
     "1798527467812",
     "1798527631897",
@@ -25602,7 +25597,6 @@
     "1798563112966",
     "1798564233213",
     "1798484109854",
-    "1798541928960",
     "1798542527975",
     "1798543444912",
     "1798544316115",
@@ -25632,7 +25626,6 @@
     "1798543974662",
     "1798545480144",
     "1798554267316",
-    "1798562018292",
     "1798565465415",
     "1798566278601",
     "1798500615631",
@@ -25640,7 +25633,6 @@
     "1798556880500",
     "1798523967174",
     "1798551740317",
-    "1798552350133",
     "1798559506673",
     "1798561970898",
     "1798503377878",
@@ -25651,6 +25643,11 @@
     "1798556570898",
     "1798559822016",
     "1798561882628",
+    "1798519184249",
+    "1798538466564",
+    "1798556400681",
+    "1798565886206",
+    "1798567418292",
     "1752163200631",
     "1752580800211",
     "1752753600530",
@@ -26850,6 +26847,7 @@
     "1798512420186",
     "1798512600982",
     "1798512830234",
+    "1798513560876",
     "1798513968997",
     "1798514118824",
     "1798514357836",
@@ -26876,7 +26874,6 @@
     "1798518751517",
     "1798519053779",
     "1798519157319",
-    "1798519184249",
     "1798519299609",
     "1798519317871",
     "1798519353257",
@@ -26902,6 +26899,7 @@
     "1798523949357",
     "1798524721846",
     "1798525015879",
+    "1798525398312",
     "1798525775149",
     "1798525775161",
     "1798525811692",
@@ -26949,7 +26947,6 @@
     "1798537334910",
     "1798538063741",
     "1798538308886",
-    "1798538466564",
     "1798538566290",
     "1798538820922",
     "1798538931460",
@@ -26970,6 +26967,7 @@
     "1798540633977",
     "1798540820321",
     "1798541220366",
+    "1798541928960",
     "1798541969046",
     "1798542000027",
     "1798542306334",
@@ -27008,6 +27006,7 @@
     "1798551420156",
     "1798552080591",
     "1798552082203",
+    "1798552350133",
     "1798552563132",
     "1798552650350",
     "1798552800376",
@@ -27032,7 +27031,6 @@
     "1798556160115",
     "1798556288518",
     "1798556400582",
-    "1798556400681",
     "1798556400761",
     "1798556452088",
     "1798556578835",
@@ -27058,10 +27056,12 @@
     "1798561040464",
     "1798561167676",
     "1798561998063",
+    "1798562018292",
     "1798562280338",
     "1798562468039",
     "1798562503912",
     "1798562640623",
+    "1798562921564",
     "1798563061913",
     "1798563112123",
     "1798563163463",
@@ -27070,22 +27070,22 @@
     "1798563644302",
     "1798564020037",
     "1798564201625",
+    "1798564326206",
     "1798564447213",
     "1798564499557",
     "1798565060954",
     "1798565129272",
     "1798565795608",
     "1798565850135",
-    "1798565886206",
     "1798566008857",
     "1798566138628",
     "1798566196053",
     "1798566604401",
     "1798566756882",
-    "1798567418292",
     "1798568736151",
     "1798569116046",
     "1798570719016",
+    "1798571489851",
     "2344201",
     "2344284",
     "2344307",
@@ -27208,7 +27208,7 @@
     "2356671"
   ],
   "last_digest_hour": "2026-12-30T00",
-  "last_success": "2026-12-29T19:02:00.419286+00:00",
+  "last_success": "2026-12-29T19:16:29.754818+00:00",
   "national": {
     "alerted": [
       {
@@ -37911,10 +37911,9 @@
       },
       "warned": "2026-12-29T05:33:18.482587+00:00"
     },
-    "last_run": "2026-12-29T19:03:49.091313+00:00",
+    "last_run": "2026-12-29T19:18:13.552571+00:00",
     "pib_mark": 2356832,
     "seen": [
-      "gazette:CG-DL-E-14122026-278734",
       "gazette:CG-AP-E-14122026-278737",
       "gazette:CG-DL-E-14122026-278739",
       "gazette:CG-MH-E-14122026-278740",
@@ -40278,6 +40277,11 @@
       "gazette:CG-DL-E-29122026-279133",
       "watch:bill:CVI|2026|The Railways (Amendment) Bill, 2026|passed-rs",
       "watch:meeting:LS|22805",
+      "watch:report:L|18|Committee on Government Assurances|14",
+      "watch:report:L|18|Committee on Government Assurances|16",
+      "watch:report:L|18|Estimates|11",
+      "watch:report:L|18|Joint Committee on Offices of Profit|3",
+      "watch:report:L|18|Committee on Government Assurances|15",
       "page:https://irdai.gov.in/documents/37343/366347/%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A5%87%E0%A4%B8+%E0%A4%B5%E0%A4%BF%E0%A4%9C%E0%A5%8D%E0%A4%9E%E0%A4%AA%E0%A5%8D%E0%A4%A4%E0%A4%BF+-+%E0%A4%B2%E0%A5%8B%E0%A4%95+%E0%A4%AC%E0%A5%80%E0%A4%AE%E0%A4%BE+%E0%A4%B0%E0%A4%9C%E0%A4%BF%E0%A4%B8%E0%A5%8D%E0%A4%9F%E0%A5%8D%E0%A4%B0%E0%A5%80+%28%E0%A4%AA%E0%A5%80%E0%A4%86%E0%A4%88%E0%A4%86%E0%A4%B0%29+%E0%A4%AA%E0%A4%B0+%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%A4%E0%A4%BF%E0%A4%B8%E0%A5%82%E0%A4%9A%E0%A4%A8%E0%A4%BE+%28%E0%A4%AB%E0%A5%80%E0%A4%A1%E0%A4%AC%E0%A5%88%E0%A4%95%29+%E0%A4%95%E0%A5%87+%E0%A4%B8%E0%A4%82%E0%A4%AC%E0%A4%82%E0%A4%A7+%E0%A4%AE%E0%A5%87%E0%A4%82+%E0%A4%85%E0%A4%A8%E0%A5%81%E0%A4%B8%E0%A5%8D%E0%A4%AE%E0%A4%BE%E0%A4%B0%E0%A4%95+_+Press+Release+-+Reminder+on+Public+Insurance+Registry+%28PIR%29+Feedback.pdf/e8d45c02-062d-eaa2-4c6c-06c096b01a75",
       "page:https://irdai.gov.in/documents/37343/366347/%E0%A4%B5%E0%A4%BF%E0%A4%A4%E0%A4%B0%E0%A4%A3+%E0%A4%B8%E0%A5%81%E0%A4%A7%E0%A4%BE%E0%A4%B0%E0%A5%8B%E0%A4%82+%E0%A4%B8%E0%A4%82%E0%A4%AC%E0%A4%82%E0%A4%A7%E0%A5%80+%E0%A4%AA%E0%A4%B0%E0%A4%BE%E0%A4%AE%E0%A4%B0%E0%A5%8D%E0%A4%B6-%E0%A4%AA%E0%A4%A4%E0%A5%8D%E0%A4%B0+%E0%A4%AA%E0%A4%B0+%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%A4%E0%A4%BF%E0%A4%B8%E0%A5%82%E0%A4%9A%E0%A4%A8%E0%A4%BE+%28%E0%A4%AB%E0%A5%80%E0%A4%A1%E0%A4%AC%E0%A5%88%E0%A4%95%29+%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%B8%E0%A5%8D%E0%A4%A4%E0%A5%81%E0%A4%A4+%E0%A4%95%E0%A4%B0%E0%A4%A8%E0%A5%87+%E0%A4%95%E0%A5%87+%E0%A4%B2%E0%A4%BF%E0%A4%8F+%E0%A4%85%E0%A4%82%E0%A4%A4%E0%A4%BF%E0%A4%AE+%E0%A4%A4%E0%A4%BE%E0%A4%B0%E0%A5%80%E0%A4%96+%E0%A4%95%E0%A4%BE+31+%E0%A4%85%E0%A4%95%E0%A5%8D%E0%A4%A4%E0%A5%82%E0%A4%AC%E0%A4%B0+2026+%E0%A4%A4%E0%A4%95+%E0%A4%B8%E0%A4%AE%E0%A4%AF-%E0%A4%B5%E0%A4%BF%E0%A4%B8%E0%A5%8D%E0%A4%A4%E0%A4%BE%E0%A4%B0+_+Extension+of+Last+Date+for+Submission+of+Feedback+on+the+Consultation+Paper+on+Distribution+Reforms+till+31st+October+2026.pdf/3b80fbba-b3e6-937a-bd06-b1dbed936ed2",
       "page:https://irdai.gov.in/documents/37343/366347/%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A5%87%E0%A4%B8+%E0%A4%B5%E0%A4%BF%E0%A4%9C%E0%A5%8D%E0%A4%9E%E0%A4%AA%E0%A5%8D%E0%A4%A4%E0%A4%BF+-+%E0%A4%86%E0%A4%88%E0%A4%86%E0%A4%B0%E0%A4%A1%E0%A5%80%E0%A4%8F%E0%A4%86%E0%A4%88+%E0%A4%A8%E0%A5%87+%27%E0%A4%B6%E0%A4%BF%E0%A4%95%E0%A4%BE%E0%A4%AF%E0%A4%A4+%E0%A4%B8%E0%A4%AE%E0%A4%BE%E0%A4%A7%E0%A4%BE%E0%A4%A8+%E0%A4%AE%E0%A4%BE%E0%A4%B9+%E0%A4%95%E0%A5%80+%E0%A4%B6%E0%A5%81%E0%A4%B0%E0%A5%81%E0%A4%86%E0%A4%A4+%E0%A4%95%E0%A5%80+_+Press+release+-+IRDAI+launches+Grievance+Resolution+Month.pdf/8ce3c236-bcac-e322-b3dc-551eda474012",
@@ -40692,12 +40696,7 @@
       "pib:2356331",
       "pib:2356329",
       "pib:2356332",
-      "watch:report:L|18|Committee on Government Assurances|14",
-      "watch:report:L|18|Committee on Government Assurances|16",
-      "watch:report:L|18|Estimates|11",
       "pib:2356335",
-      "watch:report:L|18|Joint Committee on Offices of Profit|3",
-      "watch:report:L|18|Committee on Government Assurances|15",
       "pib:2356340",
       "watch:meeting:RS|2468",
       "page:https://www.pmindia.gov.in/en/news_updates/pm-shares-sanskrit-subhashitam-emphasising-truth-as-the-greatest-strength-and-foundation-of-society",
@@ -40913,7 +40912,8 @@
       "watch:bulletin:LS|2026-12-29|Bulletin-I",
       "watch:papers:RS|2026-12-30|Papers To Be Laid",
       "watch:lob:LS|2026-12-30|List Of Business",
-      "watch:lob:RS|2026-12-30|List of Business"
+      "watch:lob:RS|2026-12-30|List of Business",
+      "watch:synopsis:LS|2026-12-29|Synopsis"
     ],
     "source_failures": {
       "NPCI": {
@@ -40981,7 +40981,26 @@
       "site: WTO"
     ]
   },
-  "news_queue": [],
+  "news_queue": [
+    {
+      "headline": "FBI investigates theft of Google AI model",
+      "post": {
+        "created_at": "2026-12-29T19:11:29+00:00",
+        "handle": "News: Global AI",
+        "id": "1798571489851",
+        "is_reply": false,
+        "is_repost": false,
+        "likes": 0,
+        "origin": "Financial Times",
+        "reposts": 0,
+        "text": "FBI investigates theft of Google\u2019s state of the art AI model",
+        "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQSFB5MzhiRUtDOEFlOGhmR25teGdZR3U1dVljZjNzRmVFWHppcFlZMWxMdm5fNnFiRjdGQUU3Q041NXJjZkktaUtXNEJpd3ViVmR5WmkweDJaUWV3UHE3X0g1Z2x5QTlSQU1TbmhIVzZNTmg0QUFsYk10cldvTjZrTkNhVFM?oc=5"
+      },
+      "queued_at": "2026-12-29T19:16:29.695336+00:00",
+      "score": 7.0,
+      "why": "It is a significant security incident involving a major AI company, scoring over 7 as per disclosure rules."
+    }
+  ],
   "page_links": {
     "Airtel": {
       "https://www.airtel.in/press-release/01-2016/airtel-expands-its-4g-footprint-across-15-towns-in-punjab-for-mobile-customers": "2026-09-17T07:46:50.716356+00:00",
@@ -42277,7 +42296,7 @@
     "naukri": 1798017000592,
     "news: big tech platforms": 1798569116046,
     "news: consumer internet india": 1798557684497,
-    "news: global ai": 1798566604401,
+    "news: global ai": 1798571489851,
     "news: global chips": 1798567418292,
     "news: global it services": 1798554795759,
     "news: india ai deeptech": 1798565060956,
@@ -56504,34 +56523,9 @@
         ]
       }
     },
-    "at": "2026-12-30T00:34:59.491580+05:30",
+    "at": "2026-12-30T00:49:13.890187+05:30",
     "missing": {},
-    "pending": [
-      {
-        "date": "2026-12-29",
-        "detail": "In Enterprise > Enterprise: Installation. Now says: \u201cStarlink must be installed outside with a clear view of the sky.\u201d \u201cIt will not work reliably indoors, in a window, or under a roof, porch, or other cover.\u201d \u201cTrees, walls, and roofs between the Starlink and the sky can cause outages.\u201d \u201cConsider an elevated install (such as on a pedestal, post, or rooftop) as the height improves the chances of clearing nearby obstructions.\u201d | No longer says: \u201cStarlink works best with a clear view of the sky.\u201d \u201cA partial view is often enough.\u201d \u201cConsider an elevated install (for example, on a pedestal, post, or rooftop) as the height improves the chances of clearing nearby obstructions.\u201d",
-        "key": "starlink-faq:f3d7930dafb4add1",
-        "title": "Starlink changed a Help Centre answer: Prepare for Install and Select a Location",
-        "until": "2026-12-30T00:48:55.951480+05:30",
-        "url": "https://starlink.com/support/article/3fbaf3ce-31f8-9f69-389f-3f1a120dd81d"
-      },
-      {
-        "date": "2026-12-29",
-        "detail": "In Setup & Install > Obstructions. Now says: \u201cStarlink works best with a clear view of the sky, though a partial view is often enough.\u201d \u201cStarlink must be installed outside.\u201d \u201cIt will not work reliably indoors, in a window, or under a roof, porch, or other cover.\u201d \u201cTrees, buildings, walls, roofs, and other obstacles between Starlink and the sky can temporarily block the connection to a given satellite.\u201d \u201cAn obstruction that stays in the field of view can cause intermittent outages, dropped packets, and lower speeds.\u201d \u201cStarlink is built to deliver reliable high-speed internet, even when your view of the sky is not perfect.\u201d \u201cIn places such as the United States, a Starlink has tens of satellites in view.\u201d \u201cIt automatically switches between satellites in real time to find a stable and unobstructed connection.\u201d \u201cThis happens both proactively, for fixed installs, and reactively, for mobile use and unpredicted issues.\u201d \u201cAs your starlink.communicates with satellites overhead, it continuously learns where the blockages are, so it can select the best and most stable connection.\u201d \u201cThese switches happen many times per minute, and a brief switch is often not noticed.\u201d \u201cFor obstructions that move, such as those you pass while using Starlink on the move, the system switches in tens to hundreds of milliseconds so the connection can stay stable.\u201d \u201cStarlink measures uptime at a 10 Hz rate and reports any outage of 100 ms and above in the Starlink app.\u201d \u201cAs we launch more satellites and improve",
-        "key": "starlink-faq:d823d1354541a2af",
-        "title": "Starlink changed a Help Centre answer: How do obstructions affect my Starlink connection?",
-        "until": "2026-12-30T00:48:55.951480+05:30",
-        "url": "https://starlink.com/support/article/d79d6c7f-b871-78fb-8083-a11f41b45eeb"
-      },
-      {
-        "date": "2026-12-29",
-        "detail": "In Setup & Install > General Install Guidance. Now says: \u201cStarlink must be installed outside.\u201d \u201cIt will not work reliably indoors, in a window, or under a roof, porch, or other cover.\u201d \u201cTrees, walls, and roofs between Starlink and the sky can cause outages.\u201d \u201cMany customers find that a permanent mount in an elevated location, such as a roof or pole, provides the best installation and service.\u201d \u201cA wall mount is fine when Starlink sits above the wall and the field of view stays clear.\u201d \u201cDo not place Starlink beside a wall or under a cover that blocks the sky.\u201d | No longer says: \u201cMany customers find that a permanent mount in an elevated location, like a roof or pole, provides the best installation and service.\u201d \u201cA wall mount is fine when the dish sits above the wall and the field of view stays clear.\u201d \u201cDo not place the dish beside a wall or under a cover that blocks the sky.\u201d",
-        "key": "starlink-faq:9eed4ec1db30d9e4",
-        "title": "Starlink changed a Help Centre answer: Where should I install my Starlink?",
-        "until": "2026-12-30T00:48:55.951480+05:30",
-        "url": "https://starlink.com/support/article/5aec169f-4cbb-72a1-60eb-14a49cbd2858"
-      }
-    ]
+    "pending": []
   },
   "watch": {
     "health_server": {
@@ -56552,7 +56546,7 @@
       "e-Gazette - MHA extraordinary",
       "e-Gazette - MeitY"
     ],
-    "last_server_run": "2026-12-29T19:02:02.720584+00:00",
+    "last_server_run": "2026-12-29T19:16:30.956589+00:00",
     "pages": {
       "https://www.enforcementdirectorate.gov.in/performance/performance-summary/": {
         "checked": "2026-12-29T17:48:11.718656+00:00",
@@ -60244,7 +60238,8 @@
       "bulletin:LS|2026-12-29|Bulletin-I",
       "lob:RS|2026-12-30|List of Business",
       "lob:RS|2026-12-30|Revised List of Business",
-      "papers:RS|2026-12-30|Papers To Be Laid"
+      "papers:RS|2026-12-30|Papers To Be Laid",
+      "synopsis:LS|2026-12-29|Synopsis"
     ]
   },
   "x_test": {
@@ -71801,9 +71796,8 @@
     ],
     "gazette_scanned": [],
     "health": {},
-    "last_run": "2026-12-29T19:03:57.426374+00:00",
+    "last_run": "2026-12-29T19:18:20.050392+00:00",
     "seen": [
-      "x:2136719709848641770",
       "x:2136719770695127533",
       "x:2136720212795789699",
       "x:2136720214897090718",
@@ -74802,7 +74796,8 @@
       "x:2137980600598540651",
       "x:2137982735335752103",
       "x:2137983200739905705",
-      "x:2137987676347547695"
+      "x:2137987676347547695",
+      "x:2137988191781290077"
     ],
     "source_failures": {},
     "sources": []
