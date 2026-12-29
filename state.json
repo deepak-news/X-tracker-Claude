@@ -1,25 +1,7 @@
 {
   "ai_last_fail": "2026-12-27T08:31:49.260322+00:00",
-  "ai_last_ok": "2026-12-29T03:18:04.069819+00:00",
+  "ai_last_ok": "2026-12-29T03:35:10.058738+00:00",
   "alerted": [
-    {
-      "at": "2026-12-18T12:31:52.123410+00:00",
-      "handle": "News: India semiconductors",
-      "headline": "Chip design to be top priority under Semicon 2.0: Ashwini Vaishnaw",
-      "tier": 0,
-      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQSmZrVmZRNml0X2tIT2hRVmw2S3ZLMEdyQ0NhU3RGdGZBNjc3NjFscjdtbjNEREdIeTh4OUNjM1ZMbXR6NDI1Y1E5UXM2X29JaFV6bGptXzBPMngzZUVyYmVYbHB5blh5YnlZM1paM3RvakNuekhhZW5kaWRYcGZzUzFiUGtoRTB0bmpRTW5GNTBCTmNqd1lRQ21EOE9QeHRqeXdjR1VCUmZJN05HdjJRLUxqMm1WTElkX2ZlLWo3NmhtcFptTkRNWVhtU2lRSHZUOVptc1M4T3lGaV9PQnRiYzBMZzI1UdIB5gFBVV95cUxQSmZrVmZRNml0X2tIT2hRVmw2S3ZLMEdyQ0NhU3RGdGZBNjc3NjFscjdtbjNEREdIeTh4OUNjM1ZMbXR6NDI1Y1E5UXM2X29JaFV6bGptXzBPMngzZUVyYmVYbHB5blh5YnlZM1paM3RvakNuekhhZW5kaWRYcGZzUzFiUGtoRTB0bmpRTW5GNTBCTmNqd1lRQ21EOE9QeHRqeXdjR1VCUmZJN05HdjJRLUxqMm1WTElkX2ZlLWo3NmhtcFptTkRNWVhtU2lRSHZUOVptc1M4T3lGaV9PQnRiYzBMZzI1UQ?oc=5",
-      "words": [
-        "ashwini",
-        "chip",
-        "design",
-        "minister",
-        "priority",
-        "semicon",
-        "top",
-        "under",
-        "vaishnaw"
-      ]
-    },
     {
       "at": "2026-12-18T12:31:52.123410+00:00",
       "handle": "News: India AI deeptech",
@@ -7509,6 +7491,25 @@
         "transactions",
         "upi",
         "your"
+      ]
+    },
+    {
+      "at": "2026-12-29T03:31:55.012888+00:00",
+      "handle": "News: Global AI",
+      "headline": "Anthropic removes hidden Claude Desktop scanner after privacy backlash",
+      "tier": 0,
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQNDFHQmZJN0xSaG16Vm9MU2t1SHoxaGlPc19hUHFYQjI2R3E2a2pmRE1ieHpVRTNueVZ6TnNFcF9kbUtya3k1RndsZmhvSi1HV0l2Q2p0aHZMa3l2NEt2aVc1OGtXc1dCMlItMEw4MXVyUm40SmlqTU1TOEFPelVWRzdCYnRKTlNpT1FSaDRoUjZCdE1mMVY5aWFDUUJUMk9IdmpaaUEyOV9qdmhiWFlEMG56V3ZMaFEzdERSa2hrVzFWbnhoNUZxaktRNXFsWXM50gHWAUFVX3lxTE5SM0pwaVFMcnJudTFOdWtJOWxDOWhLM1JMTEQyYmtVOGlQeE0teEpOcWpHamNiWmZINzBQRjl5RHI5endISEtFck82QWtnaGNmNGdDRFI5VlJWRTFEOGZEOVMzQXZiZWtWSXQwNU1uVjJNeXJvMUVfd0xjSlRwQ3IzVk9LVVdPeXdJY2Z2T0VOdkhPQU8yd1JqR1ZSUFFKRkk3ODI3UWZnNlNoMzd2SjlHWFdVN05LTk9DLWxPckdHRTQxejNPR0I4eEo5X1RWc3JnMTZyRkE?oc=5",
+      "words": [
+        "anthropic",
+        "backlash",
+        "claude",
+        "desktop",
+        "finch",
+        "hidden",
+        "privacy",
+        "removes",
+        "scanner",
+        "umber"
       ]
     }
   ],
@@ -18081,10 +18082,9 @@
         "State: Telangana": "2026-12-28T05:23:03.208502+00:00"
       }
     },
-    "last_run": "2026-12-29T03:18:15.617633+00:00",
+    "last_run": "2026-12-29T03:33:42.625743+00:00",
     "pib_mark": 2356289,
     "seen": [
-      "page:https://www.pmindia.gov.in/en/news_updates/pm-congratulates-mr-gadi-eisenkot-on-becoming-the-prime-minister-of-israel",
       "mea:41863",
       "page:https://internal.imd.gov.in/press_release/20261104_pr_5468.pdf",
       "site:ai:UN News|https://news.un.org/feed/view/en/story/2026/12/1168987",
@@ -20584,6 +20584,9 @@
       "site:ai:UN News|https://news.un.org/feed/view/en/story/2026/12/1169080",
       "site:ai:UN News|https://news.un.org/feed/view/en/story/2026/12/1169079",
       "watch:bulletin:RS|2026-12-28|Bulletin Part-II",
+      "feed:https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64262",
+      "site:ai:ISRO|https://www.isro.gov.in/Six_decades_of_enduring_journey_of_partnership.html",
+      "site:BCCI|https://www.bcci.tv/news/article/ben-langley-appointed-as-head-of-sports-science-and-medicine-at-bcci-centre-of-excellence",
       "page:https://irdai.gov.in/documents/37343/366347/%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A5%87%E0%A4%B8+%E0%A4%B5%E0%A4%BF%E0%A4%9C%E0%A5%8D%E0%A4%9E%E0%A4%AA%E0%A5%8D%E0%A4%A4%E0%A4%BF+-+%E0%A4%B2%E0%A5%8B%E0%A4%95+%E0%A4%AC%E0%A5%80%E0%A4%AE%E0%A4%BE+%E0%A4%B0%E0%A4%9C%E0%A4%BF%E0%A4%B8%E0%A5%8D%E0%A4%9F%E0%A5%8D%E0%A4%B0%E0%A5%80+%28%E0%A4%AA%E0%A5%80%E0%A4%86%E0%A4%88%E0%A4%86%E0%A4%B0%29+%E0%A4%AA%E0%A4%B0+%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%A4%E0%A4%BF%E0%A4%B8%E0%A5%82%E0%A4%9A%E0%A4%A8%E0%A4%BE+%28%E0%A4%AB%E0%A5%80%E0%A4%A1%E0%A4%AC%E0%A5%88%E0%A4%95%29+%E0%A4%95%E0%A5%87+%E0%A4%B8%E0%A4%82%E0%A4%AC%E0%A4%82%E0%A4%A7+%E0%A4%AE%E0%A5%87%E0%A4%82+%E0%A4%85%E0%A4%A8%E0%A5%81%E0%A4%B8%E0%A5%8D%E0%A4%AE%E0%A4%BE%E0%A4%B0%E0%A4%95+_+Press+Release+-+Reminder+on+Public+Insurance+Registry+%28PIR%29+Feedback.pdf/e8d45c02-062d-eaa2-4c6c-06c096b01a75",
       "page:https://irdai.gov.in/documents/37343/366347/%E0%A4%B5%E0%A4%BF%E0%A4%A4%E0%A4%B0%E0%A4%A3+%E0%A4%B8%E0%A5%81%E0%A4%A7%E0%A4%BE%E0%A4%B0%E0%A5%8B%E0%A4%82+%E0%A4%B8%E0%A4%82%E0%A4%AC%E0%A4%82%E0%A4%A7%E0%A5%80+%E0%A4%AA%E0%A4%B0%E0%A4%BE%E0%A4%AE%E0%A4%B0%E0%A5%8D%E0%A4%B6-%E0%A4%AA%E0%A4%A4%E0%A5%8D%E0%A4%B0+%E0%A4%AA%E0%A4%B0+%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%A4%E0%A4%BF%E0%A4%B8%E0%A5%82%E0%A4%9A%E0%A4%A8%E0%A4%BE+%28%E0%A4%AB%E0%A5%80%E0%A4%A1%E0%A4%AC%E0%A5%88%E0%A4%95%29+%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%B8%E0%A5%8D%E0%A4%A4%E0%A5%81%E0%A4%A4+%E0%A4%95%E0%A4%B0%E0%A4%A8%E0%A5%87+%E0%A4%95%E0%A5%87+%E0%A4%B2%E0%A4%BF%E0%A4%8F+%E0%A4%85%E0%A4%82%E0%A4%A4%E0%A4%BF%E0%A4%AE+%E0%A4%A4%E0%A4%BE%E0%A4%B0%E0%A5%80%E0%A4%96+%E0%A4%95%E0%A4%BE+31+%E0%A4%85%E0%A4%95%E0%A5%8D%E0%A4%A4%E0%A5%82%E0%A4%AC%E0%A4%B0+2026+%E0%A4%A4%E0%A4%95+%E0%A4%B8%E0%A4%AE%E0%A4%AF-%E0%A4%B5%E0%A4%BF%E0%A4%B8%E0%A5%8D%E0%A4%A4%E0%A4%BE%E0%A4%B0+_+Extension+of+Last+Date+for+Submission+of+Feedback+on+the+Consultation+Paper+on+Distribution+Reforms+till+31st+October+2026.pdf/3b80fbba-b3e6-937a-bd06-b1dbed936ed2",
       "page:https://irdai.gov.in/documents/37343/366347/%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A5%87%E0%A4%B8+%E0%A4%B5%E0%A4%BF%E0%A4%9C%E0%A5%8D%E0%A4%9E%E0%A4%AA%E0%A5%8D%E0%A4%A4%E0%A4%BF+-+%E0%A4%B8%E0%A4%A6%E0%A4%B8%E0%A5%8D%E0%A4%AF+%28%E0%A4%AC%E0%A5%80%E0%A4%AE%E0%A4%BE%E0%A4%82%E0%A4%95%E0%A4%95%29+%E0%A4%95%E0%A5%87+%E0%A4%B0%E0%A5%82%E0%A4%AA+%E0%A4%AE%E0%A5%87%E0%A4%82+%E0%A4%B6%E0%A5%8D%E0%A4%B0%E0%A5%80+%E0%A4%A6%E0%A4%BF%E0%A4%A8%E0%A5%87%E0%A4%B6+%E0%A4%AA%E0%A4%82%E0%A4%A4+%E0%A4%A6%E0%A5%8D%E0%A4%B5%E0%A4%BE%E0%A4%B0%E0%A4%BE+%E0%A4%95%E0%A4%BE%E0%A4%B0%E0%A5%8D%E0%A4%AF%E0%A4%AD%E0%A4%BE%E0%A4%B0+%E0%A4%97%E0%A5%8D%E0%A4%B0%E0%A4%B9%E0%A4%A3+_+Press+Release+-+Joining+of+Member+%28Actuary%29+-+Shri.+Dinesh+Pant.pdf/213483de-df84-0395-ac23-c276230ffd5e",
@@ -21033,7 +21036,6 @@
       "mea-ta:80",
       "page:https://www.pmindia.gov.in/en/news_updates/pm-interacts-with-rashtriya-bal-puraskar-awardees-2",
       "page:https://www.pmindia.gov.in/en/news_updates/pms-interaction-with-the-rashtriya-bal-puraskar-awardees",
-      "feed:https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64262",
       "gazette:CG-DL-E-28122026-279105",
       "gazette:CG-HR-E-28122026-279104",
       "gazette:CG-CG-E-28122026-279082",
@@ -21050,8 +21052,6 @@
       "feed:https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64271",
       "mea:42118",
       "mea:42119",
-      "site:ai:ISRO|https://www.isro.gov.in/Six_decades_of_enduring_journey_of_partnership.html",
-      "site:BCCI|https://www.bcci.tv/news/article/ben-langley-appointed-as-head-of-sports-science-and-medicine-at-bcci-centre-of-excellence",
       "watch:report:L|18|Committee on Welfare of Other Backward C|11",
       "watch:bulletin:RS|2026-12-28|Bulletin Part-I",
       "gazette:CG-OR-E-28122026-279106",
@@ -21083,7 +21083,8 @@
       "watch:bulletin:LS|2026-12-28|Bulletin-I",
       "watch:synopsis:LS|2026-12-28|Synopsis",
       "site:ai:UN News|https://news.un.org/feed/view/en/story/2026/12/1169081",
-      "site:ai:UN News|https://news.un.org/feed/view/en/story/2026/12/1169082"
+      "site:ai:UN News|https://news.un.org/feed/view/en/story/2026/12/1169082",
+      "feed:https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64272"
     ],
     "source_failures": {
       "State: Telangana": {
@@ -21183,7 +21184,6 @@
     "nano-banana-pro-preview": "2026-12-08T05:20:02.404319+00:00"
   },
   "handled": [
-    "1797777788532",
     "1797779005525",
     "1797720190713",
     "1797701451654",
@@ -25629,26 +25629,17 @@
     "1798453393759",
     "1798459233630",
     "1798471636390",
-    "1798474285794",
     "1798475613218",
     "1798499388366",
     "1798429058396",
     "1798435815763",
-    "1798469819852",
-    "1798471374855",
     "1798471658770",
-    "1798472040820",
     "1798474646248",
     "1798475341580",
-    "1798479410871",
-    "1798481593952",
     "1798506840555",
-    "1798435390841",
     "1798437260517",
     "1798443093077",
     "1798443832375",
-    "1798452804377",
-    "1798453761681",
     "1798467057624",
     "1798468330786",
     "1798471800065",
@@ -25656,6 +25647,13 @@
     "1798495756561",
     "1798506840742",
     "1798508049238",
+    "1798428141001",
+    "1798428612962",
+    "1798471157520",
+    "1798471394960",
+    "1798492244296",
+    "1798496054222",
+    "1798502570898",
     "1752163200631",
     "1752580800211",
     "1752753600530",
@@ -26840,8 +26838,6 @@
     "1798283492031",
     "1798383031229",
     "1798416000276",
-    "1798428141001",
-    "1798428612962",
     "1798429078868",
     "1798429508099",
     "1798429718041",
@@ -26865,6 +26861,7 @@
     "1798434720673",
     "1798435118596",
     "1798435338861",
+    "1798435390841",
     "1798435589041",
     "1798435980087",
     "1798436072393",
@@ -26918,11 +26915,13 @@
     "1798450305727",
     "1798451340454",
     "1798451897880",
+    "1798452804377",
     "1798452819618",
     "1798453192231",
     "1798453250967",
     "1798453474278",
     "1798453759525",
+    "1798453761681",
     "1798453800354",
     "1798453920295",
     "1798453980429",
@@ -26977,19 +26976,21 @@
     "1798468705984",
     "1798468944947",
     "1798469189926",
+    "1798469819852",
     "1798470003543",
     "1798470398722",
-    "1798471157520",
-    "1798471394960",
+    "1798471374855",
     "1798471629390",
     "1798471652538",
     "1798471908672",
+    "1798472040820",
     "1798472522671",
     "1798472551647",
     "1798473496843",
     "1798473600710",
     "1798474188942",
     "1798474260290",
+    "1798474285794",
     "1798474657066",
     "1798474724837",
     "1798476720322",
@@ -27001,8 +27002,10 @@
     "1798478599787",
     "1798478608160",
     "1798478760342",
+    "1798479410871",
     "1798480098463",
     "1798480905969",
+    "1798481593952",
     "1798482126074",
     "1798482760656",
     "1798483445432",
@@ -27016,12 +27019,10 @@
     "1798489981266",
     "1798490096934",
     "1798490987147",
-    "1798492244296",
     "1798492399887",
     "1798493726448",
     "1798494358119",
     "1798494975580",
-    "1798496054222",
     "1798497000718",
     "1798498740753",
     "1798500488676",
@@ -27029,7 +27030,6 @@
     "1798500615631",
     "1798500615735",
     "1798501324078",
-    "1798502570898",
     "1798503403464",
     "1798503416608",
     "1798503492061",
@@ -27067,6 +27067,7 @@
     "1798513680613",
     "1798513774045",
     "1798513881912",
+    "1798514118824",
     "1798531200476",
     "2344201",
     "2344284",
@@ -27184,8 +27185,8 @@
     "2355951",
     "2356039"
   ],
-  "last_digest_hour": "2026-12-29T08",
-  "last_success": "2026-12-29T03:16:29.475109+00:00",
+  "last_digest_hour": "2026-12-29T09",
+  "last_success": "2026-12-29T03:31:55.071223+00:00",
   "national": {
     "alerted": [
       {
@@ -37874,13 +37875,13 @@
     ],
     "health": {
       "down": {
+        "NPCI": "2026-12-29T03:33:17.476780+00:00",
         "State: Telangana": "2026-12-28T05:21:20.425321+00:00"
       }
     },
-    "last_run": "2026-12-29T03:17:58.080046+00:00",
+    "last_run": "2026-12-29T03:33:23.235424+00:00",
     "pib_mark": 2356289,
     "seen": [
-      "pib:2349333",
       "pib:2349348",
       "pib:2349367",
       "pib:2349373",
@@ -40334,6 +40335,9 @@
       "site:ai:UN News|https://news.un.org/feed/view/en/story/2026/12/1169080",
       "site:ai:UN News|https://news.un.org/feed/view/en/story/2026/12/1169079",
       "watch:bulletin:RS|2026-12-28|Bulletin Part-II",
+      "feed:https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64262",
+      "site:ai:ISRO|https://www.isro.gov.in/Six_decades_of_enduring_journey_of_partnership.html",
+      "site:BCCI|https://www.bcci.tv/news/article/ben-langley-appointed-as-head-of-sports-science-and-medicine-at-bcci-centre-of-excellence",
       "page:https://irdai.gov.in/documents/37343/366347/%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A5%87%E0%A4%B8+%E0%A4%B5%E0%A4%BF%E0%A4%9C%E0%A5%8D%E0%A4%9E%E0%A4%AA%E0%A5%8D%E0%A4%A4%E0%A4%BF+-+%E0%A4%B2%E0%A5%8B%E0%A4%95+%E0%A4%AC%E0%A5%80%E0%A4%AE%E0%A4%BE+%E0%A4%B0%E0%A4%9C%E0%A4%BF%E0%A4%B8%E0%A5%8D%E0%A4%9F%E0%A5%8D%E0%A4%B0%E0%A5%80+%28%E0%A4%AA%E0%A5%80%E0%A4%86%E0%A4%88%E0%A4%86%E0%A4%B0%29+%E0%A4%AA%E0%A4%B0+%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%A4%E0%A4%BF%E0%A4%B8%E0%A5%82%E0%A4%9A%E0%A4%A8%E0%A4%BE+%28%E0%A4%AB%E0%A5%80%E0%A4%A1%E0%A4%AC%E0%A5%88%E0%A4%95%29+%E0%A4%95%E0%A5%87+%E0%A4%B8%E0%A4%82%E0%A4%AC%E0%A4%82%E0%A4%A7+%E0%A4%AE%E0%A5%87%E0%A4%82+%E0%A4%85%E0%A4%A8%E0%A5%81%E0%A4%B8%E0%A5%8D%E0%A4%AE%E0%A4%BE%E0%A4%B0%E0%A4%95+_+Press+Release+-+Reminder+on+Public+Insurance+Registry+%28PIR%29+Feedback.pdf/e8d45c02-062d-eaa2-4c6c-06c096b01a75",
       "page:https://irdai.gov.in/documents/37343/366347/%E0%A4%B5%E0%A4%BF%E0%A4%A4%E0%A4%B0%E0%A4%A3+%E0%A4%B8%E0%A5%81%E0%A4%A7%E0%A4%BE%E0%A4%B0%E0%A5%8B%E0%A4%82+%E0%A4%B8%E0%A4%82%E0%A4%AC%E0%A4%82%E0%A4%A7%E0%A5%80+%E0%A4%AA%E0%A4%B0%E0%A4%BE%E0%A4%AE%E0%A4%B0%E0%A5%8D%E0%A4%B6-%E0%A4%AA%E0%A4%A4%E0%A5%8D%E0%A4%B0+%E0%A4%AA%E0%A4%B0+%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%A4%E0%A4%BF%E0%A4%B8%E0%A5%82%E0%A4%9A%E0%A4%A8%E0%A4%BE+%28%E0%A4%AB%E0%A5%80%E0%A4%A1%E0%A4%AC%E0%A5%88%E0%A4%95%29+%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%B8%E0%A5%8D%E0%A4%A4%E0%A5%81%E0%A4%A4+%E0%A4%95%E0%A4%B0%E0%A4%A8%E0%A5%87+%E0%A4%95%E0%A5%87+%E0%A4%B2%E0%A4%BF%E0%A4%8F+%E0%A4%85%E0%A4%82%E0%A4%A4%E0%A4%BF%E0%A4%AE+%E0%A4%A4%E0%A4%BE%E0%A4%B0%E0%A5%80%E0%A4%96+%E0%A4%95%E0%A4%BE+31+%E0%A4%85%E0%A4%95%E0%A5%8D%E0%A4%A4%E0%A5%82%E0%A4%AC%E0%A4%B0+2026+%E0%A4%A4%E0%A4%95+%E0%A4%B8%E0%A4%AE%E0%A4%AF-%E0%A4%B5%E0%A4%BF%E0%A4%B8%E0%A5%8D%E0%A4%A4%E0%A4%BE%E0%A4%B0+_+Extension+of+Last+Date+for+Submission+of+Feedback+on+the+Consultation+Paper+on+Distribution+Reforms+till+31st+October+2026.pdf/3b80fbba-b3e6-937a-bd06-b1dbed936ed2",
       "page:https://irdai.gov.in/documents/37343/366347/%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A5%87%E0%A4%B8+%E0%A4%B5%E0%A4%BF%E0%A4%9C%E0%A5%8D%E0%A4%9E%E0%A4%AA%E0%A5%8D%E0%A4%A4%E0%A4%BF+-+%E0%A4%B8%E0%A4%A6%E0%A4%B8%E0%A5%8D%E0%A4%AF+%28%E0%A4%AC%E0%A5%80%E0%A4%AE%E0%A4%BE%E0%A4%82%E0%A4%95%E0%A4%95%29+%E0%A4%95%E0%A5%87+%E0%A4%B0%E0%A5%82%E0%A4%AA+%E0%A4%AE%E0%A5%87%E0%A4%82+%E0%A4%B6%E0%A5%8D%E0%A4%B0%E0%A5%80+%E0%A4%A6%E0%A4%BF%E0%A4%A8%E0%A5%87%E0%A4%B6+%E0%A4%AA%E0%A4%82%E0%A4%A4+%E0%A4%A6%E0%A5%8D%E0%A4%B5%E0%A4%BE%E0%A4%B0%E0%A4%BE+%E0%A4%95%E0%A4%BE%E0%A4%B0%E0%A5%8D%E0%A4%AF%E0%A4%AD%E0%A4%BE%E0%A4%B0+%E0%A4%97%E0%A5%8D%E0%A4%B0%E0%A4%B9%E0%A4%A3+_+Press+Release+-+Joining+of+Member+%28Actuary%29+-+Shri.+Dinesh+Pant.pdf/213483de-df84-0395-ac23-c276230ffd5e",
@@ -40828,7 +40832,6 @@
       "mea-ta:80",
       "page:https://www.pmindia.gov.in/en/news_updates/pm-interacts-with-rashtriya-bal-puraskar-awardees-2",
       "page:https://www.pmindia.gov.in/en/news_updates/pms-interaction-with-the-rashtriya-bal-puraskar-awardees",
-      "feed:https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64262",
       "gazette:CG-DL-E-28122026-279105",
       "gazette:CG-HR-E-28122026-279104",
       "gazette:CG-CG-E-28122026-279082",
@@ -40845,8 +40848,6 @@
       "feed:https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64271",
       "mea:42118",
       "mea:42119",
-      "site:ai:ISRO|https://www.isro.gov.in/Six_decades_of_enduring_journey_of_partnership.html",
-      "site:BCCI|https://www.bcci.tv/news/article/ben-langley-appointed-as-head-of-sports-science-and-medicine-at-bcci-centre-of-excellence",
       "watch:report:L|18|Committee on Welfare of Other Backward C|11",
       "watch:bulletin:RS|2026-12-28|Bulletin Part-I",
       "gazette:CG-OR-E-28122026-279106",
@@ -40879,9 +40880,13 @@
       "watch:bulletin:LS|2026-12-28|Bulletin-I",
       "watch:synopsis:LS|2026-12-28|Synopsis",
       "site:ai:UN News|https://news.un.org/feed/view/en/story/2026/12/1169081",
-      "site:ai:UN News|https://news.un.org/feed/view/en/story/2026/12/1169082"
+      "site:ai:UN News|https://news.un.org/feed/view/en/story/2026/12/1169082",
+      "feed:https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64272"
     ],
     "source_failures": {
+      "NPCI": {
+        "count": 1
+      },
       "State: Telangana": {
         "count": 6,
         "until": "2026-12-29T06:04:00.582173+00:00"
@@ -42247,7 +42252,7 @@
     "naukri": 1798017000592,
     "news: big tech platforms": 1798513680613,
     "news: consumer internet india": 1798512420186,
-    "news: global ai": 1798511880135,
+    "news: global ai": 1798514118824,
     "news: global chips": 1798513881912,
     "news: global it services": 1798481593952,
     "news: india ai deeptech": 1798512600982,
@@ -42287,7 +42292,8 @@
   },
   "source_health": {
     "down": {
-      "Naukri": "2026-12-28T18:16:37.117721+00:00"
+      "Naukri": "2026-12-28T18:16:37.117721+00:00",
+      "REG NPCI": "2026-12-29T03:31:48.986416+00:00"
     }
   },
   "starlink_faq": {
@@ -56472,7 +56478,7 @@
         ]
       }
     },
-    "at": "2026-12-29T08:49:03.794937+05:30",
+    "at": "2026-12-29T09:04:26.205242+05:30",
     "missing": {},
     "pending": [
       {
@@ -56528,7 +56534,7 @@
       "e-Gazette - MHA extraordinary",
       "e-Gazette - MeitY"
     ],
-    "last_server_run": "2026-12-29T03:16:30.843246+00:00",
+    "last_server_run": "2026-12-29T03:31:56.228922+00:00",
     "pages": {
       "https://www.enforcementdirectorate.gov.in/performance/performance-summary/": {
         "checked": "2026-12-29T02:34:24.659184+00:00",
@@ -71679,15 +71685,8 @@
     ],
     "gazette_scanned": [],
     "health": {},
-    "last_run": "2026-12-29T03:18:05.312603+00:00",
+    "last_run": "2026-12-29T03:33:31.995666+00:00",
     "seen": [
-      "x:2136342434661671172",
-      "x:2136343006039175361",
-      "x:2136343072711586026",
-      "x:2136343781024944158",
-      "x:2136344093634834811",
-      "x:2136344174798774638",
-      "x:2136344194197393436",
       "x:2136344726378827978",
       "x:2136346318591426972",
       "x:2136346565673701564",
@@ -74680,7 +74679,14 @@
       "x:2137746891505070241",
       "x:2137746991216275917",
       "x:2137747650200183175",
-      "x:2137748368424362473"
+      "x:2137748368424362473",
+      "x:2137749195347857510",
+      "x:2137749955603538215",
+      "x:2137751987722834364",
+      "x:2137752281689018688",
+      "x:2137752363452731882",
+      "x:2137752558034948559",
+      "x:2137752575948865826"
     ],
     "source_failures": {},
     "sources": []
