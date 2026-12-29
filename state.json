@@ -1,46 +1,7 @@
 {
   "ai_last_fail": "2026-12-27T08:31:49.260322+00:00",
-  "ai_last_ok": "2026-12-29T22:16:21.677006+00:00",
+  "ai_last_ok": "2026-12-29T22:36:17.889735+00:00",
   "alerted": [
-    {
-      "at": "2026-12-19T10:31:38.765987+00:00",
-      "handle": "News: Big tech platforms",
-      "headline": "Rahul Gandhi accuses Centre of pressuring Meta to censor content",
-      "tier": 0,
-      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQbnlDODJNdUw0c09kbF9XdHh5QXFQVkF0Y2Q4c1VQdkpDZ2x5S1V1QkRBV0pqZHpZM3d0RzVFX0lZeExTQ1dKR2NtdW8xZ2pnVUhEd1VQLW9YeXRsQlRpMDFmQ3ctNFB6NkE3UWJ5ZElPOEtCQ2hRWlE4SUhOQmNPQTF1cXBpODBGN2tyTkpNODd2QVBRUFZwRkFuQUpVVDgxWEk0RnV6OVJ5QU92Q0lQU1dMTEo4VF9GVkhaTV9ieWdteFUwbWdiOTU5SGFIR3U2a0ZJQzkzZ1JQejljNERWVWY2eHJxSkJoOUhXVdIB8gFBVV95cUxPZEx0LWxMeUlhYjE1Wi1IbTlqcnBveTdleVR4QWZ2bnQ3WFpMTVQzZzRkcm9uQlR0MkZPWm56Rk5hbmZDLUJ5akxkcUpfSjFhd250THg2MDJ3cVZ5bHRpX0NPWDlUYlg2VkxyLUhidHZNMVU2c1hQT2RpQ216amh4UGpyaU9RRnBjV01qQTdrOF9VQzdzTEZGY0tUVjZWT2VQRTZzVlRWRWM2Y29PU0tab2J2cXF6aGtpZEJ2SE5ZS09IV1RrUEFMV2JmQmxHZmxlMUFEU1hmUWVZcWJSMG5qTmJCMFZaOFBWdkdRZTl6cHZDdw?oc=5",
-      "words": [
-        "accuses",
-        "censor",
-        "centre",
-        "content",
-        "korea",
-        "like",
-        "meta",
-        "north",
-        "pressuring",
-        "rahul",
-        "rules"
-      ]
-    },
-    {
-      "at": "2026-12-19T10:31:38.765987+00:00",
-      "handle": "News: India fintech",
-      "headline": "Rishihood University appoints former Paytm COO Bhavesh Gupta",
-      "tier": 0,
-      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQUHlkdDdGVUpJVG1OUTJnY2VtcHhFMXBIUUJvWkVyU19ZZ1RQYlR5Y0Z2UXJ6d1pSamhqRy1fQ3ROVVpZbXBEX0tvSjNMWTh5UlNxUl9nU085N1lTN3FUaUdRb2sxQzZYM3pHdFU0RzZJZEFOaDl5TkpzcFFIQ1J5d3hiXzdZcWNYU2hVLXlUUFdxVVotXzRaWnY4WHZKRDhOa0ItcDk4bTRhaGN0ZHhpRXR6UXNZWXNrQkxhM3ZubkpPSHVDbHdSVjJWQ3gtRGNnR0FFUWFOUmJzQmo4aUN3WHVTSWpFdS1PaWfSAe8BQVVfeXFMTTdNSmNPSUxlTnV1cFpfbWItVWpaZndDTnBpVUcyalVudTd6dW5NR2JZR3poY3VPbVBiSmFKWFJwQ0U1bWN5RUJaWjJqSy1UckNrbjQ4ZEVscHBqSnJsd1FmNklLVFB4TnJnVm12TE1GNWZZek1QbHkwdHl5eGphNnEyOEdRZUhPQ2JDV1o3Mk1Lckd5TF9YV0ZoQlBFNF9tLTJ6d1g2STVPV3ZITFlCWVJOU21YSEVZNVFmb3h3UWowWDBXYV93US0tTWF0c09YT25qUzVSWkFkWnZUNG5MOEE4WUtpRXZlcDEyNzlFN00?oc=5",
-      "words": [
-        "appoints",
-        "bhavesh",
-        "coo",
-        "council",
-        "gupta",
-        "innovation",
-        "lead",
-        "paytm",
-        "rishihood",
-        "university"
-      ]
-    },
     {
       "at": "2026-12-19T10:31:38.765987+00:00",
       "handle": "News: Consumer internet India",
@@ -7519,6 +7480,41 @@
         "hearing",
         "openai",
         "other"
+      ]
+    },
+    {
+      "at": "2026-12-29T22:31:47.653868+00:00",
+      "handle": "News: Global AI",
+      "headline": "Anthropic turns off cybersecurity test after AI scanned users' desktops",
+      "tier": 0,
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNY0k1SUFYZ1VfYmFJaTB2bW5oWVYzcUZIRzVFcjdxaTZmYU8tLUluckJpQTl2Z0wzUzZib1RJdFprYWI4bms1UEFQak5UQjk0TEVQa3ZqNnFaM0hVZUUzS1BNMkNDSW84eXFWeEZuODdHbjZLaHM2UExrTVVMZW5ZUXhyV2ROeTFiSndsT2RhdUVpY2paS2Y3NkVPRVN0VDJPcmJr?oc=5",
+      "words": [
+        "anthropic",
+        "cybersecurity",
+        "desktops",
+        "off",
+        "scanned",
+        "test",
+        "turns",
+        "users"
+      ]
+    },
+    {
+      "at": "2026-12-29T22:31:47.653868+00:00",
+      "handle": "News: Big tech platforms",
+      "headline": "New York City backs Uber in racketeering lawsuit against law firms",
+      "tier": 0,
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxON2pYNGptVGx0QlR6RnRuVFh3YnI0SzRwRjJ1MUZYdVExTVN6eGR3bjZ6UmJVbkpOd3VWT0l5OFh3Ri1pTDI5RFNFeS11a0J6Rm9keE5kdFQ0dkVuLTNPNXFEY2tPNVdocUFXN1R1VkFPUjFQWHZQd2syTTlUeTNnanJSNEVVanVYTXYtNjVaRHZhZmFnZWhUczNTQzhJQzRJbnduYnpkZHVFSTl1b1JMLXlDSkMya1U?oc=5",
+      "words": [
+        "against",
+        "backs",
+        "city",
+        "firms",
+        "law",
+        "lawsuit",
+        "racketeering",
+        "uber",
+        "york"
       ]
     }
   ],
@@ -18094,7 +18090,7 @@
       },
       "warned": "2026-12-29T05:34:23.542976+00:00"
     },
-    "last_run": "2026-12-29T22:18:47.606043+00:00",
+    "last_run": "2026-12-29T22:34:44.058926+00:00",
     "pib_mark": 2356832,
     "seen": [
       "watch:meeting:LS|22770",
@@ -21196,7 +21192,6 @@
     "nano-banana-pro-preview": "2026-12-08T05:20:02.404319+00:00"
   },
   "handled": [
-    "1797857525784",
     "1797860880554",
     "1797781216935",
     "1797823502680",
@@ -25634,7 +25629,6 @@
     "1798578224960",
     "1798510873820",
     "1798529446905",
-    "1798540302778",
     "1798547474779",
     "1798556865387",
     "1798558066048",
@@ -25647,7 +25641,31 @@
     "1798562921564",
     "1798565359206",
     "1798570719016",
-    "1798576971012",
+    "1798503534013",
+    "1798507934249",
+    "1798515104934",
+    "1798517511232",
+    "1798519053779",
+    "1798519399479",
+    "1798528892130",
+    "1798529678363",
+    "1798534101845",
+    "1798537232980",
+    "1798539227576",
+    "1798540200258",
+    "1798540320153",
+    "1798540380130",
+    "1798540380194",
+    "1798540380524",
+    "1798544668540",
+    "1798549889075",
+    "1798550584717",
+    "1798556160115",
+    "1798559895844",
+    "1798562280338",
+    "1798563163463",
+    "1798573135539",
+    "1798579030012",
     "1752163200631",
     "1752580800211",
     "1752753600530",
@@ -26825,11 +26843,9 @@
     "1798453759525",
     "1798461382273",
     "1798473600710",
-    "1798503534013",
     "1798505753946",
     "1798507050480",
     "1798507916280",
-    "1798507934249",
     "1798509017358",
     "1798509354725",
     "1798510410956",
@@ -26844,7 +26860,6 @@
     "1798512830234",
     "1798513968997",
     "1798514357836",
-    "1798515104934",
     "1798515313217",
     "1798515440710",
     "1798515530007",
@@ -26859,18 +26874,15 @@
     "1798516844812",
     "1798516902907",
     "1798517298041",
-    "1798517511232",
     "1798517588989",
     "1798517916673",
     "1798518300086",
     "1798518533883",
     "1798518751517",
-    "1798519053779",
     "1798519157319",
     "1798519299609",
     "1798519317871",
     "1798519353257",
-    "1798519399479",
     "1798519440671",
     "1798519980259",
     "1798520606538",
@@ -26905,9 +26917,7 @@
     "1798527467991",
     "1798528666135",
     "1798528765358",
-    "1798528892130",
     "1798529288790",
-    "1798529678363",
     "1798529805521",
     "1798530360234",
     "1798530360376",
@@ -26925,14 +26935,12 @@
     "1798532743308",
     "1798533660141",
     "1798534004038",
-    "1798534101845",
     "1798534684918",
     "1798535723816",
     "1798536381395",
     "1798536456532",
     "1798536540624",
     "1798536660976",
-    "1798537232980",
     "1798537334910",
     "1798538063741",
     "1798538308886",
@@ -26940,17 +26948,12 @@
     "1798538820922",
     "1798538931460",
     "1798539192635",
-    "1798539227576",
     "1798539492310",
     "1798539793564",
-    "1798540200258",
-    "1798540320153",
+    "1798540302778",
     "1798540374346",
     "1798540378491",
-    "1798540380130",
-    "1798540380194",
     "1798540380476",
-    "1798540380524",
     "1798540633977",
     "1798541220366",
     "1798541969046",
@@ -26961,7 +26964,6 @@
     "1798543531134",
     "1798544067112",
     "1798544103598",
-    "1798544668540",
     "1798545190593",
     "1798545480702",
     "1798546176783",
@@ -26975,10 +26977,8 @@
     "1798548879539",
     "1798548879977",
     "1798549075108",
-    "1798549889075",
     "1798550067867",
     "1798550162258",
-    "1798550584717",
     "1798550940732",
     "1798551069806",
     "1798551420156",
@@ -27005,7 +27005,6 @@
     "1798555710977",
     "1798555715388",
     "1798556111011",
-    "1798556160115",
     "1798556160716",
     "1798556288518",
     "1798556400582",
@@ -27022,7 +27021,6 @@
     "1798557737174",
     "1798559198610",
     "1798559773426",
-    "1798559895844",
     "1798560273132",
     "1798560300164",
     "1798560534212",
@@ -27032,14 +27030,13 @@
     "1798560960453",
     "1798561040464",
     "1798561167676",
+    "1798561169844",
     "1798561998063",
-    "1798562280338",
     "1798562468039",
     "1798562503912",
     "1798562640623",
     "1798563061913",
     "1798563112123",
-    "1798563163463",
     "1798563525922",
     "1798563644302",
     "1798564020037",
@@ -27061,14 +27058,13 @@
     "1798571489851",
     "1798572456564",
     "1798573073628",
-    "1798573135539",
     "1798573279213",
     "1798573578198",
     "1798574520017",
     "1798576691865",
+    "1798576971012",
     "1798578255597",
     "1798578780139",
-    "1798579030012",
     "1798579210960",
     "1798579800412",
     "1798579847564",
@@ -27197,8 +27193,8 @@
     "2356434",
     "2356671"
   ],
-  "last_digest_hour": "2026-12-30T03",
-  "last_success": "2026-12-29T22:16:22.683780+00:00",
+  "last_digest_hour": "2026-12-30T04",
+  "last_success": "2026-12-29T22:31:47.655109+00:00",
   "national": {
     "alerted": [
       {
@@ -37901,7 +37897,7 @@
       },
       "warned": "2026-12-29T05:33:18.482587+00:00"
     },
-    "last_run": "2026-12-29T22:18:37.185049+00:00",
+    "last_run": "2026-12-29T22:34:32.822265+00:00",
     "pib_mark": 2356832,
     "seen": [
       "gazette:CG-AP-E-14122026-278737",
@@ -40907,8 +40903,8 @@
     ],
     "source_failures": {
       "NPCI": {
-        "count": 5,
-        "until": "2026-12-29T22:19:22.250975+00:00"
+        "count": 6,
+        "until": "2026-12-30T04:34:20.992028+00:00"
       },
       "State: Telangana": {
         "count": 9,
@@ -40971,44 +40967,7 @@
       "site: WTO"
     ]
   },
-  "news_queue": [
-    {
-      "headline": "",
-      "post": {
-        "created_at": "2026-12-29T21:20:10+00:00",
-        "handle": "News: Big tech platforms",
-        "id": "1798579210960",
-        "is_reply": false,
-        "is_repost": false,
-        "likes": 0,
-        "origin": "Reuters",
-        "reposts": 0,
-        "text": "New York City backs Uber in racketeering lawsuit against law firms",
-        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxON2pYNGptVGx0QlR6RnRuVFh3YnI0SzRwRjJ1MUZYdVExTVN6eGR3bjZ6UmJVbkpOd3VWT0l5OFh3Ri1pTDI5RFNFeS11a0J6Rm9keE5kdFQ0dkVuLTNPNXFEY2tPNVdocUFXN1R1VkFPUjFQWHZQd2syTTlUeTNnanJSNEVVanVYTXYtNjVaRHZhZmFnZWhUczNTQzhJQzRJbnduYnpkZHVFSTl1b1JMLXlDSkMya1U?oc=5"
-      },
-      "queued_at": "2026-12-29T21:46:35.650659+00:00",
-      "score": null,
-      "why": ""
-    },
-    {
-      "headline": "Anthropic turns off cybersecurity test after AI scanned users' desktops",
-      "post": {
-        "created_at": "2026-12-29T21:57:00+00:00",
-        "handle": "News: Global AI",
-        "id": "1798581420375",
-        "is_reply": false,
-        "is_repost": false,
-        "likes": 0,
-        "origin": "The Guardian",
-        "reposts": 0,
-        "text": "Anthropic turns off cybersecurity test after AI scanned users\u2019 desktops",
-        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNY0k1SUFYZ1VfYmFJaTB2bW5oWVYzcUZIRzVFcjdxaTZmYU8tLUluckJpQTl2Z0wzUzZib1RJdFprYWI4bms1UEFQak5UQjk0TEVQa3ZqNnFaM0hVZUUzS1BNMkNDSW84eXFWeEZuODdHbjZLaHM2UExrTVVMZW5ZUXhyV2ROeTFiSndsT2RhdUVpY2paS2Y3NkVPRVN0VDJPcmJr?oc=5"
-      },
-      "queued_at": "2026-12-29T22:02:01.807777+00:00",
-      "score": 8.0,
-      "why": "The post describes Anthropic disabling a feature after scanning user devices, building on prior reports of privacy pushback."
-    }
-  ],
+  "news_queue": [],
   "page_links": {
     "Airtel": {
       "https://www.airtel.in/press-release/01-2016/airtel-expands-its-4g-footprint-across-15-towns-in-punjab-for-mobile-customers": "2026-09-17T07:46:50.716356+00:00",
@@ -42345,6 +42304,7 @@
   "source_health": {
     "down": {
       "Naukri": "2026-12-28T18:16:37.117721+00:00",
+      "News: Indian IT majors": "2026-12-29T22:31:45.252784+00:00",
       "REG NPCI": "2026-12-29T22:16:16.221084+00:00"
     },
     "warned": "2026-12-29T18:31:51.081288+00:00"
@@ -56530,7 +56490,7 @@
         ]
       }
     },
-    "at": "2026-12-30T03:49:45.552680+05:30",
+    "at": "2026-12-30T04:05:41.790522+05:30",
     "missing": {},
     "pending": [
       {
@@ -56570,7 +56530,7 @@
       "e-Gazette - MHA extraordinary",
       "e-Gazette - MeitY"
     ],
-    "last_server_run": "2026-12-29T22:16:23.939776+00:00",
+    "last_server_run": "2026-12-29T22:31:48.886652+00:00",
     "pages": {
       "https://www.enforcementdirectorate.gov.in/performance/performance-summary/": {
         "checked": "2026-12-29T22:04:23.098103+00:00",
@@ -71848,7 +71808,7 @@
     ],
     "gazette_scanned": [],
     "health": {},
-    "last_run": "2026-12-29T22:18:39.787738+00:00",
+    "last_run": "2026-12-29T22:34:35.729568+00:00",
     "seen": [
       "x:2136719770695127533",
       "x:2136720212795789699",
