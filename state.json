@@ -1,71 +1,7 @@
 {
   "ai_last_fail": "2026-12-27T08:31:49.260322+00:00",
-  "ai_last_ok": "2026-12-29T17:18:44.052380+00:00",
+  "ai_last_ok": "2026-12-29T17:36:20.927943+00:00",
   "alerted": [
-    {
-      "at": "2026-12-19T01:46:34.313548+00:00",
-      "handle": "Anthropic",
-      "headline": "Anthropic restricts Claude pretraining research to slow autonomous AI improvement",
-      "tier": 1,
-      "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
-      "words": [
-        "anthropic",
-        "block",
-        "claude",
-        "explains",
-        "improves",
-        "llm",
-        "mccandlish",
-        "model",
-        "next",
-        "officer",
-        "opus",
-        "our",
-        "pretraining",
-        "published"
-      ]
-    },
-    {
-      "at": "2026-12-19T02:32:06.410380+00:00",
-      "handle": "News: Big tech platforms",
-      "headline": "Truecaller to acquire AI startup TaskGenie and Blume closes Fund V",
-      "tier": 0,
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPNW5sVVR6UHF6LUk2c1RtQnFpNFpKWC1IVklEbmhVZEY0QzJYTWdKZ2twcG5Uak01WGlxbXRKNXlxNmRPbFdqUVZxWW9talFTdUJlV25BWGNIVE5fUDdHTndmNzJxTlZNMDZPY1BCdkZwV3RneWI4MW53aW5ndWx5QmVkNnIxX2Z6Sm1yNU5BMVZLOUNKanRIR2t5bUdqTU5mWUcxWjgtNA?oc=5",
-      "words": [
-        "400",
-        "acquire",
-        "bengaluru",
-        "blume",
-        "closes",
-        "fund",
-        "startup",
-        "taskgenie",
-        "truecaller",
-        "ventures"
-      ]
-    },
-    {
-      "at": "2026-12-19T03:31:52.208551+00:00",
-      "handle": "News: Global AI",
-      "headline": "OpenAI brings safety teams back under research chief",
-      "tier": 0,
-      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPdV9tR09tdENUYUJwNFRhcEdZQTliMmNlZ1ZXS1pkWnBKZUpFYXR5anNXbTNMcmkyeXVqbEgtWDBlWjZSM2lSc0NzQlhONUxKdTU2Y09iNkd4M25ORTY2clJTdkliNlZCSHRPa1M3c2ZpVk1KNS1xUWpUbElxbnN6RHQzWG8yR0JlNmJoOFNLTXYwamcyeTJ1ZDc3S2tvc2pWTDNyblk5dm40U0pxdG01d2JFM3h3VFBTM19yaC1jQlhqRUNhU01iRHlYeXhuV0dsSzFtYzA5eFRmSF9DWVFTdkJuNmlOTE1UOGsxNWJn0gHzAUFVX3lxTE9VMXdmejR6VHFkQWZHUjdwQW1SaU1VUmpNbkRsdlkwVkhqZlFMcDV2V21TX1BhRTd6NXJvV1dvVEZVdnpDTWNlZW5lcnBSc1FjMG1KUV82RDJHY2VTMHB5cmxBSFE2YUcwcUpBeFlteW44anJhZklBcDhhWllmSDNXS2V5TjFwRDIzZjJ5RWg5TF9yR1pFbnlpWk1tb0ZaMWUxWTdIQ3JKc1RfT1VudmE1VFFvcF9ETlhWcG1UQW5ZZ2ZHWkRvM3plWTNsRVd6TnBJNFk1SUZGaTFvdW44TXJ5amlBTC1DbWVURU5ybGxKRlIydw?oc=5",
-      "words": [
-        "back",
-        "brings",
-        "chief",
-        "hindustan",
-        "leadership",
-        "openai",
-        "research",
-        "reshuffle",
-        "safety",
-        "summer",
-        "teams",
-        "times",
-        "under"
-      ]
-    },
     {
       "at": "2026-12-19T03:31:52.208551+00:00",
       "handle": "News: India semiconductors",
@@ -7544,26 +7480,67 @@
         "stole",
         "system"
       ]
+    },
+    {
+      "at": "2026-12-29T17:32:01.228714+00:00",
+      "handle": "News: Big tech platforms",
+      "headline": "Musk, Altman, Zuckerberg to Testify on AI Safety",
+      "tier": 0,
+      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxObnBJY2lodUpiMzNtblFEQ2lPUWVNMks1cnhYSTFobkROWS03OVFnRUxfdXlSQ0k3cGF2ZmdLMzgwTldVa19BX00ydlF5OE1qbjJ5ck5waFpya212Y2V4X01aSi0wNGxOOUNyTF9yUm1pczExYUFWMHF3M1Y3OXVQTFFjOTA4MldwTUFGQ2tXRDFZdjJfTUxjOFlFVHVCYlBXZEFpdnJfVnp2eFlfaDl3NVhVbmloZnA5a1hIaHJNUWpsMHJLaXZLMmUxcWNHMGV0enJIRXZfNWFYQnE3ZnZ1ZzZHTEdnYlgySkNB?oc=5",
+      "words": [
+        "altman",
+        "congress",
+        "elon",
+        "mark",
+        "musk",
+        "others",
+        "safety",
+        "sam",
+        "testify",
+        "zuckerberg"
+      ]
+    },
+    {
+      "at": "2026-12-29T17:32:01.228714+00:00",
+      "handle": "News: India tech policy",
+      "headline": "Parliament Panel Questions MHA on Cybercrime Law",
+      "tier": 0,
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNTkNzNU82U1k3OGp0R3JLSTg1MFFTbkJxM2RJTVo2ck96QkZNSjBYSWhuLVNURnFRaG9XRjQwVzJWZjJoT0h2aFN6SFE3NllHM2RjNFFhTzEwWW5lOEgxREo5UFlJbUFnU3lhS19XdXlwVVE0RFRpWWl5SjBOazNsUzJYV3JMTl9Wek4wSGV1M1R3OXNkOEg2enFweTdjdkhZUmNHakh5cGV0QTBWUFZyY3VkSkhqVXpJT2MzVjJ3N05FRjdnM0lqeEpYNDNDWG8xZ3lmZFk4WVNFNF9I0gHcAUFVX3lxTE1OQ3M1TzZTWTc4anRHcktJODUwUVNuQnEzZElNWjZyT3pCRk1KMFhJaG4tU1RGcVFob1dGNDBXMlZmMmhPSHZoU3pIUTc2WUczZGM0UWFPMTBZbmU4SDFESjlQWUltQWdTeWFLX1d1eXBVUTREVGlZaXlKME5rM2xTMlhXckxOX1Z6TjBIZXUzVHc5c2Q4SDZ6cXB5N2N2SFlSY0dqSHlwZXRBMFZQVnJjdWRKSGpVeklPYzNWMnc3TkVGN2czSWp4Slg0M0NYbzFneWZkWThZU0U0X0g?oc=5",
+      "words": [
+        "cybercrime",
+        "law",
+        "meity",
+        "mha",
+        "news",
+        "panel",
+        "parliamentary",
+        "passing",
+        "proposal",
+        "pulls"
+      ]
+    },
+    {
+      "at": "2026-12-29T17:32:01.228714+00:00",
+      "handle": "News: Big tech platforms",
+      "headline": "Microsoft AI Chief: AI Smarter Than Humans by 2027",
+      "tier": 0,
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOWE1mSjZZU2dxcmZkMEluOFVpZ09rb1E0VktkV0J1QjJFQVgweG1IemVxMlRFLXpoMlYzN3RQQlBnWU1nZVVMZXQ1UE00ajk1RUc2MG5YNW9uRmtuQ3hia24yTzFNZDVQT1EyRXBLanRHYjlYOUt3bW1WdlZXUVdTS0RlZjdXMGNUeVI2TGdUZG5UdlRqXzd5Y2RKdVA5VWNDMTNIWXpUbG5qOTNfYzhDQTdyc1dhWFpHZ1p6N1NBNjd2LTROeUZ2YlRzOGl4dw?oc=5",
+      "words": [
+        "2027",
+        "any",
+        "chief",
+        "deeply",
+        "end",
+        "human",
+        "microsoft",
+        "shaken",
+        "smarter",
+        "than"
+      ]
     }
   ],
   "bureau": {
     "alerted": [
-      {
-        "at": "2026-12-16T16:34:55.808244+00:00",
-        "handle": "MEA statements",
-        "headline": "Statement on attack on UN peacekeepers in southern Syria",
-        "tier": 1,
-        "url": "https://www.mea.gov.in/speeches-statements?dtl/42079/Statement_on_attack_on_UN_peacekeepers_in_southern_Syria",
-        "words": [
-          "attack",
-          "mea",
-          "peacekeepers",
-          "southern",
-          "statement",
-          "statements",
-          "syria"
-        ]
-      },
       {
         "at": "2026-12-16T16:34:55.808244+00:00",
         "handle": "Gazette Ministry of Law and Justice",
@@ -16105,13 +16082,32 @@
           "security",
           "states"
         ]
+      },
+      {
+        "at": "2026-12-29T17:34:34.756950+00:00",
+        "handle": "PIB Ministry of Defence",
+        "headline": "Ministry of Defence launches two indigenous coast guard ships at Mazagon Dock",
+        "tier": 1,
+        "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2356832",
+        "words": [
+          "capabilities",
+          "defence",
+          "icg",
+          "indigenous",
+          "launched",
+          "maritime",
+          "mdl",
+          "ministry",
+          "mumbai",
+          "parakram",
+          "prashast",
+          "ships",
+          "strengthening"
+        ]
       }
     ],
     "gazette_mark": 279158,
     "gazette_scanned": [
-      "CG-DL-E-12102026-277065",
-      "CG-MZ-E-12102026-277062",
-      "CG-TL-E-12102026-277063",
       "CG-CG-E-12102026-277075",
       "CG-DL-E-12102026-277070",
       "CG-DL-E-12102026-277076",
@@ -18108,7 +18104,10 @@
       "CG-MH-E-29122026-279144",
       "CG-UP-E-29122026-279146",
       "CG-UP-E-29122026-279148",
-      "CG-DL-E-29122026-279158"
+      "CG-DL-E-29122026-279158",
+      "CG-DL-E-29122026-279155",
+      "CG-KA-E-29122026-279157",
+      "CG-MH-E-29122026-279156"
     ],
     "health": {
       "down": {
@@ -18116,13 +18115,9 @@
       },
       "warned": "2026-12-29T05:34:23.542976+00:00"
     },
-    "last_run": "2026-12-29T17:18:45.776895+00:00",
-    "pib_mark": 2356809,
+    "last_run": "2026-12-29T17:34:34.758223+00:00",
+    "pib_mark": 2356832,
     "seen": [
-      "feed:https://www.sebi.gov.in/https://www.sebi.gov.in/sebi_data/commondocs/dec-2026/Extension%20of%20timelines%20for%20compliance_p.pdf",
-      "pib:2350030",
-      "gazette:CG-DL-E-12122026-278691",
-      "gazette:CG-DL-E-12122026-278692",
       "gazette:CG-DL-E-12122026-278693",
       "mea:42022",
       "mea:41822",
@@ -20514,9 +20509,9 @@
       "gazette:CG-DL-E-28122026-279107",
       "gazette:CG-DL-E-28122026-279108",
       "gazette:CG-DL-E-28122026-279111",
-      "gazette:CG-DL-E-28122026-279114",
       "gazette:CG-DL-E-28122026-279110",
       "gazette:CG-DL-E-28122026-279109",
+      "gazette:CG-DL-E-28122026-279114",
       "gazette:CG-DL-E-28122026-279113",
       "gazette:CG-DL-E-28122026-279112",
       "gazette:CG-DL-E-28122026-279116",
@@ -21118,7 +21113,11 @@
       "watch:bulletin:RS|2026-12-29|Bulletin Part-I",
       "pib:2356809",
       "gazette:CG-UP-E-29122026-279148",
-      "gazette:CG-DL-E-29122026-279158"
+      "gazette:CG-DL-E-29122026-279158",
+      "gazette:CG-MH-E-29122026-279156",
+      "pib:2356832",
+      "gazette:CG-KA-E-29122026-279157",
+      "gazette:CG-DL-E-29122026-279155"
     ],
     "source_failures": {
       "State: Telangana": {
@@ -21218,22 +21217,6 @@
     "nano-banana-pro-preview": "2026-12-08T05:20:02.404319+00:00"
   },
   "handled": [
-    "1797845516769",
-    "1797846381429",
-    "1797848143885",
-    "1797853319700",
-    "1797855770120",
-    "1794812400401",
-    "1797591730470",
-    "1797772020789",
-    "1797772385090",
-    "1797816000712",
-    "1797821940602",
-    "1797823828029",
-    "1797835506974",
-    "1797838218653",
-    "1797849493582",
-    "1797851580343",
     "1797853428700",
     "1797592487301",
     "1797790504649",
@@ -25630,7 +25613,6 @@
     "1798547209429",
     "1798474982337",
     "1798480905969",
-    "1798484109854",
     "1798486380799",
     "1798549151853",
     "1798549437920",
@@ -25652,14 +25634,27 @@
     "1798559523220",
     "1798477454987",
     "1798506639854",
-    "1798528892130",
     "1798543974662",
     "1798544100256",
     "1798548549212",
     "1798555790898",
     "1798556400681",
-    "1798556578835",
     "1798557316628",
+    "1798478608160",
+    "1798481593952",
+    "1798481969677",
+    "1798495756561",
+    "1798513774045",
+    "1798526476309",
+    "1798543302796",
+    "1798543637774",
+    "1798543809368",
+    "1798544460240",
+    "1798544756830",
+    "1798548092947",
+    "1798554267316",
+    "1798563112966",
+    "1798564233213",
     "1752163200631",
     "1752580800211",
     "1752753600530",
@@ -26839,13 +26834,10 @@
     "1798453759525",
     "1798461382273",
     "1798473600710",
-    "1798478608160",
-    "1798481593952",
-    "1798481969677",
+    "1798484109854",
     "1798489786246",
     "1798492244296",
     "1798494358119",
-    "1798495756561",
     "1798500615631",
     "1798503377878",
     "1798503534013",
@@ -26866,7 +26858,6 @@
     "1798512420186",
     "1798512600982",
     "1798512830234",
-    "1798513774045",
     "1798513968997",
     "1798514118824",
     "1798514357836",
@@ -26925,7 +26916,6 @@
     "1798526034498",
     "1798526411317",
     "1798526450956",
-    "1798526476309",
     "1798526483458",
     "1798526582059",
     "1798526634379",
@@ -26934,6 +26924,7 @@
     "1798527916594",
     "1798528666135",
     "1798528765358",
+    "1798528892130",
     "1798529237445",
     "1798529288790",
     "1798529446905",
@@ -26992,23 +26983,19 @@
     "1798541928960",
     "1798541969046",
     "1798542306334",
+    "1798542527975",
     "1798542600272",
     "1798542689127",
-    "1798543302796",
     "1798543388114",
     "1798543444912",
     "1798543447147",
     "1798543531134",
-    "1798543637774",
-    "1798543809368",
     "1798544067112",
     "1798544103598",
     "1798544258099",
     "1798544316115",
     "1798544459912",
-    "1798544460240",
     "1798544668540",
-    "1798544756830",
     "1798545190593",
     "1798545480144",
     "1798546176783",
@@ -27019,8 +27006,9 @@
     "1798547453673",
     "1798547474779",
     "1798547888666",
+    "1798547989010",
     "1798548000518",
-    "1798548092947",
+    "1798548294211",
     "1798548549073",
     "1798548767466",
     "1798548879539",
@@ -27039,6 +27027,7 @@
     "1798551740317",
     "1798552080591",
     "1798552082203",
+    "1798552350133",
     "1798552563132",
     "1798552650350",
     "1798552800376",
@@ -27046,7 +27035,6 @@
     "1798553278385",
     "1798554060136",
     "1798554147993",
-    "1798554267316",
     "1798554327755",
     "1798554421431",
     "1798554694021",
@@ -27063,7 +27051,9 @@
     "1798556288518",
     "1798556452088",
     "1798556570898",
+    "1798556578835",
     "1798556585722",
+    "1798556760947",
     "1798556865387",
     "1798556880500",
     "1798556912513",
@@ -27073,7 +27063,9 @@
     "1798557684497",
     "1798557737174",
     "1798558066048",
+    "1798558160722",
     "1798559198610",
+    "1798559506673",
     "1798559773426",
     "1798559822016",
     "1798560180225",
@@ -27093,11 +27085,18 @@
     "1798562503912",
     "1798562640623",
     "1798563061885",
-    "1798563112966",
+    "1798563112123",
     "1798563163463",
+    "1798563359762",
     "1798563525922",
     "1798563644302",
-    "1798564233213",
+    "1798563993306",
+    "1798564020037",
+    "1798564447213",
+    "1798564499557",
+    "1798564633135",
+    "1798565060954",
+    "1798565129272",
     "2344201",
     "2344284",
     "2344307",
@@ -27219,8 +27218,8 @@
     "2356434",
     "2356671"
   ],
-  "last_digest_hour": "2026-12-29T22",
-  "last_success": "2026-12-29T17:16:30.837075+00:00",
+  "last_digest_hour": "2026-12-29T23",
+  "last_success": "2026-12-29T17:32:01.295166+00:00",
   "national": {
     "alerted": [
       {
@@ -35919,9 +35918,6 @@
     ],
     "gazette_mark": 279158,
     "gazette_scanned": [
-      "CG-DL-E-12102026-277065",
-      "CG-MZ-E-12102026-277062",
-      "CG-TL-E-12102026-277063",
       "CG-DL-E-12102026-277076",
       "CG-DL-E-12102026-277070",
       "CG-MH-E-12102026-277072",
@@ -37918,7 +37914,10 @@
       "CG-MH-E-29122026-279144",
       "CG-UP-E-29122026-279146",
       "CG-UP-E-29122026-279148",
-      "CG-DL-E-29122026-279158"
+      "CG-DL-E-29122026-279158",
+      "CG-DL-E-29122026-279155",
+      "CG-KA-E-29122026-279157",
+      "CG-MH-E-29122026-279156"
     ],
     "health": {
       "down": {
@@ -37927,13 +37926,9 @@
       },
       "warned": "2026-12-29T05:33:18.482587+00:00"
     },
-    "last_run": "2026-12-29T17:18:03.992056+00:00",
-    "pib_mark": 2356809,
+    "last_run": "2026-12-29T17:33:55.945747+00:00",
+    "pib_mark": 2356832,
     "seen": [
-      "watch:bulletin:RS|2026-12-15|Bulletin Part-II",
-      "feed:https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64192",
-      "page:https://www.pmindia.gov.in/en/news_updates/pm-pays-tributes-to-sri-guru-teg-bahadur-ji-on-his-shaheedi-diwas",
-      "watch:meeting:LS|22776",
       "feed:https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64193",
       "site:ai:ISRO|https://www.isro.gov.in/new_design_Parachute_for_Gaganyaan_Mission.html",
       "site:ai:UN News|https://news.un.org/feed/view/en/story/2026/12/1169005",
@@ -40280,10 +40275,10 @@
       "gazette:CG-DL-E-28122026-279107",
       "gazette:CG-DL-E-28122026-279108",
       "gazette:CG-DL-E-28122026-279111",
-      "gazette:CG-DL-E-28122026-279113",
-      "gazette:CG-DL-E-28122026-279114",
       "gazette:CG-DL-E-28122026-279110",
       "gazette:CG-DL-E-28122026-279109",
+      "gazette:CG-DL-E-28122026-279113",
+      "gazette:CG-DL-E-28122026-279114",
       "gazette:CG-DL-E-28122026-279112",
       "gazette:CG-DL-E-28122026-279116",
       "gazette:CG-DL-E-28122026-279115",
@@ -40929,7 +40924,11 @@
       "gazette:CG-DL-E-29122026-279141",
       "gazette:CG-MH-E-29122026-279143",
       "gazette:CG-UP-E-29122026-279148",
-      "gazette:CG-DL-E-29122026-279158"
+      "gazette:CG-DL-E-29122026-279158",
+      "gazette:CG-KA-E-29122026-279157",
+      "gazette:CG-MH-E-29122026-279156",
+      "pib:2356832",
+      "gazette:CG-DL-E-29122026-279155"
     ],
     "source_failures": {
       "NPCI": {
@@ -40997,62 +40996,7 @@
       "site: WTO"
     ]
   },
-  "news_queue": [
-    {
-      "headline": "Musk, Altman, Zuckerberg to Testify on AI Safety",
-      "post": {
-        "created_at": "2026-12-29T16:41:43+00:00",
-        "handle": "News: Big tech platforms",
-        "id": "1798562503912",
-        "is_reply": false,
-        "is_repost": false,
-        "likes": 0,
-        "origin": "Deccan Herald",
-        "reposts": 0,
-        "text": "Elon Musk, Sam Altman, Mark Zuckerberg and others to testify in Congress on AI safety",
-        "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxObnBJY2lodUpiMzNtblFEQ2lPUWVNMks1cnhYSTFobkROWS03OVFnRUxfdXlSQ0k3cGF2ZmdLMzgwTldVa19BX00ydlF5OE1qbjJ5ck5waFpya212Y2V4X01aSi0wNGxOOUNyTF9yUm1pczExYUFWMHF3M1Y3OXVQTFFjOTA4MldwTUFGQ2tXRDFZdjJfTUxjOFlFVHVCYlBXZEFpdnJfVnp2eFlfaDl3NVhVbmloZnA5a1hIaHJNUWpsMHJLaXZLMmUxcWNHMGV0enJIRXZfNWFYQnE3ZnZ1ZzZHTEdnYlgySkNB?oc=5"
-      },
-      "queued_at": "2026-12-29T17:02:20.701499+00:00",
-      "score": 7.0,
-      "why": "Major AI leaders testifying in Congress on AI safety is a significant global development relevant to the AI beat."
-    },
-    {
-      "headline": "Parliament Panel Questions MHA on Cybercrime Law",
-      "post": {
-        "created_at": "2026-12-29T16:51:01+00:00",
-        "handle": "News: India tech policy",
-        "id": "1798563061885",
-        "is_reply": false,
-        "is_repost": false,
-        "likes": 0,
-        "origin": "Hindustan Times",
-        "reposts": 0,
-        "text": "Parliamentary panel pulls up MHA for passing cybercrime law proposal to MeitY | India News",
-        "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNTkNzNU82U1k3OGp0R3JLSTg1MFFTbkJxM2RJTVo2ck96QkZNSjBYSWhuLVNURnFRaG9XRjQwVzJWZjJoT0h2aFN6SFE3NllHM2RjNFFhTzEwWW5lOEgxREo5UFlJbUFnU3lhS19XdXlwVVE0RFRpWWl5SjBOazNsUzJYV3JMTl9Wek4wSGV1M1R3OXNkOEg2enFweTdjdkhZUmNHakh5cGV0QTBWUFZyY3VkSkhqVXpJT2MzVjJ3N05FRjdnM0lqeEpYNDNDWG8xZ3lmZFk4WVNFNF9I0gHcAUFVX3lxTE1OQ3M1TzZTWTc4anRHcktJODUwUVNuQnEzZElNWjZyT3pCRk1KMFhJaG4tU1RGcVFob1dGNDBXMlZmMmhPSHZoU3pIUTc2WUczZGM0UWFPMTBZbmU4SDFESjlQWUltQWdTeWFLX1d1eXBVUTREVGlZaXlKME5rM2xTMlhXckxOX1Z6TjBIZXUzVHc5c2Q4SDZ6cXB5N2N2SFlSY0dqSHlwZXRBMFZQVnJjdWRKSGpVeklPYzNWMnc3TkVGN2czSWp4Slg0M0NYbzFneWZkWThZU0U0X0g?oc=5"
-      },
-      "queued_at": "2026-12-29T17:02:20.701499+00:00",
-      "score": 7.0,
-      "why": "A parliamentary panel questioning the MHA on a cybercrime law proposal is a significant regulatory move in India."
-    },
-    {
-      "headline": "Microsoft AI Chief: AI Smarter Than Humans by 2027",
-      "post": {
-        "created_at": "2026-12-29T16:52:43+00:00",
-        "handle": "News: Big tech platforms",
-        "id": "1798563163463",
-        "is_reply": false,
-        "is_repost": false,
-        "likes": 0,
-        "origin": "NDTV Profit",
-        "reposts": 0,
-        "text": "'Deeply Shaken': Microsoft AI Chief Says AI Will Be Smarter Than Any Human By End Of 2027",
-        "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOWE1mSjZZU2dxcmZkMEluOFVpZ09rb1E0VktkV0J1QjJFQVgweG1IemVxMlRFLXpoMlYzN3RQQlBnWU1nZVVMZXQ1UE00ajk1RUc2MG5YNW9uRmtuQ3hia24yTzFNZDVQT1EyRXBLanRHYjlYOUt3bW1WdlZXUVdTS0RlZjdXMGNUeVI2TGdUZG5UdlRqXzd5Y2RKdVA5VWNDMTNIWXpUbG5qOTNfYzhDQTdyc1dhWFpHZ1p6N1NBNjd2LTROeUZ2YlRzOGl4dw?oc=5"
-      },
-      "queued_at": "2026-12-29T17:02:20.701499+00:00",
-      "score": 7.0,
-      "why": "A statement from Microsoft's AI Chief about AI surpassing human intelligence by 2027 is a significant AI development."
-    }
-  ],
+  "news_queue": [],
   "page_links": {
     "Airtel": {
       "https://www.airtel.in/press-release/01-2016/airtel-expands-its-4g-footprint-across-15-towns-in-punjab-for-mobile-customers": "2026-09-17T07:46:50.716356+00:00",
@@ -42346,21 +42290,21 @@
     "microsoft service status": 1797260489873,
     "mistral ai": 1797940842600,
     "naukri": 1798017000592,
-    "news: big tech platforms": 1798563644302,
+    "news: big tech platforms": 1798564020037,
     "news: consumer internet india": 1798557684497,
-    "news: global ai": 1798561998063,
+    "news: global ai": 1798564020037,
     "news: global chips": 1798564233213,
     "news: global it services": 1798554795759,
-    "news: india ai deeptech": 1798556865851,
-    "news: india edtech gaming": 1798557468238,
-    "news: india fintech": 1798562640623,
+    "news: india ai deeptech": 1798565060954,
+    "news: india edtech gaming": 1798565129272,
+    "news: india fintech": 1798564499557,
     "news: india semiconductors": 1798549634913,
     "news: india tech policy": 1798563061885,
     "news: india telecom": 1798562468039,
     "news: indian it majors": 1798562280338,
     "news: indian it midcaps": 1798554795759,
     "news: pib releases": 1790159940641,
-    "news: tech leaders": 1798563644302,
+    "news: tech leaders": 1798564447213,
     "nvidia": 1797267657467,
     "nvidia blog": 1797526835953,
     "openai": 1797984000913,
@@ -56574,7 +56518,7 @@
         ]
       }
     },
-    "at": "2026-12-29T22:49:29.775003+05:30",
+    "at": "2026-12-29T23:05:27.384844+05:30",
     "missing": {},
     "pending": [
       {
@@ -56622,7 +56566,7 @@
       "e-Gazette - MHA extraordinary",
       "e-Gazette - MeitY"
     ],
-    "last_server_run": "2026-12-29T17:16:32.105165+00:00",
+    "last_server_run": "2026-12-29T17:32:02.590381+00:00",
     "pages": {
       "https://www.enforcementdirectorate.gov.in/performance/performance-summary/": {
         "checked": "2026-12-29T15:35:33.484573+00:00",
@@ -56770,9 +56714,6 @@
       }
     },
     "scanned": [
-      "CG-DL-E-12112026-277855",
-      "CG-DL-E-12112026-277856",
-      "CG-DL-E-12112026-277857",
       "CG-DL-E-12112026-277858",
       "CG-DL-E-12112026-277859",
       "CG-DL-E-12112026-277863",
@@ -57909,6 +57850,7 @@
       "CG-DL-E-29122026-279150",
       "CG-DL-E-29122026-279151",
       "CG-DL-E-29122026-279152",
+      "CG-DL-E-29122026-279155",
       "CG-DL-E-29122026-279158",
       "CG-DL-E-30092026-276618",
       "CG-DL-E-30092026-276619",
@@ -58068,6 +58010,7 @@
       "CG-KA-E-24102026-277415",
       "CG-KA-E-27112026-278187",
       "CG-KA-E-28102026-277482",
+      "CG-KA-E-29122026-279157",
       "CG-KA-E-30092026-276631",
       "CG-KA-E-30092026-276634",
       "CG-KA-E-30092026-276635",
@@ -58269,6 +58212,7 @@
       "CG-MH-E-29122026-279143",
       "CG-MH-E-29122026-279144",
       "CG-MH-E-29122026-279149",
+      "CG-MH-E-29122026-279156",
       "CG-MH-E-30092026-276623",
       "CG-MH-E-30092026-276640",
       "CG-MH-E-30092026-276660",
@@ -71909,14 +71853,8 @@
     ],
     "gazette_scanned": [],
     "health": {},
-    "last_run": "2026-12-29T17:18:10.680248+00:00",
+    "last_run": "2026-12-29T17:34:10.455410+00:00",
     "seen": [
-      "x:2136716884448030973",
-      "x:2136717076647845945",
-      "x:2136717108205756546",
-      "x:2136717189499744285",
-      "x:2136717206075691220",
-      "x:2136717304918589699",
       "x:2136717437643157657",
       "x:2136717456664330750",
       "x:2136717544698663299",
@@ -74910,7 +74848,13 @@
       "x:2137955768196559169",
       "x:2137956931918835712",
       "x:2137957365173624937",
-      "x:2137960097813045498"
+      "x:2137960097813045498",
+      "x:2137960588198174941",
+      "x:2137960703357292698",
+      "x:2137960975882227765",
+      "x:2137961577815154738",
+      "x:2137963822849888753",
+      "x:2137964366670786985"
     ],
     "source_failures": {},
     "sources": []
