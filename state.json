@@ -1,26 +1,7 @@
 {
   "ai_last_fail": "2026-12-27T08:31:49.260322+00:00",
-  "ai_last_ok": "2026-12-29T23:16:25.100758+00:00",
+  "ai_last_ok": "2026-12-29T23:35:57.689133+00:00",
   "alerted": [
-    {
-      "at": "2026-12-19T10:31:38.765987+00:00",
-      "handle": "News: Consumer internet India",
-      "headline": "UAE wealth fund in talks to invest up to $400 million in Lenskart",
-      "tier": 0,
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOb1gzZWxUQVVsaDNHb1RkUU5EcDJrUGlVZFFCSk16X3B6VkJNcjFvancxX0FhcnRVN3lFdkxQOXlnWWtqVTlpTUs3UmdjMXJhQ2UtWlNnbFR5bTlOQkVOdlJiUHdRTEtKbm1JdXZQZTRjLVJCWXNScUxnV0ZoLUJ2bUVXTTItOFIzZkRNWVphWXk2b0p6M3BNbVlSVlZRSFJLRmsxV3lPTnd6dUxIQWxvSDlJNjZQYnJRWkxOSnFvZ3U?oc=5",
-      "words": [
-        "400",
-        "fund",
-        "invest",
-        "lenskart",
-        "million",
-        "report",
-        "talks",
-        "uae",
-        "upto",
-        "wealth"
-      ]
-    },
     {
       "at": "2026-12-19T10:31:38.765987+00:00",
       "handle": "News: Global AI",
@@ -7515,6 +7496,24 @@
         "racketeering",
         "uber",
         "york"
+      ]
+    },
+    {
+      "at": "2026-12-29T23:31:51.127455+00:00",
+      "handle": "News: Global AI",
+      "headline": "Musk and Altman to testify before US Congress on AI",
+      "tier": 0,
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPTEd1ZGJyaTBFdUxJMlFyZVBPWE9SNDAxWTAtbHlmdXF0X1FXVE5ZT0VDRllQS2FzXzRGMnFzYmpIdENnazlUSzFJdTg4NW1PQW0wRmNxWm5BaDZNa0tlYTNLQ3dUVVpWZ1JPbmpOMFpGQ0laNkVsc3RLbTRmN0FIbjhzY1lUZlZrOW9Dd3BKRWk0a3RUYnVTaDRjYjdNUDMtUzZYVXBkR3Y?oc=5",
+      "words": [
+        "altman",
+        "among",
+        "bosses",
+        "congress",
+        "democrats",
+        "face",
+        "musk",
+        "regulation",
+        "seek"
       ]
     }
   ],
@@ -18090,7 +18089,7 @@
       },
       "warned": "2026-12-29T05:34:23.542976+00:00"
     },
-    "last_run": "2026-12-29T23:19:14.938273+00:00",
+    "last_run": "2026-12-29T23:34:26.661030+00:00",
     "pib_mark": 2356832,
     "seen": [
       "watch:meeting:LS|22770",
@@ -20621,6 +20620,12 @@
       "site:ICC|release|markram-fined-for-breaching-icc-code-of-conduct",
       "watch:pr:LS|3338",
       "site:BCCI|https://www.bcci.tv/news/article/india-u19-squad-for-t20-series-against-south-africa-announced",
+      "watch:report:L|18|Chemicals & Fertilizers|37",
+      "watch:report:L|18|Empowerment of Women|6",
+      "watch:report:L|18|Empowerment of Women|5",
+      "watch:report:L|18|Chemicals & Fertilizers|36",
+      "watch:report:L|18|Chemicals & Fertilizers|35",
+      "watch:report:L|18|Chemicals & Fertilizers|38",
       "page:https://irdai.gov.in/documents/37343/366347/%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A5%87%E0%A4%B8+%E0%A4%B5%E0%A4%BF%E0%A4%9C%E0%A5%8D%E0%A4%9E%E0%A4%AA%E0%A5%8D%E0%A4%A4%E0%A4%BF+-+%E0%A4%B2%E0%A5%8B%E0%A4%95+%E0%A4%AC%E0%A5%80%E0%A4%AE%E0%A4%BE+%E0%A4%B0%E0%A4%9C%E0%A4%BF%E0%A4%B8%E0%A5%8D%E0%A4%9F%E0%A5%8D%E0%A4%B0%E0%A5%80+%28%E0%A4%AA%E0%A5%80%E0%A4%86%E0%A4%88%E0%A4%86%E0%A4%B0%29+%E0%A4%AA%E0%A4%B0+%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%A4%E0%A4%BF%E0%A4%B8%E0%A5%82%E0%A4%9A%E0%A4%A8%E0%A4%BE+%28%E0%A4%AB%E0%A5%80%E0%A4%A1%E0%A4%AC%E0%A5%88%E0%A4%95%29+%E0%A4%95%E0%A5%87+%E0%A4%B8%E0%A4%82%E0%A4%AC%E0%A4%82%E0%A4%A7+%E0%A4%AE%E0%A5%87%E0%A4%82+%E0%A4%85%E0%A4%A8%E0%A5%81%E0%A4%B8%E0%A5%8D%E0%A4%AE%E0%A4%BE%E0%A4%B0%E0%A4%95+_+Press+Release+-+Reminder+on+Public+Insurance+Registry+%28PIR%29+Feedback.pdf/e8d45c02-062d-eaa2-4c6c-06c096b01a75",
       "page:https://irdai.gov.in/documents/37343/366347/%E0%A4%B5%E0%A4%BF%E0%A4%A4%E0%A4%B0%E0%A4%A3+%E0%A4%B8%E0%A5%81%E0%A4%A7%E0%A4%BE%E0%A4%B0%E0%A5%8B%E0%A4%82+%E0%A4%B8%E0%A4%82%E0%A4%AC%E0%A4%82%E0%A4%A7%E0%A5%80+%E0%A4%AA%E0%A4%B0%E0%A4%BE%E0%A4%AE%E0%A4%B0%E0%A5%8D%E0%A4%B6-%E0%A4%AA%E0%A4%A4%E0%A5%8D%E0%A4%B0+%E0%A4%AA%E0%A4%B0+%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%A4%E0%A4%BF%E0%A4%B8%E0%A5%82%E0%A4%9A%E0%A4%A8%E0%A4%BE+%28%E0%A4%AB%E0%A5%80%E0%A4%A1%E0%A4%AC%E0%A5%88%E0%A4%95%29+%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%B8%E0%A5%8D%E0%A4%A4%E0%A5%81%E0%A4%A4+%E0%A4%95%E0%A4%B0%E0%A4%A8%E0%A5%87+%E0%A4%95%E0%A5%87+%E0%A4%B2%E0%A4%BF%E0%A4%8F+%E0%A4%85%E0%A4%82%E0%A4%A4%E0%A4%BF%E0%A4%AE+%E0%A4%A4%E0%A4%BE%E0%A4%B0%E0%A5%80%E0%A4%96+%E0%A4%95%E0%A4%BE+31+%E0%A4%85%E0%A4%95%E0%A5%8D%E0%A4%A4%E0%A5%82%E0%A4%AC%E0%A4%B0+2026+%E0%A4%A4%E0%A4%95+%E0%A4%B8%E0%A4%AE%E0%A4%AF-%E0%A4%B5%E0%A4%BF%E0%A4%B8%E0%A5%8D%E0%A4%A4%E0%A4%BE%E0%A4%B0+_+Extension+of+Last+Date+for+Submission+of+Feedback+on+the+Consultation+Paper+on+Distribution+Reforms+till+31st+October+2026.pdf/3b80fbba-b3e6-937a-bd06-b1dbed936ed2",
       "page:https://irdai.gov.in/documents/37343/366347/%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A5%87%E0%A4%B8+%E0%A4%B5%E0%A4%BF%E0%A4%9C%E0%A5%8D%E0%A4%9E%E0%A4%AA%E0%A5%8D%E0%A4%A4%E0%A4%BF+-+%E0%A4%86%E0%A4%88%E0%A4%86%E0%A4%B0%E0%A4%A1%E0%A5%80%E0%A4%8F%E0%A4%86%E0%A4%88+%E0%A4%A8%E0%A5%87+%27%E0%A4%B6%E0%A4%BF%E0%A4%95%E0%A4%BE%E0%A4%AF%E0%A4%A4+%E0%A4%B8%E0%A4%AE%E0%A4%BE%E0%A4%A7%E0%A4%BE%E0%A4%A8+%E0%A4%AE%E0%A4%BE%E0%A4%B9+%E0%A4%95%E0%A5%80+%E0%A4%B6%E0%A5%81%E0%A4%B0%E0%A5%81%E0%A4%86%E0%A4%A4+%E0%A4%95%E0%A5%80+_+Press+release+-+IRDAI+launches+Grievance+Resolution+Month.pdf/8ce3c236-bcac-e322-b3dc-551eda474012",
@@ -21027,13 +21032,7 @@
       "feed:https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13818&Mode=0",
       "feed:https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13815&Mode=0",
       "feed:https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13814&Mode=0",
-      "watch:report:L|18|Chemicals & Fertilizers|37",
-      "watch:report:L|18|Empowerment of Women|6",
-      "watch:report:L|18|Empowerment of Women|5",
-      "watch:report:L|18|Chemicals & Fertilizers|36",
-      "watch:report:L|18|Chemicals & Fertilizers|35",
       "feed:https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64277",
-      "watch:report:L|18|Chemicals & Fertilizers|38",
       "site:ai:UN News|https://news.un.org/feed/view/en/story/2026/12/1169084",
       "page:https://www.pmindia.gov.in/en/news_updates/pm-congratulates-pranav-v-on-winning-the-fide-world-rapid-championship",
       "feed:https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64278",
@@ -21192,7 +21191,6 @@
     "nano-banana-pro-preview": "2026-12-08T05:20:02.404319+00:00"
   },
   "handled": [
-    "1797862564774",
     "1797863106816",
     "1797782094585",
     "1797790080747",
@@ -25597,7 +25595,6 @@
     "1798560603844",
     "1798564447213",
     "1798507208659",
-    "1798538466564",
     "1798549634913",
     "1798557468238",
     "1798558210844",
@@ -25639,10 +25636,13 @@
     "1798552350133",
     "1798529446905",
     "1798556160115",
-    "1798563163463",
     "1798564326206",
     "1798573073628",
     "1798583069012",
+    "1798550940732",
+    "1798552080591",
+    "1798554060136",
+    "1798579847564",
     "1752163200631",
     "1752580800211",
     "1752753600530",
@@ -26932,6 +26932,7 @@
     "1798537334910",
     "1798538063741",
     "1798538308886",
+    "1798538466564",
     "1798538566290",
     "1798538820922",
     "1798538931460",
@@ -26976,10 +26977,8 @@
     "1798550067867",
     "1798550162258",
     "1798550584717",
-    "1798550940732",
     "1798551069806",
     "1798551420156",
-    "1798552080591",
     "1798552082203",
     "1798552563132",
     "1798552650350",
@@ -26987,7 +26986,6 @@
     "1798553276063",
     "1798553278385",
     "1798553755296",
-    "1798554060136",
     "1798554147993",
     "1798554327755",
     "1798554421431",
@@ -27034,6 +27032,7 @@
     "1798562640623",
     "1798563061913",
     "1798563112123",
+    "1798563163463",
     "1798563525922",
     "1798563644302",
     "1798563644633",
@@ -27063,13 +27062,13 @@
     "1798578780139",
     "1798579210960",
     "1798579800412",
-    "1798579847564",
     "1798580220431",
     "1798581420375",
     "1798581540060",
     "1798581622884",
     "1798581678016",
     "1798584281525",
+    "1798584613658",
     "1798584789628",
     "1798585310876",
     "2344201",
@@ -27193,8 +27192,8 @@
     "2356434",
     "2356671"
   ],
-  "last_digest_hour": "2026-12-30T04",
-  "last_success": "2026-12-29T23:16:26.161453+00:00",
+  "last_digest_hour": "2026-12-30T05",
+  "last_success": "2026-12-29T23:31:51.210853+00:00",
   "national": {
     "alerted": [
       {
@@ -37897,7 +37896,7 @@
       },
       "warned": "2026-12-29T05:33:18.482587+00:00"
     },
-    "last_run": "2026-12-29T23:19:02.814888+00:00",
+    "last_run": "2026-12-29T23:34:14.340327+00:00",
     "pib_mark": 2356832,
     "seen": [
       "gazette:CG-AP-E-14122026-278737",
@@ -40383,6 +40382,12 @@
       "site:ICC|release|markram-fined-for-breaching-icc-code-of-conduct",
       "watch:pr:LS|3338",
       "site:BCCI|https://www.bcci.tv/news/article/india-u19-squad-for-t20-series-against-south-africa-announced",
+      "watch:report:L|18|Chemicals & Fertilizers|36",
+      "watch:report:L|18|Empowerment of Women|5",
+      "watch:report:L|18|Chemicals & Fertilizers|35",
+      "watch:report:L|18|Empowerment of Women|6",
+      "watch:report:L|18|Chemicals & Fertilizers|37",
+      "watch:report:L|18|Chemicals & Fertilizers|38",
       "page:https://irdai.gov.in/documents/37343/366347/%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A5%87%E0%A4%B8+%E0%A4%B5%E0%A4%BF%E0%A4%9C%E0%A5%8D%E0%A4%9E%E0%A4%AA%E0%A5%8D%E0%A4%A4%E0%A4%BF+-+%E0%A4%B2%E0%A5%8B%E0%A4%95+%E0%A4%AC%E0%A5%80%E0%A4%AE%E0%A4%BE+%E0%A4%B0%E0%A4%9C%E0%A4%BF%E0%A4%B8%E0%A5%8D%E0%A4%9F%E0%A5%8D%E0%A4%B0%E0%A5%80+%28%E0%A4%AA%E0%A5%80%E0%A4%86%E0%A4%88%E0%A4%86%E0%A4%B0%29+%E0%A4%AA%E0%A4%B0+%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%A4%E0%A4%BF%E0%A4%B8%E0%A5%82%E0%A4%9A%E0%A4%A8%E0%A4%BE+%28%E0%A4%AB%E0%A5%80%E0%A4%A1%E0%A4%AC%E0%A5%88%E0%A4%95%29+%E0%A4%95%E0%A5%87+%E0%A4%B8%E0%A4%82%E0%A4%AC%E0%A4%82%E0%A4%A7+%E0%A4%AE%E0%A5%87%E0%A4%82+%E0%A4%85%E0%A4%A8%E0%A5%81%E0%A4%B8%E0%A5%8D%E0%A4%AE%E0%A4%BE%E0%A4%B0%E0%A4%95+_+Press+Release+-+Reminder+on+Public+Insurance+Registry+%28PIR%29+Feedback.pdf/e8d45c02-062d-eaa2-4c6c-06c096b01a75",
       "page:https://irdai.gov.in/documents/37343/366347/%E0%A4%B5%E0%A4%BF%E0%A4%A4%E0%A4%B0%E0%A4%A3+%E0%A4%B8%E0%A5%81%E0%A4%A7%E0%A4%BE%E0%A4%B0%E0%A5%8B%E0%A4%82+%E0%A4%B8%E0%A4%82%E0%A4%AC%E0%A4%82%E0%A4%A7%E0%A5%80+%E0%A4%AA%E0%A4%B0%E0%A4%BE%E0%A4%AE%E0%A4%B0%E0%A5%8D%E0%A4%B6-%E0%A4%AA%E0%A4%A4%E0%A5%8D%E0%A4%B0+%E0%A4%AA%E0%A4%B0+%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%A4%E0%A4%BF%E0%A4%B8%E0%A5%82%E0%A4%9A%E0%A4%A8%E0%A4%BE+%28%E0%A4%AB%E0%A5%80%E0%A4%A1%E0%A4%AC%E0%A5%88%E0%A4%95%29+%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%B8%E0%A5%8D%E0%A4%A4%E0%A5%81%E0%A4%A4+%E0%A4%95%E0%A4%B0%E0%A4%A8%E0%A5%87+%E0%A4%95%E0%A5%87+%E0%A4%B2%E0%A4%BF%E0%A4%8F+%E0%A4%85%E0%A4%82%E0%A4%A4%E0%A4%BF%E0%A4%AE+%E0%A4%A4%E0%A4%BE%E0%A4%B0%E0%A5%80%E0%A4%96+%E0%A4%95%E0%A4%BE+31+%E0%A4%85%E0%A4%95%E0%A5%8D%E0%A4%A4%E0%A5%82%E0%A4%AC%E0%A4%B0+2026+%E0%A4%A4%E0%A4%95+%E0%A4%B8%E0%A4%AE%E0%A4%AF-%E0%A4%B5%E0%A4%BF%E0%A4%B8%E0%A5%8D%E0%A4%A4%E0%A4%BE%E0%A4%B0+_+Extension+of+Last+Date+for+Submission+of+Feedback+on+the+Consultation+Paper+on+Distribution+Reforms+till+31st+October+2026.pdf/3b80fbba-b3e6-937a-bd06-b1dbed936ed2",
       "page:https://irdai.gov.in/documents/37343/366347/%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A5%87%E0%A4%B8+%E0%A4%B5%E0%A4%BF%E0%A4%9C%E0%A5%8D%E0%A4%9E%E0%A4%AA%E0%A5%8D%E0%A4%A4%E0%A4%BF+-+%E0%A4%86%E0%A4%88%E0%A4%86%E0%A4%B0%E0%A4%A1%E0%A5%80%E0%A4%8F%E0%A4%86%E0%A4%88+%E0%A4%A8%E0%A5%87+%27%E0%A4%B6%E0%A4%BF%E0%A4%95%E0%A4%BE%E0%A4%AF%E0%A4%A4+%E0%A4%B8%E0%A4%AE%E0%A4%BE%E0%A4%A7%E0%A4%BE%E0%A4%A8+%E0%A4%AE%E0%A4%BE%E0%A4%B9+%E0%A4%95%E0%A5%80+%E0%A4%B6%E0%A5%81%E0%A4%B0%E0%A5%81%E0%A4%86%E0%A4%A4+%E0%A4%95%E0%A5%80+_+Press+release+-+IRDAI+launches+Grievance+Resolution+Month.pdf/8ce3c236-bcac-e322-b3dc-551eda474012",
@@ -40834,12 +40839,6 @@
       "feed:https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64276",
       "feed:https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13812&Mode=0",
       "feed:https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13817&Mode=0",
-      "watch:report:L|18|Chemicals & Fertilizers|36",
-      "watch:report:L|18|Empowerment of Women|5",
-      "watch:report:L|18|Chemicals & Fertilizers|35",
-      "watch:report:L|18|Empowerment of Women|6",
-      "watch:report:L|18|Chemicals & Fertilizers|37",
-      "watch:report:L|18|Chemicals & Fertilizers|38",
       "feed:https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64277",
       "site:ai:UN News|https://news.un.org/feed/view/en/story/2026/12/1169084",
       "page:https://www.pmindia.gov.in/en/news_updates/pm-congratulates-pranav-v-on-winning-the-fide-world-rapid-championship",
@@ -42303,8 +42302,7 @@
   },
   "source_health": {
     "down": {
-      "Naukri": "2026-12-28T18:16:37.117721+00:00",
-      "REG NPCI": "2026-12-29T23:16:21.911077+00:00"
+      "Naukri": "2026-12-28T18:16:37.117721+00:00"
     },
     "warned": "2026-12-29T18:31:51.081288+00:00"
   },
@@ -56489,7 +56487,7 @@
         ]
       }
     },
-    "at": "2026-12-30T04:50:20.962032+05:30",
+    "at": "2026-12-30T05:05:21.629525+05:30",
     "missing": {},
     "pending": [
       {
@@ -56529,7 +56527,7 @@
       "e-Gazette - MHA extraordinary",
       "e-Gazette - MeitY"
     ],
-    "last_server_run": "2026-12-29T23:16:27.473045+00:00",
+    "last_server_run": "2026-12-29T23:31:52.589498+00:00",
     "pages": {
       "https://www.enforcementdirectorate.gov.in/performance/performance-summary/": {
         "checked": "2026-12-29T22:04:23.098103+00:00",
@@ -71807,7 +71805,7 @@
     ],
     "gazette_scanned": [],
     "health": {},
-    "last_run": "2026-12-29T23:19:05.495542+00:00",
+    "last_run": "2026-12-29T23:34:17.058700+00:00",
     "seen": [
       "x:2136720212795789699",
       "x:2136720214897090718",
