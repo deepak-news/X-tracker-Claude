@@ -1,6 +1,6 @@
 {
   "ai_last_fail": "2026-12-27T08:31:49.260322+00:00",
-  "ai_last_ok": "2026-12-29T14:52:28.209431+00:00",
+  "ai_last_ok": "2026-12-29T15:05:36.079979+00:00",
   "alerted": [
     {
       "at": "2026-12-18T21:32:02.528442+00:00",
@@ -7545,29 +7545,6 @@
   ],
   "bureau": {
     "alerted": [
-      {
-        "at": "2026-12-16T12:34:51.898001+00:00",
-        "handle": "ECI",
-        "headline": "Election Commission reviews poll preparedness for upcoming Uttarakhand legislative assembly elections",
-        "tier": 1,
-        "url": "https://www.eci.gov.in/eci/public/api/download?url=la4Z5czsq0ZXmsp0IqCsWOyVzB1DBYRInrjpWjAUnRuQ6W2cfCyi%2Fv4H7740%2F8lva%2BQF7sYt%2FYNqr5V%2BHwgU6YJ27dZxErJ5WtRHh%2FSfMht9DSmcLs1eNMfNaEMBeJ78",
-        "words": [
-          "2027",
-          "assemblies",
-          "assembly",
-          "eci",
-          "elections",
-          "forthcoming",
-          "general",
-          "legislative",
-          "poll",
-          "preparedness",
-          "press",
-          "releases",
-          "reviews",
-          "uttarakhand"
-        ]
-      },
       {
         "at": "2026-12-16T14:04:13.673818+00:00",
         "handle": "PIB PIB Backgrounder",
@@ -16079,6 +16056,27 @@
           "press",
           "releases"
         ]
+      },
+      {
+        "at": "2026-12-29T15:05:38.600683+00:00",
+        "handle": "PIB Ministry of Defence",
+        "headline": "Indian Air Force launches disaster relief operations in avalanche-hit Kashmir and Ladakh",
+        "tier": 1,
+        "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2356753",
+        "words": [
+          "across",
+          "affected",
+          "areas",
+          "avalanche",
+          "defence",
+          "hadr",
+          "iaf",
+          "kashmir",
+          "ladakh",
+          "launches",
+          "ministry",
+          "operations"
+        ]
       }
     ],
     "gazette_mark": 279135,
@@ -18090,11 +18088,9 @@
       },
       "warned": "2026-12-29T05:34:23.542976+00:00"
     },
-    "last_run": "2026-12-29T14:49:26.257014+00:00",
-    "pib_mark": 2356735,
+    "last_run": "2026-12-29T15:05:38.602019+00:00",
+    "pib_mark": 2356753,
     "seen": [
-      "page:https://internal.imd.gov.in/press_release/20261106_pr_5471.pdf",
-      "feed:https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64187",
       "feed:http://www.niti.gov.in/node/2488",
       "page:https://irdai.gov.in/documents/37343/366347/%E0%A4%86%E0%A4%88%E0%A4%86%E0%A4%B0%E0%A4%A1%E0%A5%80%E0%A4%8F%E0%A4%86%E0%A4%88+%E0%A4%87%E0%A4%82%E0%A4%A1+%E0%A4%8F%E0%A4%8F%E0%A4%B8+%E0%A4%95%E0%A5%87+%E0%A4%95%E0%A4%BE%E0%A4%B0%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%A8%E0%A5%8D%E0%A4%B5%E0%A4%AF%E0%A4%A8+%E0%A4%95%E0%A5%8B+%E0%A4%B8%E0%A5%81%E0%A4%95%E0%A4%B0+%E0%A4%AC%E0%A4%A8%E0%A4%BE%E0%A4%A4%E0%A4%BE+%E0%A4%B9%E0%A5%88+_+IRDAI+facilitates+implementation+of+Ind+AS.pdf/6ce46d9c-d09c-d51d-8c1c-ec8f1a9695b9",
       "page:https://irdai.gov.in/documents/37343/366347/%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A5%87%E0%A4%B8+%E0%A4%B5%E0%A4%BF%E0%A4%9C%E0%A5%8D%E0%A4%9E%E0%A4%AA%E0%A5%8D%E0%A4%A4%E0%A4%BF+-+%E0%A4%87%E0%A4%82%E0%A4%A1%E0%A4%B8%E0%A4%87%E0%A4%82%E0%A4%A1+%E0%A4%AC%E0%A5%88%E0%A4%82%E0%A4%95+%E0%A4%B2%E0%A4%BF%E0%A4%AE%E0%A4%BF%E0%A4%9F%E0%A5%87%E0%A4%A1+%28%E0%A4%95%E0%A5%89%E0%A4%B0%E0%A5%8D%E0%A4%AA%E0%A5%8B%E0%A4%B0%E0%A5%87%E0%A4%9F+%E0%A4%8F%E0%A4%9C%E0%A5%87%E0%A4%82%E0%A4%9F%29+%E0%A4%95%E0%A5%87+%E0%A4%AE%E0%A4%BE%E0%A4%AE%E0%A4%B2%E0%A5%87+%E0%A4%AE%E0%A5%87%E0%A4%82+%E0%A4%86%E0%A4%A6%E0%A5%87%E0%A4%B6+_+Press+Release+-+Order+in+the+matter+of+IndusInd+Bank+Limited+%28Corporate+Agent%29.pdf/be033d50-6a09-7f0e-2e37-46b184959412",
@@ -21092,7 +21088,9 @@
       "pib:2356715",
       "pib:2356735",
       "watch:pr:LS|3340",
-      "mea:42121"
+      "mea:42121",
+      "pib:2356753",
+      "watch:bulletin:RS|2026-12-29|Bulletin Part-II"
     ],
     "source_failures": {
       "State: Telangana": {
@@ -21192,14 +21190,6 @@
     "nano-banana-pro-preview": "2026-12-08T05:20:02.404319+00:00"
   },
   "handled": [
-    "1797849948235",
-    "1797813642222",
-    "1797816360501",
-    "1797816886623",
-    "1797817539477",
-    "1797818994993",
-    "1797827740629",
-    "1797828286487",
     "1797830551619",
     "1797849043810",
     "1797849345852",
@@ -25573,7 +25563,6 @@
     "1798473496843",
     "1798507208659",
     "1798509914200",
-    "1798537699901",
     "1798538465564",
     "1798538991635",
     "1796362273694",
@@ -25619,11 +25608,33 @@
     "1798539227172",
     "1798545770898",
     "1798551170898",
-    "1798471157520",
-    "1798504200630",
     "1798522068186",
-    "1798528892026",
     "1798552860707",
+    "1798469189926",
+    "1798469819852",
+    "1798474260290",
+    "1798474285794",
+    "1798481593952",
+    "1798484109854",
+    "1798486380799",
+    "1798494975580",
+    "1798495756561",
+    "1798497000718",
+    "1798501324078",
+    "1798503377878",
+    "1798506639854",
+    "1798516542611",
+    "1798518300086",
+    "1798522639044",
+    "1798524178510",
+    "1798531468243",
+    "1798534227756",
+    "1798536660976",
+    "1798539291660",
+    "1798540370898",
+    "1798542000027",
+    "1798548911047",
+    "1798550067867",
     "1752163200631",
     "1752580800211",
     "1752753600530",
@@ -26802,38 +26813,27 @@
     "1798453250967",
     "1798453759525",
     "1798461382273",
-    "1798469189926",
-    "1798469819852",
     "1798470398722",
+    "1798471157520",
     "1798471394960",
     "1798471908672",
     "1798472040820",
     "1798472551647",
     "1798473600710",
-    "1798474260290",
-    "1798474285794",
     "1798474982337",
     "1798477454987",
     "1798478608160",
     "1798480098463",
     "1798480905969",
-    "1798481593952",
     "1798481969677",
     "1798482760656",
-    "1798484109854",
-    "1798486380799",
     "1798489786246",
     "1798492244296",
     "1798494358119",
-    "1798494975580",
-    "1798495756561",
-    "1798497000718",
     "1798500615631",
-    "1798501324078",
-    "1798503377878",
     "1798503534013",
+    "1798504200630",
     "1798505753946",
-    "1798506639854",
     "1798507050480",
     "1798507916280",
     "1798507934249",
@@ -26863,7 +26863,6 @@
     "1798515841688",
     "1798516306440",
     "1798516464405",
-    "1798516542611",
     "1798516643051",
     "1798516740054",
     "1798516844812",
@@ -26872,7 +26871,6 @@
     "1798517511232",
     "1798517588989",
     "1798517916673",
-    "1798518300086",
     "1798518533883",
     "1798518751517",
     "1798519053779",
@@ -26890,7 +26888,6 @@
     "1798522127615",
     "1798522359950",
     "1798522515008",
-    "1798522639044",
     "1798522932260",
     "1798522949451",
     "1798523019393",
@@ -26901,7 +26898,6 @@
     "1798523809693",
     "1798523949357",
     "1798523967174",
-    "1798524178510",
     "1798524721849",
     "1798525015879",
     "1798525398312",
@@ -26924,6 +26920,7 @@
     "1798528501191",
     "1798528666135",
     "1798528765358",
+    "1798528892026",
     "1798528892130",
     "1798529237445",
     "1798529288790",
@@ -26944,7 +26941,6 @@
     "1798531200476",
     "1798531284324",
     "1798531424787",
-    "1798531468243",
     "1798531600448",
     "1798531879822",
     "1798532108716",
@@ -26955,18 +26951,18 @@
     "1798533876466",
     "1798534004038",
     "1798534101845",
-    "1798534227756",
+    "1798534228878",
     "1798534442730",
     "1798534684918",
     "1798535723816",
     "1798536381395",
     "1798536456532",
     "1798536540624",
-    "1798536660976",
     "1798537198478",
     "1798537214076",
     "1798537334910",
     "1798537595394",
+    "1798537699901",
     "1798538063741",
     "1798538308886",
     "1798538405658",
@@ -26975,7 +26971,6 @@
     "1798538820922",
     "1798538931460",
     "1798539227576",
-    "1798539291660",
     "1798539492310",
     "1798539793564",
     "1798540200258",
@@ -26983,7 +26978,6 @@
     "1798540302778",
     "1798540320153",
     "1798540333635",
-    "1798540370898",
     "1798540374346",
     "1798540378491",
     "1798540380130",
@@ -26997,7 +26991,6 @@
     "1798541624938",
     "1798541928960",
     "1798541969046",
-    "1798542000027",
     "1798542306334",
     "1798542600272",
     "1798542689127",
@@ -27037,7 +27030,6 @@
     "1798548767466",
     "1798548879539",
     "1798548879977",
-    "1798548911047",
     "1798548965016",
     "1798549075108",
     "1798549151853",
@@ -27045,8 +27037,8 @@
     "1798549437920",
     "1798549634913",
     "1798549889075",
-    "1798550067867",
     "1798550162258",
+    "1798550390898",
     "1798550471646",
     "1798550584717",
     "1798550940732",
@@ -27071,7 +27063,13 @@
     "1798554694021",
     "1798554795759",
     "1798554995889",
+    "1798555107948",
     "1798555178864",
+    "1798555192279",
+    "1798555620385",
+    "1798555715388",
+    "1798556057521",
+    "1798556111011",
     "2344201",
     "2344284",
     "2344307",
@@ -27194,26 +27192,9 @@
     "2356671"
   ],
   "last_digest_hour": "2026-12-29T20",
-  "last_success": "2026-12-29T14:46:53.396296+00:00",
+  "last_success": "2026-12-29T15:02:05.107614+00:00",
   "national": {
     "alerted": [
-      {
-        "at": "2026-12-05T04:33:19.642334+00:00",
-        "handle": "PIB PIB Backgrounder",
-        "headline": "Government launches AgriStack to digitize land records and improve agricultural services for farmers",
-        "tier": 1,
-        "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2345904",
-        "words": [
-          "agriculture",
-          "agristack",
-          "backgrounder",
-          "building",
-          "digital",
-          "infrastructure",
-          "pib",
-          "public"
-        ]
-      },
       {
         "at": "2026-12-05T05:18:05.971551+00:00",
         "handle": "ICC",
@@ -35876,6 +35857,27 @@
           "surpassing",
           "yojana"
         ]
+      },
+      {
+        "at": "2026-12-29T15:04:22.272594+00:00",
+        "handle": "PIB Ministry of Defence",
+        "headline": "Indian Air Force launches rescue operations in avalanche-hit Kashmir and Ladakh",
+        "tier": 1,
+        "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2356753",
+        "words": [
+          "across",
+          "affected",
+          "areas",
+          "avalanche",
+          "defence",
+          "hadr",
+          "iaf",
+          "kashmir",
+          "ladakh",
+          "launches",
+          "ministry",
+          "operations"
+        ]
       }
     ],
     "gazette_mark": 279135,
@@ -37888,11 +37890,9 @@
       },
       "warned": "2026-12-29T05:33:18.482587+00:00"
     },
-    "last_run": "2026-12-29T14:48:55.096611+00:00",
-    "pib_mark": 2356735,
+    "last_run": "2026-12-29T15:04:22.273901+00:00",
+    "pib_mark": 2356753,
     "seen": [
-      "site:WTO|https://www.wto.org/english/news_e/news26_e/pres_14dec26_585_e.htm",
-      "site:ICC|release|amelia-kerr-reclaims-no-1-spot-in-icc-women-s-t20i-all-rounder-rankings",
       "mea:41878",
       "site:NHRC|https://nhrc.nic.in/media/press-release/nhrc,-india-to-hold-open-hearing-and-camp-sitting-at-bengaluru,-karnataka-on-17th-and-18th-december-2026",
       "site:who-don:2026-DON635",
@@ -40890,7 +40890,9 @@
       "feed:https://www.sebi.gov.in/legal/circulars/dec-2026/advertisement-code-for-online-bond-platform-providers-obpps-_106527.html",
       "watch:pr:LS|3340",
       "pib:2356735",
-      "mea:42121"
+      "mea:42121",
+      "watch:bulletin:RS|2026-12-29|Bulletin Part-II",
+      "pib:2356753"
     ],
     "source_failures": {
       "NPCI": {
@@ -40976,6 +40978,24 @@
       "queued_at": "2026-12-29T14:46:53.335738+00:00",
       "score": 7.0,
       "why": "It is a significant regulatory and policy update on satellite internet licensing in India."
+    },
+    {
+      "headline": "Flipkart interim CEO outlines 2027 game plan focusing on AI and quick commerce",
+      "post": {
+        "created_at": "2026-12-29T14:55:11+00:00",
+        "handle": "News: Consumer internet India",
+        "id": "1798556111011",
+        "is_reply": false,
+        "is_repost": false,
+        "likes": 0,
+        "origin": "NDTV Profit",
+        "reposts": 0,
+        "text": "Flipkart's 2027 Game Plan: AI At The Core, Quick Commerce Push, Interim CEO Tells Employees",
+        "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOSnBlYllZT2ZIeUtYa1o1Yk9GdXZDcG80dVYyaDFXc3kxQlR1eFhPQm1OYmRFSEhsLVBGdUdsX3ZkcUVNVXZ3Ti00d09faGFiZUVjODUzcVdsY0ZMakpHZEx4OFI5aTFRRzNEOVpvbkFtUXdiLTI5T2xmaEpyT3gtcm54QmtmQWxYd21tY0pUN0djY0JDMzNXYnNlSkZVY2tWazI0YVh4b3YxVVNBdjlWRG9QM2xLMTBsNW5ub2tTZ1E2OHdBTzZSbWI2MlLSAdQBQVVfeXFMTzlQaGZLSXJtMEQ1WlhHYkZpZXVtbnYzT2hWVkk3b2tmUm0zZWVIdWdFRFdVZ29LT2dGeW9oYmFIeW5UZlBjWnM3UVRUaTVPcFQ5enZ3Q3FWNUZ4UEZwZEVQMUFZb0R1MlRrcFItWmNFMVA4endYSUoxdHhUd2xPWXdSS1pwTjFkTHpaX1RUdW8xY2JsVWRLNTJZMjRwUk1TclNWY0hDbkdyVUFJRDNMUXFfZWVKem1rSTVHUmYtSFFPSHhrX2dJc2UxcUlmSWRzVnBTQ1M?oc=5"
+      },
+      "queued_at": "2026-12-29T15:02:05.035999+00:00",
+      "score": 7.0,
+      "why": "Strategy and plans outlined by a major consumer internet company executive constitute a filable story."
     }
   ],
   "page_links": {
@@ -42272,16 +42292,16 @@
     "mistral ai": 1797940842600,
     "naukri": 1798017000592,
     "news: big tech platforms": 1798554267316,
-    "news: consumer internet india": 1798549075108,
-    "news: global ai": 1798552321426,
-    "news: global chips": 1798555178864,
+    "news: consumer internet india": 1798556111011,
+    "news: global ai": 1798555107948,
+    "news: global chips": 1798555620385,
     "news: global it services": 1798554795759,
     "news: india ai deeptech": 1798549374866,
-    "news: india edtech gaming": 1798554421431,
-    "news: india fintech": 1798553278385,
+    "news: india edtech gaming": 1798555715388,
+    "news: india fintech": 1798556057521,
     "news: india semiconductors": 1798549634913,
     "news: india tech policy": 1798548879539,
-    "news: india telecom": 1798554995889,
+    "news: india telecom": 1798555192279,
     "news: indian it majors": 1798550584717,
     "news: indian it midcaps": 1798554795759,
     "news: pib releases": 1790159940641,
@@ -42313,7 +42333,8 @@
   },
   "source_health": {
     "down": {
-      "Naukri": "2026-12-28T18:16:37.117721+00:00"
+      "Naukri": "2026-12-28T18:16:37.117721+00:00",
+      "News: Tech leaders": "2026-12-29T15:01:58.802352+00:00"
     }
   },
   "starlink_faq": {
@@ -56498,7 +56519,7 @@
         ]
       }
     },
-    "at": "2026-12-29T20:20:30.017242+05:30",
+    "at": "2026-12-29T20:36:32.896679+05:30",
     "missing": {},
     "pending": [
       {
@@ -56554,7 +56575,7 @@
       "e-Gazette - MHA extraordinary",
       "e-Gazette - MeitY"
     ],
-    "last_server_run": "2026-12-29T14:46:54.599054+00:00",
+    "last_server_run": "2026-12-29T15:02:06.319004+00:00",
     "pages": {
       "https://www.enforcementdirectorate.gov.in/performance/performance-summary/": {
         "checked": "2026-12-29T13:34:17.679259+00:00",
@@ -60260,40 +60281,12 @@
       "bill:CI|2026|The National Anti-Doping (Amendment) Bill, 2026|passed-ls",
       "meeting:LS|22806",
       "report:L|18|Coal, Mines and Steel|34",
-      "pr:LS|3340"
+      "pr:LS|3340",
+      "bulletin:RS|2026-12-29|Bulletin Part-II"
     ]
   },
   "x_test": {
     "alerted": [
-      {
-        "at": "2026-12-23T06:34:02.559102+00:00",
-        "headline": "India's electronics production reaches \u20b913.11 lakh crore with exports touching \u20b94.24 lakh crore",
-        "url": "https://x.com/mygovindia/status/2135623543245386207",
-        "words": [
-          "2025",
-          "agujthw5b",
-          "country",
-          "economic",
-          "electronics",
-          "expanding",
-          "export",
-          "exports",
-          "global",
-          "growing",
-          "highlighting",
-          "https",
-          "hub",
-          "innovation",
-          "investment",
-          "lakh",
-          "manufacturing",
-          "opportunities",
-          "position",
-          "production",
-          "reaches",
-          "touch"
-        ]
-      },
       {
         "at": "2026-12-23T06:48:32.950917+00:00",
         "headline": "Congress criticises SEBI for scrapping full disclosure rules for offshore funds",
@@ -71842,27 +71835,29 @@
           "threats",
           "your"
         ]
+      },
+      {
+        "at": "2026-12-29T15:04:42.606370+00:00",
+        "headline": "CAQM rules vehicles without valid PUC certificate will not get fuel",
+        "url": "https://x.com/CAQM_Official/status/2137926631519842763",
+        "words": [
+          "101",
+          "air",
+          "caqm",
+          "clean",
+          "cleanair",
+          "fuel",
+          "nopuccnofuel",
+          "pollution",
+          "puc",
+          "pucc"
+        ]
       }
     ],
     "gazette_scanned": [],
     "health": {},
-    "last_run": "2026-12-29T14:49:12.910535+00:00",
+    "last_run": "2026-12-29T15:04:42.606628+00:00",
     "seen": [
-      "x:2136700001690804719",
-      "x:2136700202279153696",
-      "x:2136700271531315521",
-      "x:2136700720267276784",
-      "x:2136701780167987670",
-      "x:2136702044475970007",
-      "x:2136702643800277137",
-      "x:2136702815800267260",
-      "x:2136703392944685492",
-      "x:2136703634176102872",
-      "x:2136703750958105084",
-      "x:2136703804058030174",
-      "x:2136704075823820835",
-      "x:2136704151124062479",
-      "x:2136704369529958889",
       "x:2136704504745865560",
       "x:2136704741824761872",
       "x:2136705070968504582",
@@ -74847,7 +74842,22 @@
       "x:2137922916205686841",
       "x:2137923024917860815",
       "x:2137923066370166839",
-      "x:2137923496374047132"
+      "x:2137923496374047132",
+      "x:2137923756781912417",
+      "x:2137924099171115029",
+      "x:2137924458589663428",
+      "x:2137924521202233636",
+      "x:2137925006629728294",
+      "x:2137925140310884455",
+      "x:2137925177115910559",
+      "x:2137925574425460876",
+      "x:2137925681493561379",
+      "x:2137926225557631287",
+      "x:2137926628395061249",
+      "x:2137926631519842763",
+      "x:2137926632203837521",
+      "x:2137926728169476303",
+      "x:2137927276734144763"
     ],
     "source_failures": {},
     "sources": []
