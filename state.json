@@ -1,6 +1,6 @@
 {
   "ai_last_fail": "2026-12-30T09:19:26.990855+00:00",
-  "ai_last_ok": "2026-12-30T20:52:31.051807+00:00",
+  "ai_last_ok": "2026-12-30T21:09:19.964693+00:00",
   "alerted": [
     {
       "at": "2026-12-21T11:32:03.480675+00:00",
@@ -16121,8 +16121,6 @@
     ],
     "gazette_mark": 279190,
     "gazette_scanned": [
-      "CG-DL-E-13102026-277095",
-      "CG-DL-E-13102026-277096",
       "CG-DL-E-13102026-277104",
       "CG-DL-E-13102026-277105",
       "CG-RJ-E-13102026-277102",
@@ -18120,7 +18118,9 @@
       "CG-DL-E-31122026-279188",
       "CG-DL-E-31122026-279189",
       "CG-MH-E-31122026-279185",
-      "CG-DL-E-31122026-279190"
+      "CG-DL-E-31122026-279190",
+      "CG-DL-E-31122026-279186",
+      "CG-MH-E-31122026-279182"
     ],
     "health": {
       "down": {
@@ -18128,11 +18128,9 @@
       },
       "warned": "2026-12-30T05:34:24.441601+00:00"
     },
-    "last_run": "2026-12-30T20:52:32.835793+00:00",
+    "last_run": "2026-12-30T21:09:21.179068+00:00",
     "pib_mark": 2357497,
     "seen": [
-      "page:https://www.pmindia.gov.in/en/news_updates/pm-shares-a-sanskrit-subhashitam-highlighting-the-importance-of-treating-everyone-with-love-respect-and-equanimity",
-      "site:Delhi Police press releases|dp-press:12/15/2026 12:00:00 AM|SOUTH DISTRICT POLICE ORGANISES SELF DEFENCE TRAINING PROGRAMME AT CR PARK OVER 400 STUDENTS PARTICIPATE",
       "site:Delhi Police press releases|dp-press:12/15/2026 12:00:00 AM|Various teams of Rohini district has done commendable work",
       "site:Delhi Police press releases|dp-press:12/15/2026 12:00:00 AM|A PRIME CONSPIRATOR FACILITATOR SHELTER PROVIDER OF NASEEB KULASI VICKY HADDAL HIMANSHU BHAU GANG APPREHENDED BY SPECIAL CELL.",
       "site:Delhi Police press releases|dp-press:12/15/2026 12:00:00 AM|TWO AUTO LIFTERS ARRESTED TWO STOLEN SCOOTIES AND TWO MOBILE PHONES RECOVERED",
@@ -20639,9 +20637,9 @@
       "gazette:CG-MH-E-29122026-279143",
       "gazette:CG-UP-E-29122026-279146",
       "gazette:CG-DL-E-29122026-279147",
-      "gazette:CG-DL-E-29122026-279150",
       "gazette:CG-MH-E-29122026-279149",
       "gazette:CG-UP-E-29122026-279148",
+      "gazette:CG-DL-E-29122026-279150",
       "gazette:CG-DL-E-29122026-279151",
       "feed:https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/sebi-order-for-compliance-completion-order-for-recovery-certificate-no-7752-of-2024-against-mr-sandeep-tiwari-in-the-matter-of-unregistered-investment-advisory-services-_106425.html",
       "feed:https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/sebi-order-for-compliance-completion-order-for-recovery-certificate-no-4048-of-2021-against-shankeshwar-metals-pvt-ltd-in-the-matter-of-presha-metallurgical-limited-_106423.html",
@@ -21130,7 +21128,9 @@
       "gazette:CG-DL-E-31122026-279189",
       "gazette:CG-MH-E-31122026-279185",
       "gazette:CG-DL-E-31122026-279187",
-      "gazette:CG-DL-E-31122026-279190"
+      "gazette:CG-DL-E-31122026-279190",
+      "gazette:CG-MH-E-31122026-279182",
+      "gazette:CG-DL-E-31122026-279186"
     ],
     "source_failures": {
       "State: Telangana": {
@@ -21231,9 +21231,6 @@
     "nano-banana-pro-preview": "2026-12-08T05:20:02.404319+00:00"
   },
   "handled": [
-    "1797919410044",
-    "1797924795505",
-    "1797925740366",
     "1797925852654",
     "1797926400147",
     "1797929975548",
@@ -25477,7 +25474,6 @@
     "1798599392979",
     "1798609464335",
     "1798614118432",
-    "1798617840891",
     "1798622409463",
     "1798628700110",
     "1798631154393",
@@ -25659,21 +25655,26 @@
     "1798648370898",
     "1798656195323",
     "1798660680712",
-    "1798050747305",
-    "1798103382254",
-    "1798104846985",
-    "1798111522861",
-    "1798439647457",
-    "1798442467880",
     "1798576971012",
     "1798597718635",
     "1798609017524",
-    "1798624939292",
     "1798625460207",
     "1798632491566",
     "1798643149287",
     "1798651306673",
     "1798657295542",
+    "1795517725437",
+    "1795753481976",
+    "1796286609745",
+    "1796818498050",
+    "1797243550532",
+    "1797947850820",
+    "1798598686635",
+    "1798622019222",
+    "1798625820564",
+    "1798625907292",
+    "1798642440074",
+    "1798651629891",
     "1752163200631",
     "1752580800211",
     "1752753600530",
@@ -26468,7 +26469,6 @@
     "1795469400465",
     "1795471200053",
     "1795510844914",
-    "1795517725437",
     "1795521304123",
     "1795525673591",
     "1795534799727",
@@ -26481,7 +26481,6 @@
     "1795680621267",
     "1795683602638",
     "1795726800304",
-    "1795753481976",
     "1796025600772",
     "1796040018835",
     "1796043551975",
@@ -26545,7 +26544,6 @@
     "1796284800182",
     "1796284800237",
     "1796284800803",
-    "1796286609745",
     "1796288519005",
     "1796295581545",
     "1796299200056",
@@ -26595,7 +26593,6 @@
     "1796806800465",
     "1796810400441",
     "1796815500983",
-    "1796818498050",
     "1796821200905",
     "1796823116921",
     "1796824855248",
@@ -26645,7 +26642,6 @@
     "1797228000672",
     "1797228000983",
     "1797235200585",
-    "1797243550532",
     "1797249600499",
     "1797264000165",
     "1797265802501",
@@ -26801,7 +26797,6 @@
     "1797939132911",
     "1797940800307",
     "1797940842600",
-    "1797947850820",
     "1797948166401",
     "1797949800502",
     "1797955200312",
@@ -26814,10 +26809,14 @@
     "1798009200496",
     "1798009295153",
     "1798012800137",
+    "1798050747305",
     "1798091155578",
     "1798099200005",
     "1798100293698",
+    "1798103382254",
+    "1798104846985",
     "1798107076371",
+    "1798111522861",
     "1798111759696",
     "1798115051688",
     "1798115776040",
@@ -26831,6 +26830,8 @@
     "1798283492031",
     "1798383031229",
     "1798416000276",
+    "1798439647457",
+    "1798442467880",
     "1798444800081",
     "1798444800724",
     "1798453250967",
@@ -26878,6 +26879,7 @@
     "1798594708626",
     "1798595492576",
     "1798595647009",
+    "1798595921635",
     "1798596000971",
     "1798596683545",
     "1798596780366",
@@ -26891,7 +26893,6 @@
     "1798598160287",
     "1798598217826",
     "1798598595995",
-    "1798598686635",
     "1798598942105",
     "1798599498272",
     "1798599866425",
@@ -26958,6 +26959,7 @@
     "1798617600652",
     "1798617751203",
     "1798617759431",
+    "1798617840891",
     "1798617986196",
     "1798618015203",
     "1798618175187",
@@ -26976,7 +26978,6 @@
     "1798621145234",
     "1798621715038",
     "1798621878776",
-    "1798622019222",
     "1798622689986",
     "1798622815580",
     "1798622900402",
@@ -26988,11 +26989,10 @@
     "1798624111708",
     "1798624853611",
     "1798624891155",
+    "1798624939292",
     "1798625282923",
     "1798625426554",
     "1798625812337",
-    "1798625820564",
-    "1798625907292",
     "1798626131337",
     "1798626263484",
     "1798626480540",
@@ -27037,7 +27037,6 @@
     "1798640791030",
     "1798641975501",
     "1798642200805",
-    "1798642440074",
     "1798642680110",
     "1798643160282",
     "1798644469018",
@@ -27063,7 +27062,6 @@
     "1798650840379",
     "1798651143773",
     "1798651374446",
-    "1798651629891",
     "1798652160623",
     "1798652356015",
     "1798652484624",
@@ -27098,6 +27096,8 @@
     "1798660749323",
     "1798661071598",
     "1798661489919",
+    "1798662907706",
+    "1798663039564",
     "2344201",
     "2344284",
     "2344307",
@@ -27233,7 +27233,7 @@
     "2357372"
   ],
   "last_digest_hour": "2026-12-31T02",
-  "last_success": "2026-12-30T20:46:30.992733+00:00",
+  "last_success": "2026-12-30T21:02:04.763516+00:00",
   "national": {
     "alerted": [
       {
@@ -35942,8 +35942,6 @@
     ],
     "gazette_mark": 279190,
     "gazette_scanned": [
-      "CG-DL-E-13102026-277095",
-      "CG-DL-E-13102026-277096",
       "CG-DL-E-13102026-277104",
       "CG-DL-E-13102026-277105",
       "CG-RJ-E-13102026-277102",
@@ -37941,7 +37939,9 @@
       "CG-DL-E-31122026-279188",
       "CG-DL-E-31122026-279189",
       "CG-MH-E-31122026-279185",
-      "CG-DL-E-31122026-279190"
+      "CG-DL-E-31122026-279190",
+      "CG-DL-E-31122026-279186",
+      "CG-MH-E-31122026-279182"
     ],
     "health": {
       "down": {
@@ -37950,11 +37950,9 @@
       },
       "warned": "2026-12-30T05:33:52.328305+00:00"
     },
-    "last_run": "2026-12-30T20:50:12.026293+00:00",
+    "last_run": "2026-12-30T21:06:46.443086+00:00",
     "pib_mark": 2357497,
     "seen": [
-      "site:ai:UN News|https://news.un.org/feed/view/en/story/2026/12/1169012",
-      "site:ai:UN News|https://news.un.org/feed/view/en/story/2026/12/1169013",
       "feed:https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64198",
       "page:https://www.pmindia.gov.in/en/news_updates/india-belgium-joint-statement-on-the-visit-of-the-prime-minister-of-india-to-belgium",
       "feed:https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64199",
@@ -40415,9 +40413,9 @@
       "gazette:CG-MH-E-29122026-279143",
       "gazette:CG-UP-E-29122026-279146",
       "gazette:CG-DL-E-29122026-279147",
-      "gazette:CG-DL-E-29122026-279150",
       "gazette:CG-MH-E-29122026-279149",
       "gazette:CG-UP-E-29122026-279148",
+      "gazette:CG-DL-E-29122026-279150",
       "gazette:CG-DL-E-29122026-279151",
       "page:https://irdai.gov.in/documents/37343/366347/%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A5%87%E0%A4%B8+%E0%A4%B5%E0%A4%BF%E0%A4%9C%E0%A5%8D%E0%A4%9E%E0%A4%AA%E0%A5%8D%E0%A4%A4%E0%A4%BF+-+%E0%A4%B2%E0%A5%8B%E0%A4%95+%E0%A4%AC%E0%A5%80%E0%A4%AE%E0%A4%BE+%E0%A4%B0%E0%A4%9C%E0%A4%BF%E0%A4%B8%E0%A5%8D%E0%A4%9F%E0%A5%8D%E0%A4%B0%E0%A5%80+%28%E0%A4%AA%E0%A5%80%E0%A4%86%E0%A4%88%E0%A4%86%E0%A4%B0%29+%E0%A4%AA%E0%A4%B0+%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%A4%E0%A4%BF%E0%A4%B8%E0%A5%82%E0%A4%9A%E0%A4%A8%E0%A4%BE+%28%E0%A4%AB%E0%A5%80%E0%A4%A1%E0%A4%AC%E0%A5%88%E0%A4%95%29+%E0%A4%95%E0%A5%87+%E0%A4%B8%E0%A4%82%E0%A4%AC%E0%A4%82%E0%A4%A7+%E0%A4%AE%E0%A5%87%E0%A4%82+%E0%A4%85%E0%A4%A8%E0%A5%81%E0%A4%B8%E0%A5%8D%E0%A4%AE%E0%A4%BE%E0%A4%B0%E0%A4%95+_+Press+Release+-+Reminder+on+Public+Insurance+Registry+%28PIR%29+Feedback.pdf/e8d45c02-062d-eaa2-4c6c-06c096b01a75",
       "page:https://irdai.gov.in/documents/37343/366347/%E0%A4%B5%E0%A4%BF%E0%A4%A4%E0%A4%B0%E0%A4%A3+%E0%A4%B8%E0%A5%81%E0%A4%A7%E0%A4%BE%E0%A4%B0%E0%A5%8B%E0%A4%82+%E0%A4%B8%E0%A4%82%E0%A4%AC%E0%A4%82%E0%A4%A7%E0%A5%80+%E0%A4%AA%E0%A4%B0%E0%A4%BE%E0%A4%AE%E0%A4%B0%E0%A5%8D%E0%A4%B6-%E0%A4%AA%E0%A4%A4%E0%A5%8D%E0%A4%B0+%E0%A4%AA%E0%A4%B0+%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%A4%E0%A4%BF%E0%A4%B8%E0%A5%82%E0%A4%9A%E0%A4%A8%E0%A4%BE+%28%E0%A4%AB%E0%A5%80%E0%A4%A1%E0%A4%AC%E0%A5%88%E0%A4%95%29+%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%B8%E0%A5%8D%E0%A4%A4%E0%A5%81%E0%A4%A4+%E0%A4%95%E0%A4%B0%E0%A4%A8%E0%A5%87+%E0%A4%95%E0%A5%87+%E0%A4%B2%E0%A4%BF%E0%A4%8F+%E0%A4%85%E0%A4%82%E0%A4%A4%E0%A4%BF%E0%A4%AE+%E0%A4%A4%E0%A4%BE%E0%A4%B0%E0%A5%80%E0%A4%96+%E0%A4%95%E0%A4%BE+31+%E0%A4%85%E0%A4%95%E0%A5%8D%E0%A4%A4%E0%A5%82%E0%A4%AC%E0%A4%B0+2026+%E0%A4%A4%E0%A4%95+%E0%A4%B8%E0%A4%AE%E0%A4%AF-%E0%A4%B5%E0%A4%BF%E0%A4%B8%E0%A5%8D%E0%A4%A4%E0%A4%BE%E0%A4%B0+_+Extension+of+Last+Date+for+Submission+of+Feedback+on+the+Consultation+Paper+on+Distribution+Reforms+till+31st+October+2026.pdf/3b80fbba-b3e6-937a-bd06-b1dbed936ed2",
@@ -40952,7 +40950,9 @@
       "gazette:CG-MH-E-31122026-279185",
       "gazette:CG-DL-E-31122026-279189",
       "gazette:CG-DL-E-31122026-279188",
-      "gazette:CG-DL-E-31122026-279190"
+      "gazette:CG-DL-E-31122026-279190",
+      "gazette:CG-MH-E-31122026-279182",
+      "gazette:CG-DL-E-31122026-279186"
     ],
     "source_failures": {
       "NPCI": {
@@ -42320,10 +42320,10 @@
     "microsoft service status": 1797260489873,
     "mistral ai": 1797940842600,
     "naukri": 1798017000592,
-    "news: big tech platforms": 1798660620556,
+    "news: big tech platforms": 1798662907706,
     "news: consumer internet india": 1798654354119,
     "news: global ai": 1798661071598,
-    "news: global chips": 1798661489919,
+    "news: global chips": 1798663039564,
     "news: global it services": 1798636610071,
     "news: india ai deeptech": 1798628355226,
     "news: india edtech gaming": 1798633723189,
@@ -42334,7 +42334,7 @@
     "news: indian it majors": 1798654726772,
     "news: indian it midcaps": 1798652484624,
     "news: pib releases": 1790159940641,
-    "news: tech leaders": 1798659748198,
+    "news: tech leaders": 1798663039564,
     "nvidia": 1797267657467,
     "nvidia blog": 1797526835953,
     "openai": 1797984000913,
@@ -56547,7 +56547,7 @@
         ]
       }
     },
-    "at": "2026-12-31T02:23:36.608008+05:30",
+    "at": "2026-12-31T02:40:15.289021+05:30",
     "missing": {},
     "pending": [
       {
@@ -56587,7 +56587,7 @@
       "e-Gazette - MHA extraordinary",
       "e-Gazette - MeitY"
     ],
-    "last_server_run": "2026-12-30T20:46:32.143633+00:00",
+    "last_server_run": "2026-12-30T21:02:06.322427+00:00",
     "pages": {
       "https://www.enforcementdirectorate.gov.in/performance/performance-summary/": {
         "checked": "2026-12-30T19:50:12.349491+00:00",
@@ -56735,8 +56735,6 @@
       }
     },
     "scanned": [
-      "CG-DL-E-12122026-278679",
-      "CG-DL-E-12122026-278680",
       "CG-DL-E-12122026-278681",
       "CG-DL-E-12122026-278682",
       "CG-DL-E-12122026-278683",
@@ -57982,6 +57980,7 @@
       "CG-DL-E-31122026-279177",
       "CG-DL-E-31122026-279178",
       "CG-DL-E-31122026-279181",
+      "CG-DL-E-31122026-279186",
       "CG-DL-E-31122026-279187",
       "CG-DL-E-31122026-279188",
       "CG-DL-E-31122026-279189",
@@ -58235,6 +58234,7 @@
       "CG-MH-E-30122026-279169",
       "CG-MH-E-31102026-277573",
       "CG-MH-E-31122026-279180",
+      "CG-MH-E-31122026-279182",
       "CG-MH-E-31122026-279183",
       "CG-MH-E-31122026-279184",
       "CG-MH-E-31122026-279185",
@@ -60343,7 +60343,10 @@
       "gazette:CG-DL-E-31122026-279189|MHA_FINANCE_MAIL_TO",
       "gazette:CG-DL-E-31122026-279190",
       "gazette:CG-DL-E-31122026-279190|GAZETTE_MAIL_TO",
-      "gazette:CG-DL-E-31122026-279190|MHA_FINANCE_MAIL_TO"
+      "gazette:CG-DL-E-31122026-279190|MHA_FINANCE_MAIL_TO",
+      "gazette:CG-DL-E-31122026-279186",
+      "gazette:CG-DL-E-31122026-279186|GAZETTE_MAIL_TO",
+      "gazette:CG-DL-E-31122026-279186|MHA_FINANCE_MAIL_TO"
     ]
   },
   "x_test": {
@@ -72057,7 +72060,7 @@
     ],
     "gazette_scanned": [],
     "health": {},
-    "last_run": "2026-12-30T20:50:14.679424+00:00",
+    "last_run": "2026-12-30T21:06:49.435347+00:00",
     "seen": [
       "x:2137140373902467336",
       "x:2137140505381400954",
