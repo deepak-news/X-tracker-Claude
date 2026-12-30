@@ -1,127 +1,7 @@
 {
   "ai_last_fail": "2026-12-27T08:31:49.260322+00:00",
-  "ai_last_ok": "2026-12-30T03:18:13.580331+00:00",
+  "ai_last_ok": "2026-12-30T03:35:12.946760+00:00",
   "alerted": [
-    {
-      "at": "2026-12-19T21:31:53.995179+00:00",
-      "handle": "News: Global AI",
-      "headline": "Anthropic restricts Claude pretraining research capabilities",
-      "tier": 0,
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOQVhxSV9ObDFEa3F5My1Wa0NZYmdXa3FUZHJKRWtZY3lWWFp2YlJKUHhWc3dCakJyZ0ZGaVhkT05QMG5MUjA4azYxRHF5ZC1oR0lHTGl4d0NBY2FBV0FRUzRMelJ6Qzh1LUFFVUtPQlJvcGkyQVBtbkVjUGkyZjdvY3VXeGdhMGhSUlkzUEl0TDFlMGRNQ05fTUdhVkJ0d3Z5WTRRWnVDZUZXUQ?oc=5",
-      "words": [
-        "anthropic",
-        "claude",
-        "frustrating",
-        "hobbles",
-        "research",
-        "researchers",
-        "skills"
-      ]
-    },
-    {
-      "at": "2026-12-20T02:31:45.931163+00:00",
-      "handle": "News: India fintech",
-      "headline": "Paytm app removed from Google Play Store",
-      "tier": 0,
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPR1JBT2p4QXRDc0F5Q2lKc2FKT2xFbXpvd09iTVc4dHNRVDVSOW9VTjRPajlEUXFvbTlCMHNFUGpDSkpyeThybHVjTVV3R2lhc1RxVk9hYzVIRC1JZ3pHWUVUanZfVkVjcFdCN2s5Q2tsSlN5eTE2ZmZXXzdOYjktb1NPa1JYeXhGSVVIZV9TOW9HR3JsUzZrei1XMU15UQ?oc=5",
-      "words": [
-        "app",
-        "google",
-        "paytm",
-        "play",
-        "removed",
-        "store"
-      ]
-    },
-    {
-      "at": "2026-12-20T02:31:45.931163+00:00",
-      "handle": "News: India tech policy",
-      "headline": "Three arrested in Delhi for running loan racket using forged Aadhaar",
-      "tier": 0,
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPSUE3QVR0elhOYW1hR09PUDlISEh3LWI0Y1R2eEI4cG5ZSUZrYXZmSjk5TXFPVldoUzBRQTVmM2dkWmtaXy1PM21xdmlYczVvV2JpU0xxNWZPZ1U4aEI3QnBWcU82czYwbVNBSFNqQUZaZGFORVJBTm1KUVFHbHpkR0FKdThTS1JwcnBzWC1YalBjODN0Wk00ZVVDWTM4emNNSzJIWUJVTk5yWmg4WkMya2FfSHUwdm5QejBhV2lCRkUwc0nSAcgBQVVfeXFMTjhfMUJxWU5QYlJSMTdHWTRSQl9TM1RSWjk1eEpFZER5NUhJa0hJTXRfa3lzSUQ3Y29idUJMeGxhWDI2YWE5V2tWcUlpV1Q2T0pMTXhrOVg4ZzNLNzIwcVVwSFRlcUNIUGFlMGZvMHJ0TEFYdTE1aVBpZHFraFBsdUg4cDlaVmpSX0F3ek4zanR3bkp0cEszQmdMSEtxQThETDFQcERXZXpqa1FUd001blU0bW51UG8wdGliWC13UFlBUXpmOUVGZTQ?oc=5",
-      "words": [
-        "aadhaar",
-        "arrested",
-        "delhi",
-        "forged",
-        "latest",
-        "loan",
-        "news",
-        "racket",
-        "running",
-        "using"
-      ]
-    },
-    {
-      "at": "2026-12-20T09:31:49.592899+00:00",
-      "handle": "News: Consumer internet India",
-      "headline": "Lenskart, Zoho, OYO founders join National Startup Advisory Council",
-      "tier": 0,
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQT2dYazJReDhFdFZSclEtc1dYay1Fc09VWDA2elVuUXY4X2h3NVN6SUdvVFVFcDJubUx1cm03RUxtbkt2RVB3Y0RGVVFMNTRDSHp3dk9EQ3lmTE1zVElyODlqZmJQRk9xMTc5bUpPUGN3bmlnZHR6eENCaXZpSWxaTFZn?oc=5",
-      "words": [
-        "advisory",
-        "council",
-        "founders",
-        "join",
-        "lenskart",
-        "national",
-        "oyo",
-        "startup",
-        "zoho"
-      ]
-    },
-    {
-      "at": "2026-12-20T09:31:49.592899+00:00",
-      "handle": "News: Global AI",
-      "headline": "Anthropic introduces Rattle programming language for verifying AI-written code",
-      "tier": 0,
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNY1ptZzBKb2VWNGFaTjhfSlViek5FTkdVZTdTZVM1ZTV3alkxWllkNkRjTVJDZnNIa0QweTZZVEpBM2dhRkZhS0V3ZEJmek5MTHRjMHRUMEY4TDlCSEoydEExajl5cDd2WmJXUHdOdTk0TUVEVVp5ekpPN2dpM3dlYkl1T21KOGFzVHpRbHBHWHFiNlprUXZWekR2eVVLY2N5OExDSzdSck41VHhaQmV2ZUdQTU5WZVBFNGp2b1NCQjFfVGM30gHLAUFVX3lxTE9Mb01rRURrWHI5bWtsZjItcEVwWmR6MDQyR29IcHN0NnFwV0gtaTFiNVU1V0xhNnVjMVBjdXI1ZGt2WTZVTzNuUEpHVHpjMnJRdUhObTEzNUliZ1JGekJCcy1GNndEU21OT0dlR0pXRHlPSGFRTElwTGpVQngtcF9BejI0STVlWUYtNHJhRXc5WkFWbUZvUTRsOG1vSTRwZUIzOUJDaVdBcTcyQmxLWmdxd0xOUVhIUW5BcGNYZDFOWlVaWG5GTFoxc2RF?oc=5",
-      "words": [
-        "anthropic",
-        "code",
-        "language",
-        "programming",
-        "rattle",
-        "verify",
-        "written"
-      ]
-    },
-    {
-      "at": "2026-12-20T09:31:49.592899+00:00",
-      "handle": "News: India fintech",
-      "headline": "Razorpay forecasts India digital lending and insurance markets to grow 27-28% annually through FY31",
-      "tier": 0,
-      "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOdmY1cC1ycFItbGlZYWdnaDNnRDE0bkhRaW83QXcyb01NTDRQb2EzanpENHM5d0RnZzdadndjbkx1blQ1RHYtb0I2ZGFYb3VGZTBhY0w5aEVHcGhEY3ZEUFJua1NSbFNtYlF6X1FiM0d0am11MjVtTVg4YjQ0dnV1OW5oQ25nanJqd3hnbkVjOHFXeEJVdURuak4zcmJiLXVDMTNjSXY3czdCTHVDdXgtUGw2NXJUeVFTSWhJenJCXzhKRk9aTk4wdlFCak93X2lKNmMxY3FsbkI1UDlMMjFxai10ZUtVVW1zTkdSWkZqRGhJNGY0ck9zWF9YRnDSAYICQVVfeXFMTlktV29GV3pQSVNxbnVNZC1NTVJWYVRwWURyNjk3VWl4aHZkRVdleVhxemExU2xzWHp1MGRGdjg0dGhIOV9MaUpZeXZad1pfR2JPY2FpbS11cjdic1NqTkdYSTdnM3R6WlBRcDA1NWFhYUo2S1BQRkV6bFdCX2dfSzZYWXN1bDlSX2JySFZabHF0SDNXTlZkUVdfX2tSckdLU0V0ZGQ5eHhYSlRvS1pXS005MV9NeTI1Y2JyczNfTmlDTmhlbmJhX3puYmNOOFpkMlo3all3bUJrVHQ4QUF4Tk56M256cHdMNlR4aVBKRE1wS19nUm5lZVVBMWU1aVQ0NWd3?oc=5",
-      "words": [
-        "annually",
-        "digital",
-        "fy31",
-        "grow",
-        "insurance",
-        "lending",
-        "markets",
-        "razorpay",
-        "through"
-      ]
-    },
-    {
-      "at": "2026-12-20T11:31:51.529026+00:00",
-      "handle": "News: Global AI",
-      "headline": "OpenAI faces increased demands from lenders amid growing doubts",
-      "tier": 0,
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOTldDUXdEdzBLMDRtR1YxbDJzc0VVMkV6bGZYWjVVZ05XQjl3Q0Nzbnh6SDg4QTJZa2dPZnBnOTZIeS1iX29oVkNZczhfM3psN2JWbVc3SUdBQ0lTUG93ZllxRHRWaUl1LXpvREdta3QyM20zUjNHOG9WMC1XZ09XQzdLMHc?oc=5",
-      "words": [
-        "about",
-        "demands",
-        "doubts",
-        "faces",
-        "future",
-        "grow",
-        "harsher",
-        "lenders",
-        "openai"
-      ]
-    },
     {
       "at": "2026-12-20T13:31:55.259359+00:00",
       "handle": "News: Global AI",
@@ -7507,6 +7387,131 @@
         "quarterly",
         "selling",
         "weighs"
+      ]
+    },
+    {
+      "at": "2026-12-30T03:31:43.475385+00:00",
+      "handle": "News: India AI deeptech",
+      "headline": "Pocket FM FY26 revenue jumps 65% to Rs 2,735 crore",
+      "tier": 0,
+      "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNdDBDYlVTZW1KWTlJNlV6WWRXeVJVYndwRDNwR3Q5UERkeEpsUXBoWTRJVWN4ZUp2WDhrSVB3dXpncmlnSi02a3dfX0gwMTZ5eTFwbVFXcnNiTUxsQVdKWFVPbk9OSlBrWldTVjZrajN6d05HQ2xvWnZLeWo5ZDVadXBBN3MyUDhEZ3JYWHNyX0xnUm1DUjZGZTM0UW5KNFF5a3dFcmpTazhqRjZsSXpLbmJBLURyakVjZ0lGNHliUjVGYlRzeDNwYTd1T3hlc1Q3aFc2M1F4YWlDZTlRUC1La3UySTJsTmo2amFDdV8xYzd3ZUVhT0RF0gH8AUFVX3lxTFB3RUlZQTYzc21KN1hSRm5NSXNDNjJWeGNVNzFVR25tNTVKMV9yNmxqeWNzbnFxZTJ5TkZKOWZZeGVGc25MaU13SEpYVGRXcjlkMnpXa1JXQmRaZDhNM0l0STVCNnRJQzVVRXlZTkQ1eEV4Z2g3cjhMQzhWQ1Bwa05CYk5FTG5UbkRCYktjcVVfQmF6TE42UUFibHZwVWZSTkNmVFBSTGR6Y0ZCTThvSmx3TjVNWGhYT2djV2R3Ti1ZdXlrRUx4eGdVZHU2Nk50OXJmODgta1hrZXdKajBIeTJ5djBOOXVLbkR2b0JRSWdJVDNwMmhrQUdxcmUyZw?oc=5",
+      "words": [
+        "735",
+        "adjusted",
+        "ebitda",
+        "firm",
+        "fy26",
+        "jumps",
+        "parent",
+        "pocket",
+        "profitable",
+        "revenue",
+        "turns"
+      ]
+    },
+    {
+      "at": "2026-12-30T03:31:43.475385+00:00",
+      "handle": "News: Indian IT midcaps",
+      "headline": "Sagar Defence Engineering heads to D-Street after subscription",
+      "tier": 0,
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQS042Y09hVVM3RjZJSlVNUWdhY1huWUMzVkQ2b1NVS2dYSlEzTlBEakJoRWhvRHhKNXZlUF9tcTFILUJsQ0hKZnBRNlMtdjdibHBtNE90U2RFSmNvYklyQ0lyaUhYd0ppSEJlckpJQ2xuVnN2VUtYeXViMTd1OVl2NmdZLWdVUkpPTlFwWG9ubVg1dnIwM1RUWlhxT0NTVE93ay16cWZUNHotSTRNVEp5MEx3NGJMUGhGOTFmQnM5WVFlVUZtZXlzYndOWlBCZlZqbFEtSGJVcHUtaldseERn?oc=5",
+      "words": [
+        "defence",
+        "engineering",
+        "heads",
+        "nearly",
+        "sagar",
+        "street",
+        "subscription"
+      ]
+    },
+    {
+      "at": "2026-12-30T03:31:43.475385+00:00",
+      "handle": "News: Indian IT majors",
+      "headline": "Wipro backtracks on J&K UID deal",
+      "tier": 0,
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNX1ZiWWhHb3NHUTdsNlNsNFotU3lqRVU0MjNodFpYRC1LM3dVUHdHYzdKTzhrc0owbF9GT1FFSV82RVRwQ2VwdGN3UU1SdmxwSWdiX0hOS0U4aXlWczd0TUN3RzltLXBrN0gyV1k4cGViTmowLWRDRWowOWVKLUMwWlQwc9IBgwFBVV95cUxNX1ZiWWhHb3NHUTdsNlNsNFotU3lqRVU0MjNodFpYRC1LM3dVUHdHYzdKTzhrc0owbF9GT1FFSV82RVRwQ2VwdGN3UU1SdmxwSWdiX0hOS0U4aXlWczd0TUN3RzltLXBrN0gyV1k4cGViTmowLWRDRWowOWVKLUMwWlQwcw?oc=5",
+      "words": [
+        "backtracks",
+        "deal",
+        "uid",
+        "wipro"
+      ]
+    },
+    {
+      "at": "2026-12-30T03:31:43.475385+00:00",
+      "handle": "News: India AI deeptech",
+      "headline": "Pocket FM uses US earnings to fund AI push",
+      "tier": 0,
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOUDlWZ3pWV3RfbTZQMWZZVkQybXV5c0JHbE9kajhkWGZlcnoyaExxaWNHekRRVUR1MGN6VF8waTllRkRvbkNoWjM3SkZKTk1BeXp1TUFQNUNFWHVSZVFmN01mc1VPQ0hlRENoMlBrVkpVUk1HTHdsTUxXaWJ4ZVB3SVV6QW5oNmFoVXllOUhHamIzeWdBUEdaX1VSXzRrc21kdTJXV2g1Wk16UkxmS3RSTVRyUl9uSEhrYm9UNWdrdFdROTFvSnNZd2h3aXJTMUxPMkhqbEJ3?oc=5",
+      "words": [
+        "earnings",
+        "expansion",
+        "fund",
+        "global",
+        "parent",
+        "pocket",
+        "push",
+        "taps"
+      ]
+    },
+    {
+      "at": "2026-12-30T03:31:43.475385+00:00",
+      "handle": "News: Global AI",
+      "headline": "Oracle to borrow up to $16 billion for OpenAI chips",
+      "tier": 0,
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPYWE4UTVHdE9tWDYyRm8xOG5QTk9oOXFIYnZzXzY0a3VEbVRZUkZqWFFENmthTzRuWVdEUUQ0cEgzcTVaSzgtTVZnQmZjUmstd2JUajNoaHgweFhoNzZ3RWlLc2FCQXBINzhVV3I2d3lDdHlCRWxCampvNElTWi03dG05OUJ6ZVo4aHVPS1IxQlVZcmR1aldmZHVqaFpfcGRpakVnN2tVSjRzeGIxdjJGYXNrczhKWGZXN3RmUXFEM2o?oc=5",
+      "words": [
+        "billion",
+        "borrowing",
+        "buy",
+        "chips",
+        "information",
+        "jalape",
+        "openai",
+        "oracle",
+        "reports"
+      ]
+    },
+    {
+      "at": "2026-12-30T03:31:43.475385+00:00",
+      "handle": "News: Big tech platforms",
+      "headline": "Meta AI chief Alexandr Wang apologises for controversial comments",
+      "tier": 0,
+      "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNalJXS3YwcFA0RnZxYk5tTW9YenNQenpmcEp2YzNBX1FBT0RvbkQ4dXdLSktxTjY5NEExU2wyeFVfQ25ZTTJGb2F3WWI4NTdiUk1SdVRuRkd5QW9kNXFzcExpVGxpS3k0RG5nV0hselRSbXBya0pxZ0pYTVdEN2E3SHpoVUs0ZG15dFZ0bkU1dExKWDNoNGVYblRlN0NQZlh6cmgxNE1oLUQyb0NoakIzZi0yWVFlY1BFTDYzMC00YnRCendHYzBEY1B0Tmd1LXhsclZnbU9FVVVPQl9qbUhpQUdnWHNLRnBVZzZRZDFXN0xYV0NLMXfSAfsBQVVfeXFMTUJCbWpyMXZWUVhDRDdPS3p4aVZjQTBoWEJjaTNWRzM4VWR0cmFOT2FOb2tXU0dyeFZTTHNNTW5BcTliVFhSWXF1T3UzdW81akw3MzROeDJ2MG53OElFUDVDMGl6b3RZYk5mMkswbGZlWUFBQTVwRXBySE5TaFRjS0dpV3VpdFRDNVgyZlZrOXZDcVlnX3lic1hQRmJXZEZIU1hhLXI1M1ZHZG5CVEs5NkZiMUxZNHh3RjdQaVNLQWVaclVjU05iYW13MHFOX1VOZUxrOWlBSlpjdHdxZ292LWpvTXNkWEJsUkJ4NzVfeW1hVW1DMEdBc1ZNUGM?oc=5",
+      "words": [
+        "alexandr",
+        "apologising",
+        "before",
+        "calls",
+        "chief",
+        "everyone",
+        "humans",
+        "meta",
+        "replace",
+        "stupid",
+        "wang"
+      ]
+    },
+    {
+      "at": "2026-12-30T03:31:43.475385+00:00",
+      "handle": "News: Global chips",
+      "headline": "Jensen Huang linked to Singapore firm's Nvidia chip supply to China",
+      "tier": 0,
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPdTFxMmRzMVlPRDBEU055ZEJYc3J3Y01DQUMxdC14NHBXdUlEWGw5VDl2emQ2VTN3WVplTVNxeEI3ckdsNHFDc1h5ZmV5RkNLNEl5UnM1QVBCZHlBMEg1bFlGcElaQU55ZzdOVmhjYjdHSnAwYW12RnU4UDdYclU4WFZDWGR6ZmRWM2pOZVBZdXdiYnRfWC1zYTdNaWpaVjNCVENBbnN5TE01cVJvRDRFVS1ueS1IWkVPSlY4cGE3RzNremE4MUM4Ujd3ZEphREZ2cjJZemk0cTdnbjdK0gHiAUFVX3lxTFBZdkx1ZVQzQVFOVXJpc29EejU1WEJaZ1AzNGlpYTNKbDFCUU9IWXhJUUJjWHc2UmpNc3A4RU1sVnZjcDVfazVuTGFZZ0ZROUNPVWd2a09EM1BjekpSM2ZubmwwZTM3a0tldHFIUDBlTk55V2NqU2F1RERfclN2eTFLU19yVmw5UGQ2M2M4a2NPT2RWTy1kWXNxbjJ2ZGV4NXl0aHh1UGd6TnpjR0IwTzJBMHNpRU5wNWxQTDkyVTR6bmJjWFd0STJtaGJtVnhVN3VsTXhiZjg5YWszYl8tdjNMYmc?oc=5",
+      "words": [
+        "china",
+        "chips",
+        "firm",
+        "helped",
+        "hindustan",
+        "huang",
+        "jensen",
+        "nvidia",
+        "report",
+        "singapore",
+        "supply",
+        "times"
       ]
     }
   ],
@@ -18078,15 +18083,13 @@
     ],
     "health": {
       "down": {
-        "SEBI": "2026-12-30T03:19:40.307086+00:00",
         "State: Telangana": "2026-12-28T05:23:03.208502+00:00"
       },
       "warned": "2026-12-29T05:34:23.542976+00:00"
     },
-    "last_run": "2026-12-30T03:19:41.276954+00:00",
+    "last_run": "2026-12-30T03:33:47.843942+00:00",
     "pib_mark": 2356832,
     "seen": [
-      "watch:meeting:LS|22770",
       "gazette:CG-DL-E-12122026-278700",
       "gazette:CG-DL-E-12122026-278701",
       "gazette:CG-DL-E-12122026-278702",
@@ -20629,6 +20632,7 @@
       "site:NHRC|https://nhrc.nic.in/media/press-release/nhrc,-india-takes-suo-motu-cognizance-of-the-reported-deaths-of-seven-persons-and-injuries-to-two-others-in-a-militant-attack-in-kamjong-district,-manipur",
       "watch:pr:LS|3340",
       "watch:bulletin:RS|2026-12-29|Bulletin Part-II",
+      "feed:https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64274",
       "feed:https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/general-remittance-dated-21-12-2026-against-niranjan-d-agarwal-pan-adfpa1858g-defaulter-in-the-matter-of-kalahridhaan-trendz-limited-under-recovery-certificate-no-9308-of-2026_106393.html",
       "feed:https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/general-remittance-dated-21-12-2026-against-rajesh-nath-pan-edrpr4810k-and-shubham-rai-pan-dxspr9776l-defaulters-in-the-matter-of-unregistered-investment-advisory-under-recovery-certificate-_106395.html",
       "feed:https://www.sebi.gov.in/media-and-notifications/press-releases/dec-2026/cautionary-notice-to-public-regarding-unregulated-platforms-offering-fractional-ownerships-in-real-estate_106391.html",
@@ -21030,7 +21034,6 @@
       "mea:42120",
       "feed:https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13809&Mode=0",
       "feed:https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13810&Mode=0",
-      "feed:https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64274",
       "feed:https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64275",
       "feed:https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13811&Mode=0",
       "gazette:CG-DL-E-29122026-279135",
@@ -21085,12 +21088,10 @@
       "watch:lob:RS|2026-12-30|List of Business",
       "watch:papers:LS|2026-12-30|Papers To Be Laid",
       "watch:lob:LS|2026-12-30|List Of Business",
-      "watch:synopsis:LS|2026-12-29|Synopsis"
+      "watch:synopsis:LS|2026-12-29|Synopsis",
+      "feed:https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64284"
     ],
     "source_failures": {
-      "SEBI": {
-        "count": 1
-      },
       "State: Telangana": {
         "count": 10,
         "until": "2026-12-30T06:34:36.654365+00:00"
@@ -21188,12 +21189,6 @@
     "nano-banana-pro-preview": "2026-12-08T05:20:02.404319+00:00"
   },
   "handled": [
-    "1797829895276",
-    "1797831687916",
-    "1797853623332",
-    "1797857672481",
-    "1797861412073",
-    "1797863519850",
     "1797869561627",
     "1797870795505",
     "1797873909299",
@@ -25559,7 +25554,6 @@
     "1798543447147",
     "1798548767466",
     "1798561234844",
-    "1798573135539",
     "1798590616391",
     "1798536540624",
     "1798584613658",
@@ -25604,23 +25598,30 @@
     "1798512504165",
     "1798512600982",
     "1798512830234",
-    "1798516306684",
     "1798526483458",
     "1798550940732",
     "1798598160118",
     "1798513968997",
-    "1798522359950",
-    "1798528892026",
     "1798528892956",
     "1798563644302",
     "1798566008857",
     "1798568330117",
     "1798590600234",
-    "1798593293890",
     "1798594420292",
     "1798597653911",
     "1798597910038",
     "1798598217292",
+    "1798514357836",
+    "1798516306440",
+    "1798556578835",
+    "1798557720046",
+    "1798565795608",
+    "1798574520017",
+    "1798588970898",
+    "1798591573486",
+    "1798595492576",
+    "1798598844658",
+    "1798600159220",
     "1752163200631",
     "1752580800211",
     "1752753600530",
@@ -26796,13 +26797,12 @@
     "1798453759525",
     "1798461382273",
     "1798473600710",
-    "1798514357836",
     "1798515104934",
     "1798515440710",
     "1798515530007",
     "1798515765593",
     "1798515841688",
-    "1798516306440",
+    "1798516306684",
     "1798516464405",
     "1798516542611",
     "1798516643051",
@@ -26829,6 +26829,7 @@
     "1798522068186",
     "1798522068711",
     "1798522127615",
+    "1798522359950",
     "1798522639044",
     "1798522932260",
     "1798522949451",
@@ -26852,6 +26853,7 @@
     "1798527467991",
     "1798528666135",
     "1798528765358",
+    "1798528892026",
     "1798528892130",
     "1798529288790",
     "1798529678363",
@@ -26946,7 +26948,6 @@
     "1798556400582",
     "1798556400761",
     "1798556452088",
-    "1798556578835",
     "1798556585722",
     "1798556760947",
     "1798556912513",
@@ -26954,7 +26955,6 @@
     "1798557455420",
     "1798557468035",
     "1798557684497",
-    "1798557720046",
     "1798559198610",
     "1798559773426",
     "1798560273132",
@@ -26981,7 +26981,6 @@
     "1798564499557",
     "1798565060954",
     "1798565129272",
-    "1798565795608",
     "1798565880206",
     "1798565959135",
     "1798566196053",
@@ -26992,8 +26991,8 @@
     "1798571234913",
     "1798571489851",
     "1798572456564",
+    "1798573135539",
     "1798573578198",
-    "1798574520017",
     "1798576691865",
     "1798578255597",
     "1798578780139",
@@ -27014,11 +27013,9 @@
     "1798587840689",
     "1798588125011",
     "1798588946617",
-    "1798588970898",
     "1798589622393",
     "1798590600236",
     "1798590600417",
-    "1798591573486",
     "1798591620850",
     "1798592230700",
     "1798592341153",
@@ -27027,6 +27024,7 @@
     "1798592908263",
     "1798593120287",
     "1798593293855",
+    "1798593293890",
     "1798594180140",
     "1798594200063",
     "1798594320628",
@@ -27036,7 +27034,6 @@
     "1798594708626",
     "1798594875213",
     "1798594973283",
-    "1798595492576",
     "1798595647009",
     "1798595750685",
     "1798596000971",
@@ -27056,7 +27053,6 @@
     "1798598340936",
     "1798598631260",
     "1798598700876",
-    "1798598844658",
     "1798598942158",
     "1798599184113",
     "1798599320200",
@@ -27066,7 +27062,12 @@
     "1798599820292",
     "1798599858634",
     "1798599866425",
-    "1798600159220",
+    "1798600107223",
+    "1798600235126",
+    "1798600335598",
+    "1798600382332",
+    "1798600848731",
+    "1798601160551",
     "1798617600652",
     "2344201",
     "2344284",
@@ -27189,8 +27190,8 @@
     "2356434",
     "2356671"
   ],
-  "last_digest_hour": "2026-12-30T08",
-  "last_success": "2026-12-30T03:16:30.807805+00:00",
+  "last_digest_hour": "2026-12-30T09",
+  "last_success": "2026-12-30T03:31:43.546400+00:00",
   "national": {
     "alerted": [
       {
@@ -37893,10 +37894,9 @@
       },
       "warned": "2026-12-29T05:33:18.482587+00:00"
     },
-    "last_run": "2026-12-30T03:18:09.136655+00:00",
+    "last_run": "2026-12-30T03:33:27.583236+00:00",
     "pib_mark": 2356832,
     "seen": [
-      "gazette:CG-AP-E-14122026-278737",
       "gazette:CG-DL-E-14122026-278739",
       "gazette:CG-MH-E-14122026-278740",
       "gazette:CG-MH-E-14122026-278745",
@@ -40394,6 +40394,7 @@
       "site:NHRC|https://nhrc.nic.in/media/press-release/nhrc,-india-takes-suo-motu-cognizance-of-the-reported-deaths-of-seven-persons-and-injuries-to-two-others-in-a-militant-attack-in-kamjong-district,-manipur",
       "watch:pr:LS|3340",
       "watch:bulletin:RS|2026-12-29|Bulletin Part-II",
+      "feed:https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64274",
       "page:https://irdai.gov.in/documents/37343/366347/%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A5%87%E0%A4%B8+%E0%A4%B5%E0%A4%BF%E0%A4%9C%E0%A5%8D%E0%A4%9E%E0%A4%AA%E0%A5%8D%E0%A4%A4%E0%A4%BF+-+%E0%A4%B2%E0%A5%8B%E0%A4%95+%E0%A4%AC%E0%A5%80%E0%A4%AE%E0%A4%BE+%E0%A4%B0%E0%A4%9C%E0%A4%BF%E0%A4%B8%E0%A5%8D%E0%A4%9F%E0%A5%8D%E0%A4%B0%E0%A5%80+%28%E0%A4%AA%E0%A5%80%E0%A4%86%E0%A4%88%E0%A4%86%E0%A4%B0%29+%E0%A4%AA%E0%A4%B0+%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%A4%E0%A4%BF%E0%A4%B8%E0%A5%82%E0%A4%9A%E0%A4%A8%E0%A4%BE+%28%E0%A4%AB%E0%A5%80%E0%A4%A1%E0%A4%AC%E0%A5%88%E0%A4%95%29+%E0%A4%95%E0%A5%87+%E0%A4%B8%E0%A4%82%E0%A4%AC%E0%A4%82%E0%A4%A7+%E0%A4%AE%E0%A5%87%E0%A4%82+%E0%A4%85%E0%A4%A8%E0%A5%81%E0%A4%B8%E0%A5%8D%E0%A4%AE%E0%A4%BE%E0%A4%B0%E0%A4%95+_+Press+Release+-+Reminder+on+Public+Insurance+Registry+%28PIR%29+Feedback.pdf/e8d45c02-062d-eaa2-4c6c-06c096b01a75",
       "page:https://irdai.gov.in/documents/37343/366347/%E0%A4%B5%E0%A4%BF%E0%A4%A4%E0%A4%B0%E0%A4%A3+%E0%A4%B8%E0%A5%81%E0%A4%A7%E0%A4%BE%E0%A4%B0%E0%A5%8B%E0%A4%82+%E0%A4%B8%E0%A4%82%E0%A4%AC%E0%A4%82%E0%A4%A7%E0%A5%80+%E0%A4%AA%E0%A4%B0%E0%A4%BE%E0%A4%AE%E0%A4%B0%E0%A5%8D%E0%A4%B6-%E0%A4%AA%E0%A4%A4%E0%A5%8D%E0%A4%B0+%E0%A4%AA%E0%A4%B0+%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%A4%E0%A4%BF%E0%A4%B8%E0%A5%82%E0%A4%9A%E0%A4%A8%E0%A4%BE+%28%E0%A4%AB%E0%A5%80%E0%A4%A1%E0%A4%AC%E0%A5%88%E0%A4%95%29+%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%B8%E0%A5%8D%E0%A4%A4%E0%A5%81%E0%A4%A4+%E0%A4%95%E0%A4%B0%E0%A4%A8%E0%A5%87+%E0%A4%95%E0%A5%87+%E0%A4%B2%E0%A4%BF%E0%A4%8F+%E0%A4%85%E0%A4%82%E0%A4%A4%E0%A4%BF%E0%A4%AE+%E0%A4%A4%E0%A4%BE%E0%A4%B0%E0%A5%80%E0%A4%96+%E0%A4%95%E0%A4%BE+31+%E0%A4%85%E0%A4%95%E0%A5%8D%E0%A4%A4%E0%A5%82%E0%A4%AC%E0%A4%B0+2026+%E0%A4%A4%E0%A4%95+%E0%A4%B8%E0%A4%AE%E0%A4%AF-%E0%A4%B5%E0%A4%BF%E0%A4%B8%E0%A5%8D%E0%A4%A4%E0%A4%BE%E0%A4%B0+_+Extension+of+Last+Date+for+Submission+of+Feedback+on+the+Consultation+Paper+on+Distribution+Reforms+till+31st+October+2026.pdf/3b80fbba-b3e6-937a-bd06-b1dbed936ed2",
       "page:https://irdai.gov.in/documents/37343/366347/%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A5%87%E0%A4%B8+%E0%A4%B5%E0%A4%BF%E0%A4%9C%E0%A5%8D%E0%A4%9E%E0%A4%AA%E0%A5%8D%E0%A4%A4%E0%A4%BF+-+%E0%A4%86%E0%A4%88%E0%A4%86%E0%A4%B0%E0%A4%A1%E0%A5%80%E0%A4%8F%E0%A4%86%E0%A4%88+%E0%A4%A8%E0%A5%87+%27%E0%A4%B6%E0%A4%BF%E0%A4%95%E0%A4%BE%E0%A4%AF%E0%A4%A4+%E0%A4%B8%E0%A4%AE%E0%A4%BE%E0%A4%A7%E0%A4%BE%E0%A4%A8+%E0%A4%AE%E0%A4%BE%E0%A4%B9+%E0%A4%95%E0%A5%80+%E0%A4%B6%E0%A5%81%E0%A4%B0%E0%A5%81%E0%A4%86%E0%A4%A4+%E0%A4%95%E0%A5%80+_+Press+release+-+IRDAI+launches+Grievance+Resolution+Month.pdf/8ce3c236-bcac-e322-b3dc-551eda474012",
@@ -40833,7 +40834,6 @@
       "mea:42120",
       "feed:https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13809&Mode=0",
       "feed:https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13810&Mode=0",
-      "feed:https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64274",
       "gazette:CG-DL-E-29122026-279135",
       "feed:https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13811&Mode=0",
       "feed:https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64275",
@@ -40895,7 +40895,8 @@
       "watch:papers:RS|2026-12-30|Papers To Be Laid",
       "watch:lob:LS|2026-12-30|List Of Business",
       "watch:lob:RS|2026-12-30|List of Business",
-      "watch:synopsis:LS|2026-12-29|Synopsis"
+      "watch:synopsis:LS|2026-12-29|Synopsis",
+      "feed:https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64284"
     ],
     "source_failures": {
       "NPCI": {
@@ -40963,116 +40964,7 @@
       "site: WTO"
     ]
   },
-  "news_queue": [
-    {
-      "headline": "Pocket FM FY26 revenue jumps 65% to Rs 2,735 crore",
-      "post": {
-        "created_at": "2026-12-30T02:30:09+00:00",
-        "handle": "News: India AI deeptech",
-        "id": "1798597809185",
-        "is_reply": false,
-        "is_repost": false,
-        "likes": 0,
-        "origin": "Moneycontrol",
-        "reposts": 0,
-        "text": "Pocket FM parent firm's revenue jumps 65% to Rs 2,735 crore in FY26; turns adjusted EBITDA profitable",
-        "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNdDBDYlVTZW1KWTlJNlV6WWRXeVJVYndwRDNwR3Q5UERkeEpsUXBoWTRJVWN4ZUp2WDhrSVB3dXpncmlnSi02a3dfX0gwMTZ5eTFwbVFXcnNiTUxsQVdKWFVPbk9OSlBrWldTVjZrajN6d05HQ2xvWnZLeWo5ZDVadXBBN3MyUDhEZ3JYWHNyX0xnUm1DUjZGZTM0UW5KNFF5a3dFcmpTazhqRjZsSXpLbmJBLURyakVjZ0lGNHliUjVGYlRzeDNwYTd1T3hlc1Q3aFc2M1F4YWlDZTlRUC1La3UySTJsTmo2amFDdV8xYzd3ZUVhT0RF0gH8AUFVX3lxTFB3RUlZQTYzc21KN1hSRm5NSXNDNjJWeGNVNzFVR25tNTVKMV9yNmxqeWNzbnFxZTJ5TkZKOWZZeGVGc25MaU13SEpYVGRXcjlkMnpXa1JXQmRaZDhNM0l0STVCNnRJQzVVRXlZTkQ1eEV4Z2g3cjhMQzhWQ1Bwa05CYk5FTG5UbkRCYktjcVVfQmF6TE42UUFibHZwVWZSTkNmVFBSTGR6Y0ZCTThvSmx3TjVNWGhYT2djV2R3Ti1ZdXlrRUx4eGdVZHU2Nk50OXJmODgta1hrZXdKajBIeTJ5djBOOXVLbkR2b0JRSWdJVDNwMmhrQUdxcmUyZw?oc=5"
-      },
-      "queued_at": "2026-12-30T02:46:25.702847+00:00",
-      "score": 8.0,
-      "why": "Quarterly or annual financial results with hard revenue numbers from an Indian tech firm."
-    },
-    {
-      "headline": "Sagar Defence Engineering heads to D-Street after subscription",
-      "post": {
-        "created_at": "2026-12-30T02:36:57+00:00",
-        "handle": "News: Indian IT midcaps",
-        "id": "1798598217292",
-        "is_reply": false,
-        "is_repost": false,
-        "likes": 0,
-        "origin": "The Economic Times",
-        "reposts": 0,
-        "text": "Sagar Defence Engineering heads to D-Street after nearly 2x subscription",
-        "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQS042Y09hVVM3RjZJSlVNUWdhY1huWUMzVkQ2b1NVS2dYSlEzTlBEakJoRWhvRHhKNXZlUF9tcTFILUJsQ0hKZnBRNlMtdjdibHBtNE90U2RFSmNvYklyQ0lyaUhYd0ppSEJlckpJQ2xuVnN2VUtYeXViMTd1OVl2NmdZLWdVUkpPTlFwWG9ubVg1dnIwM1RUWlhxT0NTVE93ay16cWZUNHotSTRNVEp5MEx3NGJMUGhGOTFmQnM5WVFlVUZtZXlzYndOWlBCZlZqbFEtSGJVcHUtaldseERn?oc=5"
-      },
-      "queued_at": "2026-12-30T02:46:25.702847+00:00",
-      "score": 8.0,
-      "why": "IPO listing and subscription updates for an Indian tech company count as major beat news."
-    },
-    {
-      "headline": "Wipro backtracks on J&K UID deal",
-      "post": {
-        "created_at": "2026-12-30T00:46:13+00:00",
-        "handle": "News: Indian IT majors",
-        "id": "1798591573486",
-        "is_reply": false,
-        "is_repost": false,
-        "likes": 0,
-        "origin": "News18",
-        "reposts": 0,
-        "text": "Wipro backtracks on J&K UID deal",
-        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNX1ZiWWhHb3NHUTdsNlNsNFotU3lqRVU0MjNodFpYRC1LM3dVUHdHYzdKTzhrc0owbF9GT1FFSV82RVRwQ2VwdGN3UU1SdmxwSWdiX0hOS0U4aXlWczd0TUN3RzltLXBrN0gyV1k4cGViTmowLWRDRWowOWVKLUMwWlQwc9IBgwFBVV95cUxNX1ZiWWhHb3NHUTdsNlNsNFotU3lqRVU0MjNodFpYRC1LM3dVUHdHYzdKTzhrc0owbF9GT1FFSV82RVRwQ2VwdGN3UU1SdmxwSWdiX0hOS0U4aXlWczd0TUN3RzltLXBrN0gyV1k4cGViTmowLWRDRWowOWVKLUMwWlQwcw?oc=5"
-      },
-      "queued_at": "2026-12-30T02:46:25.702847+00:00",
-      "score": 7.0,
-      "why": "Confirmed exit of an IT major from a government contract is a wire story."
-    },
-    {
-      "headline": "Pocket FM uses US earnings to fund AI push",
-      "post": {
-        "created_at": "2026-12-30T02:35:41+00:00",
-        "handle": "News: India AI deeptech",
-        "id": "1798598141167",
-        "is_reply": false,
-        "is_repost": false,
-        "likes": 0,
-        "origin": "Business Standard",
-        "reposts": 0,
-        "text": "Pocket FM parent taps US earnings to fund AI push and global expansion",
-        "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOUDlWZ3pWV3RfbTZQMWZZVkQybXV5c0JHbE9kajhkWGZlcnoyaExxaWNHekRRVUR1MGN6VF8waTllRkRvbkNoWjM3SkZKTk1BeXp1TUFQNUNFWHVSZVFmN01mc1VPQ0hlRENoMlBrVkpVUk1HTHdsTUxXaWJ4ZVB3SVV6QW5oNmFoVXllOUhHamIzeWdBUEdaX1VSXzRrc21kdTJXV2g1Wk16UkxmS3RSTVRyUl9uSEhrYm9UNWdrdFdROTFvSnNZd2h3aXJTMUxPMkhqbEJ3?oc=5"
-      },
-      "queued_at": "2026-12-30T02:46:25.702847+00:00",
-      "score": 7.0,
-      "why": "Company strategy shift involving AI investment and global expansion."
-    },
-    {
-      "headline": "Oracle to borrow up to $16 billion for OpenAI chips",
-      "post": {
-        "created_at": "2026-12-30T02:53:04+00:00",
-        "handle": "News: Global AI",
-        "id": "1798599184113",
-        "is_reply": false,
-        "is_repost": false,
-        "likes": 0,
-        "origin": "Reuters",
-        "reposts": 0,
-        "text": "Oracle borrowing up to $16 billion to buy OpenAI's jalape\u00f1o chips, the Information reports",
-        "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPYWE4UTVHdE9tWDYyRm8xOG5QTk9oOXFIYnZzXzY0a3VEbVRZUkZqWFFENmthTzRuWVdEUUQ0cEgzcTVaSzgtTVZnQmZjUmstd2JUajNoaHgweFhoNzZ3RWlLc2FCQXBINzhVV3I2d3lDdHlCRWxCampvNElTWi03dG05OUJ6ZVo4aHVPS1IxQlVZcmR1aldmZHVqaFpfcGRpakVnN2tVSjRzeGIxdjJGYXNrczhKWGZXN3RmUXFEM2o?oc=5"
-      },
-      "queued_at": "2026-12-30T03:16:30.749139+00:00",
-      "score": 7.0,
-      "why": "Major chip and AI infrastructure deal involving a top AI player counts as a significant global AI wire story."
-    },
-    {
-      "headline": "Meta AI chief Alexandr Wang apologises for controversial comments",
-      "post": {
-        "created_at": "2026-12-30T03:04:18+00:00",
-        "handle": "News: Big tech platforms",
-        "id": "1798599858634",
-        "is_reply": false,
-        "is_repost": false,
-        "likes": 0,
-        "origin": "India Today",
-        "reposts": 0,
-        "text": "Meta AI chief Alexandr Wang calls humans stupid, says AI will replace everyone before apologising",
-        "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNalJXS3YwcFA0RnZxYk5tTW9YenNQenpmcEp2YzNBX1FBT0RvbkQ4dXdLSktxTjY5NEExU2wyeFVfQ25ZTTJGb2F3WWI4NTdiUk1SdVRuRkd5QW9kNXFzcExpVGxpS3k0RG5nV0hselRSbXBya0pxZ0pYTVdEN2E3SHpoVUs0ZG15dFZ0bkU1dExKWDNoNGVYblRlN0NQZlh6cmgxNE1oLUQyb0NoakIzZi0yWVFlY1BFTDYzMC00YnRCendHYzBEY1B0Tmd1LXhsclZnbU9FVVVPQl9qbUhpQUdnWHNLRnBVZzZRZDFXN0xYV0NLMXfSAfsBQVVfeXFMTUJCbWpyMXZWUVhDRDdPS3p4aVZjQTBoWEJjaTNWRzM4VWR0cmFOT2FOb2tXU0dyeFZTTHNNTW5BcTliVFhSWXF1T3UzdW81akw3MzROeDJ2MG53OElFUDVDMGl6b3RZYk5mMkswbGZlWUFBQTVwRXBySE5TaFRjS0dpV3VpdFRDNVgyZlZrOXZDcVlnX3lic1hQRmJXZEZIU1hhLXI1M1ZHZG5CVEs5NkZiMUxZNHh3RjdQaVNLQWVaclVjU05iYW13MHFOX1VOZUxrOWlBSlpjdHdxZ292LWpvTXNkWEJsUkJ4NzVfeW1hVW1DMEdBc1ZNUGM?oc=5"
-      },
-      "queued_at": "2026-12-30T03:16:30.749139+00:00",
-      "score": 7.0,
-      "why": "Major AI company executive statement and controversy is a wire story for the AI beat."
-    }
-  ],
+  "news_queue": [],
   "page_links": {
     "Airtel": {
       "https://www.airtel.in/press-release/01-2016/airtel-expands-its-4g-footprint-across-15-towns-in-punjab-for-mobile-customers": "2026-09-17T07:46:50.716356+00:00",
@@ -42368,19 +42260,19 @@
     "naukri": 1798017000592,
     "news: big tech platforms": 1798599858634,
     "news: consumer internet india": 1798599866425,
-    "news: global ai": 1798599184113,
-    "news: global chips": 1798600159220,
+    "news: global ai": 1798601160551,
+    "news: global chips": 1798600382332,
     "news: global it services": 1798593120287,
     "news: india ai deeptech": 1798598141167,
     "news: india edtech gaming": 1798595647009,
-    "news: india fintech": 1798599498272,
+    "news: india fintech": 1798600235126,
     "news: india semiconductors": 1798571234913,
     "news: india tech policy": 1798597374867,
     "news: india telecom": 1798599392979,
-    "news: indian it majors": 1798599320200,
+    "news: indian it majors": 1798600335598,
     "news: indian it midcaps": 1798598217826,
     "news: pib releases": 1790159940641,
-    "news: tech leaders": 1798599820292,
+    "news: tech leaders": 1798600107223,
     "nvidia": 1797267657467,
     "nvidia blog": 1797526835953,
     "openai": 1797984000913,
@@ -56594,7 +56486,7 @@
         ]
       }
     },
-    "at": "2026-12-30T08:50:25.959417+05:30",
+    "at": "2026-12-30T09:04:32.386715+05:30",
     "missing": {},
     "pending": [
       {
@@ -56642,7 +56534,7 @@
       "e-Gazette - MHA extraordinary",
       "e-Gazette - MeitY"
     ],
-    "last_server_run": "2026-12-30T03:16:31.971655+00:00",
+    "last_server_run": "2026-12-30T03:31:44.788947+00:00",
     "pages": {
       "https://www.enforcementdirectorate.gov.in/performance/performance-summary/": {
         "checked": "2026-12-30T02:18:28.042862+00:00",
@@ -71920,20 +71812,8 @@
     ],
     "gazette_scanned": [],
     "health": {},
-    "last_run": "2026-12-30T03:18:14.607971+00:00",
+    "last_run": "2026-12-30T03:33:35.738589+00:00",
     "seen": [
-      "x:2136731878019518625",
-      "x:2136731970067701875",
-      "x:2136732222216671383",
-      "x:2136732430266736678",
-      "x:2136732773528588578",
-      "x:2136733118963003453",
-      "x:2136733248722219314",
-      "x:2136733267256631415",
-      "x:2136733748435796098",
-      "x:2136733844485394823",
-      "x:2136733966602256675",
-      "x:2136734027667366023",
       "x:2136734359218708623",
       "x:2136734541847179273",
       "x:2136735564669784497",
@@ -74921,7 +74801,19 @@
       "x:2138108330526769282",
       "x:2138108480607429023",
       "x:2138109938664894658",
-      "x:2138110611477373036"
+      "x:2138110611477373036",
+      "x:2138111585709375793",
+      "x:2138111860973228073",
+      "x:2138112403095347484",
+      "x:2138112505981599922",
+      "x:2138112548792897802",
+      "x:2138112663410634819",
+      "x:2138112759934124197",
+      "x:2138112839810494635",
+      "x:2138112910555848986",
+      "x:2138113165670179195",
+      "x:2138114088299606061",
+      "x:2138114391858167899"
     ],
     "source_failures": {},
     "sources": []
