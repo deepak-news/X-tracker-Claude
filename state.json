@@ -1,6 +1,6 @@
 {
   "ai_last_fail": "2026-12-30T09:19:26.990855+00:00",
-  "ai_last_ok": "2026-12-30T16:50:16.537265+00:00",
+  "ai_last_ok": "2026-12-30T17:07:28.969199+00:00",
   "alerted": [
     {
       "at": "2026-12-21T09:31:56.974823+00:00",
@@ -16115,9 +16115,6 @@
     ],
     "gazette_mark": 279171,
     "gazette_scanned": [
-      "CG-TL-E-12102026-277074",
-      "CG-DL-E-12102026-277078",
-      "CG-DL-E-12102026-277084",
       "CG-DL-E-12102026-277083",
       "CG-DL-E-12102026-277085",
       "CG-DL-E-12102026-277079",
@@ -18114,7 +18111,10 @@
       "CG-DL-E-30122026-279164",
       "CG-DL-E-30122026-279165",
       "CG-DL-E-30122026-279166",
-      "CG-DL-E-30122026-279171"
+      "CG-DL-E-30122026-279171",
+      "CG-DL-E-30122026-279168",
+      "CG-MH-E-30122026-279167",
+      "CG-MH-E-30122026-279169"
     ],
     "health": {
       "down": {
@@ -18122,12 +18122,9 @@
       },
       "warned": "2026-12-30T05:34:24.441601+00:00"
     },
-    "last_run": "2026-12-30T16:50:18.884909+00:00",
+    "last_run": "2026-12-30T17:07:29.982196+00:00",
     "pib_mark": 2357497,
     "seen": [
-      "feed:https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64196",
-      "feed:https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/notice-of-demand-under-recovery-certificate-number-9336-of-2026-dated-december-10-2026-issued-to-ms-prasanna-lakshmi-atluri-butpa3403m-defaulter-in-the-matter-of-shares-bazaar-pvt-ltd-resear-_106183.html",
-      "feed:https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/completion-of-recovery-certificate-no-9219-of-2026-issued-against-jitendra-surendra-gupta-pan-aejpg1171r-in-the-matter-of-oriental-trimex-limited_106185.html",
       "feed:https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/notice-of-attachment-of-bank-and-post-office-accounts-15925-of-2026-dated-december-09-2026-against-sarang-wadhawan-defaulter-pan-aaapw2530r-in-the-matter-of-dewan-housing-finance-corporation-lt-_106232.html",
       "feed:https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/notice-of-attachment-of-bank-and-post-office-accounts-15925-of-2026-dated-december-09-2026-against-sarang-wadhawan-defaulter-pan-aaapw2530r-in-the-matter-of-dewan-housing-finance-corporation-lt-_106234.html",
       "page:https://irdai.gov.in/documents/37343/366347/Press+Release+-+Bima+Sugam+Commences+Insurance+Transactions+with+the+Beta+Launch+of+Bima+Vahan+for+New+Private+Cars+and+Two-Wheelers.pdf/0093fac3-958f-388f-b487-87db74d82146",
@@ -20501,9 +20498,9 @@
       "feed:https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/sebi-order-for-compliance-release-order-dated-december-22-2026-issued-under-rc-no-7752-of-2024-drawn-against-mr-sandeep-tiwari-in-the-matter-of-unregistered-investment-advisory-services-_106420.html",
       "gazette:CG-DL-E-28122026-279122",
       "gazette:CG-DL-E-29122026-279123",
+      "gazette:CG-DL-E-29122026-279125",
       "gazette:CG-DL-E-29122026-279126",
       "gazette:CG-DL-E-29122026-279127",
-      "gazette:CG-DL-E-29122026-279125",
       "gazette:CG-DL-E-29122026-279131",
       "gazette:CG-DL-E-29122026-279130",
       "gazette:CG-DL-E-29122026-279129",
@@ -21124,7 +21121,10 @@
       "pib:2357497",
       "pib:2357494",
       "pib:2357496",
-      "gazette:CG-DL-E-30122026-279171"
+      "gazette:CG-DL-E-30122026-279171",
+      "gazette:CG-DL-E-30122026-279168",
+      "gazette:CG-MH-E-30122026-279167",
+      "gazette:CG-MH-E-30122026-279169"
     ],
     "source_failures": {
       "State: Telangana": {
@@ -21225,12 +21225,6 @@
     "nano-banana-pro-preview": "2026-12-08T05:20:02.404319+00:00"
   },
   "handled": [
-    "1797924349315",
-    "1797925402293",
-    "1797925618101",
-    "1797843054794",
-    "1797843805422",
-    "1797843961397",
     "1797846182353",
     "1797849120674",
     "1797902271920",
@@ -25624,7 +25618,6 @@
     "1798644480498",
     "1798560914972",
     "1798596038635",
-    "1798625907292",
     "1798641439564",
     "1798561040464",
     "1798596792635",
@@ -25656,6 +25649,15 @@
     "1798637371049",
     "1798642970898",
     "1798643694287",
+    "1798563061913",
+    "1798563644633",
+    "1798594180140",
+    "1798598448635",
+    "1798604809939",
+    "1798608810002",
+    "1798617968550",
+    "1798624939292",
+    "1798643475267",
     "1752163200631",
     "1752580800211",
     "1752753600530",
@@ -26838,8 +26840,6 @@
     "1798554647205",
     "1798556400582",
     "1798556400761",
-    "1798563061913",
-    "1798563644633",
     "1798564020037",
     "1798564480133",
     "1798565060954",
@@ -26867,7 +26867,6 @@
     "1798590600417",
     "1798593120287",
     "1798593293890",
-    "1798594180140",
     "1798594329928",
     "1798594497634",
     "1798594708626",
@@ -26876,6 +26875,7 @@
     "1798596000971",
     "1798596683545",
     "1798596839604",
+    "1798597240721",
     "1798597374867",
     "1798597448877",
     "1798597809185",
@@ -26884,7 +26884,6 @@
     "1798598160287",
     "1798598217826",
     "1798598340936",
-    "1798598448635",
     "1798598595995",
     "1798598942105",
     "1798599498272",
@@ -26907,7 +26906,6 @@
     "1798603380144",
     "1798603426530",
     "1798604760854",
-    "1798604809939",
     "1798604965077",
     "1798605379687",
     "1798605493515",
@@ -26926,7 +26924,6 @@
     "1798608180614",
     "1798608655794",
     "1798608733412",
-    "1798608810002",
     "1798609017524",
     "1798609363282",
     "1798609440335",
@@ -26962,7 +26959,6 @@
     "1798617600652",
     "1798617751203",
     "1798617759431",
-    "1798617968550",
     "1798617986196",
     "1798618015203",
     "1798618175187",
@@ -26998,12 +26994,12 @@
     "1798624642819",
     "1798624853611",
     "1798624891712",
-    "1798624939292",
     "1798625282923",
     "1798625426554",
     "1798625460207",
     "1798625812337",
     "1798625820564",
+    "1798625907292",
     "1798625983465",
     "1798626060046",
     "1798626131337",
@@ -27068,10 +27064,10 @@
     "1798641954393",
     "1798641975501",
     "1798642200805",
+    "1798642320267",
     "1798642440074",
     "1798642680110",
     "1798643160282",
-    "1798643475267",
     "1798644120659",
     "1798644360871",
     "1798644445884",
@@ -27085,13 +27081,17 @@
     "1798646580681",
     "1798646742287",
     "1798647109117",
+    "1798647149591",
     "1798647236228",
     "1798647300660",
     "1798647578060",
     "1798647635459",
+    "1798648140809",
     "1798648153914",
     "1798648610717",
     "1798648667938",
+    "1798649040273",
+    "1798649761333",
     "2344201",
     "2344284",
     "2344307",
@@ -27227,7 +27227,7 @@
     "2357372"
   ],
   "last_digest_hour": "2026-12-30T22",
-  "last_success": "2026-12-30T16:46:25.200629+00:00",
+  "last_success": "2026-12-30T17:02:15.627477+00:00",
   "national": {
     "alerted": [
       {
@@ -35933,9 +35933,6 @@
     ],
     "gazette_mark": 279171,
     "gazette_scanned": [
-      "CG-TL-E-12102026-277069",
-      "CG-DL-E-12102026-277078",
-      "CG-DL-E-12102026-277084",
       "CG-DL-E-12102026-277083",
       "CG-DL-E-12102026-277085",
       "CG-DL-E-12102026-277079",
@@ -37932,7 +37929,10 @@
       "CG-DL-E-30122026-279164",
       "CG-DL-E-30122026-279165",
       "CG-DL-E-30122026-279166",
-      "CG-DL-E-30122026-279171"
+      "CG-DL-E-30122026-279171",
+      "CG-DL-E-30122026-279168",
+      "CG-MH-E-30122026-279167",
+      "CG-MH-E-30122026-279169"
     ],
     "health": {
       "down": {
@@ -37941,12 +37941,9 @@
       },
       "warned": "2026-12-30T05:33:52.328305+00:00"
     },
-    "last_run": "2026-12-30T16:49:52.355653+00:00",
+    "last_run": "2026-12-30T17:06:52.889808+00:00",
     "pib_mark": 2357497,
     "seen": [
-      "site:NHRC|https://nhrc.nic.in/media/press-release/nhrc,-india-takes-suo-motu-cognizance-of-the-reported-deaths-of-43-people-after-consuming-spurious-liquor-in-odisha",
-      "site:Delhi Police press releases|dp-press:12/16/2026 12:00:00 AM|ELDERS DAY CELEBRATED WITH GREAT ENTHUSIASM IN GREATER KAILASH AROUND 250 SENIOR CITIZENS PARTICIPATE IN A SPECIAL COMMUNITY OUTREACH PROGRAMME",
-      "site:Delhi Police press releases|dp-press:12/16/2026 12:00:00 AM|02 PROLIFIC THIEVES APPREHENDED AFTER SCANNING 150 PLUS CCTV CAMERAS 21 STOLEN MOBILE PHONES AND ONE LAPTOP RECOVERED 14 CASES WORKED OUT BY THE TEAM OF PS BINDAPUR, DWARKA DISTRICT.",
       "site:Delhi Police press releases|dp-press:12/16/2026 12:00:00 AM|MERA BHARAT, MERA ABHIMAAN DWARKA DISTRICT POLICE ORGANISES PAINTING COMPETITION TO PROMOTE CREATIVITY AND PATRIOTISM AMONG CHILDREN.",
       "site:NHRC|https://nhrc.nic.in/media/press-release/nhrc,-india-takes-suo-motu-cognizance-of-the-reported-gang-rape-of-a-dalit-woman-patient-in-the-emergency-ward-of-a-government-hospital-in-kullu-district,-himachal-pradesh",
       "site:Delhi Police press releases|dp-press:12/16/2026 12:00:00 AM|Sensational case of firing at a targeted house at village Tajpur worked out.",
@@ -40274,8 +40271,8 @@
       "feed:https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/sebi-order-for-compliance-release-order-dated-december-22-2026-issued-under-rc-no-7752-of-2024-drawn-against-mr-sandeep-tiwari-in-the-matter-of-unregistered-investment-advisory-services-_106420.html",
       "gazette:CG-DL-E-28122026-279122",
       "gazette:CG-DL-E-29122026-279123",
-      "gazette:CG-DL-E-29122026-279127",
       "gazette:CG-DL-E-29122026-279125",
+      "gazette:CG-DL-E-29122026-279127",
       "gazette:CG-DL-E-29122026-279126",
       "gazette:CG-DL-E-29122026-279128",
       "gazette:CG-DL-E-29122026-279129",
@@ -40943,12 +40940,15 @@
       "gazette:CG-DL-E-30122026-279171",
       "pib:2357494",
       "pib:2357497",
-      "pib:2357496"
+      "pib:2357496",
+      "gazette:CG-MH-E-30122026-279167",
+      "gazette:CG-MH-E-30122026-279169",
+      "gazette:CG-DL-E-30122026-279168"
     ],
     "source_failures": {
       "NPCI": {
-        "count": 8,
-        "until": "2026-12-30T16:49:40.341617+00:00"
+        "count": 9,
+        "until": "2026-12-30T23:06:21.465964+00:00"
       },
       "State: Telangana": {
         "count": 12,
@@ -42330,9 +42330,9 @@
     "microsoft service status": 1797260489873,
     "mistral ai": 1797940842600,
     "naukri": 1798017000592,
-    "news: big tech platforms": 1798648667938,
+    "news: big tech platforms": 1798649040273,
     "news: consumer internet india": 1798641975501,
-    "news: global ai": 1798646580681,
+    "news: global ai": 1798649761333,
     "news: global chips": 1798646498916,
     "news: global it services": 1798636610071,
     "news: india ai deeptech": 1798628355226,
@@ -42340,7 +42340,7 @@
     "news: india fintech": 1798638538737,
     "news: india semiconductors": 1798614210354,
     "news: india tech policy": 1798647300660,
-    "news: india telecom": 1798645122788,
+    "news: india telecom": 1798647149591,
     "news: indian it majors": 1798647236228,
     "news: indian it midcaps": 1798645494677,
     "news: pib releases": 1790159940641,
@@ -56558,7 +56558,7 @@
         ]
       }
     },
-    "at": "2026-12-30T22:21:10.361723+05:30",
+    "at": "2026-12-30T22:38:33.744750+05:30",
     "missing": {},
     "pending": [
       {
@@ -56606,7 +56606,7 @@
       "e-Gazette - MHA extraordinary",
       "e-Gazette - MeitY"
     ],
-    "last_server_run": "2026-12-30T16:46:26.404423+00:00",
+    "last_server_run": "2026-12-30T17:02:16.932000+00:00",
     "pages": {
       "https://www.enforcementdirectorate.gov.in/performance/performance-summary/": {
         "checked": "2026-12-30T15:04:18.928412+00:00",
@@ -56754,9 +56754,6 @@
       }
     },
     "scanned": [
-      "CG-DL-E-12122026-278654",
-      "CG-DL-E-12122026-278655",
-      "CG-DL-E-12122026-278656",
       "CG-DL-E-12122026-278657",
       "CG-DL-E-12122026-278658",
       "CG-DL-E-12122026-278659",
@@ -58000,6 +57997,7 @@
       "CG-DL-E-30122026-279164",
       "CG-DL-E-30122026-279165",
       "CG-DL-E-30122026-279166",
+      "CG-DL-E-30122026-279168",
       "CG-DL-E-30122026-279171",
       "CG-DL-E-31102026-277557",
       "CG-DL-E-31102026-277558",
@@ -58257,6 +58255,8 @@
       "CG-MH-E-30092026-276640",
       "CG-MH-E-30092026-276660",
       "CG-MH-E-30112026-278305",
+      "CG-MH-E-30122026-279167",
+      "CG-MH-E-30122026-279169",
       "CG-MH-E-31102026-277573",
       "CG-MP-E-01122026-278339",
       "CG-MP-E-02122026-278357",
@@ -72068,10 +72068,8 @@
     ],
     "gazette_scanned": [],
     "health": {},
-    "last_run": "2026-12-30T16:50:01.753453+00:00",
+    "last_run": "2026-12-30T17:06:59.346714+00:00",
     "seen": [
-      "x:2137129450890313803",
-      "x:2137129595229155605",
       "x:2137129709205180747",
       "x:2137129793611284831",
       "x:2137130359695237305",
@@ -75069,7 +75067,9 @@
       "x:2138313498396598686",
       "x:2138314057056919619",
       "x:2138314923621101724",
-      "x:2138315426081939858"
+      "x:2138315426081939858",
+      "x:2138316684628746725",
+      "x:2138319401783083370"
     ],
     "source_failures": {},
     "sources": []
