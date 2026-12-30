@@ -1,6 +1,6 @@
 {
   "ai_last_fail": "2026-12-27T08:31:49.260322+00:00",
-  "ai_last_ok": "2026-12-30T03:35:12.946760+00:00",
+  "ai_last_ok": "2026-12-30T03:48:08.612709+00:00",
   "alerted": [
     {
       "at": "2026-12-20T13:31:55.259359+00:00",
@@ -18087,7 +18087,7 @@
       },
       "warned": "2026-12-29T05:34:23.542976+00:00"
     },
-    "last_run": "2026-12-30T03:33:47.843942+00:00",
+    "last_run": "2026-12-30T03:48:17.024517+00:00",
     "pib_mark": 2356832,
     "seen": [
       "gazette:CG-DL-E-12122026-278700",
@@ -20633,6 +20633,7 @@
       "watch:pr:LS|3340",
       "watch:bulletin:RS|2026-12-29|Bulletin Part-II",
       "feed:https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64274",
+      "watch:notice:RS|10819",
       "feed:https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/general-remittance-dated-21-12-2026-against-niranjan-d-agarwal-pan-adfpa1858g-defaulter-in-the-matter-of-kalahridhaan-trendz-limited-under-recovery-certificate-no-9308-of-2026_106393.html",
       "feed:https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/general-remittance-dated-21-12-2026-against-rajesh-nath-pan-edrpr4810k-and-shubham-rai-pan-dxspr9776l-defaulters-in-the-matter-of-unregistered-investment-advisory-under-recovery-certificate-_106395.html",
       "feed:https://www.sebi.gov.in/media-and-notifications/press-releases/dec-2026/cautionary-notice-to-public-regarding-unregulated-platforms-offering-fractional-ownerships-in-real-estate_106391.html",
@@ -21057,7 +21058,6 @@
       "mea:42121",
       "gazette:CG-DL-E-29122026-279147",
       "gazette:CG-DL-E-29122026-279151",
-      "watch:notice:RS|10819",
       "gazette:CG-DL-E-29122026-279150",
       "watch:bill:CVII|2026|The Geographical Indications of Goods (Registration and Prot|passed-rs",
       "gazette:CG-DL-E-29122026-279145",
@@ -21189,10 +21189,6 @@
     "nano-banana-pro-preview": "2026-12-08T05:20:02.404319+00:00"
   },
   "handled": [
-    "1797869561627",
-    "1797870795505",
-    "1797873909299",
-    "1797849119188",
     "1797849120039",
     "1797857089370",
     "1797861034967",
@@ -25612,7 +25608,6 @@
     "1798597910038",
     "1798598217292",
     "1798514357836",
-    "1798516306440",
     "1798556578835",
     "1798557720046",
     "1798565795608",
@@ -25622,6 +25617,19 @@
     "1798595492576",
     "1798598844658",
     "1798600159220",
+    "1798515104934",
+    "1798515440710",
+    "1798515530007",
+    "1798515765593",
+    "1798515841688",
+    "1798516306684",
+    "1798516643051",
+    "1798522359950",
+    "1798523809693",
+    "1798532108716",
+    "1798579210960",
+    "1798594200063",
+    "1798595647009",
     "1752163200631",
     "1752580800211",
     "1752753600530",
@@ -26797,15 +26805,9 @@
     "1798453759525",
     "1798461382273",
     "1798473600710",
-    "1798515104934",
-    "1798515440710",
-    "1798515530007",
-    "1798515765593",
-    "1798515841688",
-    "1798516306684",
+    "1798516306440",
     "1798516464405",
     "1798516542611",
-    "1798516643051",
     "1798516740054",
     "1798516844812",
     "1798517298041",
@@ -26829,7 +26831,6 @@
     "1798522068186",
     "1798522068711",
     "1798522127615",
-    "1798522359950",
     "1798522639044",
     "1798522932260",
     "1798522949451",
@@ -26837,7 +26838,6 @@
     "1798523244324",
     "1798523317360",
     "1798523536310",
-    "1798523809693",
     "1798524721846",
     "1798525015879",
     "1798525775149",
@@ -26869,7 +26869,6 @@
     "1798531284324",
     "1798531424787",
     "1798531879822",
-    "1798532108716",
     "1798533647028",
     "1798533660141",
     "1798534004038",
@@ -26996,7 +26995,6 @@
     "1798576691865",
     "1798578255597",
     "1798578780139",
-    "1798579210960",
     "1798579800412",
     "1798579847564",
     "1798580220431",
@@ -27026,7 +27024,6 @@
     "1798593293855",
     "1798593293890",
     "1798594180140",
-    "1798594200063",
     "1798594320628",
     "1798594329928",
     "1798594370898",
@@ -27034,7 +27031,6 @@
     "1798594708626",
     "1798594875213",
     "1798594973283",
-    "1798595647009",
     "1798595750685",
     "1798596000971",
     "1798596088717",
@@ -27062,12 +27058,16 @@
     "1798599820292",
     "1798599858634",
     "1798599866425",
+    "1798600021107",
     "1798600107223",
     "1798600235126",
     "1798600335598",
     "1798600382332",
     "1798600848731",
+    "1798601105660",
     "1798601160551",
+    "1798601274494",
+    "1798601784398",
     "1798617600652",
     "2344201",
     "2344284",
@@ -27191,7 +27191,7 @@
     "2356671"
   ],
   "last_digest_hour": "2026-12-30T09",
-  "last_success": "2026-12-30T03:31:43.546400+00:00",
+  "last_success": "2026-12-30T03:46:23.072531+00:00",
   "national": {
     "alerted": [
       {
@@ -37894,7 +37894,7 @@
       },
       "warned": "2026-12-29T05:33:18.482587+00:00"
     },
-    "last_run": "2026-12-30T03:33:27.583236+00:00",
+    "last_run": "2026-12-30T03:48:01.749402+00:00",
     "pib_mark": 2356832,
     "seen": [
       "gazette:CG-DL-E-14122026-278739",
@@ -40395,6 +40395,7 @@
       "watch:pr:LS|3340",
       "watch:bulletin:RS|2026-12-29|Bulletin Part-II",
       "feed:https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64274",
+      "watch:notice:RS|10819",
       "page:https://irdai.gov.in/documents/37343/366347/%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A5%87%E0%A4%B8+%E0%A4%B5%E0%A4%BF%E0%A4%9C%E0%A5%8D%E0%A4%9E%E0%A4%AA%E0%A5%8D%E0%A4%A4%E0%A4%BF+-+%E0%A4%B2%E0%A5%8B%E0%A4%95+%E0%A4%AC%E0%A5%80%E0%A4%AE%E0%A4%BE+%E0%A4%B0%E0%A4%9C%E0%A4%BF%E0%A4%B8%E0%A5%8D%E0%A4%9F%E0%A5%8D%E0%A4%B0%E0%A5%80+%28%E0%A4%AA%E0%A5%80%E0%A4%86%E0%A4%88%E0%A4%86%E0%A4%B0%29+%E0%A4%AA%E0%A4%B0+%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%A4%E0%A4%BF%E0%A4%B8%E0%A5%82%E0%A4%9A%E0%A4%A8%E0%A4%BE+%28%E0%A4%AB%E0%A5%80%E0%A4%A1%E0%A4%AC%E0%A5%88%E0%A4%95%29+%E0%A4%95%E0%A5%87+%E0%A4%B8%E0%A4%82%E0%A4%AC%E0%A4%82%E0%A4%A7+%E0%A4%AE%E0%A5%87%E0%A4%82+%E0%A4%85%E0%A4%A8%E0%A5%81%E0%A4%B8%E0%A5%8D%E0%A4%AE%E0%A4%BE%E0%A4%B0%E0%A4%95+_+Press+Release+-+Reminder+on+Public+Insurance+Registry+%28PIR%29+Feedback.pdf/e8d45c02-062d-eaa2-4c6c-06c096b01a75",
       "page:https://irdai.gov.in/documents/37343/366347/%E0%A4%B5%E0%A4%BF%E0%A4%A4%E0%A4%B0%E0%A4%A3+%E0%A4%B8%E0%A5%81%E0%A4%A7%E0%A4%BE%E0%A4%B0%E0%A5%8B%E0%A4%82+%E0%A4%B8%E0%A4%82%E0%A4%AC%E0%A4%82%E0%A4%A7%E0%A5%80+%E0%A4%AA%E0%A4%B0%E0%A4%BE%E0%A4%AE%E0%A4%B0%E0%A5%8D%E0%A4%B6-%E0%A4%AA%E0%A4%A4%E0%A5%8D%E0%A4%B0+%E0%A4%AA%E0%A4%B0+%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%A4%E0%A4%BF%E0%A4%B8%E0%A5%82%E0%A4%9A%E0%A4%A8%E0%A4%BE+%28%E0%A4%AB%E0%A5%80%E0%A4%A1%E0%A4%AC%E0%A5%88%E0%A4%95%29+%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%B8%E0%A5%8D%E0%A4%A4%E0%A5%81%E0%A4%A4+%E0%A4%95%E0%A4%B0%E0%A4%A8%E0%A5%87+%E0%A4%95%E0%A5%87+%E0%A4%B2%E0%A4%BF%E0%A4%8F+%E0%A4%85%E0%A4%82%E0%A4%A4%E0%A4%BF%E0%A4%AE+%E0%A4%A4%E0%A4%BE%E0%A4%B0%E0%A5%80%E0%A4%96+%E0%A4%95%E0%A4%BE+31+%E0%A4%85%E0%A4%95%E0%A5%8D%E0%A4%A4%E0%A5%82%E0%A4%AC%E0%A4%B0+2026+%E0%A4%A4%E0%A4%95+%E0%A4%B8%E0%A4%AE%E0%A4%AF-%E0%A4%B5%E0%A4%BF%E0%A4%B8%E0%A5%8D%E0%A4%A4%E0%A4%BE%E0%A4%B0+_+Extension+of+Last+Date+for+Submission+of+Feedback+on+the+Consultation+Paper+on+Distribution+Reforms+till+31st+October+2026.pdf/3b80fbba-b3e6-937a-bd06-b1dbed936ed2",
       "page:https://irdai.gov.in/documents/37343/366347/%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A5%87%E0%A4%B8+%E0%A4%B5%E0%A4%BF%E0%A4%9C%E0%A5%8D%E0%A4%9E%E0%A4%AA%E0%A5%8D%E0%A4%A4%E0%A4%BF+-+%E0%A4%86%E0%A4%88%E0%A4%86%E0%A4%B0%E0%A4%A1%E0%A5%80%E0%A4%8F%E0%A4%86%E0%A4%88+%E0%A4%A8%E0%A5%87+%27%E0%A4%B6%E0%A4%BF%E0%A4%95%E0%A4%BE%E0%A4%AF%E0%A4%A4+%E0%A4%B8%E0%A4%AE%E0%A4%BE%E0%A4%A7%E0%A4%BE%E0%A4%A8+%E0%A4%AE%E0%A4%BE%E0%A4%B9+%E0%A4%95%E0%A5%80+%E0%A4%B6%E0%A5%81%E0%A4%B0%E0%A5%81%E0%A4%86%E0%A4%A4+%E0%A4%95%E0%A5%80+_+Press+release+-+IRDAI+launches+Grievance+Resolution+Month.pdf/8ce3c236-bcac-e322-b3dc-551eda474012",
@@ -40864,7 +40865,6 @@
       "mea:42121",
       "gazette:CG-DL-E-29122026-279147",
       "gazette:CG-DL-E-29122026-279151",
-      "watch:notice:RS|10819",
       "gazette:CG-DL-E-29122026-279150",
       "watch:bill:CVII|2026|The Geographical Indications of Goods (Registration and Prot|passed-rs",
       "gazette:CG-DL-E-29122026-279145",
@@ -42264,12 +42264,12 @@
     "news: global chips": 1798600382332,
     "news: global it services": 1798593120287,
     "news: india ai deeptech": 1798598141167,
-    "news: india edtech gaming": 1798595647009,
+    "news: india edtech gaming": 1798600021107,
     "news: india fintech": 1798600235126,
     "news: india semiconductors": 1798571234913,
-    "news: india tech policy": 1798597374867,
+    "news: india tech policy": 1798601784398,
     "news: india telecom": 1798599392979,
-    "news: indian it majors": 1798600335598,
+    "news: indian it majors": 1798601274494,
     "news: indian it midcaps": 1798598217826,
     "news: pib releases": 1790159940641,
     "news: tech leaders": 1798600107223,
@@ -42300,8 +42300,7 @@
   },
   "source_health": {
     "down": {
-      "Naukri": "2026-12-28T18:16:37.117721+00:00",
-      "REG NPCI": "2026-12-30T02:46:20.406515+00:00"
+      "Naukri": "2026-12-28T18:16:37.117721+00:00"
     },
     "warned": "2026-12-29T18:31:51.081288+00:00"
   },
@@ -56486,7 +56485,7 @@
         ]
       }
     },
-    "at": "2026-12-30T09:04:32.386715+05:30",
+    "at": "2026-12-30T09:19:10.589165+05:30",
     "missing": {},
     "pending": [
       {
@@ -56534,7 +56533,7 @@
       "e-Gazette - MHA extraordinary",
       "e-Gazette - MeitY"
     ],
-    "last_server_run": "2026-12-30T03:31:44.788947+00:00",
+    "last_server_run": "2026-12-30T03:46:24.254384+00:00",
     "pages": {
       "https://www.enforcementdirectorate.gov.in/performance/performance-summary/": {
         "checked": "2026-12-30T02:18:28.042862+00:00",
@@ -71812,18 +71811,8 @@
     ],
     "gazette_scanned": [],
     "health": {},
-    "last_run": "2026-12-30T03:33:35.738589+00:00",
+    "last_run": "2026-12-30T03:48:10.444440+00:00",
     "seen": [
-      "x:2136734359218708623",
-      "x:2136734541847179273",
-      "x:2136735564669784497",
-      "x:2136735914709897473",
-      "x:2136736502587723780",
-      "x:2136736854598971487",
-      "x:2136737688757924263",
-      "x:2136738076420648966",
-      "x:2136738339952988327",
-      "x:2136738412942262436",
       "x:2136738747127603638",
       "x:2136738771668275206",
       "x:2136738931823780034",
@@ -74813,7 +74802,17 @@
       "x:2138112910555848986",
       "x:2138113165670179195",
       "x:2138114088299606061",
-      "x:2138114391858167899"
+      "x:2138114391858167899",
+      "x:2138115037378302351",
+      "x:2138115287094636818",
+      "x:2138115359559622684",
+      "x:2138116410534695336",
+      "x:2138116576897577313",
+      "x:2138116738571247998",
+      "x:2138117348649562314",
+      "x:2138117874426265771",
+      "x:2138118088939946021",
+      "x:2138118452942717155"
     ],
     "source_failures": {},
     "sources": []
