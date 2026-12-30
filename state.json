@@ -1,6 +1,6 @@
 {
   "ai_last_fail": "2026-12-30T09:19:26.990855+00:00",
-  "ai_last_ok": "2026-12-30T18:06:32.635128+00:00",
+  "ai_last_ok": "2026-12-30T18:20:59.445197+00:00",
   "alerted": [
     {
       "at": "2026-12-21T10:32:05.579796+00:00",
@@ -7541,29 +7541,6 @@
   ],
   "bureau": {
     "alerted": [
-      {
-        "at": "2026-12-17T11:33:51.170745+00:00",
-        "handle": "MEA media briefings",
-        "headline": "Commerce Minister briefs media on India-EU Free Trade Agreement in Brussels",
-        "tier": 1,
-        "url": "https://www.mea.gov.in/media-briefings?dtl/42086/Transcript_of_Special_Briefing_by_Minister_of_Commerce_and_Industries_in_Brussels_December_16_2026",
-        "words": [
-          "2026",
-          "briefing",
-          "briefings",
-          "brussels",
-          "commerc",
-          "commerce",
-          "december",
-          "industries",
-          "mea",
-          "media",
-          "minister",
-          "special",
-          "text",
-          "transcript"
-        ]
-      },
       {
         "at": "2026-12-17T12:20:19.379206+00:00",
         "handle": "PIB Prime Minister's Office",
@@ -16109,11 +16086,33 @@
           "rules",
           "trade"
         ]
+      },
+      {
+        "at": "2026-12-30T18:21:01.408925+00:00",
+        "handle": "Gazette Ministry of Law and Justice",
+        "headline": "Government constitutes Delimitation Commission headed by retired Supreme Court judge Satish Chandra Sharma",
+        "tier": 1,
+        "url": "https://egazette.gov.in/WriteReadData/2026/279174.pdf",
+        "words": [
+          "commission",
+          "constitution",
+          "delimitation",
+          "department",
+          "extraordinary",
+          "gazette",
+          "issu",
+          "justice",
+          "law",
+          "legislative",
+          "ministry",
+          "part",
+          "section",
+          "sub"
+        ]
       }
     ],
-    "gazette_mark": 279172,
+    "gazette_mark": 279174,
     "gazette_scanned": [
-      "CG-DL-E-12102026-277085",
       "CG-DL-E-12102026-277079",
       "CG-DL-E-12102026-277080",
       "CG-UP-E-12102026-277081",
@@ -18112,7 +18111,8 @@
       "CG-DL-E-30122026-279168",
       "CG-MH-E-30122026-279167",
       "CG-MH-E-30122026-279169",
-      "CG-DL-E-30122026-279172"
+      "CG-DL-E-30122026-279172",
+      "CG-DL-E-30122026-279174"
     ],
     "health": {
       "down": {
@@ -18120,10 +18120,9 @@
       },
       "warned": "2026-12-30T05:34:24.441601+00:00"
     },
-    "last_run": "2026-12-30T18:06:43.796032+00:00",
+    "last_run": "2026-12-30T18:21:01.419530+00:00",
     "pib_mark": 2357497,
     "seen": [
-      "feed:https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/notice-of-attachment-of-bank-and-post-office-accounts-15925-of-2026-dated-december-09-2026-against-sarang-wadhawan-defaulter-pan-aaapw2530r-in-the-matter-of-dewan-housing-finance-corporation-lt-_106234.html",
       "page:https://irdai.gov.in/documents/37343/366347/Press+Release+-+Bima+Sugam+Commences+Insurance+Transactions+with+the+Beta+Launch+of+Bima+Vahan+for+New+Private+Cars+and+Two-Wheelers.pdf/0093fac3-958f-388f-b487-87db74d82146",
       "gazette:CG-UP-E-15122026-278779",
       "gazette:CG-DL-E-15122026-278778",
@@ -20498,6 +20497,7 @@
       "gazette:CG-DL-E-29122026-279125",
       "gazette:CG-DL-E-29122026-279126",
       "gazette:CG-DL-E-29122026-279127",
+      "watch:meeting:LS|22807",
       "gazette:CG-DL-E-29122026-279131",
       "gazette:CG-DL-E-29122026-279130",
       "gazette:CG-DL-E-29122026-279129",
@@ -20517,7 +20517,6 @@
       "gazette:CG-MH-E-29122026-279149",
       "gazette:CG-UP-E-29122026-279146",
       "gazette:CG-UP-E-29122026-279148",
-      "watch:meeting:LS|22807",
       "feed:https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/sebi-order-for-compliance-completion-order-for-recovery-certificate-no-7752-of-2024-against-mr-sandeep-tiwari-in-the-matter-of-unregistered-investment-advisory-services-_106425.html",
       "feed:https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/sebi-order-for-compliance-completion-order-for-recovery-certificate-no-4048-of-2021-against-shankeshwar-metals-pvt-ltd-in-the-matter-of-presha-metallurgical-limited-_106423.html",
       "feed:https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/sebi-order-for-compliance-release-order-dated-december-22-2026-issued-under-rc-no-4048-of-2021-drawn-against-shankeshwar-metals-private-limited-in-the-matter-of-presha-metallurgical-limited_106427.html",
@@ -21122,7 +21121,8 @@
       "gazette:CG-DL-E-30122026-279168",
       "gazette:CG-MH-E-30122026-279167",
       "gazette:CG-MH-E-30122026-279169",
-      "gazette:CG-DL-E-30122026-279172"
+      "gazette:CG-DL-E-30122026-279172",
+      "gazette:CG-DL-E-30122026-279174"
     ],
     "source_failures": {
       "State: Telangana": {
@@ -21223,13 +21223,6 @@
     "nano-banana-pro-preview": "2026-12-08T05:20:02.404319+00:00"
   },
   "handled": [
-    "1797881444684",
-    "1797889312096",
-    "1797900741906",
-    "1797912878880",
-    "1797922017535",
-    "1797927639415",
-    "1797927640530",
     "1797848086664",
     "1797848112734",
     "1797898155833",
@@ -25650,25 +25643,21 @@
     "1798644957446",
     "1798646330542",
     "1798581420375",
-    "1798582754756",
-    "1798583069012",
-    "1798595492576",
-    "1798596839604",
-    "1798598217826",
-    "1798605894479",
-    "1798606432432",
-    "1798607808388",
-    "1798609017524",
     "1798619954806",
-    "1798624012344",
-    "1798625460207",
     "1798626904884",
     "1798637100379",
     "1798637371049",
-    "1798645494677",
-    "1798646498916",
     "1798647354393",
     "1798651143773",
+    "1798576971012",
+    "1798601205848",
+    "1798616148120",
+    "1798623780508",
+    "1798628334556",
+    "1798640630480",
+    "1798646330347",
+    "1798648370898",
+    "1798650037333",
     "1752163200631",
     "1752580800211",
     "1752753600530",
@@ -26856,9 +26845,10 @@
     "1798568736151",
     "1798569674864",
     "1798571234913",
-    "1798576971012",
     "1798578255597",
     "1798580220431",
+    "1798582754756",
+    "1798583069012",
     "1798587840689",
     "1798588125011",
     "1798588800276",
@@ -26874,8 +26864,10 @@
     "1798594329928",
     "1798594497634",
     "1798594708626",
+    "1798595492576",
     "1798595647009",
     "1798596683545",
+    "1798596839604",
     "1798597240721",
     "1798597374867",
     "1798597448877",
@@ -26883,6 +26875,7 @@
     "1798597910038",
     "1798598141167",
     "1798598160287",
+    "1798598217826",
     "1798598340936",
     "1798598595995",
     "1798598942105",
@@ -26898,7 +26891,6 @@
     "1798600800790",
     "1798600860132",
     "1798601160551",
-    "1798601205848",
     "1798601274494",
     "1798601784788",
     "1798603123387",
@@ -26908,18 +26900,22 @@
     "1798604965077",
     "1798605379687",
     "1798605493515",
+    "1798605894479",
     "1798606030419",
     "1798606139320",
     "1798606271767",
     "1798606315862",
     "1798606380255",
+    "1798606432432",
     "1798607165352",
     "1798607429281",
+    "1798607808388",
     "1798607933982",
     "1798608049880",
     "1798608180614",
     "1798608655794",
     "1798608733412",
+    "1798609017524",
     "1798609363282",
     "1798609440335",
     "1798609548897",
@@ -26947,7 +26943,6 @@
     "1798615942719",
     "1798615981591",
     "1798616100796",
-    "1798616148120",
     "1798616340067",
     "1798617540228",
     "1798617570230",
@@ -26979,14 +26974,15 @@
     "1798622900402",
     "1798623060717",
     "1798623240493",
-    "1798623780508",
     "1798623936672",
+    "1798624012344",
     "1798624111708",
     "1798624642819",
     "1798624853611",
     "1798624891155",
     "1798625282923",
     "1798625426554",
+    "1798625460207",
     "1798625812337",
     "1798625907292",
     "1798625983465",
@@ -27000,7 +26996,6 @@
     "1798626780275",
     "1798626780808",
     "1798627535298",
-    "1798628334556",
     "1798628355226",
     "1798628370219",
     "1798628625576",
@@ -27041,7 +27036,6 @@
     "1798639785356",
     "1798639871198",
     "1798640507882",
-    "1798640630480",
     "1798640791030",
     "1798640837952",
     "1798641011707",
@@ -27058,8 +27052,9 @@
     "1798644739961",
     "1798644949287",
     "1798645122788",
+    "1798645494677",
     "1798646316063",
-    "1798646330347",
+    "1798646498916",
     "1798646580681",
     "1798647109117",
     "1798647149591",
@@ -27068,13 +27063,13 @@
     "1798647300660",
     "1798647578060",
     "1798647635459",
+    "1798647965365",
     "1798648140809",
     "1798648153914",
-    "1798648370898",
     "1798648610717",
     "1798648667938",
     "1798649040273",
-    "1798650037333",
+    "1798650097038",
     "1798650675542",
     "1798650701467",
     "1798650840379",
@@ -27083,6 +27078,7 @@
     "1798651629891",
     "1798652160623",
     "1798652239564",
+    "1798652385333",
     "1798652400645",
     "1798652484624",
     "1798652678780",
@@ -27090,6 +27086,10 @@
     "1798653217414",
     "1798653303889",
     "1798653382055",
+    "1798653623395",
+    "1798653976401",
+    "1798654129571",
+    "1798654162362",
     "2344201",
     "2344284",
     "2344307",
@@ -27225,28 +27225,9 @@
     "2357372"
   ],
   "last_digest_hour": "2026-12-30T23",
-  "last_success": "2026-12-30T18:02:12.903798+00:00",
+  "last_success": "2026-12-30T18:16:44.387333+00:00",
   "national": {
     "alerted": [
-      {
-        "at": "2026-12-09T02:32:24.814592+00:00",
-        "handle": "MEA media briefings",
-        "headline": "Transcript of Bi-weekly Media Briefing by the Official Spokesperson (December 08, 2026)",
-        "tier": 1,
-        "url": "https://www.mea.gov.in/media-briefings?dtl/42039/Transcript_of_Biweekly_Media_Briefing_by_the_Official_Spokesperson_December_08_2026",
-        "words": [
-          "2026",
-          "briefing",
-          "briefings",
-          "december",
-          "mea",
-          "media",
-          "official",
-          "spokesperson",
-          "transcript",
-          "weekly"
-        ]
-      },
       {
         "at": "2026-12-09T06:47:28.915524+00:00",
         "handle": "RBI",
@@ -35927,11 +35908,33 @@
           "relief",
           "rescue"
         ]
+      },
+      {
+        "at": "2026-12-30T18:19:01.459229+00:00",
+        "handle": "Gazette Ministry of Law and Justice",
+        "headline": "Government constitutes Delimitation Commission to redraw electoral constituencies across the country",
+        "tier": 1,
+        "url": "https://egazette.gov.in/WriteReadData/2026/279174.pdf",
+        "words": [
+          "commission",
+          "constitution",
+          "delimitation",
+          "department",
+          "extraordinary",
+          "gazette",
+          "issu",
+          "justice",
+          "law",
+          "legislative",
+          "ministry",
+          "part",
+          "section",
+          "sub"
+        ]
       }
     ],
-    "gazette_mark": 279172,
+    "gazette_mark": 279174,
     "gazette_scanned": [
-      "CG-DL-E-12102026-277085",
       "CG-DL-E-12102026-277079",
       "CG-DL-E-12102026-277080",
       "CG-UP-E-12102026-277081",
@@ -37930,7 +37933,8 @@
       "CG-DL-E-30122026-279168",
       "CG-MH-E-30122026-279167",
       "CG-MH-E-30122026-279169",
-      "CG-DL-E-30122026-279172"
+      "CG-DL-E-30122026-279172",
+      "CG-DL-E-30122026-279174"
     ],
     "health": {
       "down": {
@@ -37939,10 +37943,9 @@
       },
       "warned": "2026-12-30T05:33:52.328305+00:00"
     },
-    "last_run": "2026-12-30T18:06:25.396100+00:00",
+    "last_run": "2026-12-30T18:19:01.469952+00:00",
     "pib_mark": 2357497,
     "seen": [
-      "site:NHRC|https://nhrc.nic.in/media/press-release/nhrc,-india-takes-suo-motu-cognizance-of-the-reported-gang-rape-of-a-dalit-woman-patient-in-the-emergency-ward-of-a-government-hospital-in-kullu-district,-himachal-pradesh",
       "site:Delhi Police press releases|dp-press:12/16/2026 12:00:00 AM|Sensational case of firing at a targeted house at village Tajpur worked out.",
       "watch:meeting:LS|22778",
       "site:Delhi Police press releases|dp-press:12/16/2026 12:00:00 AM|OUTER NORTH DISTRICT POLICE CRACKS DOWN ON PROPERTY OFFENCES THREE ACCUSED ARRESTED WITH STOLEN PROPERTY IN THREE SEPARATE CASES.",
@@ -40271,6 +40274,7 @@
       "gazette:CG-DL-E-29122026-279125",
       "gazette:CG-DL-E-29122026-279126",
       "gazette:CG-DL-E-29122026-279127",
+      "watch:meeting:LS|22807",
       "gazette:CG-DL-E-29122026-279128",
       "gazette:CG-DL-E-29122026-279129",
       "gazette:CG-DL-E-29122026-279130",
@@ -40290,7 +40294,6 @@
       "gazette:CG-MH-E-29122026-279149",
       "gazette:CG-UP-E-29122026-279146",
       "gazette:CG-UP-E-29122026-279148",
-      "watch:meeting:LS|22807",
       "page:https://irdai.gov.in/documents/37343/366347/%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A5%87%E0%A4%B8+%E0%A4%B5%E0%A4%BF%E0%A4%9C%E0%A5%8D%E0%A4%9E%E0%A4%AA%E0%A5%8D%E0%A4%A4%E0%A4%BF+-+%E0%A4%B2%E0%A5%8B%E0%A4%95+%E0%A4%AC%E0%A5%80%E0%A4%AE%E0%A4%BE+%E0%A4%B0%E0%A4%9C%E0%A4%BF%E0%A4%B8%E0%A5%8D%E0%A4%9F%E0%A5%8D%E0%A4%B0%E0%A5%80+%28%E0%A4%AA%E0%A5%80%E0%A4%86%E0%A4%88%E0%A4%86%E0%A4%B0%29+%E0%A4%AA%E0%A4%B0+%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%A4%E0%A4%BF%E0%A4%B8%E0%A5%82%E0%A4%9A%E0%A4%A8%E0%A4%BE+%28%E0%A4%AB%E0%A5%80%E0%A4%A1%E0%A4%AC%E0%A5%88%E0%A4%95%29+%E0%A4%95%E0%A5%87+%E0%A4%B8%E0%A4%82%E0%A4%AC%E0%A4%82%E0%A4%A7+%E0%A4%AE%E0%A5%87%E0%A4%82+%E0%A4%85%E0%A4%A8%E0%A5%81%E0%A4%B8%E0%A5%8D%E0%A4%AE%E0%A4%BE%E0%A4%B0%E0%A4%95+_+Press+Release+-+Reminder+on+Public+Insurance+Registry+%28PIR%29+Feedback.pdf/e8d45c02-062d-eaa2-4c6c-06c096b01a75",
       "page:https://irdai.gov.in/documents/37343/366347/%E0%A4%B5%E0%A4%BF%E0%A4%A4%E0%A4%B0%E0%A4%A3+%E0%A4%B8%E0%A5%81%E0%A4%A7%E0%A4%BE%E0%A4%B0%E0%A5%8B%E0%A4%82+%E0%A4%B8%E0%A4%82%E0%A4%AC%E0%A4%82%E0%A4%A7%E0%A5%80+%E0%A4%AA%E0%A4%B0%E0%A4%BE%E0%A4%AE%E0%A4%B0%E0%A5%8D%E0%A4%B6-%E0%A4%AA%E0%A4%A4%E0%A5%8D%E0%A4%B0+%E0%A4%AA%E0%A4%B0+%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%A4%E0%A4%BF%E0%A4%B8%E0%A5%82%E0%A4%9A%E0%A4%A8%E0%A4%BE+%28%E0%A4%AB%E0%A5%80%E0%A4%A1%E0%A4%AC%E0%A5%88%E0%A4%95%29+%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%B8%E0%A5%8D%E0%A4%A4%E0%A5%81%E0%A4%A4+%E0%A4%95%E0%A4%B0%E0%A4%A8%E0%A5%87+%E0%A4%95%E0%A5%87+%E0%A4%B2%E0%A4%BF%E0%A4%8F+%E0%A4%85%E0%A4%82%E0%A4%A4%E0%A4%BF%E0%A4%AE+%E0%A4%A4%E0%A4%BE%E0%A4%B0%E0%A5%80%E0%A4%96+%E0%A4%95%E0%A4%BE+31+%E0%A4%85%E0%A4%95%E0%A5%8D%E0%A4%A4%E0%A5%82%E0%A4%AC%E0%A4%B0+2026+%E0%A4%A4%E0%A4%95+%E0%A4%B8%E0%A4%AE%E0%A4%AF-%E0%A4%B5%E0%A4%BF%E0%A4%B8%E0%A5%8D%E0%A4%A4%E0%A4%BE%E0%A4%B0+_+Extension+of+Last+Date+for+Submission+of+Feedback+on+the+Consultation+Paper+on+Distribution+Reforms+till+31st+October+2026.pdf/3b80fbba-b3e6-937a-bd06-b1dbed936ed2",
       "page:https://irdai.gov.in/documents/37343/366347/%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A5%87%E0%A4%B8+%E0%A4%B5%E0%A4%BF%E0%A4%9C%E0%A5%8D%E0%A4%9E%E0%A4%AA%E0%A5%8D%E0%A4%A4%E0%A4%BF+-+%E0%A4%86%E0%A4%88%E0%A4%86%E0%A4%B0%E0%A4%A1%E0%A5%80%E0%A4%8F%E0%A4%86%E0%A4%88+%E0%A4%A8%E0%A5%87+%27%E0%A4%B6%E0%A4%BF%E0%A4%95%E0%A4%BE%E0%A4%AF%E0%A4%A4+%E0%A4%B8%E0%A4%AE%E0%A4%BE%E0%A4%A7%E0%A4%BE%E0%A4%A8+%E0%A4%AE%E0%A4%BE%E0%A4%B9+%E0%A4%95%E0%A5%80+%E0%A4%B6%E0%A5%81%E0%A4%B0%E0%A5%81%E0%A4%86%E0%A4%A4+%E0%A4%95%E0%A5%80+_+Press+release+-+IRDAI+launches+Grievance+Resolution+Month.pdf/8ce3c236-bcac-e322-b3dc-551eda474012",
@@ -40941,7 +40944,8 @@
       "gazette:CG-MH-E-30122026-279167",
       "gazette:CG-MH-E-30122026-279169",
       "gazette:CG-DL-E-30122026-279168",
-      "gazette:CG-DL-E-30122026-279172"
+      "gazette:CG-DL-E-30122026-279172",
+      "gazette:CG-DL-E-30122026-279174"
     ],
     "source_failures": {
       "NPCI": {
@@ -41046,6 +41050,24 @@
       "queued_at": "2026-12-30T18:02:12.853418+00:00",
       "score": 8.0,
       "why": "It reports a major acquisition deal involving an Indian founder and hard numbers."
+    },
+    {
+      "headline": "SpaceX covertly used Anthropic AI to train Grok",
+      "post": {
+        "created_at": "2026-12-30T17:39:45+00:00",
+        "handle": "News: Global AI",
+        "id": "1798652385333",
+        "is_reply": false,
+        "is_repost": false,
+        "likes": 0,
+        "origin": "Reuters",
+        "reposts": 0,
+        "text": "SpaceX covertly used Anthropic AI to train Grok, New York Times reports",
+        "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPOGU0OFkwd29QRjd0blh2REdMOC1sZGItYWcyeU02NlZ3OEdWaHZIbU9DOUE3ZzZSa3k1Tm9EdGMtUm9JLVdiTDhVaE1IazFWc001WnJ5enl5c3V4ZnhpX2FHQmlFanJyc1NwaXpabVVMV3dIcWplRmdZemdxWmlUTUtKaXNxanFhMDhSMEdfRjF5WjVMRXhaYTgyOEQ1ZmxucVg1UHNGWHNuNXhCWkx0NS04VHVzNzRSYWlEN2J4SWUwU3Bw?oc=5"
+      },
+      "queued_at": "2026-12-30T18:16:44.331816+00:00",
+      "score": 7.0,
+      "why": "Major AI company disclosures and developments are wire stories."
     }
   ],
   "page_links": {
@@ -42348,19 +42370,19 @@
     "naukri": 1798017000592,
     "news: big tech platforms": 1798651526360,
     "news: consumer internet india": 1798653303889,
-    "news: global ai": 1798653382055,
-    "news: global chips": 1798652239564,
+    "news: global ai": 1798654129571,
+    "news: global chips": 1798653217414,
     "news: global it services": 1798636610071,
     "news: india ai deeptech": 1798628355226,
     "news: india edtech gaming": 1798633723189,
     "news: india fintech": 1798638538737,
-    "news: india semiconductors": 1798614210354,
+    "news: india semiconductors": 1798647965365,
     "news: india tech policy": 1798647300660,
-    "news: india telecom": 1798647354393,
+    "news: india telecom": 1798654162362,
     "news: indian it majors": 1798653217414,
-    "news: indian it midcaps": 1798645494677,
+    "news: indian it midcaps": 1798652484624,
     "news: pib releases": 1790159940641,
-    "news: tech leaders": 1798652239564,
+    "news: tech leaders": 1798653623395,
     "nvidia": 1797267657467,
     "nvidia blog": 1797526835953,
     "openai": 1797984000913,
@@ -42389,7 +42411,7 @@
   "source_health": {
     "down": {
       "Naukri": "2026-12-28T18:16:37.117721+00:00",
-      "News: Indian IT midcaps": "2026-12-30T18:01:53.630497+00:00"
+      "REG NPCI": "2026-12-30T18:16:37.330156+00:00"
     },
     "warned": "2026-12-29T18:31:51.081288+00:00"
   },
@@ -56574,7 +56596,7 @@
         ]
       }
     },
-    "at": "2026-12-30T23:37:26.550129+05:30",
+    "at": "2026-12-30T23:51:47.685029+05:30",
     "missing": {},
     "pending": [
       {
@@ -56622,7 +56644,7 @@
       "e-Gazette - MHA extraordinary",
       "e-Gazette - MeitY"
     ],
-    "last_server_run": "2026-12-30T18:02:14.210177+00:00",
+    "last_server_run": "2026-12-30T18:16:45.780629+00:00",
     "pages": {
       "https://www.enforcementdirectorate.gov.in/performance/performance-summary/": {
         "checked": "2026-12-30T17:35:05.684867+00:00",
@@ -56770,7 +56792,6 @@
       }
     },
     "scanned": [
-      "CG-DL-E-12122026-278658",
       "CG-DL-E-12122026-278659",
       "CG-DL-E-12122026-278660",
       "CG-DL-E-12122026-278661",
@@ -58015,6 +58036,7 @@
       "CG-DL-E-30122026-279168",
       "CG-DL-E-30122026-279171",
       "CG-DL-E-30122026-279172",
+      "CG-DL-E-30122026-279174",
       "CG-DL-E-31102026-277557",
       "CG-DL-E-31102026-277558",
       "CG-DL-E-31102026-277559",
@@ -60360,7 +60382,10 @@
       "meeting:LS|22812",
       "meeting:LS|22813",
       "bulletin:RS|2026-12-30|Bulletin Part-II",
-      "synopsis:LS|2026-12-30|Synopsis"
+      "synopsis:LS|2026-12-30|Synopsis",
+      "gazette:CG-DL-E-30122026-279174|GAZETTE_MAIL_TO",
+      "gazette:CG-DL-E-30122026-279174|GAZETTE_DESKS:law",
+      "gazette:CG-DL-E-30122026-279174|MHA_FINANCE_MAIL_TO"
     ]
   },
   "x_test": {
@@ -72084,12 +72109,8 @@
     ],
     "gazette_scanned": [],
     "health": {},
-    "last_run": "2026-12-30T18:06:33.516326+00:00",
+    "last_run": "2026-12-30T18:20:43.392291+00:00",
     "seen": [
-      "x:2137134328408686915",
-      "x:2137134600413741079",
-      "x:2137134621418815859",
-      "x:2137134946099802593",
       "x:2137135755629568171",
       "x:2137136740796379568",
       "x:2137137126668206572",
@@ -75085,7 +75106,11 @@
       "x:2138326752632193186",
       "x:2138330525924294835",
       "x:2138334116240388415",
-      "x:2138334180232880578"
+      "x:2138334180232880578",
+      "x:2138335443834098069",
+      "x:2138336782764937712",
+      "x:2138337039578014154",
+      "x:2138337914685956121"
     ],
     "source_failures": {},
     "sources": []
