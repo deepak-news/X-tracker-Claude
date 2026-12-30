@@ -1,6 +1,6 @@
 {
   "ai_last_fail": "2026-12-30T09:19:26.990855+00:00",
-  "ai_last_ok": "2026-12-30T21:39:34.269338+00:00",
+  "ai_last_ok": "2026-12-30T21:50:17.773316+00:00",
   "alerted": [
     {
       "at": "2026-12-21T11:32:03.480675+00:00",
@@ -7546,29 +7546,6 @@
   ],
   "bureau": {
     "alerted": [
-      {
-        "at": "2026-12-17T14:04:38.180466+00:00",
-        "handle": "Parliament",
-        "headline": "President grants assent to Constitution Amendment, Delimitation, and Union Territories Laws Bills",
-        "tier": 1,
-        "url": "https://sansad.in/getFile/dms/fetch/42b650c0-3119-428d-b454-3eb6313cad92?source=dsp2rs",
-        "words": [
-          "2026",
-          "66957",
-          "67020",
-          "agenda",
-          "article",
-          "billoffice",
-          "bulletin",
-          "bulletins",
-          "dec",
-          "december17",
-          "nos",
-          "parliament",
-          "parliamentary",
-          "part"
-        ]
-      },
       {
         "at": "2026-12-17T14:49:47.647701+00:00",
         "handle": "PIB Ministry of Finance",
@@ -16117,14 +16094,30 @@
           "second",
           "taxes"
         ]
+      },
+      {
+        "at": "2026-12-30T21:50:19.519383+00:00",
+        "handle": "Gazette Securities and Exchange Board of India",
+        "headline": "SEBI notifies fourth amendment regulations on listing obligations and disclosure requirements",
+        "tier": 1,
+        "url": "https://egazette.gov.in/WriteReadData/2026/279193.pdf",
+        "words": [
+          "11a",
+          "board",
+          "conferred",
+          "exchange",
+          "exercise",
+          "extraordinary",
+          "gazette",
+          "par",
+          "powers",
+          "section",
+          "securities"
+        ]
       }
     ],
-    "gazette_mark": 279191,
+    "gazette_mark": 279195,
     "gazette_scanned": [
-      "CG-DL-E-13102026-277105",
-      "CG-RJ-E-13102026-277102",
-      "CG-RJ-E-13102026-277103",
-      "CG-RJ-E-13102026-277106",
       "CG-DL-E-13102026-277112",
       "CG-DL-E-13102026-277113",
       "CG-DL-E-13102026-277114",
@@ -18120,7 +18113,11 @@
       "CG-DL-E-31122026-279190",
       "CG-DL-E-31122026-279186",
       "CG-MH-E-31122026-279182",
-      "CG-DL-E-31122026-279191"
+      "CG-DL-E-31122026-279191",
+      "CG-DL-E-31122026-279192",
+      "CG-DL-E-31122026-279195",
+      "CG-MH-E-31122026-279193",
+      "SG-DL-E-31122026-279194"
     ],
     "health": {
       "down": {
@@ -18128,13 +18125,9 @@
       },
       "warned": "2026-12-30T05:34:24.441601+00:00"
     },
-    "last_run": "2026-12-30T21:37:04.484341+00:00",
+    "last_run": "2026-12-30T21:50:19.558073+00:00",
     "pib_mark": 2357497,
     "seen": [
-      "site:Delhi Police press releases|dp-press:12/15/2026 12:00:00 AM|A PRIME CONSPIRATOR FACILITATOR SHELTER PROVIDER OF NASEEB KULASI VICKY HADDAL HIMANSHU BHAU GANG APPREHENDED BY SPECIAL CELL.",
-      "site:Delhi Police press releases|dp-press:12/15/2026 12:00:00 AM|TWO AUTO LIFTERS ARRESTED TWO STOLEN SCOOTIES AND TWO MOBILE PHONES RECOVERED",
-      "site:Delhi Police press releases|dp-press:12/15/2026 12:00:00 AM|DUAL SUCCESS FOR PS MAURYA ENCLAVE 03 ACCUSED ARRESTED IN TWO MAJOR PROPERTY OFFENCES SNATCHED GOLD CHAIN AND STOLEN PROPERTY RECOVERED",
-      "site:Delhi Police press releases|dp-press:12/15/2026 12:00:00 AM|Delhi Traffic Police\u2019s Commitment to a Safer Tomorrow \u201cSurakshit Nari, Swachh Hawa, Nasha Mukt Yuva",
       "site:Delhi Police press releases|dp-press:12/15/2026 12:00:00 AM|SWIFT POLICE ACTION CRACKS SNATCHING GANG TWO ACCUSED ARRESTED WITH SNATCHED MOBILES AND STOLEN SCOOTY",
       "mea:42035",
       "watch:meeting:LS|22777",
@@ -20643,11 +20636,11 @@
       "site:ICC|release|root-and-robinson-hold-on-to-top-positions-in-icc-men-s-test-player-rankings",
       "watch:meeting:LS|22808",
       "gazette:CG-DL-E-29122026-279152",
+      "gazette:CG-DL-E-29122026-279155",
+      "gazette:CG-DL-E-29122026-279154",
       "gazette:CG-DL-E-29122026-279158",
       "gazette:CG-MH-E-29122026-279156",
       "gazette:CG-KA-E-29122026-279157",
-      "gazette:CG-DL-E-29122026-279155",
-      "gazette:CG-DL-E-29122026-279154",
       "gazette:CG-GO-E-29122026-279159",
       "gazette:CG-DL-E-30122026-279160",
       "gazette:CG-DL-E-30122026-279162",
@@ -21130,7 +21123,11 @@
       "gazette:CG-DL-E-31122026-279190",
       "gazette:CG-MH-E-31122026-279182",
       "gazette:CG-DL-E-31122026-279186",
-      "gazette:CG-DL-E-31122026-279191"
+      "gazette:CG-DL-E-31122026-279191",
+      "gazette:SG-DL-E-31122026-279194",
+      "gazette:CG-DL-E-31122026-279195",
+      "gazette:CG-DL-E-31122026-279192",
+      "gazette:CG-MH-E-31122026-279193"
     ],
     "source_failures": {
       "State: Telangana": {
@@ -21231,7 +21228,6 @@
     "nano-banana-pro-preview": "2026-12-08T05:20:02.404319+00:00"
   },
   "handled": [
-    "1797935880502",
     "1797851818539",
     "1797852014279",
     "1797852650583",
@@ -25606,7 +25602,6 @@
     "1798629325576",
     "1798630535658",
     "1798644949287",
-    "1798655746855",
     "1798656153323",
     "1798571234913",
     "1798599385635",
@@ -25627,7 +25622,6 @@
     "1798639077474",
     "1798640507882",
     "1798644120659",
-    "1798644445884",
     "1798656991762",
     "1798623092676",
     "1798640837952",
@@ -25665,14 +25659,17 @@
     "1798651629891",
     "1798595921635",
     "1798654726772",
-    "1798609017524",
-    "1798613524495",
-    "1798626263484",
-    "1798637272729",
     "1798645558916",
     "1798648667938",
     "1798652754393",
     "1798660620556",
+    "1798580220431",
+    "1798615981591",
+    "1798628334556",
+    "1798634272368",
+    "1798634404991",
+    "1798642440074",
+    "1798655708884",
     "1752163200631",
     "1752580800211",
     "1752753600530",
@@ -26857,7 +26854,6 @@
     "1798556400761",
     "1798564480133",
     "1798566567695",
-    "1798580220431",
     "1798582754756",
     "1798583069012",
     "1798587840689",
@@ -26925,6 +26921,7 @@
     "1798608180614",
     "1798608655794",
     "1798608733412",
+    "1798609017524",
     "1798609363282",
     "1798609440335",
     "1798609548897",
@@ -26938,6 +26935,7 @@
     "1798612760532",
     "1798612970155",
     "1798613131042",
+    "1798613524495",
     "1798613552965",
     "1798613793924",
     "1798613880230",
@@ -26948,7 +26946,6 @@
     "1798615392593",
     "1798615876758",
     "1798615942719",
-    "1798615981591",
     "1798616100796",
     "1798616340067",
     "1798617540228",
@@ -26991,6 +26988,7 @@
     "1798625426554",
     "1798625812337",
     "1798626131337",
+    "1798626263484",
     "1798626480540",
     "1798626600076",
     "1798626720449",
@@ -26998,7 +26996,6 @@
     "1798626780275",
     "1798626780808",
     "1798627535298",
-    "1798628334556",
     "1798628355226",
     "1798628660044",
     "1798628820818",
@@ -27012,8 +27009,6 @@
     "1798632567196",
     "1798633200565",
     "1798633723189",
-    "1798634272368",
-    "1798634404991",
     "1798634625814",
     "1798634804170",
     "1798635481257",
@@ -27021,6 +27016,7 @@
     "1798636610071",
     "1798636719781",
     "1798637036057",
+    "1798637272729",
     "1798637513113",
     "1798638538737",
     "1798638619707",
@@ -27035,9 +27031,9 @@
     "1798640791030",
     "1798641975501",
     "1798642200805",
-    "1798642440074",
     "1798642680110",
     "1798643160282",
+    "1798644445884",
     "1798644469018",
     "1798644739961",
     "1798644950287",
@@ -27077,7 +27073,7 @@
     "1798654354119",
     "1798655404632",
     "1798655700388",
-    "1798655708884",
+    "1798655746855",
     "1798655940871",
     "1798656592415",
     "1798656991698",
@@ -27098,6 +27094,7 @@
     "1798663039564",
     "1798663320556",
     "1798664760534",
+    "1798666318958",
     "2344201",
     "2344284",
     "2344307",
@@ -27233,28 +27230,9 @@
     "2357372"
   ],
   "last_digest_hour": "2026-12-31T03",
-  "last_success": "2026-12-30T21:31:44.681877+00:00",
+  "last_success": "2026-12-30T21:46:42.975228+00:00",
   "national": {
     "alerted": [
-      {
-        "at": "2026-12-09T10:17:41.367207+00:00",
-        "handle": "PIB Cabinet",
-        "headline": "Cabinet approves new national policy for public-private partnerships in heritage conservation",
-        "tier": 1,
-        "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2347434",
-        "words": [
-          "approves",
-          "cabinet",
-          "heritage",
-          "landscape",
-          "national",
-          "partnerships",
-          "policy",
-          "private",
-          "public",
-          "transform"
-        ]
-      },
       {
         "at": "2026-12-09T10:17:41.367207+00:00",
         "handle": "PIB Cabinet",
@@ -35938,14 +35916,30 @@
           "second",
           "taxes"
         ]
+      },
+      {
+        "at": "2026-12-30T21:49:50.509384+00:00",
+        "handle": "Gazette Securities and Exchange Board of India",
+        "headline": "SEBI amends rules for monitoring how listed companies use funds raised from investors",
+        "tier": 1,
+        "url": "https://egazette.gov.in/WriteReadData/2026/279193.pdf",
+        "words": [
+          "11a",
+          "board",
+          "conferred",
+          "exchange",
+          "exercise",
+          "extraordinary",
+          "gazette",
+          "par",
+          "powers",
+          "section",
+          "securities"
+        ]
       }
     ],
-    "gazette_mark": 279191,
+    "gazette_mark": 279195,
     "gazette_scanned": [
-      "CG-DL-E-13102026-277105",
-      "CG-RJ-E-13102026-277102",
-      "CG-RJ-E-13102026-277103",
-      "CG-RJ-E-13102026-277106",
       "CG-DL-E-13102026-277112",
       "CG-DL-E-13102026-277113",
       "CG-DL-E-13102026-277114",
@@ -37941,7 +37935,11 @@
       "CG-DL-E-31122026-279190",
       "CG-DL-E-31122026-279186",
       "CG-MH-E-31122026-279182",
-      "CG-DL-E-31122026-279191"
+      "CG-DL-E-31122026-279191",
+      "CG-DL-E-31122026-279192",
+      "CG-DL-E-31122026-279195",
+      "CG-MH-E-31122026-279193",
+      "SG-DL-E-31122026-279194"
     ],
     "health": {
       "down": {
@@ -37950,13 +37948,9 @@
       },
       "warned": "2026-12-30T05:33:52.328305+00:00"
     },
-    "last_run": "2026-12-30T21:36:45.962355+00:00",
+    "last_run": "2026-12-30T21:49:50.547851+00:00",
     "pib_mark": 2357497,
     "seen": [
-      "page:https://www.pmindia.gov.in/en/news_updates/india-belgium-joint-statement-on-the-visit-of-the-prime-minister-of-india-to-belgium",
-      "feed:https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64199",
-      "page:https://www.pmindia.gov.in/en/news_updates/pms-press-statement-during-a-joint-press-statement-with-the-prime-minister-of-the-czech-republic",
-      "feed:https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64200",
       "site:ai:UN News|https://news.un.org/feed/view/en/story/2026/12/1169015",
       "page:https://internal.imd.gov.in/press_release/20261108_pr_5476.pdf",
       "feed:https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64201",
@@ -40419,11 +40413,11 @@
       "site:ICC|release|root-and-robinson-hold-on-to-top-positions-in-icc-men-s-test-player-rankings",
       "watch:meeting:LS|22808",
       "gazette:CG-DL-E-29122026-279152",
+      "gazette:CG-DL-E-29122026-279155",
+      "gazette:CG-DL-E-29122026-279154",
       "gazette:CG-DL-E-29122026-279158",
       "gazette:CG-KA-E-29122026-279157",
       "gazette:CG-MH-E-29122026-279156",
-      "gazette:CG-DL-E-29122026-279155",
-      "gazette:CG-DL-E-29122026-279154",
       "gazette:CG-GO-E-29122026-279159",
       "gazette:CG-DL-E-30122026-279160",
       "gazette:CG-DL-E-30122026-279162",
@@ -40952,7 +40946,11 @@
       "gazette:CG-DL-E-31122026-279190",
       "gazette:CG-MH-E-31122026-279182",
       "gazette:CG-DL-E-31122026-279186",
-      "gazette:CG-DL-E-31122026-279191"
+      "gazette:CG-DL-E-31122026-279191",
+      "gazette:CG-MH-E-31122026-279193",
+      "gazette:SG-DL-E-31122026-279194",
+      "gazette:CG-DL-E-31122026-279195",
+      "gazette:CG-DL-E-31122026-279192"
     ],
     "source_failures": {
       "NPCI": {
@@ -42329,7 +42327,7 @@
     "news: india edtech gaming": 1798633723189,
     "news: india fintech": 1798638538737,
     "news: india semiconductors": 1798647965365,
-    "news: india tech policy": 1798647300660,
+    "news: india tech policy": 1798666318958,
     "news: india telecom": 1798661053393,
     "news: indian it majors": 1798654726772,
     "news: indian it midcaps": 1798652484624,
@@ -42362,8 +42360,7 @@
   },
   "source_health": {
     "down": {
-      "Naukri": "2026-12-28T18:16:37.117721+00:00",
-      "REG NPCI": "2026-12-30T21:16:44.904770+00:00"
+      "Naukri": "2026-12-28T18:16:37.117721+00:00"
     },
     "warned": "2026-12-30T18:31:54.878532+00:00"
   },
@@ -56548,7 +56545,7 @@
         ]
       }
     },
-    "at": "2026-12-31T03:07:57.721423+05:30",
+    "at": "2026-12-31T03:21:08.906401+05:30",
     "missing": {},
     "pending": [
       {
@@ -56588,7 +56585,7 @@
       "e-Gazette - MHA extraordinary",
       "e-Gazette - MeitY"
     ],
-    "last_server_run": "2026-12-30T21:31:45.960488+00:00",
+    "last_server_run": "2026-12-30T21:46:44.140342+00:00",
     "pages": {
       "https://www.enforcementdirectorate.gov.in/performance/performance-summary/": {
         "checked": "2026-12-30T19:50:12.349491+00:00",
@@ -56736,10 +56733,6 @@
       }
     },
     "scanned": [
-      "CG-DL-E-12122026-278682",
-      "CG-DL-E-12122026-278683",
-      "CG-DL-E-12122026-278684",
-      "CG-DL-E-12122026-278685",
       "CG-DL-E-12122026-278686",
       "CG-DL-E-12122026-278687",
       "CG-DL-E-12122026-278688",
@@ -57986,6 +57979,8 @@
       "CG-DL-E-31122026-279189",
       "CG-DL-E-31122026-279190",
       "CG-DL-E-31122026-279191",
+      "CG-DL-E-31122026-279192",
+      "CG-DL-E-31122026-279195",
       "CG-GJ-E-03112026-277626",
       "CG-GJ-E-17092026-276304",
       "CG-GO-E-29122026-279159",
@@ -58239,6 +58234,7 @@
       "CG-MH-E-31122026-279183",
       "CG-MH-E-31122026-279184",
       "CG-MH-E-31122026-279185",
+      "CG-MH-E-31122026-279193",
       "CG-MP-E-01122026-278339",
       "CG-MP-E-02122026-278357",
       "CG-MP-E-02122026-278358",
@@ -58735,7 +58731,8 @@
       "SG-DL-E-29102026-277508",
       "SG-DL-E-30112026-278270",
       "SG-DL-E-31102026-277561",
-      "SG-DL-E-31122026-279179"
+      "SG-DL-E-31122026-279179",
+      "SG-DL-E-31122026-279194"
     ],
     "seen": [
       "gazette:CG-DL-E-09092026-276081",
@@ -72063,7 +72060,7 @@
     ],
     "gazette_scanned": [],
     "health": {},
-    "last_run": "2026-12-30T21:36:50.012857+00:00",
+    "last_run": "2026-12-30T21:49:52.664905+00:00",
     "seen": [
       "x:2137140373902467336",
       "x:2137140505381400954",
