@@ -1,61 +1,7 @@
 {
   "ai_last_fail": "2026-12-30T09:19:26.990855+00:00",
-  "ai_last_ok": "2026-12-30T18:20:59.445197+00:00",
+  "ai_last_ok": "2026-12-30T18:35:40.512535+00:00",
   "alerted": [
-    {
-      "at": "2026-12-21T10:32:05.579796+00:00",
-      "handle": "News: India fintech",
-      "headline": "UPI frauds rise to 19.45 lakh cases worth Rs 1,701 crore",
-      "tier": 0,
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNdVAwLUZsMDdqenBCdHZDTVQ4YzFDNDdXMjB1RFllX0ZvRTZaT1lVUGVTMV9FNjRTdjRqalVZZ2hvUldXVzlTeDlDd1kxQ2NYMUx4dG1UaFZzOXd4QXlIWjVpTllGSE1xRDlsWktpLXZhaDFwakZMZnRzV2lhcTRTaFR0cDkyellQamJWa2lnRzh2dHp5a0ZMMzllcnhmY3E4Tjl6U19DRV91d9IBsAFBVV95cUxNcUczT2xsT3NXelhRcHZUdGlab0tjUlFMNU9ZUmF6OVVLRTRRQjYwWkZZdFdmbDZMd2FwQV9tN09kREdkaGljOUVrT1NCZkxhMFNuRWVreHg2Z1RKZU5qT3V3UlJoZjJHZ2t2ZkdxN0p6RlpPdlRwMWpiVDVKM3ZIQjJoeTVXUXd1ZW1oMkNxTTFId0owdWtvMFctdG94TWE3MDZSWjRRbEp3cnltMWRYVg?oc=5",
-      "words": [
-        "701",
-        "april",
-        "cases",
-        "frauds",
-        "high",
-        "lakh",
-        "nov",
-        "record",
-        "rise",
-        "upi",
-        "worth"
-      ]
-    },
-    {
-      "at": "2026-12-21T11:32:03.480675+00:00",
-      "handle": "News: India semiconductors",
-      "headline": "Gujarat launches Semiconductor Policy 2.0 for chip ecosystem",
-      "tier": 0,
-      "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxPYllvb1ZTM3d2U2doNlJXaF9mOWlLMHRabW1UQVdGUHpFLS0tbE1BXzJZTllwYWN3OGJzUFF3OWxySG1yZ2ZPeUNHQkxaRHFNaVhDZ2dHbXEzZG5GdkxaODQ5Q3ZMdzBpdVA5X092M1NhakpGTEkxaFhFdFU1WlQwdTVpWno0V2xPTkdCZW1hdDhxc3BqNzVONkFLOFByRmdtUWtwWXRBdmlDVEtvZVNyN1VJRFBPRkdZRUVCaFBKY09PblpOLVhtMlpyVW1pUmlSanVvTjU2NUdrNkVTdjE3UzVfeGNfbU10cG9yanFCSFpRZ2gyNTJUbjlOWHJoVVVFX1VJUzJ2OXZGZ9IBjwJBVV95cUxObGlZa3ZBTVR0X2dMYlJYM2MzWFNLVVNFalR1WGZkZEJhM1dodHVfNmtsMjJSc3hfVm1oVDl4OUludl93ZE5TTGRNTmFoMGRzc184OHQ3RDJVV01yd0djanNYYUcwSmZ2alUxNFdrSGhaQzB1TFE4aGdPVVhuSWhkQ2dUbXVWVDdMRjlvcjVOZnBUSlRTdXFfaXd5a29lVE1DVUtsNG5MUFp1RU5reXZQUDllb18wbHhZZk12THpRYUxmSm1JbFpuQjFSLVdEMTZ5dXlrNjlraTFiUEtQQmhDaDFxdG5FWXZzQ21TOXU2elh6SzJHUVZqNDJmbjl5bzJFY3VnTUtBSmFfS2FMcFp3?oc=5",
-      "words": [
-        "chip",
-        "ecosystem",
-        "end",
-        "gujarat",
-        "launches",
-        "manufacturing",
-        "policy",
-        "semiconductor",
-        "targets"
-      ]
-    },
-    {
-      "at": "2026-12-21T11:32:03.480675+00:00",
-      "handle": "News: Global AI",
-      "headline": "Anthropic AI research restrictions spark debate over safety and competition",
-      "tier": 0,
-      "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOMmJTS0xabTRBN19hVnE5dFVnWUlLWDd5ZndRd2pyalBvaE5ZRHhwZ3psMDBQU3Q2OFZndTN0LThvM2lqN2x1LThCdW91NEdGc2ZKUGhJb0owcC1UUFFkcnlmS29CbTZUS2hQSmRxYjdhMUJDem56ZVFnWHBwZUhGSzBMUzRkZHdob1J0SWxhTGRBUVdGTGYyb1hJeTR1Yjh2TnFtc09pX0FONWdhV2VWUTRKcHFSZUYyQjRLbDRJZ3VlLXB4a21PMEVIdFZGS21yZzMzUnlBeUQ3aXFNcWdYZ0ZrcFR6dVhySmFOeFRKLV8zbUpq0gH6AUFVX3lxTFBMUGFrdUFxSXNrNlJpV0JuTWlNVWR2N2RiVjN0ZVlYbDJpeEJHbVhibDlneUlISmNOQ3ltUVNMV2tiRjIxeWtMR3FJejdZYTJuRWh3RFVpWlFhMGVRS3hwZE82dk1hQ0doTDZyRmkySmRoTXBkQTN3bmlZVUFab0ZyR3lqZUhQdXhOcTVrbUNtRDJ6WFNPdHhHbE9fcDVKQ2N0dGZsVXFSWXFmTVloeUg4N2Z1MFNxMTFQVzRBemRmRFJlWm8xVGF4dmI3OWFEdjZCZmVLTjNuS0RuOFI2ZVNmTEFoaE4ta0oyZXR6ZmppUHh6bGNCV2pEaHc?oc=5",
-      "words": [
-        "anthropic",
-        "competition",
-        "debate",
-        "research",
-        "restrictions",
-        "safety",
-        "spark"
-      ]
-    },
     {
       "at": "2026-12-21T11:32:03.480675+00:00",
       "handle": "News: Big tech platforms",
@@ -7536,6 +7482,65 @@
         "selling",
         "sexual",
         "telegram"
+      ]
+    },
+    {
+      "at": "2026-12-30T18:31:57.795532+00:00",
+      "handle": "News: Indian IT majors",
+      "headline": "Infosys cybersecurity business crosses $1 billion, overtaking TCS",
+      "tier": 0,
+      "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxPcHNaT3pyM2xBOXd1TjRXaHJQMThiSDNoa1lhdzhoS2hJZWhDNHMzM0RVdlNIekRreWVKSUt1QXRlNTEzTzRYYWEzWFhjb1V1WHAzVXc3Zlk4ZURMa2RRMUU3RlNQX0hLaDVudE9CNUkwWmxYVDFaYXBTc0FXX0xVcS1FQnRib01FenNDR0k4YnpwdzRvQ0JlQmJLSHpiellEWHNWczc3b1Fpam5EWFZVRjNvLUpkVEx4Tnl1N04yNXQ1dE13anhPal9QcDktNmFuS18tZ25VVmU3S1pGN05EWlljYlpsS0haWXhnSjJjZmdyTUVmb1BNallQTzZXM3VkQ1BHODRQcUhXRTRLMXfSAZMCQVVfeXFMTjNEM3NhMGdrS1J2aHhkVjZ4TTZJLWY0NjZoQldCS3AySjZUUTY5SUZGRUxZRDJaMlpzUm5xYUhUMVc1ZktfZ0Z6Y3p3d05lWTdtWjA4RW1qLVBWQTRwMkFRdTFxWEFmUG1NZXROTEFRU3hUR0piU1hia0h4U3VvQVF4c2NqVnQzWU9xTkZXTTI5NEx6NW5tNEdzSThiM2ZQeng0MUt1MXFkUFNpT3ZfLW55cjVxUzd4UlI1ZHdmXy1xeC1GUF9uNy1sYUxTV3ZLbVItZnBIZC1qX2FfY1MtNjI1Rzc1UkhfMkxiLUxvb2FHUjJyU013czdIbE4tdkp3WTlGVzQxam1PbnF4QXhOMmFyeEE?oc=5",
+      "words": [
+        "billion",
+        "business",
+        "crosses",
+        "cyber",
+        "cybersecurity",
+        "drive",
+        "infosys",
+        "overtakes",
+        "spending",
+        "tcs",
+        "threats"
+      ]
+    },
+    {
+      "at": "2026-12-30T18:31:57.795532+00:00",
+      "handle": "News: Indian IT majors",
+      "headline": "Ex-Infosys intern's AI startup clinched $12.9 billion buyout from Nvidia",
+      "tier": 0,
+      "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQekFLZEpUYjI0SnpzMXNqaF9XUWEzODZMdTUwS09ZSGhDRGRmbVlVaWYyN05KUFEyS3h0dDlLWU1UU1c3Ylc2X0pDblFDajRTbkFrSDVfOG9CUDZtX2JZU3ZxVUZQVWFFZk90TFhSeFllRjRfVkt0Zzl6aUZxNjFKakNrWTNFY2Nab0xQeWlNdlR2Zm9LWXl1bWRnY2tKZk9jRjFPdlpLWFByWWsya1pubk5ub1lGUFplWFBCWkZueEg3ekRKVUpPVVlCdVpxbFZub2prcmhXLTc1cUVZQVY4YlBsZm9Bazh5dnA1R3pFS3ZUdFVSQ05pNWpNYUlDZTZjbGJLZNIBigJBVV95cUxNZ1pGVXNrMGVMbXBzckRZMWt5S3hSNDRMWnJ2YTI4OFRQRFRKc0s1ZElWRXBVdnlfd29Fb05HbHdoOHdtMWVyZjNsRk5TNDdCZFBITEozNTVrQnZFb2RheHlyTGtXS3AteGtSaklhdjFMU1pLTEhSbGJRcWhjZXhqQ3FIWV9KdFNQWVNhSzZxa0dzbjl6a1lfaW5PS1BOVEkyNGM0OXhQbmhPZjBDTUtBemVNeExhVlF6bnh0OUkyMXo2THpNX1VpbDVsNENVbk5HbERWZklxUnZCTlBuY0dlSExwazlFeXdPdVdTNXA5OFpyZ2FZeGlsdWFrdEdyZVowenhHaXhGQ2p3QQ?oc=5",
+      "words": [
+        "bengaluru",
+        "buyout",
+        "clinched",
+        "face",
+        "founder",
+        "his",
+        "hugging",
+        "infosys",
+        "intern",
+        "now",
+        "nvidia",
+        "startup"
+      ]
+    },
+    {
+      "at": "2026-12-30T18:31:57.795532+00:00",
+      "handle": "News: Global AI",
+      "headline": "SpaceX covertly used Anthropic AI to train Grok",
+      "tier": 0,
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPOGU0OFkwd29QRjd0blh2REdMOC1sZGItYWcyeU02NlZ3OEdWaHZIbU9DOUE3ZzZSa3k1Tm9EdGMtUm9JLVdiTDhVaE1IazFWc001WnJ5enl5c3V4ZnhpX2FHQmlFanJyc1NwaXpabVVMV3dIcWplRmdZemdxWmlUTUtKaXNxanFhMDhSMEdfRjF5WjVMRXhaYTgyOEQ1ZmxucVg1UHNGWHNuNXhCWkx0NS04VHVzNzRSYWlEN2J4SWUwU3Bw?oc=5",
+      "words": [
+        "anthropic",
+        "covertly",
+        "grok",
+        "reports",
+        "spacex",
+        "times",
+        "train",
+        "used",
+        "york"
       ]
     }
   ],
@@ -18120,7 +18125,7 @@
       },
       "warned": "2026-12-30T05:34:24.441601+00:00"
     },
-    "last_run": "2026-12-30T18:21:01.419530+00:00",
+    "last_run": "2026-12-30T18:34:19.832951+00:00",
     "pib_mark": 2357497,
     "seen": [
       "page:https://irdai.gov.in/documents/37343/366347/Press+Release+-+Bima+Sugam+Commences+Insurance+Transactions+with+the+Beta+Launch+of+Bima+Vahan+for+New+Private+Cars+and+Two-Wheelers.pdf/0093fac3-958f-388f-b487-87db74d82146",
@@ -20517,6 +20522,7 @@
       "gazette:CG-MH-E-29122026-279149",
       "gazette:CG-UP-E-29122026-279146",
       "gazette:CG-UP-E-29122026-279148",
+      "gazette:CG-DL-E-29122026-279151",
       "feed:https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/sebi-order-for-compliance-completion-order-for-recovery-certificate-no-7752-of-2024-against-mr-sandeep-tiwari-in-the-matter-of-unregistered-investment-advisory-services-_106425.html",
       "feed:https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/sebi-order-for-compliance-completion-order-for-recovery-certificate-no-4048-of-2021-against-shankeshwar-metals-pvt-ltd-in-the-matter-of-presha-metallurgical-limited-_106423.html",
       "feed:https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/sebi-order-for-compliance-release-order-dated-december-22-2026-issued-under-rc-no-4048-of-2021-drawn-against-shankeshwar-metals-private-limited-in-the-matter-of-presha-metallurgical-limited_106427.html",
@@ -20921,7 +20927,6 @@
       "feed:https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64283",
       "feed:https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64279",
       "mea:42121",
-      "gazette:CG-DL-E-29122026-279151",
       "mea:42122",
       "gazette:CG-DL-E-29122026-279152",
       "gazette:CG-DL-E-29122026-279158",
@@ -21223,7 +21228,6 @@
     "nano-banana-pro-preview": "2026-12-08T05:20:02.404319+00:00"
   },
   "handled": [
-    "1797848086664",
     "1797848112734",
     "1797898155833",
     "1797906860914",
@@ -25653,11 +25657,14 @@
     "1798601205848",
     "1798616148120",
     "1798623780508",
-    "1798628334556",
     "1798640630480",
-    "1798646330347",
     "1798648370898",
     "1798650037333",
+    "1798568736151",
+    "1798615203334",
+    "1798618474449",
+    "1798624642819",
+    "1798642320267",
     "1752163200631",
     "1752580800211",
     "1752753600530",
@@ -26842,7 +26849,6 @@
     "1798556400761",
     "1798564480133",
     "1798566567695",
-    "1798568736151",
     "1798569674864",
     "1798571234913",
     "1798578255597",
@@ -26936,7 +26942,6 @@
     "1798614392685",
     "1798614570000",
     "1798615102182",
-    "1798615203334",
     "1798615320757",
     "1798615392593",
     "1798615876758",
@@ -26954,7 +26959,6 @@
     "1798618175187",
     "1798618330336",
     "1798618411338",
-    "1798618474449",
     "1798618526312",
     "1798618920078",
     "1798619401210",
@@ -26977,7 +26981,6 @@
     "1798623936672",
     "1798624012344",
     "1798624111708",
-    "1798624642819",
     "1798624853611",
     "1798624891155",
     "1798625282923",
@@ -26996,6 +26999,7 @@
     "1798626780275",
     "1798626780808",
     "1798627535298",
+    "1798628334556",
     "1798628355226",
     "1798628370219",
     "1798628625576",
@@ -27042,7 +27046,6 @@
     "1798641954393",
     "1798641975501",
     "1798642200805",
-    "1798642320267",
     "1798642440074",
     "1798642680110",
     "1798642970898",
@@ -27054,6 +27057,7 @@
     "1798645122788",
     "1798645494677",
     "1798646316063",
+    "1798646330347",
     "1798646498916",
     "1798646580681",
     "1798647109117",
@@ -27089,6 +27093,7 @@
     "1798653623395",
     "1798653976401",
     "1798654129571",
+    "1798654140267",
     "1798654162362",
     "2344201",
     "2344284",
@@ -27224,8 +27229,8 @@
     "2357346",
     "2357372"
   ],
-  "last_digest_hour": "2026-12-30T23",
-  "last_success": "2026-12-30T18:16:44.387333+00:00",
+  "last_digest_hour": "2026-12-31T00",
+  "last_success": "2026-12-30T18:31:57.796969+00:00",
   "national": {
     "alerted": [
       {
@@ -37943,7 +37948,7 @@
       },
       "warned": "2026-12-30T05:33:52.328305+00:00"
     },
-    "last_run": "2026-12-30T18:19:01.469952+00:00",
+    "last_run": "2026-12-30T18:34:08.972040+00:00",
     "pib_mark": 2357497,
     "seen": [
       "site:Delhi Police press releases|dp-press:12/16/2026 12:00:00 AM|Sensational case of firing at a targeted house at village Tajpur worked out.",
@@ -40294,6 +40299,7 @@
       "gazette:CG-MH-E-29122026-279149",
       "gazette:CG-UP-E-29122026-279146",
       "gazette:CG-UP-E-29122026-279148",
+      "gazette:CG-DL-E-29122026-279151",
       "page:https://irdai.gov.in/documents/37343/366347/%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A5%87%E0%A4%B8+%E0%A4%B5%E0%A4%BF%E0%A4%9C%E0%A5%8D%E0%A4%9E%E0%A4%AA%E0%A5%8D%E0%A4%A4%E0%A4%BF+-+%E0%A4%B2%E0%A5%8B%E0%A4%95+%E0%A4%AC%E0%A5%80%E0%A4%AE%E0%A4%BE+%E0%A4%B0%E0%A4%9C%E0%A4%BF%E0%A4%B8%E0%A5%8D%E0%A4%9F%E0%A5%8D%E0%A4%B0%E0%A5%80+%28%E0%A4%AA%E0%A5%80%E0%A4%86%E0%A4%88%E0%A4%86%E0%A4%B0%29+%E0%A4%AA%E0%A4%B0+%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%A4%E0%A4%BF%E0%A4%B8%E0%A5%82%E0%A4%9A%E0%A4%A8%E0%A4%BE+%28%E0%A4%AB%E0%A5%80%E0%A4%A1%E0%A4%AC%E0%A5%88%E0%A4%95%29+%E0%A4%95%E0%A5%87+%E0%A4%B8%E0%A4%82%E0%A4%AC%E0%A4%82%E0%A4%A7+%E0%A4%AE%E0%A5%87%E0%A4%82+%E0%A4%85%E0%A4%A8%E0%A5%81%E0%A4%B8%E0%A5%8D%E0%A4%AE%E0%A4%BE%E0%A4%B0%E0%A4%95+_+Press+Release+-+Reminder+on+Public+Insurance+Registry+%28PIR%29+Feedback.pdf/e8d45c02-062d-eaa2-4c6c-06c096b01a75",
       "page:https://irdai.gov.in/documents/37343/366347/%E0%A4%B5%E0%A4%BF%E0%A4%A4%E0%A4%B0%E0%A4%A3+%E0%A4%B8%E0%A5%81%E0%A4%A7%E0%A4%BE%E0%A4%B0%E0%A5%8B%E0%A4%82+%E0%A4%B8%E0%A4%82%E0%A4%AC%E0%A4%82%E0%A4%A7%E0%A5%80+%E0%A4%AA%E0%A4%B0%E0%A4%BE%E0%A4%AE%E0%A4%B0%E0%A5%8D%E0%A4%B6-%E0%A4%AA%E0%A4%A4%E0%A5%8D%E0%A4%B0+%E0%A4%AA%E0%A4%B0+%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%A4%E0%A4%BF%E0%A4%B8%E0%A5%82%E0%A4%9A%E0%A4%A8%E0%A4%BE+%28%E0%A4%AB%E0%A5%80%E0%A4%A1%E0%A4%AC%E0%A5%88%E0%A4%95%29+%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%B8%E0%A5%8D%E0%A4%A4%E0%A5%81%E0%A4%A4+%E0%A4%95%E0%A4%B0%E0%A4%A8%E0%A5%87+%E0%A4%95%E0%A5%87+%E0%A4%B2%E0%A4%BF%E0%A4%8F+%E0%A4%85%E0%A4%82%E0%A4%A4%E0%A4%BF%E0%A4%AE+%E0%A4%A4%E0%A4%BE%E0%A4%B0%E0%A5%80%E0%A4%96+%E0%A4%95%E0%A4%BE+31+%E0%A4%85%E0%A4%95%E0%A5%8D%E0%A4%A4%E0%A5%82%E0%A4%AC%E0%A4%B0+2026+%E0%A4%A4%E0%A4%95+%E0%A4%B8%E0%A4%AE%E0%A4%AF-%E0%A4%B5%E0%A4%BF%E0%A4%B8%E0%A5%8D%E0%A4%A4%E0%A4%BE%E0%A4%B0+_+Extension+of+Last+Date+for+Submission+of+Feedback+on+the+Consultation+Paper+on+Distribution+Reforms+till+31st+October+2026.pdf/3b80fbba-b3e6-937a-bd06-b1dbed936ed2",
       "page:https://irdai.gov.in/documents/37343/366347/%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A5%87%E0%A4%B8+%E0%A4%B5%E0%A4%BF%E0%A4%9C%E0%A5%8D%E0%A4%9E%E0%A4%AA%E0%A5%8D%E0%A4%A4%E0%A4%BF+-+%E0%A4%86%E0%A4%88%E0%A4%86%E0%A4%B0%E0%A4%A1%E0%A5%80%E0%A4%8F%E0%A4%86%E0%A4%88+%E0%A4%A8%E0%A5%87+%27%E0%A4%B6%E0%A4%BF%E0%A4%95%E0%A4%BE%E0%A4%AF%E0%A4%A4+%E0%A4%B8%E0%A4%AE%E0%A4%BE%E0%A4%A7%E0%A4%BE%E0%A4%A8+%E0%A4%AE%E0%A4%BE%E0%A4%B9+%E0%A4%95%E0%A5%80+%E0%A4%B6%E0%A5%81%E0%A4%B0%E0%A5%81%E0%A4%86%E0%A4%A4+%E0%A4%95%E0%A5%80+_+Press+release+-+IRDAI+launches+Grievance+Resolution+Month.pdf/8ce3c236-bcac-e322-b3dc-551eda474012",
@@ -40744,7 +40750,6 @@
       "feed:https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64281",
       "feed:https://www.sebi.gov.in/legal/circulars/dec-2026/advertisement-code-for-online-bond-platform-providers-obpps-_106527.html",
       "mea:42121",
-      "gazette:CG-DL-E-29122026-279151",
       "mea:42122",
       "gazette:CG-DL-E-29122026-279152",
       "gazette:CG-DL-E-29122026-279158",
@@ -41014,62 +41019,7 @@
       "site: WTO"
     ]
   },
-  "news_queue": [
-    {
-      "headline": "Infosys cybersecurity business crosses $1 billion, overtaking TCS",
-      "post": {
-        "created_at": "2026-12-30T17:46:15+00:00",
-        "handle": "News: Indian IT majors",
-        "id": "1798652775488",
-        "is_reply": false,
-        "is_repost": false,
-        "likes": 0,
-        "origin": "The Economic Times",
-        "reposts": 0,
-        "text": "Infosys' cybersecurity business crosses $1 billion, overtakes TCS as cyber threats drive IT spending",
-        "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxPcHNaT3pyM2xBOXd1TjRXaHJQMThiSDNoa1lhdzhoS2hJZWhDNHMzM0RVdlNIekRreWVKSUt1QXRlNTEzTzRYYWEzWFhjb1V1WHAzVXc3Zlk4ZURMa2RRMUU3RlNQX0hLaDVudE9CNUkwWmxYVDFaYXBTc0FXX0xVcS1FQnRib01FenNDR0k4YnpwdzRvQ0JlQmJLSHpiellEWHNWczc3b1Fpam5EWFZVRjNvLUpkVEx4Tnl1N04yNXQ1dE13anhPal9QcDktNmFuS18tZ25VVmU3S1pGN05EWlljYlpsS0haWXhnSjJjZmdyTUVmb1BNallQTzZXM3VkQ1BHODRQcUhXRTRLMXfSAZMCQVVfeXFMTjNEM3NhMGdrS1J2aHhkVjZ4TTZJLWY0NjZoQldCS3AySjZUUTY5SUZGRUxZRDJaMlpzUm5xYUhUMVc1ZktfZ0Z6Y3p3d05lWTdtWjA4RW1qLVBWQTRwMkFRdTFxWEFmUG1NZXROTEFRU3hUR0piU1hia0h4U3VvQVF4c2NqVnQzWU9xTkZXTTI5NEx6NW5tNEdzSThiM2ZQeng0MUt1MXFkUFNpT3ZfLW55cjVxUzd4UlI1ZHdmXy1xeC1GUF9uNy1sYUxTV3ZLbVItZnBIZC1qX2FfY1MtNjI1Rzc1UkhfMkxiLUxvb2FHUjJyU013czdIbE4tdkp3WTlGVzQxam1PbnF4QXhOMmFyeEE?oc=5"
-      },
-      "queued_at": "2026-12-30T18:02:12.853418+00:00",
-      "score": 8.0,
-      "why": "It reports hard revenue figures and milestone achievements for major Indian IT firms."
-    },
-    {
-      "headline": "Ex-Infosys intern's AI startup clinched $12.9 billion buyout from Nvidia",
-      "post": {
-        "created_at": "2026-12-30T17:53:37+00:00",
-        "handle": "News: Indian IT majors",
-        "id": "1798653217414",
-        "is_reply": false,
-        "is_repost": false,
-        "likes": 0,
-        "origin": "Mint",
-        "reposts": 0,
-        "text": "From Infosys intern in Bengaluru to Hugging Face co-founder: Now his AI startup clinched $12.9B buyout from Nvidia",
-        "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQekFLZEpUYjI0SnpzMXNqaF9XUWEzODZMdTUwS09ZSGhDRGRmbVlVaWYyN05KUFEyS3h0dDlLWU1UU1c3Ylc2X0pDblFDajRTbkFrSDVfOG9CUDZtX2JZU3ZxVUZQVWFFZk90TFhSeFllRjRfVkt0Zzl6aUZxNjFKakNrWTNFY2Nab0xQeWlNdlR2Zm9LWXl1bWRnY2tKZk9jRjFPdlpLWFByWWsya1pubk5ub1lGUFplWFBCWkZueEg3ekRKVUpPVVlCdVpxbFZub2prcmhXLTc1cUVZQVY4YlBsZm9Bazh5dnA1R3pFS3ZUdFVSQ05pNWpNYUlDZTZjbGJLZNIBigJBVV95cUxNZ1pGVXNrMGVMbXBzckRZMWt5S3hSNDRMWnJ2YTI4OFRQRFRKc0s1ZElWRXBVdnlfd29Fb05HbHdoOHdtMWVyZjNsRk5TNDdCZFBITEozNTVrQnZFb2RheHlyTGtXS3AteGtSaklhdjFMU1pLTEhSbGJRcWhjZXhqQ3FIWV9KdFNQWVNhSzZxa0dzbjl6a1lfaW5PS1BOVEkyNGM0OXhQbmhPZjBDTUtBemVNeExhVlF6bnh0OUkyMXo2THpNX1VpbDVsNENVbk5HbERWZklxUnZCTlBuY0dlSExwazlFeXdPdVdTNXA5OFpyZ2FZeGlsdWFrdEdyZVowenhHaXhGQ2p3QQ?oc=5"
-      },
-      "queued_at": "2026-12-30T18:02:12.853418+00:00",
-      "score": 8.0,
-      "why": "It reports a major acquisition deal involving an Indian founder and hard numbers."
-    },
-    {
-      "headline": "SpaceX covertly used Anthropic AI to train Grok",
-      "post": {
-        "created_at": "2026-12-30T17:39:45+00:00",
-        "handle": "News: Global AI",
-        "id": "1798652385333",
-        "is_reply": false,
-        "is_repost": false,
-        "likes": 0,
-        "origin": "Reuters",
-        "reposts": 0,
-        "text": "SpaceX covertly used Anthropic AI to train Grok, New York Times reports",
-        "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPOGU0OFkwd29QRjd0blh2REdMOC1sZGItYWcyeU02NlZ3OEdWaHZIbU9DOUE3ZzZSa3k1Tm9EdGMtUm9JLVdiTDhVaE1IazFWc001WnJ5enl5c3V4ZnhpX2FHQmlFanJyc1NwaXpabVVMV3dIcWplRmdZemdxWmlUTUtKaXNxanFhMDhSMEdfRjF5WjVMRXhaYTgyOEQ1ZmxucVg1UHNGWHNuNXhCWkx0NS04VHVzNzRSYWlEN2J4SWUwU3Bw?oc=5"
-      },
-      "queued_at": "2026-12-30T18:16:44.331816+00:00",
-      "score": 7.0,
-      "why": "Major AI company disclosures and developments are wire stories."
-    }
-  ],
+  "news_queue": [],
   "page_links": {
     "Airtel": {
       "https://www.airtel.in/press-release/01-2016/airtel-expands-its-4g-footprint-across-15-towns-in-punjab-for-mobile-customers": "2026-09-17T07:46:50.716356+00:00",
@@ -42368,7 +42318,7 @@
     "microsoft service status": 1797260489873,
     "mistral ai": 1797940842600,
     "naukri": 1798017000592,
-    "news: big tech platforms": 1798651526360,
+    "news: big tech platforms": 1798654140267,
     "news: consumer internet india": 1798653303889,
     "news: global ai": 1798654129571,
     "news: global chips": 1798653217414,
@@ -42413,7 +42363,7 @@
       "Naukri": "2026-12-28T18:16:37.117721+00:00",
       "REG NPCI": "2026-12-30T18:16:37.330156+00:00"
     },
-    "warned": "2026-12-29T18:31:51.081288+00:00"
+    "warned": "2026-12-30T18:31:54.878532+00:00"
   },
   "starlink_faq": {
     "articles": {
@@ -56596,7 +56546,7 @@
         ]
       }
     },
-    "at": "2026-12-30T23:51:47.685029+05:30",
+    "at": "2026-12-31T00:05:01.732863+05:30",
     "missing": {},
     "pending": [
       {
@@ -56644,7 +56594,7 @@
       "e-Gazette - MHA extraordinary",
       "e-Gazette - MeitY"
     ],
-    "last_server_run": "2026-12-30T18:16:45.780629+00:00",
+    "last_server_run": "2026-12-30T18:31:58.983216+00:00",
     "pages": {
       "https://www.enforcementdirectorate.gov.in/performance/performance-summary/": {
         "checked": "2026-12-30T17:35:05.684867+00:00",
@@ -72109,7 +72059,7 @@
     ],
     "gazette_scanned": [],
     "health": {},
-    "last_run": "2026-12-30T18:20:43.392291+00:00",
+    "last_run": "2026-12-30T18:34:11.992826+00:00",
     "seen": [
       "x:2137135755629568171",
       "x:2137136740796379568",
