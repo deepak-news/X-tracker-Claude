@@ -19,6 +19,10 @@ as anything already emailed in the last 48 hours (by this trial or by the
 Tech Desk), is dropped. The AI is then shown those headlines too and asked to
 mark repeats; what is left is one alert per story.
 
+What no AI scored (repeats, very short posts) stops here, unless "site: x_every" in watchlist.yml
+is true: then the website has those posts too, for people who asked there for every post of an
+account (rest_to_site, 2026-12-30).
+
     python -m tracker.xdesk              check, score, email
     python -m tracker.xdesk --dry-run    score and print, send nothing, save nothing
 
@@ -148,6 +152,33 @@ def tech_to_site(judged: list, general: dict, dry_run: bool) -> None:
         website.send("x", items, view="tech", dry_run=dry_run)
 
 
+def rest_to_site(new: list, done: set, judged: set, cutoff: dt.datetime, dry_run: bool) -> None:
+    """The posts no desk's AI scored, to the website as well ("site: x_every", added 2026-12-30): a repeat of
+    a story already in hand, or a post too short to judge. Whoever asked there for every post of an account
+    gets them, and at a score of 0 nobody whose level is above that. Only posts this run has finished with:
+    one still waiting for the AI is left for the run that judges it. The email and the memory know nothing
+    of this."""
+    if not website._cfg().get("x_every") or not website.enabled():
+        return
+    items = []
+    for post in new:
+        if post.id not in done or post.id in judged or dt.datetime.fromisoformat(post.created_at) < cutoff:
+            continue
+        item = _item(post, 0, "", "")
+        short = len(post.text.split(" on X: ", 1)[-1]) < MIN_LENGTH
+        item["event"] = "Short post, not scored" if short else "Repeats another story"
+        item["title"] = item["title"] or "A post with no words"          # a picture or a video alone
+        items.append(item)
+    if items and not dry_run:
+        # one judged on an earlier run, and only now finished with, is there with its real score: a 0 must not
+        # take its place
+        there = website.known([it["id"] for it in items], [])
+        items = [it for it in items if it["id"] not in there["known"]] if there else []
+    if items:
+        print(f"  posts not scored, for those who asked for every one: {len(items)}")
+        website.send("x", items, view="national", dry_run=dry_run)
+
+
 def _clean(text) -> str:
     return " ".join(html.unescape(str(text or "")).split())
 
@@ -227,9 +258,9 @@ def run(dry_run: bool) -> int:
         return 0
 
     new = [p for p in everything if p.id not in seen]
-    cutoff = dt.datetime.now(dt.timezone.utc) - dt.timedelta(hours=float(tweets_cfg.get("max_age_hours", 12)))
+    too_old = dt.datetime.now(dt.timezone.utc) - dt.timedelta(hours=float(tweets_cfg.get("max_age_hours", 12)))
     current = [p for p in new if len(p.text.split(" on X: ", 1)[-1]) >= MIN_LENGTH
-               and dt.datetime.fromisoformat(p.created_at) >= cutoff]
+               and dt.datetime.fromisoformat(p.created_at) >= too_old]
     # A long post the sheet could not read whole: the mirror is asked once; if that fails too
     # it is judged now on its first part, and looked at again later (retry() below)
     cut = [p for p in current if getattr(p, "cut_off", False)]
@@ -324,6 +355,7 @@ def run(dry_run: bool) -> int:
         memory["seen"] = (seen_list + sorted(done))[-MEMORY:]
         memory["last_run"] = dt.datetime.now(dt.timezone.utc).isoformat()
         save_state(state)
+    rest_to_site(new, done, set(general) | set(techs), too_old, dry_run)
     return 0
 
 

@@ -88,8 +88,8 @@ def _auth() -> str:
 
 def send(origin: str, items: list, *, view: str = "", sources: list | None = None,
          failed: list | None = None, all_listed: bool = False, dry_run: bool = False,
-         status: list | None = None) -> None:
-    """One hand-off. origin names the step ("national", "bureau", "tech", "watch", "site").
+         status: list | None = None) -> bool:
+    """One hand-off; True when the website has taken all of it. origin names the step ("national", "bureau", "tech", "watch", "site").
 
     sources: every (group, source) the step reads -- or (group, source, its lists or
     ministries) -- so the website can offer a source, or PIB's Ministry of Civil Aviation,
@@ -102,7 +102,7 @@ def send(origin: str, items: list, *, view: str = "", sources: list | None = Non
     source not read every run (the ED pages), so it is not shown as late in between.
     """
     if not enabled():
-        return
+        return False
     if view == "bureau" and origin != "site":
         # a source judged for the sports desk ("rubric" under "site: more:"; 2026-12-08) keeps that
         # score on the website; the bureau desk's own is for its email alone
@@ -116,14 +116,14 @@ def send(origin: str, items: list, *, view: str = "", sources: list | None = Non
     sources = sorted(catalogue)
     if dry_run:
         print(f"  (dry run) would hand {len(items)} item(s) to the website")
-        return
+        return False
     if not items and not sources and not failed and not status:
-        return
+        return False
     try:
         auth = _auth()
         if not auth:
             print("  website: no way to sign the hand-off here (not on GitHub, no SITE_KEY) -- skipped")
-            return
+            return False
         url = (_cfg().get("url") or DEFAULT_URL).rstrip("/") + "/api/ingest"
         parts = [items[i:i + BATCH] for i in range(0, len(items), BATCH)] or [[]]
         fresh = 0
@@ -141,8 +141,10 @@ def send(origin: str, items: list, *, view: str = "", sources: list | None = Non
             answer.raise_for_status()
             fresh += int(answer.json().get("fresh", 0))
         print(f"  website: handed over {len(items)} item(s), {fresh} new there")
+        return True
     except Exception as exc:                                          # noqa: BLE001
         print(f"  ! website hand-off failed ({str(exc)[:160]}); the emails are not affected")
+        return False
 
 
 def known(ids: list, sources: list) -> dict | None:

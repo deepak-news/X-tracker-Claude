@@ -60,6 +60,16 @@ More pages and feeds, added 2026-10-11, need no code of their own: each is one l
                      for a reader moved to the Mac or re-pointed at a rebuilt page, under a
                      source that is already started, whose first readings are not news
                      (added 2026-11-22: Maharashtra, Madhya Pradesh, UPSC)
+    reader: ncert    NCERT's whole site (tracker/ncert.py, added 2026-12-30): its rows carry their own list
+                     (row["sub"]), so one line in watchlist.yml gives seven lists people can tick
+
+A reader in HOME_READERS can say more about itself (added 2026-12-30, for NCERT):
+    reader.lists     the lists its rows go into, so the website offers them all from the start
+    reader.body      how much of a row's detail is kept (1,500 characters otherwise)
+    reader.handed_over   called once the website has taken the hand-off its rows were in
+    row["news"]      this row is not part of a first list, whatever "settle_before" says
+    rows.warning     on what it returns: part of it has been wrong for a day. The rows are handed over all
+                     the same, and the source is shown as failing for that reason
 
 Every row each page lists goes to the website on every run, and the website keeps track of
 what it has already seen: this step needs no memory, and a page's first reading is noted
@@ -89,7 +99,7 @@ import feedparser
 import requests
 from bs4 import BeautifulSoup
 
-from . import judge, regulators, relay, tls, website
+from . import judge, ncert, regulators, relay, tls, website
 
 TIMEOUT = 40
 MAX_AGE_DAYS = 21
@@ -571,7 +581,9 @@ def read_more(entry) -> list:
         # "only" and "exclude" by title, as for a page (UPSC's big examinations, 2026-11-22)
         only = re.compile(entry["only"], re.I) if entry.get("only") else None
         exclude = re.compile(entry["exclude"], re.I) if entry.get("exclude") else None
-        return [r for r in rows if not (only and not only.search(r["title"])) and not (exclude and exclude.search(r["title"]))]
+        kept = ncert.Rows(r for r in rows if not (only and not only.search(r["title"])) and not (exclude and exclude.search(r["title"])))
+        kept.warning = getattr(rows, "warning", "")
+        return kept
     return _feed_rows(entry) if entry.get("feed") else _page_rows(entry)
 
 
@@ -1891,6 +1903,7 @@ HOME_READERS = {"ofac_actions": ofac_actions, "civis_central": _civis(True), "ci
                 "icc_releases": icc_releases,
                 "sci_press": sci_press,
                 "ncpcr_whats_new": ncpcr_whats_new,
+                "ncert": ncert.ncert,            # tracker/ncert.py: the whole site, not one page
     "cricinfo": cricinfo, "cricbuzz": cricbuzz,
                 "caqm": caqm, "delhi_traffic": delhi_traffic, "edudel_circulars": edudel_circulars, "ndmc_notices": ndmc_notices,
                 **{name: _dot_reader(cat) for name, cat in DOT_TABS.items()}}
@@ -1937,7 +1950,7 @@ READERS = {
 
 def run(dry_run: bool = False) -> int:
     global DRY_RUN
-    DRY_RUN = dry_run
+    DRY_RUN = ncert.DRY_RUN = dry_run
     judge.STOP_AT = time.monotonic() + AI_UNTIL
     home = os.environ.get("WATCH_HOME") == "1"          # the Mac's copy (run-watch.sh)
     names = [] if home else website._cfg().get("pages") or []
@@ -2002,20 +2015,24 @@ def run(dry_run: bool = False) -> int:
     jobs = [(_more_label(m), lambda m=m: read_more(m)) for m in more]
     for m, (label, found, exc) in zip(more, parallel.run(jobs)):
         grp = m.get("group") or ("official" if m.get("ai") else "watch")
-        catalogue.add((grp, m["source"], m["sub"]) if m.get("sub") else (grp, m["source"]))
-        status.append((label, m["source"], exc, grp))
+        reader = HOME_READERS.get(m.get("reader"))
+        for name in getattr(reader, "lists", None) or [m.get("sub")]:
+            catalogue.add((grp, m["source"], name) if name else (grp, m["source"]))
+        status.append((label, m["source"], exc or (RuntimeError(found.warning) if getattr(found, "warning", "") else None), grp))
         if exc is not None:
             print(f"  ! {label} failed: {str(exc)[:160]}")
             failed.append(label)
             continue
         print(f"  {label}: {len(found)} row(s)" + ("  [AI]" if m.get("ai") else ""))
+        if getattr(found, "warning", ""):
+            print(f"  ! {label}: {found.warning}")
         for row in found:
-            if _settles(m, row):
+            if not row.get("news") and _settles(m, row):        # "news": the reader knows that the website has the older ones
                 row["settle"] = True
             # "new_ids": a source moved from every-row to AI scoring takes ids of its own, so its
             # list goes in afresh (quietly) under the scored source
-            item = {"id": f"site:{'ai:' if m.get('new_ids') else ''}{m['source']}|{row['key']}"[:300], "grp": grp, "source": m["source"], "sub": m.get("sub") or "",
-                    "title": row["title"][:500], "body": row.get("detail", "")[:1500], "url": row.get("url", ""),
+            item = {"id": f"site:{'ai:' if m.get('new_ids') else ''}{m['source']}|{row['key']}"[:300], "grp": grp, "source": m["source"], "sub": row.get("sub") or m.get("sub") or "",
+                    "title": row["title"][:500], "body": row.get("detail", "")[:getattr(reader, "body", 1500)], "url": row.get("url", ""),
                     "issued": f"{row['date']:%b} {row['date'].day}, {row['date'].year}" if row.get("date") else "",
                     "date": row["date"].isoformat() if row.get("date") else "",
                     "quiet": bool(row.get("settle") or (row.get("date") and row["date"] < old and not m.get("any_date"))),
@@ -2032,8 +2049,10 @@ def run(dry_run: bool = False) -> int:
         label, source, exc, grp = entry if len(entry) == 4 else (*entry, "watch")
         by_group.setdefault(grp, []).append((source, exc))
     report = [st for grp, results in by_group.items() for st in website.status(grp, results, lambda n: n)]
-    website.send("site", items, sources=sorted(catalogue), failed=failed, all_listed=True, dry_run=dry_run,
-                 status=report)
+    if website.send("site", items, sources=sorted(catalogue), failed=failed, all_listed=True, dry_run=dry_run,
+                    status=report):
+        for m in more:
+            getattr(HOME_READERS.get(m.get("reader")), "handed_over", lambda: None)()
     judged = _screen(screened, dry_run)
     if judged:
         # the national bureau's view: "for a beat reporter"
@@ -2046,6 +2065,7 @@ def run(dry_run: bool = False) -> int:
 def try_sites(names: str) -> int:
     """Reads the named "site: more:" sources once and prints what came back; nothing is handed
     over. For new sources, to see whether a site answers GitHub's servers (rescore.yml)."""
+    ncert.DRY_RUN = True            # its memory is only for readings that are handed over
     wanted = {n.strip().lower() for n in names.split(",") if n.strip()}
     found = [m for m in website._cfg().get("more") or [] if m["source"].lower() in wanted or _more_label(m).lower() in wanted]
     for m in found:

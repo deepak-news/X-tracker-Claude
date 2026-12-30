@@ -1224,6 +1224,10 @@ site:
   # ...and after each GitHub run, items with no general desk's score yet (the watch pages,
   # which have no AI of their own; rows from the Mac) are scored for it, a request per 15 items.
   general_fill: true
+  # X posts that no AI scores (a repeat of a story already in hand, a post under 25 letters) also go to
+  # the website, at a score of 0: whoever asked there for every post of an account gets them, and nobody
+  # whose level is above 0. Added 2026-12-30, the user's choice. false = they stop in the tracker, as before.
+  x_every: true
 
   # Pages read ONLY for the website, never emailed (tracker/site_sources.py),
   # for the aviation and corporate-affairs reporter. Remove a line to stop
@@ -1397,7 +1401,15 @@ site:
     - {source: EPFO, url: "https://www.epfindia.gov.in/", match: "epfo\\.gov\\.in/notices/|/wp-content/uploads/20", exclude: "bid|RFP|tender|EOI|expression of interest", home_only: true}
     - {source: AICTE, sub: Press releases, url: "https://www.aicte.gov.in/newsroom/press-releases", match: "/sites/default/files/", home_only: true}
     - {source: AICTE, sub: Notices, url: "https://www.aicte.gov.in/", match: "/sites/default/files/", exclude: "selected|FDP|VAANI|tender", home_only: true}
-    - {source: NCERT, url: "https://ncert.nic.in/", match: "pdf/announcement/", exclude: "brochure|seminar|conference|workshop|camp|olympiad", home_only: true}
+    # NCERT, its whole site (2026-12-30, the user's choice; tracker/ncert.py says how). Seven lists: Important
+    # documents, Notices and circulars, Vacancies, Tenders, Other announcements, Textbooks, Syllabus and deleted
+    # content. Every row counts (no AI). What the site already had goes in quietly: each page's first reading, until the
+    # website has taken it (settle_before only covers a run that cannot tell). The textbook files (what changed in a
+    # chapter, what a new book says) are read slowly by the last step of run-watch.sh, "python -m tracker.ncert --books".
+    # To go back to the old line (the first 150 links of the home page), put # before the new one, take it off the old
+    # one, and take that last step out of run-watch.sh. The rows keep the same ids, so nothing comes twice.
+    - {source: NCERT, reader: ncert, home_only: true, settle_before: "2026-12-31"}
+    # - {source: NCERT, url: "https://ncert.nic.in/", match: "pdf/announcement/", exclude: "brochure|seminar|conference|workshop|camp|olympiad", home_only: true}
     - {source: NDMA, url: "https://ndma.gov.in/", match: "/sites/default/files/20\\d\\d-\\d\\d/", exclude: "sample|format|tender|calendar", home_only: true}
     # UN News is AI-scored from 2026-10-11 (the user's choice): the Mac needs GEMINI_API_KEY in
     # ~/.watch-env for that; until then its new stories wait unjudged and nothing new is sent.
