@@ -1,6 +1,6 @@
 {
   "ai_last_fail": "2026-12-30T09:19:26.990855+00:00",
-  "ai_last_ok": "2026-12-30T19:37:36.132421+00:00",
+  "ai_last_ok": "2026-12-30T19:51:25.440532+00:00",
   "alerted": [
     {
       "at": "2026-12-21T11:32:03.480675+00:00",
@@ -7546,29 +7546,6 @@
   ],
   "bureau": {
     "alerted": [
-      {
-        "at": "2026-12-17T13:03:56.578524+00:00",
-        "handle": "Delhi Police press releases",
-        "headline": "Delhi Police Crime Branch busts international narcotics syndicate smuggling drugs to Canada",
-        "tier": 1,
-        "url": "https://delhipolice.gov.in/Images/newpressrelease/94915_17%2012%2026%20CRIME%20AGS%20NDPS%20Act.pdf",
-        "words": [
-          "ags",
-          "article",
-          "branch",
-          "busts",
-          "crime",
-          "dated",
-          "delhi",
-          "international",
-          "narcotics",
-          "police",
-          "press",
-          "release",
-          "releases",
-          "smuggling"
-        ]
-      },
       {
         "at": "2026-12-17T13:49:08.018154+00:00",
         "handle": "Gazette Ministry of Finance",
@@ -16120,11 +16097,33 @@
           "order",
           "public"
         ]
+      },
+      {
+        "at": "2026-12-30T19:51:27.751554+00:00",
+        "handle": "Gazette Ministry of Finance",
+        "headline": "Finance Ministry implements second tranche of tariff concessions under India New Zealand FTA",
+        "tier": 1,
+        "url": "https://egazette.gov.in/WriteReadData/2026/279176.pdf",
+        "words": [
+          "board",
+          "central",
+          "concessions",
+          "department",
+          "extraordinary",
+          "finance",
+          "fta",
+          "gazette",
+          "implementing",
+          "indirect",
+          "ministry",
+          "revenue",
+          "second",
+          "tranche"
+        ]
       }
     ],
     "gazette_mark": 279180,
     "gazette_scanned": [
-      "CG-MH-E-12102026-277092",
       "CG-UP-E-12102026-277087",
       "CG-DL-E-13102026-277090",
       "CG-MH-E-13102026-277091",
@@ -18123,7 +18122,8 @@
       "CG-DL-E-31122026-279177",
       "CG-DL-E-31122026-279178",
       "CG-MH-E-31122026-279180",
-      "SG-DL-E-31122026-279179"
+      "SG-DL-E-31122026-279179",
+      "CG-DL-E-31122026-279176"
     ],
     "health": {
       "down": {
@@ -18131,10 +18131,9 @@
       },
       "warned": "2026-12-30T05:34:24.441601+00:00"
     },
-    "last_run": "2026-12-30T19:35:43.513396+00:00",
+    "last_run": "2026-12-30T19:51:27.754075+00:00",
     "pib_mark": 2357497,
     "seen": [
-      "gazette:CG-TL-E-15122026-278780",
       "site:ECI|eci:18851",
       "site:Delhi Police press releases|dp-press:12/15/2026 12:00:00 AM|SAY NO TO DRUGS, YES TO LIFE NASHA NOT COOL DWARKA POLICE ORGANISE DRUG AWARENESS PROGRAMME AT GBM SR. SEC. SCHOOL, BHARAT VIHAR OVER 400 STUDENTS SENSITISED",
       "site:Delhi Police press releases|dp-press:12/15/2026 12:00:00 AM|ACCUSED EVADING TRIAL IN AN ACCIDENT CASE, TURNED PROCLAIMED OFFENDER, ARRESTED BY THE TEAM OF PS DWARKA NORTH, DWARKA DISTRICT.",
@@ -21133,7 +21132,8 @@
       "gazette:SG-DL-E-31122026-279179",
       "gazette:CG-DL-E-31122026-279178",
       "gazette:CG-MH-E-31122026-279180",
-      "gazette:CG-DL-E-31122026-279177"
+      "gazette:CG-DL-E-31122026-279177",
+      "gazette:CG-DL-E-31122026-279176"
     ],
     "source_failures": {
       "State: Telangana": {
@@ -21234,10 +21234,6 @@
     "nano-banana-pro-preview": "2026-12-08T05:20:02.404319+00:00"
   },
   "handled": [
-    "1797850500543",
-    "1797850592616",
-    "1797854815710",
-    "1797860295556",
     "1797902880611",
     "1797907477049",
     "1797915825772",
@@ -25609,7 +25605,6 @@
     "1798603380144",
     "1798611438266",
     "1798617968550",
-    "1798625820564",
     "1798627787920",
     "1798629013646",
     "1798634404511",
@@ -25621,7 +25616,6 @@
     "1798619954806",
     "1798637100379",
     "1798637371049",
-    "1798647354393",
     "1798651143773",
     "1798616148120",
     "1798623780508",
@@ -25654,7 +25648,6 @@
     "1798603967778",
     "1798604809939",
     "1798611767247",
-    "1798625907292",
     "1798642150287",
     "1798644360871",
     "1798650675542",
@@ -25665,7 +25658,6 @@
     "1798576971012",
     "1798596901635",
     "1798600800790",
-    "1798609017524",
     "1798622019222",
     "1798625460207",
     "1798626904884",
@@ -25674,6 +25666,15 @@
     "1798644120659",
     "1798644445884",
     "1798656991762",
+    "1798623092676",
+    "1798624939292",
+    "1798634404991",
+    "1798640837952",
+    "1798641011707",
+    "1798650097038",
+    "1798651306673",
+    "1798652754393",
+    "1798657639564",
     "1752163200631",
     "1752580800211",
     "1752753600530",
@@ -26928,6 +26929,7 @@
     "1798608180614",
     "1798608655794",
     "1798608733412",
+    "1798609017524",
     "1798609363282",
     "1798609440335",
     "1798609548897",
@@ -26984,17 +26986,17 @@
     "1798622900402",
     "1798623023634",
     "1798623060717",
-    "1798623092676",
     "1798623240493",
     "1798623936672",
     "1798624012344",
     "1798624111708",
     "1798624853611",
     "1798624891155",
-    "1798624939292",
     "1798625282923",
     "1798625426554",
     "1798625812337",
+    "1798625820564",
+    "1798625907292",
     "1798626131337",
     "1798626263484",
     "1798626480540",
@@ -27020,7 +27022,6 @@
     "1798632567196",
     "1798633200565",
     "1798633723189",
-    "1798634404991",
     "1798634625814",
     "1798634804170",
     "1798635481257",
@@ -27041,8 +27042,6 @@
     "1798639785356",
     "1798639871198",
     "1798640791030",
-    "1798640837952",
-    "1798641011707",
     "1798641975501",
     "1798642200805",
     "1798642440074",
@@ -27053,12 +27052,14 @@
     "1798644739961",
     "1798645122788",
     "1798645494677",
+    "1798645558916",
     "1798646316063",
     "1798646580681",
     "1798647109117",
     "1798647149591",
     "1798647236228",
     "1798647300660",
+    "1798647354393",
     "1798647578060",
     "1798647635459",
     "1798647965365",
@@ -27068,10 +27069,8 @@
     "1798648610717",
     "1798648667938",
     "1798649040273",
-    "1798650097038",
     "1798650701467",
     "1798650840379",
-    "1798651306673",
     "1798651374446",
     "1798651629891",
     "1798652160623",
@@ -27079,7 +27078,6 @@
     "1798652385333",
     "1798652484624",
     "1798652678780",
-    "1798652754393",
     "1798652775488",
     "1798653217414",
     "1798653303889",
@@ -27099,8 +27097,10 @@
     "1798657261363",
     "1798657295542",
     "1798657440645",
-    "1798657639564",
     "1798658381612",
+    "1798658880489",
+    "1798659510138",
+    "1798659748198",
     "2344201",
     "2344284",
     "2344307",
@@ -27236,7 +27236,7 @@
     "2357372"
   ],
   "last_digest_hour": "2026-12-31T01",
-  "last_success": "2026-12-30T19:31:41.685479+00:00",
+  "last_success": "2026-12-30T19:46:49.847437+00:00",
   "national": {
     "alerted": [
       {
@@ -35945,7 +35945,6 @@
     ],
     "gazette_mark": 279180,
     "gazette_scanned": [
-      "CG-MH-E-12102026-277092",
       "CG-UP-E-12102026-277087",
       "CG-DL-E-13102026-277090",
       "CG-MH-E-13102026-277091",
@@ -37944,7 +37943,8 @@
       "CG-DL-E-31122026-279177",
       "CG-DL-E-31122026-279178",
       "CG-MH-E-31122026-279180",
-      "SG-DL-E-31122026-279179"
+      "SG-DL-E-31122026-279179",
+      "CG-DL-E-31122026-279176"
     ],
     "health": {
       "down": {
@@ -37953,10 +37953,9 @@
       },
       "warned": "2026-12-30T05:33:52.328305+00:00"
     },
-    "last_run": "2026-12-30T19:34:49.943572+00:00",
+    "last_run": "2026-12-30T19:51:04.802930+00:00",
     "pib_mark": 2357497,
     "seen": [
-      "watch:bulletin:RS|2026-12-16|Bulletin Part-II",
       "watch:bulletin:LS|2026-12-16|Bulletin-II",
       "site:Delhi Police press releases|dp-press:12/16/2026 12:00:00 AM|Sensational case of firing at a targeted house at village Tajpur worked out by Special Cell",
       "watch:meeting:LS|22780",
@@ -40955,7 +40954,8 @@
       "gazette:SG-DL-E-31122026-279179",
       "gazette:CG-DL-E-31122026-279177",
       "gazette:CG-DL-E-31122026-279178",
-      "gazette:CG-MH-E-31122026-279180"
+      "gazette:CG-MH-E-31122026-279180",
+      "gazette:CG-DL-E-31122026-279176"
     ],
     "source_failures": {
       "NPCI": {
@@ -42323,7 +42323,7 @@
     "microsoft service status": 1797260489873,
     "mistral ai": 1797940842600,
     "naukri": 1798017000592,
-    "news: big tech platforms": 1798657261363,
+    "news: big tech platforms": 1798659510138,
     "news: consumer internet india": 1798653303889,
     "news: global ai": 1798657440645,
     "news: global chips": 1798657639564,
@@ -42337,7 +42337,7 @@
     "news: indian it majors": 1798653217414,
     "news: indian it midcaps": 1798652484624,
     "news: pib releases": 1790159940641,
-    "news: tech leaders": 1798657639564,
+    "news: tech leaders": 1798659748198,
     "nvidia": 1797267657467,
     "nvidia blog": 1797526835953,
     "openai": 1797984000913,
@@ -42365,7 +42365,8 @@
   },
   "source_health": {
     "down": {
-      "Naukri": "2026-12-28T18:16:37.117721+00:00"
+      "Naukri": "2026-12-28T18:16:37.117721+00:00",
+      "REG NPCI": "2026-12-30T19:46:42.033409+00:00"
     },
     "warned": "2026-12-30T18:31:54.878532+00:00"
   },
@@ -56550,17 +56551,9 @@
         ]
       }
     },
-    "at": "2026-12-31T01:06:37.863162+05:30",
+    "at": "2026-12-31T01:22:27.316995+05:30",
     "missing": {},
     "pending": [
-      {
-        "date": "2026-12-30",
-        "detail": "In Specifications & Configuration > Third-Party Devices. Now says: \u201cYou can use a third-party router or mesh system with Starlink.\u201d \u201cThe connection method depends on your Starlink router.\u201d \u201cRouter 2, Router 3, and Router Mini: Connect the third-party router behind the Starlink router, then turn on bypass mode in the Starlink app.\u201d \u201cRouter 2 needs a Starlink Ethernet Adapter, sold separately in the Starlink Shop.\u201d \u201cRouter 4: Router 4 does not have bypass mode.\u201d \u201cConnect your router directly to the Starlink Dual PoE Power Supply in place of Router 4.\u201d \u201cKeep your Starlink connected to the power supply.\u201d \u201cPlug the Starlink end of a Starlink Ethernet Cable (sold separately in the Starlink Shop) into the power supply's Ethernet port.\u201d \u201cPlug the other end into your router's WAN/Internet port, and power your router with its own adapter.\u201d \u201cStarlink Mesh is available in the Starlink Shop.\u201d | No longer says: \u201cYou can replace the Starlink router with a third-party router.\u201d \u201cConnect the third-party router behind the Starlink router.\u201d \u201cIn the Starlink app, turn on bypass mode.\u201d \u201cA Gen 2 Starlink router needs an Ethernet adapter.\u201d \u201cBuy it from the Starlink Shop.\u201d \u201cStarlink Mesh is available in the Starlink shop.\u201d",
-        "key": "starlink-faq:88d2f292b74a17f9",
-        "title": "Starlink changed a Help Centre answer: Can I add a third-party router or mesh system?",
-        "until": "2026-12-31T01:20:32.237879+05:30",
-        "url": "https://starlink.com/support/article/a206a55c-0597-2d06-1408-dea7dcf24221"
-      },
       {
         "date": "2026-12-30",
         "detail": "In Specifications & Configuration > Router & WiFi Configuration. Now says: \u201cBypass mode allows you to turn off the Starlink router's WiFi and routing features and connect a third-party router directly to Starlink.\u201d \u201cYou can enable bypass mode in the Starlink app under \"Network > Networks > Bypass Mode\".\u201d \u201cTo disable bypass mode, you can perform a factory reset.\u201d \u201cRouter 2:\u201d \u201cRouter 2 needs a Starlink Ethernet Adapter, sold separately in the Starlink Shop, to connect your third-party router.\u201d \u201cRouter 4:\u201d \u201cRouter 4 does not have bypass mode.\u201d \u201cInstead of bypassing, connect your third-party router directly to the Starlink Dual PoE Power Supply in place of Router 4, using a Starlink Ethernet Cable (sold separately in the Starlink Shop).\u201d \u201cSee Can I add a third-party router or mesh system?\u201d \u201cThe Starlink Mini's built-in router can be bypassed so you can use your own router.\u201d \u201cOpen the Starlink App home page > Network > Networks > Bypass Mode > Slide to Bypass.\u201d \u201cConnect your router to the Starlink Mini's Ethernet port using the Starlink Mini Ethernet cable or your own cable.\u201d \u201cTo keep the Starlink Mini water and dust resistant (IP67 rated), use the Starlink Mini Ethernet cable.\u201d \u201cInstead of bypassing, plug the third-party router into the power supply.\u201d | No longer says: \u201cBypass mode allows you turn off the Starlink router and connect a third-party router directly to Starlink.\u201d \u201cWhen bypass mode is activated, the Starlink router\u2019s WiFi features are completely disabled.\u201d \u201cYou can en",
@@ -56598,17 +56591,17 @@
       "e-Gazette - MHA extraordinary",
       "e-Gazette - MeitY"
     ],
-    "last_server_run": "2026-12-30T19:31:42.929774+00:00",
+    "last_server_run": "2026-12-30T19:46:51.365416+00:00",
     "pages": {
       "https://www.enforcementdirectorate.gov.in/performance/performance-summary/": {
-        "checked": "2026-12-30T17:35:05.684867+00:00",
+        "checked": "2026-12-30T19:50:12.349491+00:00",
         "hash": "eac6b26a5cd6e9ac7f267bd88ce76f760e742c7852c6a223196cc04a575ff6ef",
         "lines": [
           "Sr.No | Title | Download"
         ]
       },
       "https://www.enforcementdirectorate.gov.in/performance/restitution-of-properties-assets/": {
-        "checked": "2026-12-30T17:34:57.344606+00:00",
+        "checked": "2026-12-30T19:50:03.210940+00:00",
         "hash": "88793739bdcf07239f85ad34eee8d947949c2cfb6c21d6adfb508d886f688b07",
         "lines": [
           "Sr. No. | Case Details | Quantum of Assets Restored (Rs. in Crore)",
@@ -56684,7 +56677,7 @@
         ]
       },
       "https://www.enforcementdirectorate.gov.in/performance/statistics/": {
-        "checked": "2026-12-30T17:35:01.720106+00:00",
+        "checked": "2026-12-30T19:50:08.005262+00:00",
         "hash": "7b3e28ce1fe3d4144d3c2ac8b8d392784ab8ea0889dd610a2bcd2c4902c1f6fe",
         "lines": [
           "Key details of PMLA cases up to 31.03.2026",
@@ -56738,15 +56731,14 @@
       },
       "last": {
         "calendar": "2026-12-30T18:46:48.861376+00:00",
-        "ls_reports": "2026-12-30T17:34:37.824236+00:00",
-        "rs_committee_press": "2026-12-30T17:34:51.172868+00:00",
-        "rs_press": "2026-12-30T17:34:45.926609+00:00",
-        "rs_reports": "2026-12-30T17:34:41.801072+00:00",
-        "rs_updates": "2026-12-30T17:34:53.036640+00:00"
+        "ls_reports": "2026-12-30T19:49:40.753393+00:00",
+        "rs_committee_press": "2026-12-30T19:49:55.511969+00:00",
+        "rs_press": "2026-12-30T19:49:49.920431+00:00",
+        "rs_reports": "2026-12-30T19:49:45.093096+00:00",
+        "rs_updates": "2026-12-30T19:49:57.748844+00:00"
       }
     },
     "scanned": [
-      "CG-DL-E-12122026-278670",
       "CG-DL-E-12122026-278671",
       "CG-DL-E-12122026-278672",
       "CG-DL-E-12122026-278673",
@@ -57998,6 +57990,7 @@
       "CG-DL-E-31122026-279170",
       "CG-DL-E-31122026-279173",
       "CG-DL-E-31122026-279175",
+      "CG-DL-E-31122026-279176",
       "CG-DL-E-31122026-279177",
       "CG-DL-E-31122026-279178",
       "CG-GJ-E-03112026-277626",
@@ -60345,7 +60338,9 @@
       "gazette:CG-DL-E-31122026-279173|GAZETTE_MAIL_TO",
       "gazette:CG-DL-E-31122026-279173|MHA_FINANCE_MAIL_TO",
       "gazette:CG-DL-E-31122026-279178|GAZETTE_MAIL_TO",
-      "gazette:CG-DL-E-31122026-279178|MHA_FINANCE_MAIL_TO"
+      "gazette:CG-DL-E-31122026-279178|MHA_FINANCE_MAIL_TO",
+      "gazette:CG-DL-E-31122026-279176|GAZETTE_MAIL_TO",
+      "gazette:CG-DL-E-31122026-279176|MHA_FINANCE_MAIL_TO"
     ]
   },
   "x_test": {
@@ -72059,9 +72054,8 @@
     ],
     "gazette_scanned": [],
     "health": {},
-    "last_run": "2026-12-30T19:34:55.233501+00:00",
+    "last_run": "2026-12-30T19:51:08.386278+00:00",
     "seen": [
-      "x:2137138986523230586",
       "x:2137140373902467336",
       "x:2137140505381400954",
       "x:2137141039328887271",
@@ -75060,7 +75054,8 @@
       "x:2138349287662924095",
       "x:2138352435391606880",
       "x:2138354252468965410",
-      "x:2138355569136431425"
+      "x:2138355569136431425",
+      "x:2138360885471219940"
     ],
     "source_failures": {},
     "sources": []
