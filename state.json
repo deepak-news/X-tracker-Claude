@@ -1,89 +1,7 @@
 {
   "ai_last_fail": "2026-12-27T08:31:49.260322+00:00",
-  "ai_last_ok": "2026-12-30T01:16:31.320810+00:00",
+  "ai_last_ok": "2026-12-30T01:36:26.115002+00:00",
   "alerted": [
-    {
-      "at": "2026-12-19T10:31:38.765987+00:00",
-      "handle": "News: Global AI",
-      "headline": "OpenAI researchers struggle to track key decisions made by Codex",
-      "tier": 0,
-      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPc2JrRFRYNE1GSUJzN0Z3dzVEdGlPZnY0U0tDWHhCNFd0VnpIT29FcFpXRHV2R0xfaTFjNXp3UGxXblRGWjVyMEoyNFd0MDh3dUZiN2xqa3ZtV1hYNUFNcW92WEF5S21YQ2NrUFNZdW9mRHREdV9JRU5QZjdxZlpiQ2drUVRqX2pISlNqYndVczUwWXVHSnlTRm5kdkRlX0VibEFPZ3VNdlpDYWJPZkRzbDZmSE5NUjVpZGtlMXdnR3I5QkJYeHJ0czJjWmNvNlBLYWpDWktmajdsNHB5bUtZaWFzd1RCWG1MN0VUaHBlbzJ1QdIB9wFBVV95cUxNbjVBOVJHLUdBaUNFcTM5Wm1xWm1CVTlwbjBSMVc0MXhKTjZEN3RLV1BCWWZNdXZrWVhoN0JGWjVLUzAtVkZSVk9vUTlZUktuS0t4SlZIMTlmbnAyTjc4NWpoSkhjM2xRMjJOMTVodEI5ZHFrWThZcWVZSVNPaHdCb3lsaXdXWTVGNXNvQzZ2cldZMlgybUJKdVUyRDNjU0RXZzk2c0NaZmoyMnlrbXU1MUhRVFZ5T1o5ZVlzSE5DS3RzajVxYVUwc3dpNmNZX3B4ZXFtb3U4RlJWWWxDTnVPX0w1TjRoVG8zbUdJeXZXenJCNkFsSW5r?oc=5",
-      "words": [
-        "codex",
-        "decisions",
-        "finds",
-        "internal",
-        "key",
-        "made",
-        "openai",
-        "researchers",
-        "struggle",
-        "survey",
-        "track"
-      ]
-    },
-    {
-      "at": "2026-12-19T10:31:38.765987+00:00",
-      "handle": "News: Consumer internet India",
-      "headline": "Maharashtra proposes yellow plates and fees for delivery riders under bike taxi rules",
-      "tier": 0,
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOd19SZWtMR1J5aEFRSlBjeDFhdkVFQjFYX3F4UnBFNGJKT0dJeFRCaVl2d3hEbzJuMlFUZXpoV3lZYjhkZU80bUFIcTVVM3djLVRlYkp4YmIycXI1a2s5MzVCeHRCU1VGQWJ5WlhTQWZGdG4xOER3NnV4aXFLcXR0bGpXRldFdDlDdDBlTzNIekF5R1A4LWFVdkpzQXNuQV94cjhVRUU3QlNrc3Z2TVlsYlBBUFBNaksydjlDaXVRajJJQkE0a3lvbEF4VDZTNllXLVZOOA?oc=5",
-      "words": [
-        "bike",
-        "blinkit",
-        "fees",
-        "maharashtra",
-        "may",
-        "need",
-        "pay",
-        "plates",
-        "riders",
-        "rules",
-        "swiggy",
-        "taxi",
-        "under",
-        "yellow"
-      ]
-    },
-    {
-      "at": "2026-12-19T12:31:40.327097+00:00",
-      "handle": "News: Global AI",
-      "headline": "OpenAI launches GPT-Live-1.2 with multimodal capabilities and new voices",
-      "tier": 0,
-      "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxPUWlRMTg4aWJPaDRIZENva3czTHJUb0VRMVVKN2tmSHdIM1RVLW5xX0hKQ0ZnLWtNMF9WTmRrWEQxM2U2eHBuclNwc0h5QlVQQndrRlZ4TUlrRFdPS2xDWHBPOHZaajVGdlAwODNsekFCOVRpdHlFWTB3c25WS2ZpNXhwUVE5MV9wVGNjdWZOelFtUHBFeGFmcFY3M0p3cXZyMDhiTF9Od1IzRHFSYTU0QmNTQkVjcmtRMTkyUGJiSjZSY2k4NmxRU2R2VDBrTjd0RGxlZHFGU19MNUZ6MVZSWkJtRXdTQ0x5NnlFY1pMaTV0V3RSdlhNWVIzNzVUMzFJMURTM1JrbjRPREU5d09ZLVpB0gGXAkFVX3lxTFBRZDREMUplaGM1MU9kV1pSekMwa1BxNXB5M3FKa05SV01nQTktQml0djR1YkVDOExWc2tOVlg4YmNidnlwV0pBVEFhU3plX2lpN2puMldwN1VFbThXQ3BLX0lLaVBPeEgyWFFMVGxoWXVjQTFhVGloM201b0piWU1FVU9oWV9KSmlEXzVqYTJyMmxXUmZ0NGtTd0c1VHMySGh4T3F6ZTRlQkVlVG9SYTNzV2pWdFl1VVN2U3FLMFR1NVZSeVB1dzZHejZSVW1vSzRjRUpnWEh3S3Exbjl0QWVIRFY2QWlzQW1HN3lVMWJ1dHdjZzFMaFIwSDd3RW9VOXFfU2FsVDF6aG9jSkpJQjJEd2NfN3BvTQ?oc=5",
-      "words": [
-        "can",
-        "chatgpt",
-        "gets",
-        "gpt",
-        "launches",
-        "listen",
-        "live",
-        "now",
-        "openai",
-        "same",
-        "see",
-        "speak",
-        "time",
-        "voices"
-      ]
-    },
-    {
-      "at": "2026-12-19T18:31:50.315998+00:00",
-      "handle": "News: Indian IT majors",
-      "headline": "Tech Mahindra increases stake in design arm Pininfarina to 98.05%",
-      "tier": 0,
-      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNbjFPeFZKUEFoYUF5V1B1endNcmt2V2h0cFVtaVR0aEN1YmhVbkxWMVRyYlJfSzVXX1duOEt2N2VuS1VOMVRKQTBxZ1c5dmtOeDhwVFk2NWdWM3FTZWstSm5zMGJfNTc2M0tCWGJHa2hnamt2Mlg1Z1JfeXE3NnVKc2dYOXdtQ3lvTkxNMFRuTXJzeVFtUG5kLXJKWEVLdjFtUnRiaklZU240QUNUNmVwc0JZSmhzQW8wVFh3eXVvdVFIRzAyZWFKVFV1NU9iX3hEQVRsaDVSYnIwMUpoUklr0gHfAUFVX3lxTE1uMU94VkpQQWhhQXlXUHV6d01ya3ZXaHRwVW1pVHRoQ3ViaFVuTFYxVHJiUl9LNVdfV244S3Y3ZW5LVU4xVEpBMHFnVzl2a054OHBUWTY1Z1YzcVNlay1KbnMwYl81NzYzS0JYYkdraGdqa3YyWDVnUl95cTc2dUpzZ1g5d21DeW9OTE0wVG5NcnN5UW1QbmQtckpYRUt2MW1SdGJqSVlTbjRBQ1Q2ZXBzQllKaHNBbzBUWHd5dW91UUhHMDJlYUpUVXU1T2JfeERBVGxoNVJicjAxSmhSSWs?oc=5",
-      "words": [
-        "arm",
-        "mahindra",
-        "pininfarina",
-        "raises",
-        "stake",
-        "tech",
-        "via"
-      ]
-    },
     {
       "at": "2026-12-19T21:31:53.995179+00:00",
       "handle": "News: Global AI",
@@ -7514,6 +7432,81 @@
         "musk",
         "regulation",
         "seek"
+      ]
+    },
+    {
+      "at": "2026-12-30T01:32:00.730675+00:00",
+      "handle": "News: Big tech platforms",
+      "headline": "Microsoft AI chief warns AI could outsmart humans by 2027",
+      "tier": 0,
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPdGFINzB0UmlkVFRlbEhMM2lJUnJIYjhNNG4xX0RnYXFfUndVbWh5UGdvYnRpNjhUcjAyWFNBc3pkVEkyVzdsWXpSOHZ6R0JfaXd4ek5WaktsUzNsdXREMVhmYjA5TmNsNi1tZjVLc3REOUJXeGd1dFhJeGhMd0dySS1iVmN0aFRnRzJJbEVRcThxbE1JaXljZV90eDRNeWw1MVo2RGxkNlpRaDN0NzZZRkVqZTUtSEZyUVHSAb8BQVVfeXFMTjhTZHZFczdiY3RBUXFvSE1LMmVVdVdTQVVyZEpNM1VqXzRIN0d6T2Vvc2RZZ3pLN21abG9KSHcwUFE1WTZWRzVmT3ZEalBUWEdDMVd4RU4ybXh3Y2pzaTJ1S3kxeUpHeUk3NjVNb1dSRmRDYnBWMmhzSldkcXNtZldENDVUcXJFUDJBb2dDallXeGNDNzA1RjhFSWJDRncwVG4taTNPTDViZzE0QmRKV0pGVzJXNlpSbms5SHhZaGs?oc=5",
+      "words": [
+        "2027",
+        "chief",
+        "could",
+        "cyberattacks",
+        "humans",
+        "infrastructure",
+        "microsoft",
+        "outsmart",
+        "risk"
+      ]
+    },
+    {
+      "at": "2026-12-30T01:32:00.730675+00:00",
+      "handle": "News: Big tech platforms",
+      "headline": "Instagram receives 1 lakh access complaints in October",
+      "tier": 0,
+      "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOSWFydWVERjVBSWd2LVpSM0dLdTdwQlU1cW9YNEFuVVgyWkdPb2hkWmpXWElrUkJldTg3ZUQ2UHM5U2FQelNYSHRNSW5jSVl2NXZUQU9kNEthX1Jrb1Z0bzFPbnhDeDV2dXAtZ1NtemlxQ2lDejYtOUswRER1NmpwSEhnaGhiR3Q0V19obTlDd2g5YVVFdUhhNHRQeldBSXhUS25jRl91WTlFZ3U2V0lJTmJkT2cwWjNjc1hPUDUtZG5xeENZMnVBNXpRdHBTQkRPaXhZRmZRUUUtd1FFbGdtU3F6MEhOVjVqdE1kMkxydW9PNnfSAfgBQVVfeXFMTjgtZERCYmllUkFjY25yTkJMWktlY1BDd3VjbDhHajloRVgzWWlfZ2VJUXMxSDYzeXl0dGo4b2ZWYldpeVBheFdlV2M1aldoVm1CNjNpS2t2cHFSX2loLW1wc2Utak40SnZmdzVYbnVIcEUyZVU1bWVwZ2wtX1F1UW9kclhmM25PcjJtVktCNVF2OUVOUmhTZV80VnJkTzNXTUFQYzFNbTFOQ2E1UmFNUWVHWUJnQkpyUHdrV2lJUVhDYWp5TTFNeV9XY05uNWdfRW4wS3o4UFp6cm1UeHViYmNzcU1DeTRHWF9iLUFyUnNINlB2YWFfeGc?oc=5",
+      "words": [
+        "access",
+        "centre",
+        "complaints",
+        "content",
+        "flags",
+        "gets",
+        "instagram",
+        "lakh",
+        "meta",
+        "oct",
+        "takedowns"
+      ]
+    },
+    {
+      "at": "2026-12-30T01:32:00.730675+00:00",
+      "handle": "News: Global AI",
+      "headline": "SEC questioned Anthropic on compute deals ahead of IPO",
+      "tier": 0,
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPVGlfb0NFdGJpQ09FTHR3TnhreXRUUmhmTE0tYWZnRXB5YTNoWGI2VFNkdGNXNjB4MllWcVItZlA2c1oxdzRoYVluQ1c5bDZTOV9rYWlWeHFQMy1Uc093V3RPcU1xNFNqbWtQVmVLZzRsYTlEZVZpSFphcXROWmxkRjdSV3ZMLTduWGhYaDhRaGlzaXFyMmltbnVBeGtyVTZLZXB1UEM3MVhrZw?oc=5",
+      "words": [
+        "anthropic",
+        "around",
+        "asked",
+        "before",
+        "compute",
+        "deals",
+        "extensive",
+        "ipo",
+        "questions",
+        "sec"
+      ]
+    },
+    {
+      "at": "2026-12-30T01:32:00.730675+00:00",
+      "handle": "News: Global AI",
+      "headline": "OpenAI weighs selling AI chips as quarterly cash burn hits US$13.5 billion",
+      "tier": 0,
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPbV9yZUdkanhGUUQ4VTN3RDBUT0dOUEU3ODV6c2t6YXBTNGp5Qy1BX2RMV21Fblo5Z1N4T3FWc2I3NFlCSDJ0b2lLN0g2S0dIc05rZ2lVRWU4cHRiUmV1RUZETUJBeHg2UDVVZFZaUE5zXzdtaHlpcU9ZYU4zZEd2N2ZWSjZLNGZHMF9zaGY0bw?oc=5",
+      "words": [
+        "billion",
+        "burn",
+        "cash",
+        "chips",
+        "hits",
+        "openai",
+        "quarterly",
+        "selling",
+        "weighs"
       ]
     }
   ],
@@ -18089,7 +18082,7 @@
       },
       "warned": "2026-12-29T05:34:23.542976+00:00"
     },
-    "last_run": "2026-12-30T01:19:12.639446+00:00",
+    "last_run": "2026-12-30T01:34:46.567975+00:00",
     "pib_mark": 2356832,
     "seen": [
       "watch:meeting:LS|22770",
@@ -20630,6 +20623,7 @@
       "watch:bulletin:LS|2026-12-29|Bulletin-II",
       "watch:bill:CI|2026|The National Anti-Doping (Amendment) Bill, 2026|passed-ls",
       "watch:meeting:LS|22806",
+      "watch:report:L|18|Coal, Mines and Steel|34",
       "page:https://irdai.gov.in/documents/37343/366347/%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A5%87%E0%A4%B8+%E0%A4%B5%E0%A4%BF%E0%A4%9C%E0%A5%8D%E0%A4%9E%E0%A4%AA%E0%A5%8D%E0%A4%A4%E0%A4%BF+-+%E0%A4%B2%E0%A5%8B%E0%A4%95+%E0%A4%AC%E0%A5%80%E0%A4%AE%E0%A4%BE+%E0%A4%B0%E0%A4%9C%E0%A4%BF%E0%A4%B8%E0%A5%8D%E0%A4%9F%E0%A5%8D%E0%A4%B0%E0%A5%80+%28%E0%A4%AA%E0%A5%80%E0%A4%86%E0%A4%88%E0%A4%86%E0%A4%B0%29+%E0%A4%AA%E0%A4%B0+%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%A4%E0%A4%BF%E0%A4%B8%E0%A5%82%E0%A4%9A%E0%A4%A8%E0%A4%BE+%28%E0%A4%AB%E0%A5%80%E0%A4%A1%E0%A4%AC%E0%A5%88%E0%A4%95%29+%E0%A4%95%E0%A5%87+%E0%A4%B8%E0%A4%82%E0%A4%AC%E0%A4%82%E0%A4%A7+%E0%A4%AE%E0%A5%87%E0%A4%82+%E0%A4%85%E0%A4%A8%E0%A5%81%E0%A4%B8%E0%A5%8D%E0%A4%AE%E0%A4%BE%E0%A4%B0%E0%A4%95+_+Press+Release+-+Reminder+on+Public+Insurance+Registry+%28PIR%29+Feedback.pdf/e8d45c02-062d-eaa2-4c6c-06c096b01a75",
       "page:https://irdai.gov.in/documents/37343/366347/%E0%A4%B5%E0%A4%BF%E0%A4%A4%E0%A4%B0%E0%A4%A3+%E0%A4%B8%E0%A5%81%E0%A4%A7%E0%A4%BE%E0%A4%B0%E0%A5%8B%E0%A4%82+%E0%A4%B8%E0%A4%82%E0%A4%AC%E0%A4%82%E0%A4%A7%E0%A5%80+%E0%A4%AA%E0%A4%B0%E0%A4%BE%E0%A4%AE%E0%A4%B0%E0%A5%8D%E0%A4%B6-%E0%A4%AA%E0%A4%A4%E0%A5%8D%E0%A4%B0+%E0%A4%AA%E0%A4%B0+%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%A4%E0%A4%BF%E0%A4%B8%E0%A5%82%E0%A4%9A%E0%A4%A8%E0%A4%BE+%28%E0%A4%AB%E0%A5%80%E0%A4%A1%E0%A4%AC%E0%A5%88%E0%A4%95%29+%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%B8%E0%A5%8D%E0%A4%A4%E0%A5%81%E0%A4%A4+%E0%A4%95%E0%A4%B0%E0%A4%A8%E0%A5%87+%E0%A4%95%E0%A5%87+%E0%A4%B2%E0%A4%BF%E0%A4%8F+%E0%A4%85%E0%A4%82%E0%A4%A4%E0%A4%BF%E0%A4%AE+%E0%A4%A4%E0%A4%BE%E0%A4%B0%E0%A5%80%E0%A4%96+%E0%A4%95%E0%A4%BE+31+%E0%A4%85%E0%A4%95%E0%A5%8D%E0%A4%A4%E0%A5%82%E0%A4%AC%E0%A4%B0+2026+%E0%A4%A4%E0%A4%95+%E0%A4%B8%E0%A4%AE%E0%A4%AF-%E0%A4%B5%E0%A4%BF%E0%A4%B8%E0%A5%8D%E0%A4%A4%E0%A4%BE%E0%A4%B0+_+Extension+of+Last+Date+for+Submission+of+Feedback+on+the+Consultation+Paper+on+Distribution+Reforms+till+31st+October+2026.pdf/3b80fbba-b3e6-937a-bd06-b1dbed936ed2",
       "page:https://irdai.gov.in/documents/37343/366347/%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A5%87%E0%A4%B8+%E0%A4%B5%E0%A4%BF%E0%A4%9C%E0%A5%8D%E0%A4%9E%E0%A4%AA%E0%A5%8D%E0%A4%A4%E0%A4%BF+-+%E0%A4%86%E0%A4%88%E0%A4%86%E0%A4%B0%E0%A4%A1%E0%A5%80%E0%A4%8F%E0%A4%86%E0%A4%88+%E0%A4%A8%E0%A5%87+%27%E0%A4%B6%E0%A4%BF%E0%A4%95%E0%A4%BE%E0%A4%AF%E0%A4%A4+%E0%A4%B8%E0%A4%AE%E0%A4%BE%E0%A4%A7%E0%A4%BE%E0%A4%A8+%E0%A4%AE%E0%A4%BE%E0%A4%B9+%E0%A4%95%E0%A5%80+%E0%A4%B6%E0%A5%81%E0%A4%B0%E0%A5%81%E0%A4%86%E0%A4%A4+%E0%A4%95%E0%A5%80+_+Press+release+-+IRDAI+launches+Grievance+Resolution+Month.pdf/8ce3c236-bcac-e322-b3dc-551eda474012",
@@ -21046,7 +21040,6 @@
       "feed:https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/general-remittance-advice-against-amesh-surajlal-jaiswal-pan-afzpj0067q-defaulter-in-the-matter-of-market-manipulation-using-social-media-in-the-scrip-of-moksh-ornaments-limited-under-recovery-_106526.html",
       "feed:https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/general-remittance-advice-against-m-l-nagda-pan-aaopn7420k-a-r-shingewar-pan-aabps3329r-and-madangopal-murllidhar-mundhra-pan-akbpm2697n-jointly-and-severally-defaulters-in-the-matter-o-_106524.html",
       "page:https://www.pmindia.gov.in/en/news_updates/pm-expresses-happiness-at-receiving-economist-smt-shamika-ravis-book-and-notes-its-relevance-as-womens-reservation-in-legislative-bodies-becomes-a-reality",
-      "watch:report:L|18|Coal, Mines and Steel|34",
       "feed:https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64282",
       "feed:https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64280",
       "feed:https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64281",
@@ -21191,10 +21184,6 @@
     "nano-banana-pro-preview": "2026-12-08T05:20:02.404319+00:00"
   },
   "handled": [
-    "1797864228700",
-    "1797865054056",
-    "1797868560326",
-    "1797785111611",
     "1797788976122",
     "1797848576187",
     "1797849787056",
@@ -25463,7 +25452,6 @@
     "1798548000947",
     "1798548965016",
     "1798556865851",
-    "1798557737742",
     "1798474260290",
     "1798474285794",
     "1798525812227",
@@ -25625,17 +25613,23 @@
     "1798522068186",
     "1798533876466",
     "1798543447147",
-    "1798543531134",
     "1798548767466",
     "1798561234844",
     "1798573135539",
     "1798590600236",
     "1798590616391",
-    "1793692800518",
     "1798528892026",
     "1798528892956",
     "1798536540624",
     "1798584613658",
+    "1798507050480",
+    "1798510680465",
+    "1798510882480",
+    "1798544258099",
+    "1798559870844",
+    "1798568330117",
+    "1798569116046",
+    "1798617600652",
     "1752163200631",
     "1752580800211",
     "1752753600530",
@@ -26330,6 +26324,7 @@
     "1793470556909",
     "1793470556971",
     "1793637948186",
+    "1793692800518",
     "1793709953629",
     "1793710435098",
     "1793725309117",
@@ -26811,15 +26806,13 @@
     "1798453759525",
     "1798461382273",
     "1798473600710",
-    "1798507050480",
     "1798507916280",
     "1798507934249",
     "1798509017358",
     "1798509354725",
     "1798510410956",
-    "1798510680465",
+    "1798510683465",
     "1798510806342",
-    "1798510882480",
     "1798510916655",
     "1798511490200",
     "1798512360225",
@@ -26938,10 +26931,10 @@
     "1798542306334",
     "1798542689127",
     "1798543388114",
+    "1798543531134",
     "1798543809368",
     "1798544067112",
     "1798544103598",
-    "1798544258099",
     "1798544668540",
     "1798545190593",
     "1798545480702",
@@ -26994,9 +26987,9 @@
     "1798557468035",
     "1798557684497",
     "1798557737174",
+    "1798557737742",
     "1798559198610",
     "1798559773426",
-    "1798559870844",
     "1798560273132",
     "1798560300164",
     "1798560534212",
@@ -27006,6 +26999,7 @@
     "1798560960453",
     "1798561040464",
     "1798561167676",
+    "1798561335844",
     "1798561961515",
     "1798561998063",
     "1798562280338",
@@ -27029,9 +27023,7 @@
     "1798566196053",
     "1798566604401",
     "1798566756882",
-    "1798568330117",
     "1798568736151",
-    "1798569116046",
     "1798569674864",
     "1798571234913",
     "1798571489851",
@@ -27070,7 +27062,8 @@
     "1798592230700",
     "1798592341153",
     "1798592908263",
-    "1798617600652",
+    "1798593120287",
+    "1798593293890",
     "2344201",
     "2344284",
     "2344307",
@@ -27192,8 +27185,8 @@
     "2356434",
     "2356671"
   ],
-  "last_digest_hour": "2026-12-30T06",
-  "last_success": "2026-12-30T01:16:32.392494+00:00",
+  "last_digest_hour": "2026-12-30T07",
+  "last_success": "2026-12-30T01:32:00.812432+00:00",
   "national": {
     "alerted": [
       {
@@ -37896,7 +37889,7 @@
       },
       "warned": "2026-12-29T05:33:18.482587+00:00"
     },
-    "last_run": "2026-12-30T01:18:57.302724+00:00",
+    "last_run": "2026-12-30T01:34:31.823124+00:00",
     "pib_mark": 2356832,
     "seen": [
       "gazette:CG-AP-E-14122026-278737",
@@ -40392,6 +40385,7 @@
       "watch:bulletin:LS|2026-12-29|Bulletin-II",
       "watch:bill:CI|2026|The National Anti-Doping (Amendment) Bill, 2026|passed-ls",
       "watch:meeting:LS|22806",
+      "watch:report:L|18|Coal, Mines and Steel|34",
       "page:https://irdai.gov.in/documents/37343/366347/%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A5%87%E0%A4%B8+%E0%A4%B5%E0%A4%BF%E0%A4%9C%E0%A5%8D%E0%A4%9E%E0%A4%AA%E0%A5%8D%E0%A4%A4%E0%A4%BF+-+%E0%A4%B2%E0%A5%8B%E0%A4%95+%E0%A4%AC%E0%A5%80%E0%A4%AE%E0%A4%BE+%E0%A4%B0%E0%A4%9C%E0%A4%BF%E0%A4%B8%E0%A5%8D%E0%A4%9F%E0%A5%8D%E0%A4%B0%E0%A5%80+%28%E0%A4%AA%E0%A5%80%E0%A4%86%E0%A4%88%E0%A4%86%E0%A4%B0%29+%E0%A4%AA%E0%A4%B0+%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%A4%E0%A4%BF%E0%A4%B8%E0%A5%82%E0%A4%9A%E0%A4%A8%E0%A4%BE+%28%E0%A4%AB%E0%A5%80%E0%A4%A1%E0%A4%AC%E0%A5%88%E0%A4%95%29+%E0%A4%95%E0%A5%87+%E0%A4%B8%E0%A4%82%E0%A4%AC%E0%A4%82%E0%A4%A7+%E0%A4%AE%E0%A5%87%E0%A4%82+%E0%A4%85%E0%A4%A8%E0%A5%81%E0%A4%B8%E0%A5%8D%E0%A4%AE%E0%A4%BE%E0%A4%B0%E0%A4%95+_+Press+Release+-+Reminder+on+Public+Insurance+Registry+%28PIR%29+Feedback.pdf/e8d45c02-062d-eaa2-4c6c-06c096b01a75",
       "page:https://irdai.gov.in/documents/37343/366347/%E0%A4%B5%E0%A4%BF%E0%A4%A4%E0%A4%B0%E0%A4%A3+%E0%A4%B8%E0%A5%81%E0%A4%A7%E0%A4%BE%E0%A4%B0%E0%A5%8B%E0%A4%82+%E0%A4%B8%E0%A4%82%E0%A4%AC%E0%A4%82%E0%A4%A7%E0%A5%80+%E0%A4%AA%E0%A4%B0%E0%A4%BE%E0%A4%AE%E0%A4%B0%E0%A5%8D%E0%A4%B6-%E0%A4%AA%E0%A4%A4%E0%A5%8D%E0%A4%B0+%E0%A4%AA%E0%A4%B0+%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%A4%E0%A4%BF%E0%A4%B8%E0%A5%82%E0%A4%9A%E0%A4%A8%E0%A4%BE+%28%E0%A4%AB%E0%A5%80%E0%A4%A1%E0%A4%AC%E0%A5%88%E0%A4%95%29+%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%B8%E0%A5%8D%E0%A4%A4%E0%A5%81%E0%A4%A4+%E0%A4%95%E0%A4%B0%E0%A4%A8%E0%A5%87+%E0%A4%95%E0%A5%87+%E0%A4%B2%E0%A4%BF%E0%A4%8F+%E0%A4%85%E0%A4%82%E0%A4%A4%E0%A4%BF%E0%A4%AE+%E0%A4%A4%E0%A4%BE%E0%A4%B0%E0%A5%80%E0%A4%96+%E0%A4%95%E0%A4%BE+31+%E0%A4%85%E0%A4%95%E0%A5%8D%E0%A4%A4%E0%A5%82%E0%A4%AC%E0%A4%B0+2026+%E0%A4%A4%E0%A4%95+%E0%A4%B8%E0%A4%AE%E0%A4%AF-%E0%A4%B5%E0%A4%BF%E0%A4%B8%E0%A5%8D%E0%A4%A4%E0%A4%BE%E0%A4%B0+_+Extension+of+Last+Date+for+Submission+of+Feedback+on+the+Consultation+Paper+on+Distribution+Reforms+till+31st+October+2026.pdf/3b80fbba-b3e6-937a-bd06-b1dbed936ed2",
       "page:https://irdai.gov.in/documents/37343/366347/%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A5%87%E0%A4%B8+%E0%A4%B5%E0%A4%BF%E0%A4%9C%E0%A5%8D%E0%A4%9E%E0%A4%AA%E0%A5%8D%E0%A4%A4%E0%A4%BF+-+%E0%A4%86%E0%A4%88%E0%A4%86%E0%A4%B0%E0%A4%A1%E0%A5%80%E0%A4%8F%E0%A4%86%E0%A4%88+%E0%A4%A8%E0%A5%87+%27%E0%A4%B6%E0%A4%BF%E0%A4%95%E0%A4%BE%E0%A4%AF%E0%A4%A4+%E0%A4%B8%E0%A4%AE%E0%A4%BE%E0%A4%A7%E0%A4%BE%E0%A4%A8+%E0%A4%AE%E0%A4%BE%E0%A4%B9+%E0%A4%95%E0%A5%80+%E0%A4%B6%E0%A5%81%E0%A4%B0%E0%A5%81%E0%A4%86%E0%A4%A4+%E0%A4%95%E0%A5%80+_+Press+release+-+IRDAI+launches+Grievance+Resolution+Month.pdf/8ce3c236-bcac-e322-b3dc-551eda474012",
@@ -40853,7 +40847,6 @@
       "feed:https://www.sebi.gov.in/enforcement/orders/dec-2026/settlement-order-in-respect-of-in-the-matter-of-kotak-india-venture-fund-ii_106520.html",
       "feed:https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/general-remittance-advice-against-amesh-surajlal-jaiswal-pan-afzpj0067q-defaulter-in-the-matter-of-market-manipulation-using-social-media-in-the-scrip-of-moksh-ornaments-limited-under-recovery-_106526.html",
       "page:https://www.pmindia.gov.in/en/news_updates/pm-expresses-happiness-at-receiving-economist-smt-shamika-ravis-book-and-notes-its-relevance-as-womens-reservation-in-legislative-bodies-becomes-a-reality",
-      "watch:report:L|18|Coal, Mines and Steel|34",
       "feed:https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64280",
       "feed:https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64283",
       "feed:https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64279",
@@ -40966,80 +40959,7 @@
       "site: WTO"
     ]
   },
-  "news_queue": [
-    {
-      "headline": "Instagram receives 1 lakh access complaints in October",
-      "post": {
-        "created_at": "2026-12-30T00:30:00+00:00",
-        "handle": "News: Big tech platforms",
-        "id": "1798590600234",
-        "is_reply": false,
-        "is_repost": false,
-        "likes": 0,
-        "origin": "The Economic Times",
-        "reposts": 0,
-        "text": "Instagram gets over 1 lakh access complaints in Oct as Centre flags Meta's content takedowns",
-        "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOSWFydWVERjVBSWd2LVpSM0dLdTdwQlU1cW9YNEFuVVgyWkdPb2hkWmpXWElrUkJldTg3ZUQ2UHM5U2FQelNYSHRNSW5jSVl2NXZUQU9kNEthX1Jrb1Z0bzFPbnhDeDV2dXAtZ1NtemlxQ2lDejYtOUswRER1NmpwSEhnaGhiR3Q0V19obTlDd2g5YVVFdUhhNHRQeldBSXhUS25jRl91WTlFZ3U2V0lJTmJkT2cwWjNjc1hPUDUtZG5xeENZMnVBNXpRdHBTQkRPaXhZRmZRUUUtd1FFbGdtU3F6MEhOVjVqdE1kMkxydW9PNnfSAfgBQVVfeXFMTjgtZERCYmllUkFjY25yTkJMWktlY1BDd3VjbDhHajloRVgzWWlfZ2VJUXMxSDYzeXl0dGo4b2ZWYldpeVBheFdlV2M1aldoVm1CNjNpS2t2cHFSX2loLW1wc2Utak40SnZmdzVYbnVIcEUyZVU1bWVwZ2wtX1F1UW9kclhmM25PcjJtVktCNVF2OUVOUmhTZV80VnJkTzNXTUFQYzFNbTFOQ2E1UmFNUWVHWUJnQkpyUHdrV2lJUVhDYWp5TTFNeV9XY05uNWdfRW4wS3o4UFp6cm1UeHViYmNzcU1DeTRHWF9iLUFyUnNINlB2YWFfeGc?oc=5"
-      },
-      "queued_at": "2026-12-30T01:02:41.013639+00:00",
-      "score": 7.0,
-      "why": "This is a development in the ongoing regulatory scrutiny of Meta's content takedown practices in India."
-    },
-    {
-      "headline": "SEC questioned Anthropic on compute deals ahead of IPO",
-      "post": {
-        "created_at": "2026-12-30T00:47:00+00:00",
-        "handle": "News: Global AI",
-        "id": "1798591620850",
-        "is_reply": false,
-        "is_repost": false,
-        "likes": 0,
-        "origin": "The Information",
-        "reposts": 0,
-        "text": "SEC Asked Extensive Questions Around Anthropic\u2019s Compute Deals Before IPO",
-        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPVGlfb0NFdGJpQ09FTHR3TnhreXRUUmhmTE0tYWZnRXB5YTNoWGI2VFNkdGNXNjB4MllWcVItZlA2c1oxdzRoYVluQ1c5bDZTOV9rYWlWeHFQMy1Uc093V3RPcU1xNFNqbWtQVmVLZzRsYTlEZVZpSFphcXROWmxkRjdSV3ZMLTduWGhYaDhRaGlzaXFyMmltbnVBeGtyVTZLZXB1UEM3MVhrZw?oc=5"
-      },
-      "queued_at": "2026-12-30T01:02:41.013639+00:00",
-      "score": 7.0,
-      "why": "This is a significant regulatory disclosure regarding a major AI company's IPO preparations."
-    },
-    {
-      "headline": "Microsoft AI chief warns AI could outsmart humans by 2027",
-      "post": {
-        "created_at": "2026-12-30T01:08:28+00:00",
-        "handle": "News: Big tech platforms",
-        "id": "1798592908263",
-        "is_reply": false,
-        "is_repost": false,
-        "likes": 0,
-        "origin": "Firstpost",
-        "reposts": 0,
-        "text": "AI cyberattacks, infrastructure at risk: Microsoft AI chief says AI could outsmart humans by 2027",
-        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPdGFINzB0UmlkVFRlbEhMM2lJUnJIYjhNNG4xX0RnYXFfUndVbWh5UGdvYnRpNjhUcjAyWFNBc3pkVEkyVzdsWXpSOHZ6R0JfaXd4ek5WaktsUzNsdXREMVhmYjA5TmNsNi1tZjVLc3REOUJXeGd1dFhJeGhMd0dySS1iVmN0aFRnRzJJbEVRcThxbE1JaXljZV90eDRNeWw1MVo2RGxkNlpRaDN0NzZZRkVqZTUtSEZyUVHSAb8BQVVfeXFMTjhTZHZFczdiY3RBUXFvSE1LMmVVdVdTQVVyZEpNM1VqXzRIN0d6T2Vvc2RZZ3pLN21abG9KSHcwUFE1WTZWRzVmT3ZEalBUWEdDMVd4RU4ybXh3Y2pzaTJ1S3kxeUpHeUk3NjVNb1dSRmRDYnBWMmhzSldkcXNtZldENDVUcXJFUDJBb2dDallXeGNDNzA1RjhFSWJDRncwVG4taTNPTDViZzE0QmRKV0pGVzJXNlpSbms5SHhZaGs?oc=5"
-      },
-      "queued_at": "2026-12-30T01:16:32.309571+00:00",
-      "score": 8.0,
-      "why": "Significant warning and safety disclosure by a major AI company executive."
-    },
-    {
-      "headline": "OpenAI weighs selling AI chips as quarterly cash burn hits US$13.5 billion",
-      "post": {
-        "created_at": "2026-12-30T00:59:01+00:00",
-        "handle": "News: Global AI",
-        "id": "1798592341153",
-        "is_reply": false,
-        "is_repost": false,
-        "likes": 0,
-        "origin": "Digitimes",
-        "reposts": 0,
-        "text": "OpenAI weighs selling AI chips as quarterly cash burn hits US$13.5 billion",
-        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPbV9yZUdkanhGUUQ4VTN3RDBUT0dOUEU3ODV6c2t6YXBTNGp5Qy1BX2RMV21Fblo5Z1N4T3FWc2I3NFlCSDJ0b2lLN0g2S0dIc05rZ2lVRWU4cHRiUmV1RUZETUJBeHg2UDVVZFZaUE5zXzdtaHlpcU9ZYU4zZEd2N2ZWSjZLNGZHMF9zaGY0bw?oc=5"
-      },
-      "queued_at": "2026-12-30T01:16:32.309571+00:00",
-      "score": 7.0,
-      "why": "Major disclosure by an AI leader regarding financial burn and hardware strategy."
-    }
-  ],
+  "news_queue": [],
   "page_links": {
     "Airtel": {
       "https://www.airtel.in/press-release/01-2016/airtel-expands-its-4g-footprint-across-15-towns-in-punjab-for-mobile-customers": "2026-09-17T07:46:50.716356+00:00",
@@ -42333,21 +42253,21 @@
     "microsoft service status": 1797260489873,
     "mistral ai": 1797940842600,
     "naukri": 1798017000592,
-    "news: big tech platforms": 1798592908263,
+    "news: big tech platforms": 1798593293890,
     "news: consumer internet india": 1798557684497,
     "news: global ai": 1798592341153,
     "news: global chips": 1798592230700,
-    "news: global it services": 1798580220431,
+    "news: global it services": 1798593120287,
     "news: india ai deeptech": 1798565060956,
     "news: india edtech gaming": 1798573135539,
     "news: india fintech": 1798581678016,
     "news: india semiconductors": 1798571234913,
     "news: india tech policy": 1798563061913,
     "news: india telecom": 1798590616391,
-    "news: indian it majors": 1798590600417,
+    "news: indian it majors": 1798593120287,
     "news: indian it midcaps": 1798582754756,
     "news: pib releases": 1790159940641,
-    "news: tech leaders": 1798579847564,
+    "news: tech leaders": 1798593293890,
     "nvidia": 1797267657467,
     "nvidia blog": 1797526835953,
     "openai": 1797984000913,
@@ -56560,7 +56480,7 @@
         ]
       }
     },
-    "at": "2026-12-30T06:50:19.184680+05:30",
+    "at": "2026-12-30T07:05:48.680512+05:30",
     "missing": {},
     "pending": [
       {
@@ -56600,7 +56520,7 @@
       "e-Gazette - MHA extraordinary",
       "e-Gazette - MeitY"
     ],
-    "last_server_run": "2026-12-30T01:16:33.771777+00:00",
+    "last_server_run": "2026-12-30T01:32:02.211062+00:00",
     "pages": {
       "https://www.enforcementdirectorate.gov.in/performance/performance-summary/": {
         "checked": "2026-12-30T00:04:36.775413+00:00",
@@ -71878,9 +71798,8 @@
     ],
     "gazette_scanned": [],
     "health": {},
-    "last_run": "2026-12-30T01:19:02.663727+00:00",
+    "last_run": "2026-12-30T01:34:36.610874+00:00",
     "seen": [
-      "x:2136721281173410003",
       "x:2136721927771472015",
       "x:2136722410229657713",
       "x:2136722462394007553",
@@ -74879,7 +74798,8 @@
       "x:2138069154506944543",
       "x:2138070136623948148",
       "x:2138072590803480863",
-      "x:2138074686269591874"
+      "x:2138074686269591874",
+      "x:2138077610743591392"
     ],
     "source_failures": {},
     "sources": []
