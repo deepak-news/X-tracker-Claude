@@ -1,6 +1,6 @@
 {
   "ai_last_fail": "2026-12-30T09:19:26.990855+00:00",
-  "ai_last_ok": "2026-12-30T20:21:13.162530+00:00",
+  "ai_last_ok": "2026-12-30T20:39:33.299238+00:00",
   "alerted": [
     {
       "at": "2026-12-21T11:32:03.480675+00:00",
@@ -7546,29 +7546,6 @@
   ],
   "bureau": {
     "alerted": [
-      {
-        "at": "2026-12-17T14:04:38.180466+00:00",
-        "handle": "Gazette Ministry of Finance",
-        "headline": "Government rescinds and amends anti-dumping duties on insoluble sulphur imports",
-        "tier": 1,
-        "url": "https://egazette.gov.in/WriteReadData/2026/278888.pdf",
-        "words": [
-          "absorption",
-          "anti",
-          "board",
-          "central",
-          "customs",
-          "department",
-          "duty",
-          "extraordinary",
-          "finance",
-          "gazette",
-          "indirect",
-          "insoluble",
-          "ministry",
-          "part"
-        ]
-      },
       {
         "at": "2026-12-17T14:04:38.180466+00:00",
         "handle": "Gazette Ministry of Finance",
@@ -16117,14 +16094,33 @@
           "sections",
           "securities"
         ]
+      },
+      {
+        "at": "2026-12-30T20:37:31.737440+00:00",
+        "handle": "Gazette Ministry of Finance",
+        "headline": "Government exempts customs duty on raw sugar imports until July 2027",
+        "tier": 1,
+        "url": "https://egazette.gov.in/WriteReadData/2026/279189.pdf",
+        "words": [
+          "bcd",
+          "board",
+          "central",
+          "customs",
+          "department",
+          "exemption",
+          "extraordinary",
+          "finance",
+          "gazette",
+          "indirect",
+          "ministry",
+          "part",
+          "revenue",
+          "section"
+        ]
       }
     ],
-    "gazette_mark": 279184,
+    "gazette_mark": 279189,
     "gazette_scanned": [
-      "CG-DL-E-13102026-277099",
-      "CG-RJ-E-13102026-277098",
-      "CG-DL-E-13102026-277097",
-      "CG-DL-E-13102026-277100",
       "CG-DL-E-13102026-277094",
       "CG-DL-E-13102026-277095",
       "CG-DL-E-13102026-277096",
@@ -18120,7 +18116,11 @@
       "CG-DL-E-31122026-279176",
       "CG-MH-E-31122026-279183",
       "CG-MH-E-31122026-279184",
-      "CG-DL-E-31122026-279181"
+      "CG-DL-E-31122026-279181",
+      "CG-DL-E-31122026-279187",
+      "CG-DL-E-31122026-279188",
+      "CG-DL-E-31122026-279189",
+      "CG-MH-E-31122026-279185"
     ],
     "health": {
       "down": {
@@ -18128,13 +18128,9 @@
       },
       "warned": "2026-12-30T05:34:24.441601+00:00"
     },
-    "last_run": "2026-12-30T20:21:14.155419+00:00",
+    "last_run": "2026-12-30T20:37:31.789578+00:00",
     "pib_mark": 2357497,
     "seen": [
-      "site:Delhi Police press releases|dp-press:12/15/2026 12:00:00 AM|80 YEAR OLD MAN TURNED INTO A COVERT DRUG CARRIER AATS DWARKA DISTRICT BUSTS INTER STATE OPIUM SUPPLY NETWORK, RECOVERS 2.966 KG OF OPIUM WORTH RS 25 LAKH",
-      "mea:41988",
-      "page:https://www.pmindia.gov.in/en/news_updates/pm-shares-an-article-on-how-india-canada-cepa-will-expand-market-access-for-indian-goods-and-services",
-      "page:https://www.pmindia.gov.in/en/news_updates/pm-addresses-the-opening-plenary-session-of-g20-leaders-summit-in-miami",
       "page:https://www.pmindia.gov.in/en/news_updates/pm-pays-homage-to-sardar-vallabhbhai-patel-on-his-punya-tithi",
       "page:https://www.pmindia.gov.in/en/news_updates/pm-shares-a-sanskrit-subhashitam-highlighting-the-importance-of-treating-everyone-with-love-respect-and-equanimity",
       "site:Delhi Police press releases|dp-press:12/15/2026 12:00:00 AM|SOUTH DISTRICT POLICE ORGANISES SELF DEFENCE TRAINING PROGRAMME AT CR PARK OVER 400 STUDENTS PARTICIPATE",
@@ -20642,10 +20638,10 @@
       "gazette:CG-DL-E-29122026-279145",
       "gazette:CG-MH-E-29122026-279144",
       "gazette:CG-MH-E-29122026-279143",
+      "gazette:CG-UP-E-29122026-279146",
       "gazette:CG-DL-E-29122026-279147",
       "gazette:CG-DL-E-29122026-279150",
       "gazette:CG-MH-E-29122026-279149",
-      "gazette:CG-UP-E-29122026-279146",
       "gazette:CG-UP-E-29122026-279148",
       "gazette:CG-DL-E-29122026-279151",
       "feed:https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/sebi-order-for-compliance-completion-order-for-recovery-certificate-no-7752-of-2024-against-mr-sandeep-tiwari-in-the-matter-of-unregistered-investment-advisory-services-_106425.html",
@@ -21130,7 +21126,11 @@
       "gazette:CG-DL-E-31122026-279176",
       "gazette:CG-MH-E-31122026-279184",
       "gazette:CG-MH-E-31122026-279183",
-      "gazette:CG-DL-E-31122026-279181"
+      "gazette:CG-DL-E-31122026-279181",
+      "gazette:CG-DL-E-31122026-279188",
+      "gazette:CG-DL-E-31122026-279189",
+      "gazette:CG-MH-E-31122026-279185",
+      "gazette:CG-DL-E-31122026-279187"
     ],
     "source_failures": {
       "State: Telangana": {
@@ -21231,9 +21231,6 @@
     "nano-banana-pro-preview": "2026-12-08T05:20:02.404319+00:00"
   },
   "handled": [
-    "1797851627267",
-    "1797855349269",
-    "1797864118737",
     "1797880920008",
     "1797907903952",
     "1797909180156",
@@ -25661,11 +25658,6 @@
     "1798645558916",
     "1798647354393",
     "1798652385333",
-    "1789631218440",
-    "1796900488394",
-    "1797625873689",
-    "1798009295153",
-    "1798576971012",
     "1798600860132",
     "1798601160551",
     "1798625907292",
@@ -25673,6 +25665,13 @@
     "1798628736110",
     "1798649040273",
     "1798650097038",
+    "1798583069012",
+    "1798598340936",
+    "1798622019222",
+    "1798646498916",
+    "1798648370898",
+    "1798656195323",
+    "1798660680712",
     "1752163200631",
     "1752580800211",
     "1752753600530",
@@ -26229,6 +26228,7 @@
     "1789631210996",
     "1789631210999",
     "1789631212128",
+    "1789631218440",
     "1789631219642",
     "1789631219653",
     "1789637516540",
@@ -26603,6 +26603,7 @@
     "1796889165639",
     "1796889600620",
     "1796891474538",
+    "1796900488394",
     "1796904000378",
     "1796907600093",
     "1796907600346",
@@ -26743,6 +26744,7 @@
     "1797609600455",
     "1797620404035",
     "1797624047389",
+    "1797625873689",
     "1797638412261",
     "1797644764351",
     "1797651000687",
@@ -26802,6 +26804,7 @@
     "1797984000913",
     "1797991200856",
     "1798009200496",
+    "1798009295153",
     "1798012800137",
     "1798050747305",
     "1798091155578",
@@ -26853,9 +26856,9 @@
     "1798556400761",
     "1798564480133",
     "1798566567695",
+    "1798576971012",
     "1798580220431",
     "1798582754756",
-    "1798583069012",
     "1798587840689",
     "1798588125011",
     "1798588800276",
@@ -26880,12 +26883,12 @@
     "1798597240721",
     "1798597374867",
     "1798597448877",
+    "1798597718635",
     "1798597809185",
     "1798597910038",
     "1798598141167",
     "1798598160287",
     "1798598217826",
-    "1798598340936",
     "1798598595995",
     "1798598942105",
     "1798599498272",
@@ -26972,7 +26975,6 @@
     "1798621145234",
     "1798621715038",
     "1798621878776",
-    "1798622019222",
     "1798622689986",
     "1798622815580",
     "1798622900402",
@@ -27044,7 +27046,6 @@
     "1798645122788",
     "1798645494677",
     "1798646316063",
-    "1798646498916",
     "1798646580681",
     "1798647109117",
     "1798647149591",
@@ -27055,7 +27056,6 @@
     "1798647965365",
     "1798648140809",
     "1798648153914",
-    "1798648370898",
     "1798648610717",
     "1798648667938",
     "1798650701467",
@@ -27083,7 +27083,6 @@
     "1798655700388",
     "1798655708884",
     "1798655940871",
-    "1798656195323",
     "1798656592415",
     "1798656991698",
     "1798657261363",
@@ -27096,8 +27095,9 @@
     "1798660116333",
     "1798660260273",
     "1798660620556",
-    "1798660680712",
+    "1798660749323",
     "1798661071598",
+    "1798661489919",
     "2344201",
     "2344284",
     "2344307",
@@ -27232,33 +27232,10 @@
     "2357346",
     "2357372"
   ],
-  "last_digest_hour": "2026-12-31T01",
-  "last_success": "2026-12-30T20:16:26.357159+00:00",
+  "last_digest_hour": "2026-12-31T02",
+  "last_success": "2026-12-30T20:31:54.972492+00:00",
   "national": {
     "alerted": [
-      {
-        "at": "2026-12-09T08:47:28.314032+00:00",
-        "handle": "IMD",
-        "headline": "Cyclonic storm Kaani to intensify into severe cyclone, IMD issues alerts",
-        "tier": 1,
-        "url": "https://internal.imd.gov.in/press_release/20261209_pr_5562.pdf",
-        "words": [
-          "09th",
-          "1400",
-          "2026",
-          "article",
-          "date",
-          "december",
-          "department",
-          "earth",
-          "government",
-          "imd",
-          "issue",
-          "meteorological",
-          "ministry",
-          "press"
-        ]
-      },
       {
         "at": "2026-12-09T09:02:35.576330+00:00",
         "handle": "PIB Ministry of Defence",
@@ -35938,14 +35915,33 @@
           "order",
           "public"
         ]
+      },
+      {
+        "at": "2026-12-30T20:36:44.875637+00:00",
+        "handle": "Gazette Ministry of Finance",
+        "headline": "Government exempts customs duty on raw sugar imports until July 2027",
+        "tier": 1,
+        "url": "https://egazette.gov.in/WriteReadData/2026/279189.pdf",
+        "words": [
+          "bcd",
+          "board",
+          "central",
+          "customs",
+          "department",
+          "exemption",
+          "extraordinary",
+          "finance",
+          "gazette",
+          "indirect",
+          "ministry",
+          "part",
+          "revenue",
+          "section"
+        ]
       }
     ],
-    "gazette_mark": 279184,
+    "gazette_mark": 279189,
     "gazette_scanned": [
-      "CG-DL-E-13102026-277099",
-      "CG-RJ-E-13102026-277098",
-      "CG-DL-E-13102026-277097",
-      "CG-DL-E-13102026-277100",
       "CG-DL-E-13102026-277094",
       "CG-DL-E-13102026-277095",
       "CG-DL-E-13102026-277096",
@@ -37941,7 +37937,11 @@
       "CG-DL-E-31122026-279176",
       "CG-MH-E-31122026-279183",
       "CG-MH-E-31122026-279184",
-      "CG-DL-E-31122026-279181"
+      "CG-DL-E-31122026-279181",
+      "CG-DL-E-31122026-279187",
+      "CG-DL-E-31122026-279188",
+      "CG-DL-E-31122026-279189",
+      "CG-MH-E-31122026-279185"
     ],
     "health": {
       "down": {
@@ -37950,13 +37950,9 @@
       },
       "warned": "2026-12-30T05:33:52.328305+00:00"
     },
-    "last_run": "2026-12-30T20:20:14.951657+00:00",
+    "last_run": "2026-12-30T20:36:44.926777+00:00",
     "pib_mark": 2357497,
     "seen": [
-      "watch:meeting:LS|22779",
-      "site:WTO|https://www.wto.org/english/tratop_e/tpr_e/tpr_usa_16dec26_e.htm",
-      "site:ai:UN News|https://news.un.org/feed/view/en/story/2026/12/1169011",
-      "page:https://www.pmindia.gov.in/en/news_updates/pm-pays-homage-to-the-brave-soldiers-of-the-1971-war-on-vijay-diwas",
       "feed:https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64197",
       "site:ai:UN News|https://news.un.org/feed/view/en/story/2026/12/1169012",
       "site:ai:UN News|https://news.un.org/feed/view/en/story/2026/12/1169013",
@@ -40418,10 +40414,10 @@
       "gazette:CG-DL-E-29122026-279145",
       "gazette:CG-MH-E-29122026-279144",
       "gazette:CG-MH-E-29122026-279143",
+      "gazette:CG-UP-E-29122026-279146",
       "gazette:CG-DL-E-29122026-279147",
       "gazette:CG-DL-E-29122026-279150",
       "gazette:CG-MH-E-29122026-279149",
-      "gazette:CG-UP-E-29122026-279146",
       "gazette:CG-UP-E-29122026-279148",
       "gazette:CG-DL-E-29122026-279151",
       "page:https://irdai.gov.in/documents/37343/366347/%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A5%87%E0%A4%B8+%E0%A4%B5%E0%A4%BF%E0%A4%9C%E0%A5%8D%E0%A4%9E%E0%A4%AA%E0%A5%8D%E0%A4%A4%E0%A4%BF+-+%E0%A4%B2%E0%A5%8B%E0%A4%95+%E0%A4%AC%E0%A5%80%E0%A4%AE%E0%A4%BE+%E0%A4%B0%E0%A4%9C%E0%A4%BF%E0%A4%B8%E0%A5%8D%E0%A4%9F%E0%A5%8D%E0%A4%B0%E0%A5%80+%28%E0%A4%AA%E0%A5%80%E0%A4%86%E0%A4%88%E0%A4%86%E0%A4%B0%29+%E0%A4%AA%E0%A4%B0+%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%A4%E0%A4%BF%E0%A4%B8%E0%A5%82%E0%A4%9A%E0%A4%A8%E0%A4%BE+%28%E0%A4%AB%E0%A5%80%E0%A4%A1%E0%A4%AC%E0%A5%88%E0%A4%95%29+%E0%A4%95%E0%A5%87+%E0%A4%B8%E0%A4%82%E0%A4%AC%E0%A4%82%E0%A4%A7+%E0%A4%AE%E0%A5%87%E0%A4%82+%E0%A4%85%E0%A4%A8%E0%A5%81%E0%A4%B8%E0%A5%8D%E0%A4%AE%E0%A4%BE%E0%A4%B0%E0%A4%95+_+Press+Release+-+Reminder+on+Public+Insurance+Registry+%28PIR%29+Feedback.pdf/e8d45c02-062d-eaa2-4c6c-06c096b01a75",
@@ -40952,7 +40948,11 @@
       "gazette:CG-DL-E-31122026-279176",
       "gazette:CG-MH-E-31122026-279183",
       "gazette:CG-MH-E-31122026-279184",
-      "gazette:CG-DL-E-31122026-279181"
+      "gazette:CG-DL-E-31122026-279181",
+      "gazette:CG-DL-E-31122026-279187",
+      "gazette:CG-MH-E-31122026-279185",
+      "gazette:CG-DL-E-31122026-279189",
+      "gazette:CG-DL-E-31122026-279188"
     ],
     "source_failures": {
       "NPCI": {
@@ -42323,7 +42323,7 @@
     "news: big tech platforms": 1798660620556,
     "news: consumer internet india": 1798654354119,
     "news: global ai": 1798661071598,
-    "news: global chips": 1798657639564,
+    "news: global chips": 1798661489919,
     "news: global it services": 1798636610071,
     "news: india ai deeptech": 1798628355226,
     "news: india edtech gaming": 1798633723189,
@@ -42362,9 +42362,7 @@
   },
   "source_health": {
     "down": {
-      "Naukri": "2026-12-28T18:16:37.117721+00:00",
-      "REG NPCI": "2026-12-30T20:16:22.588585+00:00",
-      "Zinnov": "2026-12-30T20:16:22.588585+00:00"
+      "Naukri": "2026-12-28T18:16:37.117721+00:00"
     },
     "warned": "2026-12-30T18:31:54.878532+00:00"
   },
@@ -49283,7 +49281,7 @@
           "Your next invoice reflects the lower monthly price.",
           "Immediate downgrades do not result in refunds for unused time on the previous plan.",
           "When do I need to schedule a downgrade or upgrade?",
-          "It is the customer's/operator's responsibility to schedule downgrades before the next billing cycle.",
+          "It is the customer's/operator's responsibility to schedule downgrades and cancellations before the next billing cycle.",
           "Support is not able to backdate plan downgrades if they are not done before the next invoice generates.",
           "Upgrading your service plan in the middle of a billing cycle to either Aviation Unlimited plan does not clear overage charges accrued on the Aviation Regional 25GB plan.",
           "It will simply prevent additional opt-in data priced per GB.",
@@ -56549,7 +56547,7 @@
         ]
       }
     },
-    "at": "2026-12-31T01:52:21.280087+05:30",
+    "at": "2026-12-31T02:08:27.082216+05:30",
     "missing": {},
     "pending": [
       {
@@ -56559,6 +56557,14 @@
         "title": "Starlink changed a Help Centre answer: Electronic invoices (e-invoices)",
         "until": "2026-12-31T08:35:40.227609+05:30",
         "url": "https://starlink.com/support/article/3f8db117-d1bc-0518-3bce-9bc6e86bed5f"
+      },
+      {
+        "date": "2026-12-31",
+        "detail": "In Aviation. Now says: \u201cIt is the customer's/operator's responsibility to schedule downgrades and cancellations before the next billing cycle.\u201d | No longer says: \u201cIt is the customer's/operator's responsibility to schedule downgrades before the next billing cycle.\u201d",
+        "key": "starlink-faq:4463feac7dcedaa1",
+        "title": "Starlink changed a Help Centre answer: How does billing work for Enterprise Aviation",
+        "until": "2027-01-01T02:08:27.082216+05:30",
+        "url": "https://starlink.com/support/article/7deb24c2-787a-b413-e72d-8989b375f8cf"
       }
     ]
   },
@@ -56581,7 +56587,7 @@
       "e-Gazette - MHA extraordinary",
       "e-Gazette - MeitY"
     ],
-    "last_server_run": "2026-12-30T20:16:27.664807+00:00",
+    "last_server_run": "2026-12-30T20:31:56.182603+00:00",
     "pages": {
       "https://www.enforcementdirectorate.gov.in/performance/performance-summary/": {
         "checked": "2026-12-30T19:50:12.349491+00:00",
@@ -56729,10 +56735,6 @@
       }
     },
     "scanned": [
-      "CG-DL-E-12122026-278674",
-      "CG-DL-E-12122026-278675",
-      "CG-DL-E-12122026-278676",
-      "CG-DL-E-12122026-278677",
       "CG-DL-E-12122026-278678",
       "CG-DL-E-12122026-278679",
       "CG-DL-E-12122026-278680",
@@ -57981,6 +57983,9 @@
       "CG-DL-E-31122026-279177",
       "CG-DL-E-31122026-279178",
       "CG-DL-E-31122026-279181",
+      "CG-DL-E-31122026-279187",
+      "CG-DL-E-31122026-279188",
+      "CG-DL-E-31122026-279189",
       "CG-GJ-E-03112026-277626",
       "CG-GJ-E-17092026-276304",
       "CG-GO-E-29122026-279159",
@@ -58232,6 +58237,7 @@
       "CG-MH-E-31122026-279180",
       "CG-MH-E-31122026-279183",
       "CG-MH-E-31122026-279184",
+      "CG-MH-E-31122026-279185",
       "CG-MP-E-01122026-278339",
       "CG-MP-E-02122026-278357",
       "CG-MP-E-02122026-278358",
@@ -60332,7 +60338,9 @@
       "gazette:CG-DL-E-31122026-279176|GAZETTE_MAIL_TO",
       "gazette:CG-DL-E-31122026-279176|MHA_FINANCE_MAIL_TO",
       "gazette:CG-DL-E-31122026-279181|GAZETTE_MAIL_TO",
-      "gazette:CG-DL-E-31122026-279181|MHA_FINANCE_MAIL_TO"
+      "gazette:CG-DL-E-31122026-279181|MHA_FINANCE_MAIL_TO",
+      "gazette:CG-DL-E-31122026-279189|GAZETTE_MAIL_TO",
+      "gazette:CG-DL-E-31122026-279189|MHA_FINANCE_MAIL_TO"
     ]
   },
   "x_test": {
@@ -72046,7 +72054,7 @@
     ],
     "gazette_scanned": [],
     "health": {},
-    "last_run": "2026-12-30T20:20:18.053884+00:00",
+    "last_run": "2026-12-30T20:36:47.938175+00:00",
     "seen": [
       "x:2137140373902467336",
       "x:2137140505381400954",
