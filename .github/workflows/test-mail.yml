@@ -1,0 +1,33 @@
+name: Test mail to one list
+
+# Started by hand, after a new gazette list is added: one test email to that list and nobody else.
+on:
+  workflow_dispatch:
+    inputs:
+      list:
+        description: "Which list?"
+        type: choice
+        options:
+          - HEALTH_GAZETTE_MAIL_TO
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: pip install --quiet --require-hashes --only-binary :all: -r requirements.lock
+      - env:
+          GMAIL_USER: ${{ secrets.GMAIL_USER }}
+          GMAIL_APP_PASSWORD: ${{ secrets.GMAIL_APP_PASSWORD }}
+          HEALTH_GAZETTE_MAIL_TO: ${{ secrets.HEALTH_GAZETTE_MAIL_TO }}
+          LIST: ${{ inputs.list }}
+        run: python -m tracker.watch --test-list "$LIST"

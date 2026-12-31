@@ -1356,13 +1356,54 @@ def test_email() -> int:
     return 0
 
 
+def test_list(recipient: str) -> int:
+    """One test email to ONE list (a "mail_to" name), for a list that has just been added.
+
+    It names whose gazettes the list gets and shows up to three that are on the site now, so the
+    person sees what a real alert looks like. Nothing is remembered.
+    """
+    uploads = [e for e in (yaml.safe_load(WATCHLIST.read_text()) or {}).get("watch", {}).get("uploads") or []
+               if e.get("mail_to") == recipient and e.get("category")]
+    if not uploads or recipient == RECIPIENT_ENV:
+        print(f"No gazette list goes to {recipient}.")
+        return 1
+    names = [n for e in uploads for n in (e.get("ministries") or [e.get("ministry")]) if n]
+    examples = []
+    try:
+        for entry in uploads:
+            matched = _egazette(entry, set())
+            print(f"  {entry['name']}: {len(matched)} on the site now ({', '.join(i.key.split('|')[0][8:] for i in matched)})")
+            examples.extend(matched)
+    except Exception as exc:                                      # noqa: BLE001
+        print(f"  (the gazette site did not answer, so no examples: {str(exc)[:80]})")
+    examples = examples[:3]
+    item = Item(
+        key="gazette:TEST",
+        source="Test",
+        title="This is a test mail. Gazette alerts to this address are working.",
+        detail=("New extraordinary gazettes from these will come here as they are published: "
+                + "; ".join(names) + "."
+                + (" Recent ones are shown below as examples." if examples else "")),
+        url="https://egazette.gov.in/",
+        mail_to=recipient,
+    )
+    name = next((e["mail_name"] for e in uploads if e.get("mail_name")), "Gazette Alerts")
+    _, body = build_email([item] + examples, name=name)
+    email_out.send(f"Test: {name}", body, recipient_env=recipient, sender_name=name)
+    return 0
+
+
 def main() -> int:
     parser = argparse.ArgumentParser()
     parser.add_argument("--dry-run", action="store_true",
                         help="report what would be sent, send nothing, remember nothing")
     parser.add_argument("--test-email", action="store_true",
                         help="send one test email and stop, to check the settings")
+    parser.add_argument("--test-list", metavar="NAME",
+                        help="send one test email to this gazette list only and stop")
     args = parser.parse_args()
+    if args.test_list:
+        return test_list(args.test_list)
     if args.test_email:
         return test_email()
     return run(dry_run=args.dry_run)

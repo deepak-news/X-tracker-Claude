@@ -656,6 +656,18 @@ watch:
       mail_to: HEALTH_GAZETTE_MAIL_TO
       mail_name: "Health Ministry Gazettes"
 
+    # Four health bodies that publish under their own names, for the same person. A block of its
+    # own so its first run notes what is already listed instead of mailing it.
+    - name: e-Gazette - Health bodies
+      category: 6
+      ministries:
+        - "Food Safety and Standards Authority of India"
+        - "National Medical Commission"
+        - "Pharmacy Council of India"
+        - "Indian Nursing Council"
+      mail_to: HEALTH_GAZETTE_MAIL_TO
+      mail_name: "Health Ministry Gazettes"
+
     # ---------------------------------------------------------------
     #  CBI FIRs -- every FIR the CBI registers, as it is published.
     #  Read only from the Mac, like DoPT: the CBI site refuses GitHub.
