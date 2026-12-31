@@ -1,6 +1,6 @@
 {
   "ai_last_fail": "2026-12-30T09:19:26.990855+00:00",
-  "ai_last_ok": "2026-12-31T18:40:48.752827+00:00",
+  "ai_last_ok": "2026-12-31T18:53:13.814408+00:00",
   "alerted": [
     {
       "at": "2026-12-22T01:31:48.911305+00:00",
@@ -7585,75 +7585,6 @@
   ],
   "bureau": {
     "alerted": [
-      {
-        "at": "2026-12-18T14:48:57.584482+00:00",
-        "handle": "MEA press releases",
-        "headline": "India and Nepal hold seventeenth bilateral consultative group meeting on security issues in Kathmandu",
-        "tier": 1,
-        "url": "https://www.mea.gov.in/press-releases?dtl/42090/Seventeenth_Meeting_of_the_IndiaNepal_Bilateral_Consultative_Group_on_Security_Issues_December_1718_2026",
-        "words": [
-          "2026",
-          "bilater",
-          "bilateral",
-          "consultative",
-          "december",
-          "group",
-          "issues",
-          "mea",
-          "meeting",
-          "nepal",
-          "press",
-          "releases",
-          "security",
-          "seventeenth"
-        ]
-      },
-      {
-        "at": "2026-12-18T15:35:30.259533+00:00",
-        "handle": "PIB Ministry of Finance",
-        "headline": "DGGI Coimbatore seizes 115 tons of subsidised urea diverted for cattle feed",
-        "tier": 1,
-        "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2351683",
-        "words": [
-          "115",
-          "agricultural",
-          "agu",
-          "cattle",
-          "coimbatore",
-          "crack",
-          "dggi",
-          "diversion",
-          "feed",
-          "finance",
-          "grade",
-          "major",
-          "manufacturers",
-          "ministry"
-        ]
-      },
-      {
-        "at": "2026-12-18T15:35:30.259533+00:00",
-        "handle": "PIB Ministry of Finance",
-        "headline": "DRI seizes 67,000 kg of subsidised urea in Mizoram intended for illegal export",
-        "tier": 1,
-        "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2351682",
-        "words": [
-          "000",
-          "diversion",
-          "dri",
-          "export",
-          "finance",
-          "ministry",
-          "mizoram",
-          "myanmar",
-          "nearly",
-          "seizes",
-          "subsidised",
-          "suspected",
-          "unauthorised",
-          "urea"
-        ]
-      },
       {
         "at": "2026-12-18T15:50:22.613153+00:00",
         "handle": "PIB Ministry of Finance",
@@ -16170,13 +16101,79 @@
           "services",
           "territory"
         ]
+      },
+      {
+        "at": "2026-12-31T18:53:15.902339+00:00",
+        "handle": "Gazette Ministry of Law and Justice",
+        "headline": "Government notifies National Anti Doping Amendment Act 2026 following parliamentary approval",
+        "tier": 1,
+        "url": "https://egazette.gov.in/WriteReadData/2027/279235.pdf",
+        "words": [
+          "2026",
+          "act",
+          "amendment",
+          "anti",
+          "dec",
+          "department",
+          "doping",
+          "extraordinary",
+          "gazette",
+          "issued",
+          "justice",
+          "law",
+          "legislative",
+          "ministry"
+        ]
+      },
+      {
+        "at": "2026-12-31T18:53:15.902339+00:00",
+        "handle": "Gazette Lok Sabha Secretariat",
+        "headline": "Lok Sabha Secretariat issues notification for prorogation of the lower house",
+        "tier": 1,
+        "url": "https://egazette.gov.in/WriteReadData/2027/279234.pdf",
+        "words": [
+          "01012027",
+          "2026",
+          "2027",
+          "279234",
+          "dec",
+          "extraordinary",
+          "gazette",
+          "house",
+          "issued",
+          "jan",
+          "lok",
+          "part",
+          "prorogation",
+          "published"
+        ]
+      },
+      {
+        "at": "2026-12-31T18:53:15.902339+00:00",
+        "handle": "Gazette Ministry of Law and Justice",
+        "headline": "Government notifies Central Goods and Services Tax Amendment Act following parliamentary passage",
+        "tier": 1,
+        "url": "https://egazette.gov.in/WriteReadData/2027/279233.pdf",
+        "words": [
+          "2026",
+          "act",
+          "amendment",
+          "central",
+          "department",
+          "extraordinary",
+          "gazette",
+          "goods",
+          "issu",
+          "justice",
+          "law",
+          "legislative",
+          "ministry",
+          "part"
+        ]
       }
     ],
-    "gazette_mark": 279230,
+    "gazette_mark": 279235,
     "gazette_scanned": [
-      "CG-WB-E-14102026-277135",
-      "CG-WB-E-14102026-277136",
-      "CG-MH-E-14102026-277147",
       "CG-DL-E-14102026-277144",
       "CG-DL-E-14102026-277153",
       "CG-AP-E-14102026-277145",
@@ -18173,7 +18170,10 @@
       "CG-DL-E-31122026-279224",
       "CG-DL-E-31122026-279226",
       "CG-DL-E-31122026-279230",
-      "SG-DL-E-31122026-279221"
+      "SG-DL-E-31122026-279221",
+      "CG-DL-E-01012027-279233",
+      "CG-DL-E-01012027-279234",
+      "CG-DL-E-01012027-279235"
     ],
     "health": {
       "down": {
@@ -18182,13 +18182,9 @@
       },
       "warned": "2026-12-31T05:36:04.890217+00:00"
     },
-    "last_run": "2026-12-31T18:39:14.667296+00:00",
+    "last_run": "2026-12-31T18:53:15.905282+00:00",
     "pib_mark": 2357993,
     "seen": [
-      "gazette:CG-TL-E-15122026-278811",
-      "gazette:CG-DL-E-15122026-278810",
-      "gazette:CG-DL-E-15122026-278809",
-      "gazette:CG-TL-E-15122026-278812",
       "gazette:SG-DL-E-15122026-278817",
       "gazette:SG-DL-E-15122026-278813",
       "watch:meeting:RS|2433",
@@ -20653,9 +20649,9 @@
       "watch:meeting:LS|22815",
       "gazette:CG-DL-E-31122026-279190",
       "gazette:CG-DL-E-31122026-279191",
+      "gazette:CG-DL-E-31122026-279192",
       "gazette:SG-DL-E-31122026-279194",
       "gazette:CG-DL-E-31122026-279195",
-      "gazette:CG-DL-E-31122026-279192",
       "gazette:CG-MH-E-31122026-279193",
       "gazette:CG-DL-E-31122026-279196",
       "gazette:CG-DL-E-31122026-279200",
@@ -21184,11 +21180,15 @@
       "gazette:CG-DL-E-31122026-279230",
       "gazette:CG-DL-E-31122026-279226",
       "gazette:CG-DL-E-31122026-279224",
-      "gazette:SG-DL-E-31122026-279221"
+      "gazette:SG-DL-E-31122026-279221",
+      "gazette:CG-DL-E-01012027-279233",
+      "gazette:CG-DL-E-01012027-279234",
+      "gazette:CG-DL-E-01012027-279235",
+      "site:ai:UN News|https://news.un.org/feed/view/en/story/2026/12/1169096"
     ],
     "source_failures": {
       "CERT-In": {
-        "count": 1
+        "count": 2
       },
       "State: Telangana": {
         "count": 16,
@@ -21288,8 +21288,6 @@
     "nano-banana-pro-preview": "2026-12-08T05:20:02.404319+00:00"
   },
   "handled": [
-    "1797917354272",
-    "1797918018292",
     "1797935580485",
     "1797951437705",
     "1797962382020",
@@ -25692,8 +25690,6 @@
     "1798713413027",
     "1798652775488",
     "1798653623395",
-    "1798661490910",
-    "1798677754220",
     "1798693920663",
     "1798701136947",
     "1798701723023",
@@ -25715,19 +25711,17 @@
     "1797552000533",
     "1797811200288",
     "1798675236326",
-    "1798709334671",
-    "1798714656819",
-    "1798714663062",
-    "1798715711890",
-    "1798716736612",
-    "1798717902542",
-    "1798719588092",
-    "1798719592426",
-    "1798719595898",
-    "1798719598724",
-    "1798720118530",
-    "1798720122819",
     "1798740111265",
+    "1798655709884",
+    "1798687712761",
+    "1798692052612",
+    "1798694823971",
+    "1798710735273",
+    "1798712700511",
+    "1798719180032",
+    "1798719299170",
+    "1798722797336",
+    "1798733760724",
     "1752163200631",
     "1752580800211",
     "1752753600530",
@@ -26907,8 +26901,8 @@
     "1798628823448",
     "1798639301240",
     "1798648922354",
-    "1798655709884",
     "1798659748198",
+    "1798661490910",
     "1798664611389",
     "1798664760534",
     "1798666440891",
@@ -26918,6 +26912,7 @@
     "1798674623204",
     "1798675200374",
     "1798677000120",
+    "1798677754220",
     "1798678620933",
     "1798681113910",
     "1798681180379",
@@ -26942,7 +26937,6 @@
     "1798687473110",
     "1798687490017",
     "1798687712151",
-    "1798687712761",
     "1798687860957",
     "1798688220790",
     "1798688947323",
@@ -26956,7 +26950,6 @@
     "1798691264606",
     "1798691314774",
     "1798691773054",
-    "1798692052612",
     "1798692078080",
     "1798692273477",
     "1798692462054",
@@ -26967,7 +26960,6 @@
     "1798694007943",
     "1798694163242",
     "1798694290410",
-    "1798694823971",
     "1798695065990",
     "1798695142206",
     "1798696037013",
@@ -27033,6 +27025,7 @@
     "1798709112451",
     "1798709208689",
     "1798709333082",
+    "1798709334671",
     "1798709454479",
     "1798709760493",
     "1798709767799",
@@ -27045,7 +27038,6 @@
     "1798710248594",
     "1798710331005",
     "1798710544940",
-    "1798710735273",
     "1798710780221",
     "1798710814245",
     "1798710934803",
@@ -27054,7 +27046,6 @@
     "1798711903585",
     "1798712129479",
     "1798712340269",
-    "1798712700511",
     "1798712823538",
     "1798712835797",
     "1798713000368",
@@ -27066,6 +27057,8 @@
     "1798713423635",
     "1798713448034",
     "1798713944708",
+    "1798714656819",
+    "1798714663062",
     "1798714765632",
     "1798714837983",
     "1798714953640",
@@ -27073,9 +27066,11 @@
     "1798715409069",
     "1798715662703",
     "1798715701028",
+    "1798715711890",
     "1798716313911",
     "1798716540526",
     "1798716603211",
+    "1798716736612",
     "1798716748211",
     "1798716795925",
     "1798717075579",
@@ -27083,24 +27078,28 @@
     "1798717193393",
     "1798717390950",
     "1798717400048",
+    "1798717902542",
     "1798718132584",
     "1798718411572",
     "1798718505235",
     "1798718608997",
-    "1798719180032",
     "1798719239716",
-    "1798719299170",
     "1798719551292",
+    "1798719588092",
+    "1798719592426",
+    "1798719595898",
+    "1798719598724",
     "1798719750796",
     "1798719816504",
     "1798720007738",
+    "1798720118530",
+    "1798720122819",
     "1798720530286",
     "1798720540855",
     "1798721004989",
     "1798721692687",
     "1798721866443",
     "1798721910964",
-    "1798722797336",
     "1798722823182",
     "1798723315412",
     "1798723453510",
@@ -27126,7 +27125,6 @@
     "1798731739451",
     "1798731848958",
     "1798733520112",
-    "1798733760724",
     "1798733827231",
     "1798734040820",
     "1798734786571",
@@ -27144,6 +27142,8 @@
     "1798740145265",
     "1798740180654",
     "1798740640476",
+    "1798741675970",
+    "1798741711465",
     "2344201",
     "2344284",
     "2344307",
@@ -27290,51 +27290,9 @@
     "2357790"
   ],
   "last_digest_hour": "2027-01-01T00",
-  "last_success": "2026-12-31T18:31:48.938276+00:00",
+  "last_success": "2026-12-31T18:46:22.530414+00:00",
   "national": {
     "alerted": [
-      {
-        "at": "2026-12-10T17:07:32.269609+00:00",
-        "handle": "Gazette Ministry of Home Affairs",
-        "headline": "Government sets up tribunal to adjudicate ban on Islamic Research Foundation",
-        "tier": 1,
-        "url": "https://egazette.gov.in/WriteReadData/2026/278600.pdf",
-        "words": [
-          "affairs",
-          "appointment",
-          "ctcr",
-          "division",
-          "extraordinary",
-          "gazette",
-          "home",
-          "irf",
-          "matter",
-          "ministry",
-          "notification",
-          "part",
-          "publication",
-          "regarding"
-        ]
-      },
-      {
-        "at": "2026-12-10T17:19:06.456938+00:00",
-        "handle": "PIB Ministry of Communications",
-        "headline": "Messaging apps must implement SIM binding to combat cyber fraud",
-        "tier": 1,
-        "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2348099",
-        "words": [
-          "app",
-          "binding",
-          "communications",
-          "ensure",
-          "graded",
-          "implementation",
-          "messaging",
-          "ministry",
-          "providers",
-          "sim"
-        ]
-      },
       {
         "at": "2026-12-10T20:50:22.358238+00:00",
         "handle": "MEA press releases",
@@ -35995,13 +35953,56 @@
           "services",
           "territory"
         ]
+      },
+      {
+        "at": "2026-12-31T18:52:08.787498+00:00",
+        "handle": "Gazette Ministry of Law and Justice",
+        "headline": "National Anti-Doping Amendment Act comes into force following presidential assent",
+        "tier": 1,
+        "url": "https://egazette.gov.in/WriteReadData/2027/279235.pdf",
+        "words": [
+          "2026",
+          "act",
+          "amendment",
+          "anti",
+          "dec",
+          "department",
+          "doping",
+          "extraordinary",
+          "gazette",
+          "issued",
+          "justice",
+          "law",
+          "legislative",
+          "ministry"
+        ]
+      },
+      {
+        "at": "2026-12-31T18:52:08.787498+00:00",
+        "handle": "Gazette Ministry of Law and Justice",
+        "headline": "Government notifies Central Goods and Services Tax Amendment Act for implementation",
+        "tier": 1,
+        "url": "https://egazette.gov.in/WriteReadData/2027/279233.pdf",
+        "words": [
+          "2026",
+          "act",
+          "amendment",
+          "central",
+          "department",
+          "extraordinary",
+          "gazette",
+          "goods",
+          "issu",
+          "justice",
+          "law",
+          "legislative",
+          "ministry",
+          "part"
+        ]
       }
     ],
-    "gazette_mark": 279230,
+    "gazette_mark": 279235,
     "gazette_scanned": [
-      "CG-WB-E-14102026-277135",
-      "CG-WB-E-14102026-277136",
-      "CG-MH-E-14102026-277147",
       "CG-DL-E-14102026-277144",
       "CG-DL-E-14102026-277153",
       "CG-AP-E-14102026-277145",
@@ -37998,7 +37999,10 @@
       "CG-DL-E-31122026-279224",
       "CG-DL-E-31122026-279226",
       "CG-DL-E-31122026-279230",
-      "SG-DL-E-31122026-279221"
+      "SG-DL-E-31122026-279221",
+      "CG-DL-E-01012027-279233",
+      "CG-DL-E-01012027-279234",
+      "CG-DL-E-01012027-279235"
     ],
     "health": {
       "down": {
@@ -38008,23 +38012,9 @@
       },
       "warned": "2026-12-31T05:35:35.790600+00:00"
     },
-    "last_run": "2026-12-31T18:37:46.432492+00:00",
+    "last_run": "2026-12-31T18:52:08.789859+00:00",
     "pib_mark": 2357993,
     "seen": [
-      "quake:ncs:ZWNhVFRxZThMZWJQZkRmdW1UY0FhQT09",
-      "feed:https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64210",
-      "feed:https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64211",
-      "gazette:SG-DL-E-15122026-278819",
-      "gazette:CG-AP-E-16122026-278793",
-      "gazette:CG-OR-E-16122026-278794",
-      "feed:http://www.presidentofindia.gov.in/speeches/address-honble-president-india-smt-droupadi-murmu-valedictory-ceremony-golden-jubilee",
-      "page:https://irdai.gov.in/documents/37343/366347/Press+Release+-+Second+day+-+21st+Annual+Meeting+and+Conference+of+the+Asian+Forum+of+Insurance+Regulators+%28AFIR%29.pdf/9819dbbd-8720-267f-2edc-3295699e5f86",
-      "page:https://irdai.gov.in/documents/37343/366347/Press+Release+-+Orders+in+the+matter+of+Ms+India+First+Life+Insurance+Company+Ltd.+and+Ms+HDFC+Sales+Private+Limited.pdf/9fefb510-0276-65f2-8e8a-c7c056bb70e9",
-      "feed:https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64212",
-      "feed:https://www.sebi.gov.in/enforcement/orders/dec-2026/appeal-no-7182-of-2026-filed-by-surajit-rout_106227.html",
-      "feed:https://www.sebi.gov.in/enforcement/orders/dec-2026/appeal-no-7183-of-2026-filed-by-sristi-nimodia_106228.html",
-      "feed:https://www.sebi.gov.in/enforcement/orders/dec-2026/appeal-no-7184-of-2026-filed-by-sahundala_106229.html",
-      "feed:https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64213",
       "page:https://www.pmindia.gov.in/en/news_updates/pm-and-european-commission-president-h-e-ursula-von-der-leyen-participated-in-the-india-eu-business-roundtable-in-brussels",
       "feed:https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64214",
       "feed:https://www.sebi.gov.in/enforcement/orders/dec-2026/final-order-in-respect-of-oro-financial-consultants-private-limited_106253.html",
@@ -40432,10 +40422,20 @@
       "watch:meeting:LS|22815",
       "gazette:CG-DL-E-31122026-279190",
       "gazette:CG-DL-E-31122026-279191",
+      "gazette:CG-DL-E-31122026-279192",
+      "feed:http://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13819&Mode=0",
+      "feed:http://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13815&Mode=0",
+      "feed:http://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13818&Mode=0",
+      "feed:http://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13810&Mode=0",
+      "feed:http://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13816&Mode=0",
+      "feed:http://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13812&Mode=0",
+      "feed:http://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13813&Mode=0",
+      "feed:http://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13817&Mode=0",
+      "feed:http://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13811&Mode=0",
+      "feed:http://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13814&Mode=0",
       "gazette:CG-MH-E-31122026-279193",
       "gazette:SG-DL-E-31122026-279194",
       "gazette:CG-DL-E-31122026-279195",
-      "gazette:CG-DL-E-31122026-279192",
       "gazette:CG-DL-E-31122026-279196",
       "gazette:CG-OR-E-31122026-279197",
       "gazette:CG-DL-E-31122026-279200",
@@ -40991,17 +40991,7 @@
       "gazette:CG-DL-E-31122026-279208",
       "gazette:CG-DL-E-31122026-279213",
       "pib:2357993",
-      "feed:http://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13819&Mode=0",
-      "feed:http://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13815&Mode=0",
-      "feed:http://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13818&Mode=0",
-      "feed:http://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13810&Mode=0",
-      "feed:http://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13816&Mode=0",
-      "feed:http://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13812&Mode=0",
-      "feed:http://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13813&Mode=0",
-      "feed:http://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13817&Mode=0",
-      "feed:http://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13811&Mode=0",
       "gazette:CG-DL-E-31122026-279225",
-      "feed:http://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13814&Mode=0",
       "gazette:CG-DL-E-31122026-279223",
       "gazette:CG-DL-E-31122026-279229",
       "gazette:CG-DL-E-31122026-279227",
@@ -41010,15 +41000,29 @@
       "gazette:CG-DL-E-31122026-279230",
       "gazette:SG-DL-E-31122026-279221",
       "gazette:CG-DL-E-31122026-279226",
-      "gazette:CG-DL-E-31122026-279224"
+      "gazette:CG-DL-E-31122026-279224",
+      "feed:https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13749&Mode=0",
+      "feed:https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13750&Mode=0",
+      "gazette:CG-DL-E-01012027-279235",
+      "feed:https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13754&Mode=0",
+      "gazette:CG-DL-E-01012027-279233",
+      "site:ai:UN News|https://news.un.org/feed/view/en/story/2026/12/1169096",
+      "feed:https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13752&Mode=0",
+      "feed:https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13753&Mode=0",
+      "feed:https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13751&Mode=0",
+      "feed:https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13748&Mode=0",
+      "feed:https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13747&Mode=0",
+      "feed:https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13755&Mode=0",
+      "feed:https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13756&Mode=0",
+      "gazette:CG-DL-E-01012027-279234"
     ],
     "source_failures": {
       "CERT-In": {
-        "count": 1
+        "count": 2
       },
       "NPCI": {
-        "count": 4,
-        "until": "2026-12-31T18:49:49.041742+00:00"
+        "count": 5,
+        "until": "2027-01-01T00:51:12.743138+00:00"
       },
       "State: Telangana": {
         "count": 16,
@@ -41082,7 +41086,26 @@
       "site: WTO"
     ]
   },
-  "news_queue": [],
+  "news_queue": [
+    {
+      "headline": "Paytm Payments Bank Atal Pension Yojana registration cancelled",
+      "post": {
+        "created_at": "2026-12-31T18:27:55+00:00",
+        "handle": "News: India fintech",
+        "id": "1798741675970",
+        "is_reply": false,
+        "is_repost": false,
+        "likes": 0,
+        "origin": "Mint",
+        "reposts": 0,
+        "text": "Paytm Payments Bank's Atal Pension Yojana registration cancelled: What existing subscribers should know",
+        "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQWE9GN1BRQndUYVNUNkZQSEVYdmJpMEVNdUVNXzlfdVR3YVpXNGxUUHR0UkItOS1FNzZRY1d2dG5ueEVTeG5Zc0NFNTY4SjBwb1VFNklmM01OQjRhV2FMT2xlUHl5WGJWb2lkX0RaVnpvQ3lvbUgtSThaT0lxUGRNZ29HX3FacnFvMnRNTm51WlFxQkxJZG1WX0VzUE1pdWpXVjZ0bHVBYndFSDN5NUlIZmlMZW1QQW5MR083by01RFFERjJsZlpmQkR5X2xrZklidTRCNmlXM2ZBTk9SZzNRdWMxUFdxQTDSAewBQVVfeXFMUFk2ZVFqcDVVY2ZXcUlKUkstcFh1aWc5M0E0VmRnSHhvc3I2N0VndlV2eTZrTnlYaFROUDROMmdtTmpvRnYwaG0zOF9FbHA4NTQwTVpCYkpjWkJicXNQRFprR25hZFoydDJHQWtDMUtKTWhjUVQ2SEJpZ3Uwd0pkczQ5a2lWczZfRG52TVJObkpraGREUk1CZWxjZTBYQ2V1MEROUUFYRjNoTWVvclZZdHBLSFAtcGpnTGtwekpHeTdETDl3NXF0NXc1VXdIRGlLcWdYemotbGdQUy1qbktXOTFfdEFyMFRXdjY3RGY?oc=5"
+      },
+      "queued_at": "2026-12-31T18:46:22.461369+00:00",
+      "score": 7.0,
+      "why": "Cancellation of pension registration by a major payments bank is a significant regulatory development."
+    }
+  ],
   "page_links": {
     "Airtel": {
       "https://www.airtel.in/press-release/01-2016/airtel-expands-its-4g-footprint-across-15-towns-in-punjab-for-mobile-customers": "2026-09-17T07:46:50.716356+00:00",
@@ -42380,21 +42403,21 @@
     "microsoft service status": 1797260489873,
     "mistral ai": 1797940842600,
     "naukri": 1798017000592,
-    "news: big tech platforms": 1798740640476,
+    "news: big tech platforms": 1798741711465,
     "news: consumer internet india": 1798735887784,
     "news: global ai": 1798734040820,
     "news: global chips": 1798740180654,
     "news: global it services": 1798720540855,
     "news: india ai deeptech": 1798729264570,
     "news: india edtech gaming": 1798722797336,
-    "news: india fintech": 1798738604144,
+    "news: india fintech": 1798741675970,
     "news: india semiconductors": 1798728452293,
     "news: india tech policy": 1798737354871,
     "news: india telecom": 1798735620341,
     "news: indian it majors": 1798728482584,
     "news: indian it midcaps": 1798719816504,
     "news: pib releases": 1790159940641,
-    "news: tech leaders": 1798738994097,
+    "news: tech leaders": 1798741711465,
     "nvidia": 1797267657467,
     "nvidia blog": 1797526835953,
     "openai": 1797984000913,
@@ -42424,9 +42447,9 @@
     "down": {
       "Naukri": "2026-12-28T18:16:37.117721+00:00",
       "REG CERT-In": "2026-12-31T18:31:43.802345+00:00",
-      "TRAI": "2026-12-31T18:31:43.802345+00:00"
+      "REG NPCI": "2026-12-31T18:46:16.126599+00:00"
     },
-    "warned": "2026-12-30T18:31:54.878532+00:00"
+    "warned": "2026-12-31T18:46:16.126599+00:00"
   },
   "starlink_faq": {
     "articles": {
@@ -56611,7 +56634,7 @@
         ]
       }
     },
-    "at": "2027-01-01T00:10:09.351997+05:30",
+    "at": "2027-01-01T00:24:10.080974+05:30",
     "missing": {},
     "pending": [
       {
@@ -56661,7 +56684,7 @@
       "e-Gazette - MHA extraordinary",
       "e-Gazette - MeitY"
     ],
-    "last_server_run": "2026-12-31T18:31:50.085307+00:00",
+    "last_server_run": "2026-12-31T18:46:23.795635+00:00",
     "pages": {
       "https://www.enforcementdirectorate.gov.in/performance/performance-summary/": {
         "checked": "2026-12-31T12:19:54.999348+00:00",
@@ -60455,7 +60478,13 @@
       "gazette:CG-DL-E-31122026-279226|GAZETTE_MAIL_TO",
       "gazette:CG-DL-E-31122026-279230|GAZETTE_DESKS:law",
       "gazette:CG-DL-E-31122026-279226|MHA_FINANCE_MAIL_TO",
-      "gazette:CG-DL-E-31122026-279230|MHA_FINANCE_MAIL_TO"
+      "gazette:CG-DL-E-31122026-279230|MHA_FINANCE_MAIL_TO",
+      "gazette:CG-DL-E-01012027-279235|GAZETTE_MAIL_TO",
+      "gazette:CG-DL-E-01012027-279233|GAZETTE_MAIL_TO",
+      "gazette:CG-DL-E-01012027-279235|GAZETTE_DESKS:law",
+      "gazette:CG-DL-E-01012027-279233|GAZETTE_DESKS:law",
+      "gazette:CG-DL-E-01012027-279235|MHA_FINANCE_MAIL_TO",
+      "gazette:CG-DL-E-01012027-279233|MHA_FINANCE_MAIL_TO"
     ]
   },
   "x_test": {
@@ -72152,18 +72181,8 @@
     ],
     "gazette_scanned": [],
     "health": {},
-    "last_run": "2026-12-31T18:37:57.792679+00:00",
+    "last_run": "2026-12-31T18:52:20.173150+00:00",
     "seen": [
-      "x:2137450488127959524",
-      "x:2137450505597268131",
-      "x:2137450605421728009",
-      "x:2137450770232709184",
-      "x:2137450930383823243",
-      "x:2137451065792688323",
-      "x:2137451176811720747",
-      "x:2137451195447087225",
-      "x:2137451384387838055",
-      "x:2137451580270199015",
       "x:2137451703054250486",
       "x:2137451932180435205",
       "x:2137452175127146968",
@@ -75153,7 +75172,17 @@
       "x:2138704490538627189",
       "x:2138704635661795504",
       "x:2138704671682478247",
-      "x:2138704893057941784"
+      "x:2138704893057941784",
+      "x:2138705168392962233",
+      "x:2138705517648478339",
+      "x:2138705673081037106",
+      "x:2138706078687002971",
+      "x:2138706564207006068",
+      "x:2138706744419484102",
+      "x:2138706840821338237",
+      "x:2138707133533499839",
+      "x:2138707519782699151",
+      "x:2138707764281262520"
     ],
     "source_failures": {},
     "sources": []
