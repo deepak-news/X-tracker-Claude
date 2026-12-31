@@ -1,86 +1,7 @@
 {
   "ai_last_fail": "2026-12-30T09:19:26.990855+00:00",
-  "ai_last_ok": "2026-12-31T05:20:38.119699+00:00",
+  "ai_last_ok": "2026-12-31T05:38:39.982698+00:00",
   "alerted": [
-    {
-      "at": "2026-12-21T14:32:22.757685+00:00",
-      "handle": "News: Global chips",
-      "headline": "Nvidia board under fire as investors demand power to sack directors amid scandal",
-      "tier": 0,
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNUHdSWDF0X2w2S1R3MDB4Wm1mYVJnd3VIcWdWUV9qWW13UUxpSzlZekp5bk9ZVjlKM0doeGtGd05qcm9vUEpPNXE1NjMwTWoyeDV0VWNaQU03c2d2MGRESHYwdUFxX0tVTml6OWI2NzJqTkMzekkyZ3F4S3A3SklXcUl1Q3RJQnJWVU9zVGRJZ01UV0Z4dTRzaXZiV0hzM3NiTGI1MTN5SkdiWl96TGR4d1FudlFSYjBUeHV5c2x3dEplWmFQaVJRLVp4cVhuRTDSAdQBQVVfeXFMTjlfWXhzLW1tcElFeThSUEpTUDVyeWd1TWc2ZGhuUGFscHVkdGd3OUJ6RHl0bGdJc1FoMC1MZE5pY24wS3JnRnhzQ2laVEtNaHhULS1fQnNTVWp4b0pOUlhJaDBfeFJTTk5lOXdJMC1MOG5wQkIxTGZXRVBYMGN5UGJ2c0JFY1RxVlRHNDhSRDNkS1dnNnYwUWFFYk9MY0pnZlVNYTFFZjBJc2JkcEZhMXZuN3ZpYnltUG15YUc5UUxvNVVuOC1zQnJSNm1hUFdBR0I4Ujc?oc=5",
-      "words": [
-        "board",
-        "demand",
-        "directors",
-        "fire",
-        "investors",
-        "nvidia",
-        "power",
-        "sack",
-        "scandal",
-        "under"
-      ]
-    },
-    {
-      "at": "2026-12-21T14:32:22.757685+00:00",
-      "handle": "News: Global AI",
-      "headline": "Anthropic shares turn volatile ahead of Nasdaq 100 inclusion, fall 2% in premarket but remain up 87% from IPO",
-      "tier": 0,
-      "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxOcVlRQU5aMXd3ZDhhMGdReWFaS1pyekVGTGp1NjllWU80bVV0a2NLRzdKcDlaQVlRdU9fNlVoYVY5d1pvNVZVaEduamFtbDl6ZUYxM2hZS3FLRHR1SkliM1BtVi14N3p2RXdsUDNod1JTQXVWdEJFTHV0amNQZHdrYVNnaXg0MHdESFUzZDVvemhFLTUtRWI5bURJTVZVUmRTUzNXVDBBS1M2R2c0OG1tZFBmSERuTmlmX05qbmgxemlkSzdwYnRJNUJpNS1OUHZfWU10UmRKZ0dvR2xlLUFGZjJ5a01xN3F4LTBjT2xvcV9SVFVnN0Z6YnlJVlpyNHh3ekNfaktuY9IBjAJBVV95cUxNTDhoWW5obXB2SkVIYnhHRy1sQU5KRUcxMjZsRENOZ1JUNURwMWlWaU5iM0tySVE1WjF4STFvTUdrWUVwWlFRZGZpTGRvUWZNeXp6ek1vaDZyQWNMYXYzUlR2RmtnNWpzYmpnNXYyZ25idlRrWVU5d2NrbTc3OEZCTnhDdHp2eXkwWjlPelpPRlREbzR3NEF0Qy1yeVpUOVlZcU1jM0lsSUwtVXFtRnloNnByemIxQWJlQUR4bkdFdGliOHZVMDlZdHJ4a1lFNUpPZHJ3TmZfQXJVSkduLVhfbG0zOUhqVy0ybEZRNll1VjlvVTduOTE4aFptNEdZc2QzSlV2TnU4SlZnakNs?oc=5",
-      "words": [
-        "100",
-        "ahead",
-        "anthropic",
-        "fall",
-        "inclusion",
-        "ipo",
-        "nasdaq",
-        "premarket",
-        "remain",
-        "turn",
-        "volatile"
-      ]
-    },
-    {
-      "at": "2026-12-21T15:31:49.083430+00:00",
-      "handle": "News: Consumer internet India",
-      "headline": "Swiggy reveals India's 2026 food cravings and spending trends",
-      "tier": 0,
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQOGhuc1llcTIyV3ZXZGU4V3ZhaEhRQU1ldmpGZmlTTjRySmx1TFk2enU1U3Juanhma3h5VmFuSjY5WG1rUkEyYkduYkFxNFBhUVJRWkt5TG5qVnFCOTNaVHZNRkppR3h1dzVweER4d0ptcVlWa3pCb2UwX3V3REZ0d1haTTItOGd2ajR5WGNVX2tfN0gzdTJSOXJoQ0N4UWYxNzJRbVhQY1FyYWt1cUJVUjBnVXlQWWZ4SkE3MUxCY3B5ZnFM0gHKAUFVX3lxTE15UjhEMnpUQVZRVTJIMmhNRWVBMnBsYVZGU0kxbTUxYnpPVFdyNmhLTllXdWR6QUxqcm5FOEQ3QUNYaEtkVEFlVjdyVHlkNTlhOGZFRWdDYmxPYVNudkR6VTBsQnp2MVpySUx3Vk1qQUViRTVHWDB1bmtXT1N0SENVV2F5NWQ1VzEtbDhMWHhzVTN5bWNqRDFtcWFGWDZ6M3ZvWktONzdGZDhpa3N6bmU3akdyeV9NVTZlcW93RG5FMW5jck9KUHd3bmc?oc=5",
-      "words": [
-        "2026",
-        "756",
-        "biryani",
-        "cravings",
-        "every",
-        "food",
-        "reveals",
-        "second",
-        "sweets",
-        "swiggy"
-      ]
-    },
-    {
-      "at": "2026-12-21T15:31:49.083430+00:00",
-      "handle": "News: Global AI",
-      "headline": "Anthropic loses about $190 billion in market value on Nasdaq-100 debut",
-      "tier": 0,
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQOTBOMTNiY3RST3lPa0dOd2kxWk1OMUdzQjk5UndTcExPZU9MYXJJSk1FUjM4SnBqdTByTGg1ZDZtcC1SY3RSRGxKN0JLbExzNXY0YWJIVDAtbU95VmlqWHFCQzZ3ZVA4RFJ3N0pOTEtETDFJSElDWnByUG9vR29SODVLalVYSC1mOVRlb3JGdnlOam94S1NlekZ6R3hxMjJPRTI2U0x1cmlzZlVJU1HSAbYBQVVfeXFMTTROVkhZdTFJY3I0NktvSFZhSnhvWkg5VU1VWjBKdmpyUk95aU5oaG5qWFdXd2NWNXZGSHZQMEhFQktRNVY5WkhfWDJPVFNua3lpRFIwMWswS3hEM05STHVia0RwdVJRdVJ4SWpTNkVNQ0ZXcHVDbjdjQnEycGJwOXYzcVhXN1RVZnVPVGFFNmhyTndBbldSSUR0YXJlRGZKNDVrdU1tZVVMTW04U3V2bkVycVRHZkE?oc=5",
-      "words": [
-        "100",
-        "190",
-        "about",
-        "anthropic",
-        "billion",
-        "crash",
-        "day",
-        "debut",
-        "loses",
-        "market",
-        "nasdaq",
-        "value"
-      ]
-    },
     {
       "at": "2026-12-21T15:31:49.083430+00:00",
       "handle": "News: Big tech platforms",
@@ -7557,28 +7478,87 @@
         "rule",
         "won"
       ]
+    },
+    {
+      "at": "2026-12-31T05:31:46.958572+00:00",
+      "handle": "News: India telecom",
+      "headline": "Govt grants satellite communication licences to three firms without spectrum",
+      "tier": 0,
+      "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxQQVFKcllkdng2UjV0d2RUNHh2VFpWZU5kT1VtMngzeGV2OVdEOW9FZ2dlaTd3SmpnWFJiTFJGemFOUU1wenhmMVhaNWRxQ19YN1BBV1dCd2lpamhjdTBFVEhBa0J5MVRYTUxZb0JVcVdrcFNKMmt5YW83dEdCQkFNTW9vYjRDM1VhVVBPZnZ6MTlPeVhoaWJxSVR5UXR2TU5YdldWYm9BT1lWOVdpd09ha2xGQTl4ck9EUFpHU19sSzlGWkpLd2JXdmNkUk5IRFZ1bGN5aUtnWDgwRVZFWFhxdGRFeVNqMzVIRWFlQW5WZVFpakhKblZHamtPUEVVOUZHN0pmLUxoUXloUTE10gHKAUFVX3lxTE9YZXg2ZVFpV0g2VWZPcERPTTV0bDNSdnhHT2lSLTZieDJFc1RhM2RKdEZRUVpsYm50TlVmbkpYNGNjTFZTdVVIVmFZd0J3Ry15SDBCSnQySTByc3dLUHRQTjNEdU5YLVV2X2U2Z1dwdmRrdXhoa0V6LWpndG84V3d4cGpVZm5NcEI2c3l6Q0UwMlhpbG5TY3pPWXpra0lpQmpRcGVNN1NWUWlEX0VFX3dadjFlSDhNX3BkdnpEc3RFdzhzamNWZk13dnc?oc=5",
+      "words": [
+        "assigned",
+        "firms",
+        "govt",
+        "grants",
+        "licences",
+        "satcom",
+        "spectrum",
+        "yet"
+      ]
+    },
+    {
+      "at": "2026-12-31T05:31:46.958572+00:00",
+      "handle": "News: India AI deeptech",
+      "headline": "Zoho suffers data breach exposing customer contact and billing details",
+      "tier": 0,
+      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQandWQjBYQ1IxR29xLTltdEg5ZE15MlRXYVdYYjVIS0xYdXlzSDl2VG9QUjhMbmxmcGRjY0RzSGpZWGJMOTgwT1JTVTBnSHZXdjVrMS1HbGNablpuUFZrQWJhc3N2NS0zM3owQXEzOUlWZ3FiLWtvS2FWVVdGRHYyRlZTbmx5Zl9OdlgxY0VlRTg0N29UMUVNNmFuUTBIQmdKcTB4eFpJaG5aVUZtVFQ0b29yYzczMDZ4bXBtN1MxQXd3NUQ4Wm5xRlF2ZUNJMkExdjdNU0diLWNLTG9IS3ZpWC1Qc3ZteGkyTnRBcTRBRdIB9gFBVV95cUxQcWNuNk1LZUNHaHdNR1FqY3JpcUR5RnVxQUduR0VBbGFlbDh0TU02WWxnaWNIVHdaU09hamhWQVRCRk9UNERSNzFWQjA0SnM5OXV3cTlnVHN3dVc2Q0dBTEdscXBRRzV0RVpDbXNIV0R5eEZGSFdhbkNVS0pEZ2NxOW53T2ZrdTBnTGhhZTV4dGVRMzVnU0RuUFdJemJSblpYNG55UDR4czZTenFyQmJHbDVrWmo4YUdZdWNDSmFtNWsycE53WTg1bTN2X2NlQWRueGdIcEZ3Nk9KcHFSQUIxTm5scGFQY0o5c1lxRjM2c25FaHZUbEE?oc=5",
+      "words": [
+        "attack",
+        "billing",
+        "breach",
+        "contact",
+        "customer",
+        "data",
+        "details",
+        "engineering",
+        "exposed",
+        "reports",
+        "social",
+        "zoho"
+      ]
+    },
+    {
+      "at": "2026-12-31T05:31:46.958572+00:00",
+      "handle": "News: India fintech",
+      "headline": "Investment scams and UPI frauds dominate Delhi cybercrime crackdown",
+      "tier": 0,
+      "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOU1RtNi1INmJ2YTZsN2lqT1dGRTQtd2hKZlVoUDI3T3hhcnllbEhvTXNTaUxzb0hONmZHUWFaQUs1THBkdTdfVHRXdFFGalRITU5zNS1hc0pGUFNmUmZHN1R4NE44TExVX2FyVWVGaDNXREQ2Q3pwNVRNYWRtUkd1OURlQ0lqOVZlblpVdGZucWhieW5aXzRudjdjdEFyY3VxX1dROG1ua3BNcGlJVW9QY0ZsaE03RXZzMFVleDBkUmUzcVlNMjNDQ3lOTTV0bXppSUdkd3ZycHFqN3RGSDdpVmRxWjlLdlJlOHpqeFZIZUk5UXZsTWdNd1ZsWWrSAYMCQVVfeXFMUEs0SkZGMWVHcjFuQ3lXeTBXdkNGZ2pkTUpiWTlNZFpwTVBERWZSYWJoZTg1ZHBfMGtDV2dhbE5SaUdIcnhXSFVLSDVoblUwX2VkQ1NBbGdKVW5DazU2VlpqMmEzNmE1eVcwY3Y5UHNCMlRZejBWOU4zNWIyRjFJSDVVNUhtYjBQMmo2WGVLMUdqOVBFMGNoT3J2anBEQlkySGgtclZkNmI1UmZ6TWdfcmVDOGNQejMxX3NiWVI1VmFkUW14VFViTXdpY0w4QlFaV1B6NzJiLUF3dW9Lb3lMa1Boc1dlakQ1STNjd1ZRR1MtU09hY2U3aWJLSXotT1hpRFJxWQ?oc=5",
+      "words": [
+        "2026",
+        "account",
+        "arrests",
+        "crackdown",
+        "cybercrime",
+        "delhi",
+        "dominate",
+        "frauds",
+        "investment",
+        "rise",
+        "scams",
+        "takeovers",
+        "upi"
+      ]
+    },
+    {
+      "at": "2026-12-31T05:31:46.958572+00:00",
+      "handle": "News: Indian IT majors",
+      "headline": "Infosys revamps pay structure and links salary changes",
+      "tier": 0,
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPUm55RUQwdGp4SWdDYTRrblp5VnZ4VlN1cnkxYk9YdXdMaVdUNkZTWUNaVVZPVHVPMS1YVTJnQ3hNVnBqSE9uUktUZkJZMU95YVZUQjNiMlc5MHIxd2JNb2RwOG4wRWVrZnk0YnY5WGcyTTlNRU1yZGwzdkR4YWswNnJaZm1lYkJ3YlA4cF9MN1BfYjh1WktvSzZITk9tcU4tbkwxYk1Kb2hhc0xuY051bFB5cG1RU0ZNX29ERnJuWEg5MmdSNDdnVkhodXhRbHFiaFFQTtIB2gFBVV95cUxPT2h3R0ZETDd5N2JfLTJYQXRkd0FNZklfVmZmOEY5S2sxcG9TU0lkaDg5UTRlLUhENExjRExYaWw4Vy1aXzF2ckZJaGp6MFB4Z3JiS1RFVjZ5cWpTV2IzZjNWMkdRTXdOdU5Ka3JmMFVhRVdDRnAwS3c4Q3pxeWo5dFBtY2t2U09CRjdXZVo1UXN1V0xfWDlUa0VjcHV2R0hrbzRyOVJFMXdYVjd1OTV5eEdBbFEyXy1IR0kwZXlIeUs5a3h6R1gzZWF4R3JuZzJ4MkNMZFh0TUd3QQ?oc=5",
+      "words": [
+        "could",
+        "employee",
+        "impact",
+        "infosys",
+        "pay",
+        "revamps",
+        "rules",
+        "structure"
+      ]
     }
   ],
   "bureau": {
     "alerted": [
-      {
-        "at": "2026-12-17T14:49:47.647701+00:00",
-        "handle": "PIB Ministry of Finance",
-        "headline": "Finance Ministry releases framework of India's climate finance taxonomy",
-        "tier": 1,
-        "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2351143",
-        "words": [
-          "affairs",
-          "climate",
-          "department",
-          "economic",
-          "finance",
-          "framework",
-          "ministry",
-          "releases",
-          "taxonomy"
-        ]
-      },
       {
         "at": "2026-12-17T15:49:27.018019+00:00",
         "handle": "UN News",
@@ -16129,6 +16109,29 @@
           "section",
           "securities"
         ]
+      },
+      {
+        "at": "2026-12-31T05:36:10.220898+00:00",
+        "handle": "PIB Ministry of Health and Family Welfare",
+        "headline": "Health Ministry directs states and UTs to strengthen drug regulatory enforcement for Nasha Mukt Bharat",
+        "tier": 1,
+        "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2357535",
+        "words": [
+          "2029",
+          "bharat",
+          "directs",
+          "drug",
+          "enforcemen",
+          "family",
+          "health",
+          "minister",
+          "ministry",
+          "mukt",
+          "nadda",
+          "nasha",
+          "push",
+          "regulatory"
+        ]
       }
     ],
     "gazette_mark": 279196,
@@ -18138,12 +18141,11 @@
       "down": {
         "State: Telangana": "2026-12-28T05:23:03.208502+00:00"
       },
-      "warned": "2026-12-30T05:34:24.441601+00:00"
+      "warned": "2026-12-31T05:36:04.890217+00:00"
     },
-    "last_run": "2026-12-31T05:20:39.218236+00:00",
-    "pib_mark": 2357497,
+    "last_run": "2026-12-31T05:36:10.222045+00:00",
+    "pib_mark": 2357535,
     "seen": [
-      "watch:bill:160|2026|THE UNION TERRITORIES LAWS (AMENDMENT) SECOND BILL, 2026|passed-rs",
       "watch:bill:158|2026|THE CONSTITUTION (ONE HUNDRED AND THIRTY-SECOND AMENDMENT) B|assent",
       "watch:bill:160|2026|THE UNION TERRITORIES LAWS (AMENDMENT) SECOND BILL, 2026|assent",
       "watch:bill:159|2026|THE DELIMITATION (SECOND) BILL, 2026|passed-rs",
@@ -21142,7 +21144,8 @@
       "gazette:CG-DL-E-31122026-279196",
       "feed:https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64289",
       "feed:https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64290",
-      "feed:https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64291"
+      "feed:https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64291",
+      "pib:2357535"
     ],
     "source_failures": {
       "State: Telangana": {
@@ -21243,16 +21246,6 @@
     "nano-banana-pro-preview": "2026-12-08T05:20:02.404319+00:00"
   },
   "handled": [
-    "1797936469011",
-    "1797936921993",
-    "1797942840394",
-    "1797943205154",
-    "1797946138390",
-    "1797865642388",
-    "1797937830821",
-    "1797870448803",
-    "1797924062445",
-    "1797929118835",
     "1797937218100",
     "1797939608580",
     "1797940176591",
@@ -25657,7 +25650,6 @@
     "1798679579185",
     "1798684613323",
     "1798603426530",
-    "1798664611389",
     "1798604965077",
     "1798617751203",
     "1798623936672",
@@ -25671,7 +25663,6 @@
     "1798605894479",
     "1798658381612",
     "1798683611627",
-    "1798683846718",
     "1798687014323",
     "1798606030419",
     "1798606139320",
@@ -25679,13 +25670,11 @@
     "1798606380255",
     "1798606432432",
     "1798646580681",
-    "1798655709884",
     "1798661071598",
     "1798687712772",
     "1798689861102",
     "1798690709256",
     "1798607165352",
-    "1798609017524",
     "1798643160282",
     "1798654129571",
     "1798656592415",
@@ -25695,8 +25684,26 @@
     "1798684312095",
     "1798684598873",
     "1798687078254",
-    "1798688434661",
     "1798690050256",
+    "1798607808388",
+    "1798607859905",
+    "1798607933982",
+    "1798608049880",
+    "1798608180614",
+    "1798608655794",
+    "1798619700939",
+    "1798622019222",
+    "1798625460207",
+    "1798626780079",
+    "1798644445884",
+    "1798656502964",
+    "1798679158376",
+    "1798685343507",
+    "1798687217030",
+    "1798687756035",
+    "1798688434879",
+    "1798688745196",
+    "1798692895464",
     "1752163200631",
     "1752580800211",
     "1752753600530",
@@ -26888,14 +26895,9 @@
     "1798588800657",
     "1798588800662",
     "1798588800798",
-    "1798607808388",
-    "1798607859905",
-    "1798607933982",
-    "1798608049880",
-    "1798608180614",
-    "1798608655794",
     "1798608733412",
     "1798608892102",
+    "1798609017524",
     "1798609363282",
     "1798609440335",
     "1798609548897",
@@ -26930,7 +26932,6 @@
     "1798619401210",
     "1798619610176",
     "1798619640227",
-    "1798619700939",
     "1798620431957",
     "1798620437774",
     "1798620568929",
@@ -26938,7 +26939,6 @@
     "1798621145234",
     "1798621715038",
     "1798621878776",
-    "1798622019222",
     "1798622689986",
     "1798622900402",
     "1798623240493",
@@ -26949,7 +26949,6 @@
     "1798624853611",
     "1798625282923",
     "1798625426554",
-    "1798625460207",
     "1798625812900",
     "1798625820564",
     "1798626131337",
@@ -26957,7 +26956,6 @@
     "1798626480540",
     "1798626600076",
     "1798626720449",
-    "1798626780079",
     "1798626780275",
     "1798626780808",
     "1798627535298",
@@ -26992,7 +26990,6 @@
     "1798640791030",
     "1798641975501",
     "1798642200805",
-    "1798644445884",
     "1798644739961",
     "1798645122788",
     "1798645494677",
@@ -27013,7 +27010,7 @@
     "1798654140267",
     "1798654162362",
     "1798654354119",
-    "1798656502964",
+    "1798655709884",
     "1798656991698",
     "1798657440645",
     "1798658880489",
@@ -27022,6 +27019,7 @@
     "1798660116333",
     "1798660260273",
     "1798661053393",
+    "1798664611389",
     "1798664760534",
     "1798666318958",
     "1798673874580",
@@ -27036,7 +27034,6 @@
     "1798677754220",
     "1798678800763",
     "1798678975834",
-    "1798679158376",
     "1798679566556",
     "1798680257866",
     "1798680635564",
@@ -27057,6 +27054,7 @@
     "1798683694716",
     "1798683766874",
     "1798683780046",
+    "1798683846718",
     "1798683847536",
     "1798683879064",
     "1798684500761",
@@ -27065,7 +27063,6 @@
     "1798685179964",
     "1798685280748",
     "1798685285600",
-    "1798685343507",
     "1798685378668",
     "1798685586548",
     "1798686041004",
@@ -27079,13 +27076,11 @@
     "1798687079254",
     "1798687099030",
     "1798687190630",
-    "1798687217030",
     "1798687473110",
     "1798687490017",
-    "1798687756035",
+    "1798687712151",
     "1798687860957",
-    "1798688434879",
-    "1798688745196",
+    "1798688434661",
     "1798688947323",
     "1798689064633",
     "1798689120789",
@@ -27097,8 +27092,10 @@
     "1798690832880",
     "1798690869991",
     "1798690907549",
+    "1798690965133",
     "1798691314774",
     "1798691375334",
+    "1798691412324",
     "1798691530537",
     "1798691621379",
     "1798691773054",
@@ -27108,8 +27105,14 @@
     "1798692343358",
     "1798692462054",
     "1798692533759",
-    "1798692895464",
+    "1798692600196",
+    "1798692895697",
+    "1798692936760",
     "1798692989450",
+    "1798693440765",
+    "1798693920663",
+    "1798694163242",
+    "1798694290410",
     "2344201",
     "2344284",
     "2344307",
@@ -27244,8 +27247,8 @@
     "2357346",
     "2357372"
   ],
-  "last_digest_hour": "2026-12-31T10",
-  "last_success": "2026-12-31T05:16:38.792424+00:00",
+  "last_digest_hour": "2026-12-31T11",
+  "last_success": "2026-12-31T05:31:47.005712+00:00",
   "national": {
     "alerted": [
       {
@@ -37958,15 +37961,13 @@
     ],
     "health": {
       "down": {
-        "NPCI": "2026-12-29T03:33:17.476780+00:00",
         "State: Telangana": "2026-12-28T05:21:20.425321+00:00"
       },
-      "warned": "2026-12-30T05:33:52.328305+00:00"
+      "warned": "2026-12-31T05:35:35.790600+00:00"
     },
-    "last_run": "2026-12-31T05:20:07.913272+00:00",
-    "pib_mark": 2357497,
+    "last_run": "2026-12-31T05:35:38.707249+00:00",
+    "pib_mark": 2357535,
     "seen": [
-      "page:https://internal.imd.gov.in/press_release/20261109_pr_5478.pdf",
       "mea:42041",
       "site:ai:UN News|https://news.un.org/feed/view/en/story/2026/12/1169016",
       "site:ai:UN News|https://news.un.org/feed/view/en/story/2026/12/1169017",
@@ -40965,13 +40966,10 @@
       "quake:usgs:us7000u9hv",
       "feed:https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64289",
       "feed:https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64290",
-      "feed:https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64291"
+      "feed:https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64291",
+      "pib:2357535"
     ],
     "source_failures": {
-      "NPCI": {
-        "count": 10,
-        "until": "2026-12-31T05:20:30.918539+00:00"
-      },
       "State: Telangana": {
         "count": 14,
         "until": "2026-12-31T06:48:52.139064+00:00"
@@ -41034,44 +41032,7 @@
       "site: WTO"
     ]
   },
-  "news_queue": [
-    {
-      "headline": "Govt grants satellite communication licences to three firms without spectrum",
-      "post": {
-        "created_at": "2026-12-31T03:28:32+00:00",
-        "handle": "News: India telecom",
-        "id": "1798687712772",
-        "is_reply": false,
-        "is_repost": false,
-        "likes": 0,
-        "origin": "Cfo",
-        "reposts": 0,
-        "text": "Govt grants licences to 3 Satcom firms, no spectrum assigned yet",
-        "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxQQVFKcllkdng2UjV0d2RUNHh2VFpWZU5kT1VtMngzeGV2OVdEOW9FZ2dlaTd3SmpnWFJiTFJGemFOUU1wenhmMVhaNWRxQ19YN1BBV1dCd2lpamhjdTBFVEhBa0J5MVRYTUxZb0JVcVdrcFNKMmt5YW83dEdCQkFNTW9vYjRDM1VhVVBPZnZ6MTlPeVhoaWJxSVR5UXR2TU5YdldWYm9BT1lWOVdpd09ha2xGQTl4ck9EUFpHU19sSzlGWkpLd2JXdmNkUk5IRFZ1bGN5aUtnWDgwRVZFWFhxdGRFeVNqMzVIRWFlQW5WZVFpakhKblZHamtPUEVVOUZHN0pmLUxoUXloUTE10gHKAUFVX3lxTE9YZXg2ZVFpV0g2VWZPcERPTTV0bDNSdnhHT2lSLTZieDJFc1RhM2RKdEZRUVpsYm50TlVmbkpYNGNjTFZTdVVIVmFZd0J3Ry15SDBCSnQySTByc3dLUHRQTjNEdU5YLVV2X2U2Z1dwdmRrdXhoa0V6LWpndG84V3d4cGpVZm5NcEI2c3l6Q0UwMlhpbG5TY3pPWXpra0lpQmpRcGVNN1NWUWlEX0VFX3dadjFlSDhNX3BkdnpEc3RFdzhzamNWZk13dnc?oc=5"
-      },
-      "queued_at": "2026-12-31T04:46:27.915260+00:00",
-      "score": 8.0,
-      "why": "Major telecom and satellite communication licensing development in India."
-    },
-    {
-      "headline": "Zoho suffers data breach exposing customer contact and billing details",
-      "post": {
-        "created_at": "2026-12-31T04:56:29+00:00",
-        "handle": "News: India AI deeptech",
-        "id": "1798692989450",
-        "is_reply": false,
-        "is_repost": false,
-        "likes": 0,
-        "origin": "The Financial Express",
-        "reposts": 0,
-        "text": "Zoho reports data breach, customer contact and billing details exposed in social engineering attack",
-        "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQandWQjBYQ1IxR29xLTltdEg5ZE15MlRXYVdYYjVIS0xYdXlzSDl2VG9QUjhMbmxmcGRjY0RzSGpZWGJMOTgwT1JTVTBnSHZXdjVrMS1HbGNablpuUFZrQWJhc3N2NS0zM3owQXEzOUlWZ3FiLWtvS2FWVVdGRHYyRlZTbmx5Zl9OdlgxY0VlRTg0N29UMUVNNmFuUTBIQmdKcTB4eFpJaG5aVUZtVFQ0b29yYzczMDZ4bXBtN1MxQXd3NUQ4Wm5xRlF2ZUNJMkExdjdNU0diLWNLTG9IS3ZpWC1Qc3ZteGkyTnRBcTRBRdIB9gFBVV95cUxQcWNuNk1LZUNHaHdNR1FqY3JpcUR5RnVxQUduR0VBbGFlbDh0TU02WWxnaWNIVHdaU09hamhWQVRCRk9UNERSNzFWQjA0SnM5OXV3cTlnVHN3dVc2Q0dBTEdscXBRRzV0RVpDbXNIV0R5eEZGSFdhbkNVS0pEZ2NxOW53T2ZrdTBnTGhhZTV4dGVRMzVnU0RuUFdJemJSblpYNG55UDR4czZTenFyQmJHbDVrWmo4YUdZdWNDSmFtNWsycE53WTg1bTN2X2NlQWRueGdIcEZ3Nk9KcHFSQUIxTm5scGFQY0o5c1lxRjM2c25FaHZUbEE?oc=5"
-      },
-      "queued_at": "2026-12-31T05:16:38.721776+00:00",
-      "score": 7.0,
-      "why": "A significant cybersecurity incident at a major Indian tech company is a filable story."
-    }
-  ],
+  "news_queue": [],
   "page_links": {
     "Airtel": {
       "https://www.airtel.in/press-release/01-2016/airtel-expands-its-4g-footprint-across-15-towns-in-punjab-for-mobile-customers": "2026-09-17T07:46:50.716356+00:00",
@@ -42370,18 +42331,18 @@
     "microsoft service status": 1797260489873,
     "mistral ai": 1797940842600,
     "naukri": 1798017000592,
-    "news: big tech platforms": 1798692895464,
-    "news: consumer internet india": 1798690869991,
-    "news: global ai": 1798692079181,
+    "news: big tech platforms": 1798693440765,
+    "news: consumer internet india": 1798690965133,
+    "news: global ai": 1798693920663,
     "news: global chips": 1798691530537,
     "news: global it services": 1798636610071,
     "news: india ai deeptech": 1798692989450,
     "news: india edtech gaming": 1798633723189,
-    "news: india fintech": 1798690725878,
+    "news: india fintech": 1798694163242,
     "news: india semiconductors": 1798685586548,
     "news: india tech policy": 1798692462054,
     "news: india telecom": 1798692078080,
-    "news: indian it majors": 1798688745196,
+    "news: indian it majors": 1798694290410,
     "news: indian it midcaps": 1798690709256,
     "news: pib releases": 1790159940641,
     "news: tech leaders": 1798687860957,
@@ -42413,7 +42374,7 @@
   "source_health": {
     "down": {
       "Naukri": "2026-12-28T18:16:37.117721+00:00",
-      "REG NPCI": "2026-12-31T05:16:34.169255+00:00"
+      "News: Global IT services": "2026-12-31T05:31:40.979317+00:00"
     },
     "warned": "2026-12-30T18:31:54.878532+00:00"
   },
@@ -56600,7 +56561,7 @@
         ]
       }
     },
-    "at": "2026-12-31T10:51:35.633256+05:30",
+    "at": "2026-12-31T11:07:03.824040+05:30",
     "missing": {},
     "pending": [
       {
@@ -56648,7 +56609,7 @@
       "e-Gazette - MHA extraordinary",
       "e-Gazette - MeitY"
     ],
-    "last_server_run": "2026-12-31T05:16:40.092159+00:00",
+    "last_server_run": "2026-12-31T05:31:48.159904+00:00",
     "pages": {
       "https://www.enforcementdirectorate.gov.in/performance/performance-summary/": {
         "checked": "2026-12-31T05:19:49.647878+00:00",
@@ -60414,39 +60375,6 @@
   },
   "x_test": {
     "alerted": [
-      {
-        "at": "2026-12-24T08:34:48.863022+00:00",
-        "headline": "Government launches e-Jagriti platform to simplify consumer grievance redressal and case tracking",
-        "url": "https://x.com/PIB_India/status/2136013020958429622",
-        "words": [
-          "accessible",
-          "cases",
-          "citizens",
-          "complaints",
-          "consumer",
-          "digital",
-          "ease",
-          "empowerment",
-          "enabled",
-          "enabling",
-          "file",
-          "grievance",
-          "jagograhakjago",
-          "jagriti",
-          "justice",
-          "making",
-          "more",
-          "nationalconsumerday2026",
-          "ncd2026",
-          "platform",
-          "redressal",
-          "seamless",
-          "simplifying",
-          "technology",
-          "through",
-          "track"
-        ]
-      },
       {
         "at": "2026-12-24T08:48:34.456278+00:00",
         "headline": "Delhi court rules ED arrest of Reliance executive Anil Ambani illegal",
@@ -72022,30 +71950,52 @@
           "time",
           "year"
         ]
+      },
+      {
+        "at": "2026-12-31T05:35:56.093369+00:00",
+        "headline": "Health Ministry directs states to strengthen drug regulatory enforcement and prohibit online NDPS sales",
+        "url": "https://x.com/MoHFW_INDIA/status/2138507412026032636",
+        "words": [
+          "2029",
+          "action",
+          "asked",
+          "bharat",
+          "centre",
+          "delivery",
+          "directs",
+          "drug",
+          "drugs",
+          "enforcement",
+          "health",
+          "inspections",
+          "intensify",
+          "minister",
+          "ministry",
+          "mukt",
+          "nadda",
+          "nasha",
+          "ndps",
+          "online",
+          "prohibition",
+          "push",
+          "regulatory",
+          "reiterates",
+          "sale",
+          "shri",
+          "states",
+          "strengthen",
+          "strict",
+          "sustained",
+          "take",
+          "union",
+          "uts"
+        ]
       }
     ],
     "gazette_scanned": [],
     "health": {},
-    "last_run": "2026-12-31T05:20:21.730059+00:00",
+    "last_run": "2026-12-31T05:35:56.093560+00:00",
     "seen": [
-      "x:2137166606631608684",
-      "x:2137166832629149909",
-      "x:2137167004750745726",
-      "x:2137167243729604795",
-      "x:2137167407252934923",
-      "x:2137167831871742039",
-      "x:2137168187737432406",
-      "x:2137168232159023477",
-      "x:2137168472497176907",
-      "x:2137168481389076803",
-      "x:2137168572854259898",
-      "x:2137170604298207264",
-      "x:2137170741531754752",
-      "x:2137171653524062330",
-      "x:2137171960501301496",
-      "x:2137172061466611760",
-      "x:2137172393424785760",
-      "x:2137172572886491149",
       "x:2137172635645845840",
       "x:2137172742143111603",
       "x:2137173231639666990",
@@ -75027,7 +74977,25 @@
       "x:2138503954107646409",
       "x:2138504000064602332",
       "x:2138504286707528061",
-      "x:2138504808906764643"
+      "x:2138504808906764643",
+      "x:2138505129326420421",
+      "x:2138505685147242937",
+      "x:2138505870455844924",
+      "x:2138506109027824053",
+      "x:2138506448258941381",
+      "x:2138506994512486712",
+      "x:2138507089811022284",
+      "x:2138507412026032636",
+      "x:2138507462399697122",
+      "x:2138507657162199507",
+      "x:2138507944610193739",
+      "x:2138507948183748674",
+      "x:2138508205441552439",
+      "x:2138508441446682871",
+      "x:2138508510334001414",
+      "x:2138508553782735305",
+      "x:2138508587773399503",
+      "x:2138508718870507735"
     ],
     "source_failures": {},
     "sources": []
