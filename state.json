@@ -1,29 +1,7 @@
 {
   "ai_last_fail": "2026-12-30T09:19:26.990855+00:00",
-  "ai_last_ok": "2026-12-31T20:39:10.111895+00:00",
+  "ai_last_ok": "2026-12-31T20:52:34.496622+00:00",
   "alerted": [
-    {
-      "at": "2026-12-22T01:31:48.911305+00:00",
-      "handle": "News: Tech leaders",
-      "headline": "US Congress passes legislation aimed at stricter AI chip export controls",
-      "tier": 0,
-      "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOOXg0d0hjRXpOekFmSWtMZzFxWTZlRUNCU2Y1UzY2VzhXM1otY1RfYnFxY1R1M1dRQ0hJNXIzM3VyZUFERTNIX1VwcUJOb1FqQUhsSC1uNXVCblR3VjJlNTBCV2lzNHBDTC1hSkVGaDBDUGEwRFFmVkhvUmJNdlhNQXdXdlIxRUpIcW83SmJwVk1mTmFPX3FDNzlpTFFEQWhMOW5DMVR1QTU1YkpxaU1ObjFEWEZzT0kxcF9BRFY5YUd3Z05XM1NHRVdrQlBwTUlJUDIwM0FGRkV1RWtpVEhNUm96RUdqWUlwN3k2WjlTLUZydDhKdGhrVUtxV0pLcDNfV3fSAYcCQVVfeXFMTVY1OHU3TUJPYnZ4U0VmQkZhcFFoZl9RZmhVeHZqR1UzMWpJNVdhamtOdEh2YnhBYWNsZ1ZLOWFIanY2RFAzcnAwMERVM213eHFJY2RHMTFMV1d3Nng1ZzJHd1FRUFlEWWxuMTlrRkd6NnEyVVVNMUlybEFQanBEa1hmRG5HMktJX3FxQXhwbGdlcndNRmVuVTdGbi1QcmgxSFVBTHJTRkFZd2owRWxXVUE2b1N2REpmM3AtOHFNaE1IMGN1dmQ4YWtmdGUwZ0d0NVVtNmhnSzJJYkU2QldhbUNSQ1d4R0pJdnBfSDB1MEliQmpkR2NZS3VMckt2Mm1YdlpIZHA0cnM?oc=5",
-      "words": [
-        "aimed",
-        "china",
-        "chips",
-        "congress",
-        "controls",
-        "export",
-        "fallout",
-        "huang",
-        "jensen",
-        "legislation",
-        "passes",
-        "scandal",
-        "stricter"
-      ]
-    },
     {
       "at": "2026-12-22T02:31:53.642243+00:00",
       "handle": "News: Global chips",
@@ -7582,6 +7560,29 @@
         "should",
         "subscribers",
         "yojana"
+      ]
+    },
+    {
+      "at": "2026-12-31T20:46:24.023354+00:00",
+      "handle": "xAI",
+      "headline": "xAI launches Grok 5 in beta with focus on engineering",
+      "tier": 1,
+      "url": "https://spacexsi.com/news/grok-5",
+      "words": [
+        "article",
+        "beta",
+        "coding",
+        "engineering",
+        "frontier",
+        "grok",
+        "introducing",
+        "knowledge",
+        "launching",
+        "model",
+        "our",
+        "post",
+        "published",
+        "read"
       ]
     }
   ],
@@ -18180,11 +18181,13 @@
     "health": {
       "down": {
         "CERT-In": "2026-12-31T18:38:34.196403+00:00",
+        "RBI": "2026-12-31T20:51:07.717004+00:00",
+        "RBI notifications": "2026-12-31T20:51:07.717004+00:00",
         "State: Telangana": "2026-12-28T05:23:03.208502+00:00"
       },
       "warned": "2026-12-31T05:36:04.890217+00:00"
     },
-    "last_run": "2026-12-31T20:37:19.336873+00:00",
+    "last_run": "2026-12-31T20:51:08.688503+00:00",
     "pib_mark": 2357993,
     "seen": [
       "pib:2350901",
@@ -21193,6 +21196,12 @@
         "count": 3,
         "until": "2027-01-01T01:07:53.370342+00:00"
       },
+      "RBI": {
+        "count": 1
+      },
+      "RBI notifications": {
+        "count": 1
+      },
       "State: Telangana": {
         "count": 17,
         "until": "2027-01-01T01:07:53.370342+00:00"
@@ -21291,8 +21300,6 @@
     "nano-banana-pro-preview": "2026-12-08T05:20:02.404319+00:00"
   },
   "handled": [
-    "1797962280186",
-    "1797985260213",
     "1797986703040",
     "1797992296933",
     "1797998068025",
@@ -25728,11 +25735,12 @@
     "1798661490910",
     "1798717075579",
     "1798727101487",
-    "1798716736612",
-    "1798719750796",
     "1798721866443",
-    "1798721910964",
     "1798725753487",
+    "1798688745196",
+    "1798719299170",
+    "1798731126007",
+    "1798735260660",
     "1752163200631",
     "1752580800211",
     "1752753600530",
@@ -26945,7 +26953,6 @@
     "1798687712151",
     "1798687860957",
     "1798688220790",
-    "1798688745196",
     "1798688947323",
     "1798689120789",
     "1798689862183",
@@ -27068,6 +27075,7 @@
     "1798716313911",
     "1798716540526",
     "1798716603211",
+    "1798716736612",
     "1798716748211",
     "1798716795925",
     "1798717107316",
@@ -27079,12 +27087,12 @@
     "1798718411572",
     "1798718505235",
     "1798719239716",
-    "1798719299170",
     "1798719551292",
     "1798719588092",
     "1798719592426",
     "1798719595898",
     "1798719598724",
+    "1798719750796",
     "1798719816504",
     "1798720007738",
     "1798720118530",
@@ -27093,6 +27101,7 @@
     "1798720540855",
     "1798721004989",
     "1798721692687",
+    "1798721910964",
     "1798722823182",
     "1798723315412",
     "1798723453510",
@@ -27115,7 +27124,6 @@
     "1798729904420",
     "1798730745105",
     "1798731053456",
-    "1798731126007",
     "1798731739451",
     "1798731848958",
     "1798732208050",
@@ -27125,7 +27133,6 @@
     "1798734786476",
     "1798734858593",
     "1798735120098",
-    "1798735260660",
     "1798735620341",
     "1798735854888",
     "1798735887784",
@@ -27147,6 +27154,8 @@
     "1798744320146",
     "1798744624469",
     "1798748116158",
+    "1798749300880",
+    "1798749951954",
     "2344201",
     "2344284",
     "2344307",
@@ -27293,7 +27302,7 @@
     "2357790"
   ],
   "last_digest_hour": "2027-01-01T02",
-  "last_success": "2026-12-31T20:32:02.136162+00:00",
+  "last_success": "2026-12-31T20:46:24.161326+00:00",
   "national": {
     "alerted": [
       {
@@ -38012,11 +38021,13 @@
       "down": {
         "CERT-In": "2026-12-31T18:37:13.890342+00:00",
         "NPCI": "2026-12-31T06:05:13.749033+00:00",
+        "RBI": "2026-12-31T20:50:50.972019+00:00",
+        "RBI notifications": "2026-12-31T20:50:50.972019+00:00",
         "State: Telangana": "2026-12-28T05:21:20.425321+00:00"
       },
       "warned": "2026-12-31T05:35:35.790600+00:00"
     },
-    "last_run": "2026-12-31T20:37:05.000956+00:00",
+    "last_run": "2026-12-31T20:50:51.869068+00:00",
     "pib_mark": 2357993,
     "seen": [
       "gazette:SG-DL-E-16122026-278814",
@@ -41029,6 +41040,12 @@
         "count": 5,
         "until": "2027-01-01T00:51:12.743138+00:00"
       },
+      "RBI": {
+        "count": 1
+      },
+      "RBI notifications": {
+        "count": 1
+      },
       "State: Telangana": {
         "count": 17,
         "until": "2027-01-01T01:06:10.758585+00:00"
@@ -42205,6 +42222,7 @@
       "https://spacexsi.com/news/grok-4-6-vertex-ai": "2026-10-31T18:15:56.545134+00:00",
       "https://spacexsi.com/news/grok-4-7": "2026-10-31T18:15:56.545134+00:00",
       "https://spacexsi.com/news/grok-4-fast": "2026-10-31T18:15:56.545134+00:00",
+      "https://spacexsi.com/news/grok-5": "2026-12-31T20:45:51.748935+00:00",
       "https://spacexsi.com/news/grok-amazon-bedrock": "2026-10-31T18:15:56.545134+00:00",
       "https://spacexsi.com/news/grok-code-fast-1": "2026-10-31T18:15:56.545134+00:00",
       "https://spacexsi.com/news/grok-databricks": "2026-10-31T18:15:56.545134+00:00",
@@ -42392,7 +42410,7 @@
     "news: big tech platforms": 1798743420772,
     "news: consumer internet india": 1798743467443,
     "news: global ai": 1798744320146,
-    "news: global chips": 1798748116158,
+    "news: global chips": 1798749300880,
     "news: global it services": 1798720540855,
     "news: india ai deeptech": 1798729264570,
     "news: india edtech gaming": 1798722797336,
@@ -42425,15 +42443,14 @@
     "swiggy": 1798702581250,
     "tata electronics": 1789738328115,
     "trai": 1798720122819,
-    "xai": 1794938490422,
+    "xai": 1798749951954,
     "zinnov": 1798009295153,
     "zoho": 1798671933377
   },
   "source_health": {
     "down": {
       "Naukri": "2026-12-28T18:16:37.117721+00:00",
-      "REG CERT-In": "2026-12-31T18:31:43.802345+00:00",
-      "REG NPCI": "2026-12-31T20:16:51.765376+00:00"
+      "REG CERT-In": "2026-12-31T18:31:43.802345+00:00"
     },
     "warned": "2026-12-31T18:46:16.126599+00:00"
   },
@@ -56620,17 +56637,9 @@
         ]
       }
     },
-    "at": "2027-01-01T02:08:23.362725+05:30",
+    "at": "2027-01-01T02:21:53.950769+05:30",
     "missing": {},
     "pending": [
-      {
-        "date": "2026-12-31",
-        "detail": "In Aviation. Now says: \u201cIt is the customer's/operator's responsibility to schedule downgrades and cancellations before the next billing cycle.\u201d | No longer says: \u201cIt is the customer's/operator's responsibility to schedule downgrades before the next billing cycle.\u201d",
-        "key": "starlink-faq:4463feac7dcedaa1",
-        "title": "Starlink changed a Help Centre answer: How does billing work for Enterprise Aviation",
-        "until": "2027-01-01T02:08:27.082216+05:30",
-        "url": "https://starlink.com/support/article/7deb24c2-787a-b413-e72d-8989b375f8cf"
-      },
       {
         "date": "2026-12-31",
         "detail": "In Account > Change Account Information > Change Service Plan. Now says: \u201cThe option to change to a Residential plan will only appear if there is available capacity.\u201d \u201cCustomers who own their Starlink may not see the option to switch to a Residential plan, even if the Starlink map shows Residential service is available at their address.\u201d \u201cThe map shows availability for new orders, which can be different from what's available for an existing account.\u201d \u201cIf you don't see the Residential option, contact Customer Support and we'll help review your options.\u201d | No longer says: \u201cThe option to change to a Residental plan will only appear if there is available capacity.\u201d",
@@ -56670,7 +56679,7 @@
       "e-Gazette - MHA extraordinary",
       "e-Gazette - MeitY"
     ],
-    "last_server_run": "2026-12-31T20:32:03.521573+00:00",
+    "last_server_run": "2026-12-31T20:46:25.400176+00:00",
     "pages": {
       "https://www.enforcementdirectorate.gov.in/performance/performance-summary/": {
         "checked": "2026-12-31T12:19:54.999348+00:00",
@@ -56810,7 +56819,7 @@
       },
       "last": {
         "calendar": "2026-12-31T19:02:27.151661+00:00",
-        "ls_reports": "2026-12-31T14:08:08.554004+00:00",
+        "ls_reports": "2026-12-31T20:50:26.204989+00:00",
         "rs_committee_press": "2026-12-31T12:19:38.375172+00:00",
         "rs_press": "2026-12-31T12:19:33.609866+00:00",
         "rs_reports": "2026-12-31T12:19:28.514548+00:00",
@@ -72173,7 +72182,7 @@
     ],
     "gazette_scanned": [],
     "health": {},
-    "last_run": "2026-12-31T20:37:08.413230+00:00",
+    "last_run": "2026-12-31T20:50:54.799185+00:00",
     "seen": [
       "x:2137452175127146968",
       "x:2137452205997527074",
