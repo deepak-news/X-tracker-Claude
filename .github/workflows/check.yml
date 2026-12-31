@@ -95,6 +95,7 @@ jobs:
           MAIL_TO: ${{ secrets.MAIL_TO }}          # MeitY gazettes go to the Tech Desk
           GAZETTE_MAIL_TO: ${{ secrets.GAZETTE_MAIL_TO }}
           MHA_FINANCE_MAIL_TO: ${{ secrets.MHA_FINANCE_MAIL_TO }}   # the Home and Finance desk's gazettes
+          HEALTH_GAZETTE_MAIL_TO: ${{ secrets.HEALTH_GAZETTE_MAIL_TO }}   # health ministry gazettes
           # Every reporter's own gazette list, one line per desk.
           GAZETTE_DESKS: ${{ secrets.GAZETTE_DESKS }}
           # Standing in for the Mac when it is off (tracker/relay.py, 2026-12-15): the relay in

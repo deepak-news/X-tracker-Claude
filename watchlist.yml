@@ -647,6 +647,15 @@ watch:
       mail_to: MHA_FINANCE_MAIL_TO
       mail_name: "MHA, Finance & Law Gazettes"
 
+    # Every health ministry gazette (added 2026-12-31). The address is in its own GitHub secret,
+    # HEALTH_GAZETTE_MAIL_TO. No "label" here: a new watch is only quiet on its first run without one.
+    - name: e-Gazette - Health ministry
+      category: 6
+      ministries:
+        - "Ministry of Health and Family Welfare"
+      mail_to: HEALTH_GAZETTE_MAIL_TO
+      mail_name: "Health Ministry Gazettes"
+
     # ---------------------------------------------------------------
     #  CBI FIRs -- every FIR the CBI registers, as it is published.
     #  Read only from the Mac, like DoPT: the CBI site refuses GitHub.
