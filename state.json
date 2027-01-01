@@ -1,6 +1,6 @@
 {
   "ai_last_fail": "2027-01-01T11:08:40.546534+00:00",
-  "ai_last_ok": "2027-01-01T22:09:47.356675+00:00",
+  "ai_last_ok": "2027-01-01T22:16:33.155386+00:00",
   "alerted": [
     {
       "at": "2026-12-22T11:31:52.287894+00:00",
@@ -18222,7 +18222,7 @@
       },
       "warned": "2027-01-01T05:37:04.742838+00:00"
     },
-    "last_run": "2027-01-01T22:07:07.352554+00:00",
+    "last_run": "2027-01-01T22:21:46.317009+00:00",
     "pib_mark": 2358388,
     "seen": [
       "feed:http://www.niti.gov.in/node/2489",
@@ -21325,8 +21325,6 @@
     "nano-banana-pro-preview": "2026-12-08T05:20:02.404319+00:00"
   },
   "handled": [
-    "1798004254181",
-    "1798010142739",
     "1798010437747",
     "1798014060281",
     "1798027595912",
@@ -25949,6 +25947,9 @@
     "1798827900486",
     "1798777082798",
     "1798833110876",
+    "1798787417535",
+    "1798788661487",
+    "1798833110536",
     "1752163200631",
     "1752580800211",
     "1752753600530",
@@ -27193,7 +27194,6 @@
     "1798787197702",
     "1798787250260",
     "1798787360818",
-    "1798787417535",
     "1798787520897",
     "1798787746568",
     "1798787818413",
@@ -27202,7 +27202,6 @@
     "1798787925122",
     "1798788264838",
     "1798788565494",
-    "1798788661487",
     "1798788896530",
     "1798788921817",
     "1798789165300",
@@ -27237,6 +27236,7 @@
     "1798799389448",
     "1798799400334",
     "1798799520307",
+    "1798799553487",
     "1798799580633",
     "1798799580792",
     "1798799580797",
@@ -27317,7 +27317,7 @@
     "1798830229143",
     "1798830787767",
     "1798832880896",
-    "1798833110536",
+    "1798833110604",
     "1798833242902",
     "1798834358937",
     "1798838400849",
@@ -27327,7 +27327,7 @@
     "2358188"
   ],
   "last_digest_hour": "2027-01-02T03",
-  "last_success": "2027-01-01T22:01:51.620650+00:00",
+  "last_success": "2027-01-01T22:16:34.094358+00:00",
   "national": {
     "alerted": [
       {
@@ -38018,7 +38018,7 @@
       },
       "warned": "2027-01-01T05:36:42.529510+00:00"
     },
-    "last_run": "2027-01-01T22:06:52.836000+00:00",
+    "last_run": "2027-01-01T22:21:32.615119+00:00",
     "pib_mark": 2358388,
     "seen": [
       "site:Delhi Police press releases|dp-press:12/18/2026 12:00:00 AM|SOUTH DISTRICT POLICE CONDUCTS WORKSHOP ON GOOD TOUCH AND BAD TOUCH AND SELF DEFENCE TECHNIQUES AT ST PAUL\u2019S SCHOOL, AYA NAGAR",
@@ -40477,11 +40477,11 @@
       "watch:pr:LS|3348",
       "watch:pr:LS|3344",
       "quake:ncs:NDRvTXg3S1BDbWpmUHFPZDZmRzU3UT09",
-      "page:https://www.cbse.gov.in/cbsenew/documents/Circular_01122026.pdf",
-      "page:https://www.cbse.gov.in/cbsenew/documents/Press_Release_CTET_22_13122026.pdf",
       "watch:bill:C|2026|The National Capital Territory of Delhi Laws (Special Provis|assent",
       "watch:bill:170|2026|THE APPROPRIATION (NO. 4) BILL, 2026|assent",
       "page:https://www.cbse.gov.in/cbsenew/documents/24_Circular_2026_01012027.pdf",
+      "page:https://www.cbse.gov.in/cbsenew/documents/Circular_01122026.pdf",
+      "page:https://www.cbse.gov.in/cbsenew/documents/Press_Release_CTET_22_13122026.pdf",
       "certin:CIAD-2026-0063",
       "certin:CIAD-2026-0064",
       "certin:CIAD-2026-0065",
@@ -56618,7 +56618,7 @@
         ]
       }
     },
-    "at": "2027-01-02T03:38:05.597716+05:30",
+    "at": "2027-01-02T03:52:36.461340+05:30",
     "missing": {},
     "pending": []
   },
@@ -56643,7 +56643,7 @@
       "e-Gazette - MHA extraordinary",
       "e-Gazette - MeitY"
     ],
-    "last_server_run": "2027-01-01T22:01:52.974819+00:00",
+    "last_server_run": "2027-01-01T22:16:35.268956+00:00",
     "pages": {
       "https://www.enforcementdirectorate.gov.in/performance/performance-summary/": {
         "checked": "2027-01-01T18:50:26.109737+00:00",
@@ -72318,7 +72318,7 @@
     ],
     "gazette_scanned": [],
     "health": {},
-    "last_run": "2027-01-01T22:06:55.818012+00:00",
+    "last_run": "2027-01-01T22:21:35.148328+00:00",
     "seen": [
       "x:2137790231340523838",
       "x:2137791287944499700",
