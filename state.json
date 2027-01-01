@@ -1,6 +1,6 @@
 {
   "ai_last_fail": "2027-01-01T11:08:40.546534+00:00",
-  "ai_last_ok": "2027-01-01T18:07:58.214322+00:00",
+  "ai_last_ok": "2027-01-01T18:21:25.989048+00:00",
   "alerted": [
     {
       "at": "2026-12-22T10:32:00.574538+00:00",
@@ -7608,26 +7608,6 @@
   ],
   "bureau": {
     "alerted": [
-      {
-        "at": "2026-12-21T08:22:09.192940+00:00",
-        "handle": "PIB Ministry of Micro,Small & Medium Enterprises",
-        "headline": "MSME ministry introduces new measures to improve institutional credit access for minority women entrepreneurs.",
-        "tier": 1,
-        "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2352291",
-        "words": [
-          "access",
-          "credit",
-          "enterprises",
-          "entrepreneurs",
-          "institutional",
-          "medium",
-          "micro",
-          "ministry",
-          "minority",
-          "small",
-          "women"
-        ]
-      },
       {
         "at": "2026-12-21T08:37:02.157239+00:00",
         "handle": "Parliament",
@@ -16216,11 +16196,32 @@
           "readiness",
           "spaceflight"
         ]
+      },
+      {
+        "at": "2027-01-01T18:21:27.729629+00:00",
+        "handle": "Gazette Government of The National Capital Territory of Delhi",
+        "headline": "Delhi Legislative Assembly publishes Fiscal Responsibility and Budget Management Bill, 2026",
+        "tier": 1,
+        "url": "https://egazette.gov.in/WriteReadData/2027/279272.pdf",
+        "words": [
+          "2026",
+          "bill",
+          "budget",
+          "capital",
+          "delhi",
+          "extraordinary",
+          "fiscal",
+          "gazette",
+          "government",
+          "management",
+          "national",
+          "responsibility",
+          "territory"
+        ]
       }
     ],
     "gazette_mark": 279279,
     "gazette_scanned": [
-      "CG-DL-E-15102026-277192",
       "CG-DL-E-15102026-277193",
       "CG-DL-E-15102026-277194",
       "CG-DL-E-15102026-277187",
@@ -18219,7 +18220,8 @@
       "SG-DL-E-01012027-279267",
       "SG-DL-E-01012027-279269",
       "SG-DL-E-01012027-279275",
-      "SG-DL-E-01012027-279279"
+      "SG-DL-E-01012027-279279",
+      "SG-DL-E-01012027-279272"
     ],
     "health": {
       "down": {
@@ -18228,10 +18230,9 @@
       },
       "warned": "2027-01-01T05:37:04.742838+00:00"
     },
-    "last_run": "2027-01-01T18:06:25.766711+00:00",
+    "last_run": "2027-01-01T18:21:27.731452+00:00",
     "pib_mark": 2358388,
     "seen": [
-      "feed:https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64208",
       "feed:https://www.telangana.gov.in/videos/2026/12/honble-cm-sri-a-revanth-reddy-participated-in-the-virtual-groundbreaking-ceremony-of-meil-groups-proposed-%e2%82%b910000-crore-integrated-electric-vehicle-manufacturing-ecosystem-i-2/",
       "feed:https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64209",
       "feed:http://www.niti.gov.in/node/2489",
@@ -20694,6 +20695,7 @@
       "gazette:CG-DL-E-31122026-279195",
       "gazette:CG-DL-E-31122026-279196",
       "gazette:CG-OR-E-31122026-279197",
+      "watch:meeting:LS|22816",
       "gazette:CG-MP-E-31122026-279199",
       "gazette:CG-DL-E-31122026-279198",
       "gazette:CG-DL-E-31122026-279200",
@@ -21136,7 +21138,6 @@
       "page:https://information.up.gov.in/admin/UploadDocument/OtherPress/compressed_46cd2353-dcda-4650-8487-5d196a62a9d2.pdf",
       "pib:2358019",
       "page:https://irdai.gov.in/documents/37343/366347/Press+Release+-+IRDAI+proposes+Policyholder-Centric+Reforms+in+Insurance+Products%2C+Claims+and+Grievance+Redressal.pdf/665f49dd-b186-4e4c-7393-16d1d079b773",
-      "watch:meeting:LS|22816",
       "pib:2358034",
       "pib:2358050",
       "pib:2358054",
@@ -21230,7 +21231,8 @@
       "gazette:SG-DL-E-01012027-279267",
       "gazette:CG-DL-E-01012027-279276",
       "gazette:SG-DL-E-01012027-279275",
-      "gazette:SG-DL-E-01012027-279279"
+      "gazette:SG-DL-E-01012027-279279",
+      "gazette:SG-DL-E-01012027-279272"
     ],
     "source_failures": {
       "CERT-In": {
@@ -21335,11 +21337,6 @@
     "nano-banana-pro-preview": "2026-12-08T05:20:02.404319+00:00"
   },
   "handled": [
-    "1798033950527",
-    "1798038102906",
-    "1798038480685",
-    "1797953743942",
-    "1797960142049",
     "1798002587124",
     "1798024400784",
     "1798024623594",
@@ -25945,39 +25942,14 @@
     "1798738994097",
     "1798777804487",
     "1798806070496",
-    "1798761837823",
-    "1798763416940",
-    "1798769857719",
     "1798772914093",
-    "1798775077271",
-    "1798776087173",
-    "1798778218453",
-    "1798778820517",
     "1798779628171",
     "1798781010515",
-    "1798783031544",
-    "1798783153026",
-    "1798783319485",
-    "1798784497642",
-    "1798785215593",
-    "1798786020475",
-    "1798786318756",
     "1798791062411",
-    "1798791080592",
-    "1798791801754",
-    "1798795838908",
-    "1798799931026",
-    "1798802159261",
-    "1798804625744",
-    "1798804860652",
-    "1798805220195",
-    "1798806819856",
-    "1798810320795",
-    "1798814925717",
-    "1798815030360",
-    "1798815093407",
     "1798815994738",
-    "1798822349550",
+    "1798783116831",
+    "1798790625592",
+    "1798816828997",
     "1752163200631",
     "1752580800211",
     "1752753600530",
@@ -27174,13 +27146,16 @@
     "1798752900615",
     "1798757444803",
     "1798758060216",
+    "1798761837823",
     "1798763046606",
     "1798763400130",
     "1798763414570",
+    "1798763416940",
     "1798764300170",
     "1798765735748",
     "1798767606514",
     "1798769626734",
+    "1798769857719",
     "1798770265868",
     "1798770600006",
     "1798773028232",
@@ -27189,15 +27164,19 @@
     "1798774133753",
     "1798774471701",
     "1798774812746",
+    "1798775077271",
     "1798775141230",
     "1798775431176",
     "1798775773114",
+    "1798776087173",
     "1798776182988",
     "1798776459092",
     "1798777082798",
     "1798777740213",
     "1798778134754",
+    "1798778218453",
     "1798778617611",
+    "1798778820517",
     "1798779049671",
     "1798779138537",
     "1798780675277",
@@ -27210,17 +27189,23 @@
     "1798782377398",
     "1798782413380",
     "1798782540039",
+    "1798783031544",
     "1798783073798",
     "1798783111150",
-    "1798783116831",
+    "1798783153026",
+    "1798783319485",
     "1798783680099",
+    "1798784497642",
     "1798785074198",
+    "1798785215593",
     "1798785481249",
     "1798785612765",
     "1798785660847",
     "1798785712418",
     "1798785786335",
     "1798785929223",
+    "1798786020475",
+    "1798786318756",
     "1798786714503",
     "1798787165934",
     "1798787197702",
@@ -27243,9 +27228,10 @@
     "1798789951375",
     "1798790160419",
     "1798790160492",
-    "1798790625592",
     "1798790666835",
     "1798790675623",
+    "1798791080592",
+    "1798791801754",
     "1798792200907",
     "1798792975577",
     "1798793000393",
@@ -27258,6 +27244,7 @@
     "1798795101314",
     "1798795316736",
     "1798795705752",
+    "1798795838908",
     "1798796200037",
     "1798796773819",
     "1798798122448",
@@ -27276,6 +27263,7 @@
     "1798799580792",
     "1798799580797",
     "1798799580969",
+    "1798799931026",
     "1798800039958",
     "1798800115743",
     "1798800351476",
@@ -27284,19 +27272,24 @@
     "1798801201076",
     "1798801326625",
     "1798801496308",
+    "1798802159261",
     "1798802220422",
     "1798803899894",
     "1798803907584",
     "1798804182417",
     "1798804235024",
     "1798804620363",
+    "1798804625744",
     "1798804710016",
     "1798804820056",
+    "1798804860652",
+    "1798805220195",
     "1798805580526",
     "1798806137848",
     "1798806502649",
     "1798806655235",
     "1798806661004",
+    "1798806819856",
     "1798807438638",
     "1798808280988",
     "1798808417572",
@@ -27304,6 +27297,7 @@
     "1798809040229",
     "1798809120710",
     "1798810259697",
+    "1798810320795",
     "1798810355525",
     "1798810895419",
     "1798811483161",
@@ -27316,9 +27310,11 @@
     "1798813860147",
     "1798813884231",
     "1798814520956",
+    "1798814925717",
+    "1798815030360",
+    "1798815093407",
     "1798815594056",
     "1798815892958",
-    "1798816828997",
     "1798817460655",
     "1798817799915",
     "1798817861804",
@@ -27327,41 +27323,25 @@
     "1798818660871",
     "1798819083488",
     "1798820104178",
+    "1798822349550",
     "1798822607682",
     "1798822885810",
+    "1798823185977",
     "1798823190845",
+    "1798823236922",
     "1798823366903",
     "1798823613435",
+    "1798825979405",
+    "1798826101830",
+    "1798826596446",
     "2358186",
     "2358187",
     "2358188"
   ],
   "last_digest_hour": "2027-01-01T23",
-  "last_success": "2027-01-01T18:01:51.579954+00:00",
+  "last_success": "2027-01-01T18:16:48.590636+00:00",
   "national": {
     "alerted": [
-      {
-        "at": "2026-12-11T14:37:48.349157+00:00",
-        "handle": "PIB Ministry of Finance",
-        "headline": "Revenue Intelligence officers seize over 22 kilograms of narcotics and arrest three people.",
-        "tier": 1,
-        "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2348552",
-        "words": [
-          "arrested",
-          "dri",
-          "drugs",
-          "east",
-          "finance",
-          "ministry",
-          "narcotic",
-          "north",
-          "operations",
-          "persons",
-          "seizes",
-          "three",
-          "two"
-        ]
-      },
       {
         "at": "2026-12-11T17:48:04.900945+00:00",
         "handle": "Gazette Ministry of Home Affairs",
@@ -36021,11 +36001,32 @@
           "national",
           "territory"
         ]
+      },
+      {
+        "at": "2027-01-01T18:21:06.660355+00:00",
+        "handle": "Gazette Government of The National Capital Territory of Delhi",
+        "headline": "Delhi assembly introduces fiscal responsibility and budget management bill",
+        "tier": 1,
+        "url": "https://egazette.gov.in/WriteReadData/2027/279272.pdf",
+        "words": [
+          "2026",
+          "bill",
+          "budget",
+          "capital",
+          "delhi",
+          "extraordinary",
+          "fiscal",
+          "gazette",
+          "government",
+          "management",
+          "national",
+          "responsibility",
+          "territory"
+        ]
       }
     ],
     "gazette_mark": 279279,
     "gazette_scanned": [
-      "CG-DL-E-15102026-277192",
       "CG-DL-E-15102026-277193",
       "CG-DL-E-15102026-277194",
       "CG-DL-E-15102026-277187",
@@ -38024,7 +38025,8 @@
       "SG-DL-E-01012027-279267",
       "SG-DL-E-01012027-279269",
       "SG-DL-E-01012027-279275",
-      "SG-DL-E-01012027-279279"
+      "SG-DL-E-01012027-279279",
+      "SG-DL-E-01012027-279272"
     ],
     "health": {
       "down": {
@@ -38033,10 +38035,9 @@
       },
       "warned": "2027-01-01T05:36:42.529510+00:00"
     },
-    "last_run": "2027-01-01T18:06:10.832669+00:00",
+    "last_run": "2027-01-01T18:21:06.662131+00:00",
     "pib_mark": 2358388,
     "seen": [
-      "site:Delhi Police press releases|dp-press:12/17/2026 12:00:00 AM|Delhi Police Hosts Young Indians ,CII, Delegation at Police Headquarters for an Interactive Session on Women\u2019s Safety and Drug Prevention.",
       "site:CAG|https://cag.gov.in/en/audit-report/details/125887",
       "site:CAG|https://cag.gov.in/en/audit-report/details/125886",
       "site:Delhi Police press releases|dp-press:12/18/2026 12:00:00 AM|TWO MISSING FOUR YEAR OLD CHILDREN SAFELY TRACED BY TEAM PS NEB SARAI",
@@ -40451,6 +40452,7 @@
       "gazette:CG-DL-E-31122026-279195",
       "gazette:CG-DL-E-31122026-279196",
       "gazette:CG-OR-E-31122026-279197",
+      "watch:meeting:LS|22816",
       "gazette:CG-MP-E-31122026-279199",
       "gazette:CG-DL-E-31122026-279198",
       "gazette:CG-DL-E-31122026-279200",
@@ -40940,7 +40942,6 @@
       "pib:2358019",
       "page:https://irdai.gov.in/documents/37343/366347/Press+Release+-+IRDAI+proposes+Policyholder-Centric+Reforms+in+Insurance+Products%2C+Claims+and+Grievance+Redressal.pdf/665f49dd-b186-4e4c-7393-16d1d079b773",
       "page:https://information.up.gov.in/admin/UploadDocument/OtherPress/compressed_46cd2353-dcda-4650-8487-5d196a62a9d2.pdf",
-      "watch:meeting:LS|22816",
       "pib:2358034",
       "pib:2358054",
       "pib:2358050",
@@ -41035,7 +41036,8 @@
       "gazette:CG-DL-E-01012027-279262",
       "gazette:CG-DL-E-01012027-279276",
       "gazette:SG-DL-E-01012027-279279",
-      "gazette:SG-DL-E-01012027-279275"
+      "gazette:SG-DL-E-01012027-279275",
+      "gazette:SG-DL-E-01012027-279272"
     ],
     "source_failures": {
       "CERT-In": {
@@ -42427,21 +42429,21 @@
     "microsoft service status": 1797260489873,
     "mistral ai": 1797940842600,
     "naukri": 1798017000592,
-    "news: big tech platforms": 1798822885810,
+    "news: big tech platforms": 1798826101830,
     "news: consumer internet india": 1798823190845,
     "news: global ai": 1798823613435,
-    "news: global chips": 1798818288503,
+    "news: global chips": 1798823185977,
     "news: global it services": 1798782540039,
     "news: india ai deeptech": 1798815594056,
     "news: india edtech gaming": 1798722797336,
     "news: india fintech": 1798822349550,
     "news: india semiconductors": 1798810895419,
     "news: india tech policy": 1798823366903,
-    "news: india telecom": 1798816828997,
+    "news: india telecom": 1798823236922,
     "news: indian it majors": 1798810259697,
     "news: indian it midcaps": 1798812730189,
     "news: pib releases": 1790159940641,
-    "news: tech leaders": 1798808417572,
+    "news: tech leaders": 1798826596446,
     "nvidia": 1797267657467,
     "nvidia blog": 1797526835953,
     "openai": 1797984000913,
@@ -42470,7 +42472,6 @@
   "source_health": {
     "down": {
       "Naukri": "2026-12-28T18:16:37.117721+00:00",
-      "News: India fintech": "2027-01-01T18:01:50.554337+00:00",
       "REG CERT-In": "2026-12-31T18:31:43.802345+00:00"
     },
     "warned": "2026-12-31T18:46:16.126599+00:00"
@@ -56658,7 +56659,7 @@
         ]
       }
     },
-    "at": "2027-01-01T23:37:15.535911+05:30",
+    "at": "2027-01-01T23:52:11.982208+05:30",
     "missing": {},
     "pending": []
   },
@@ -56683,7 +56684,7 @@
       "e-Gazette - MHA extraordinary",
       "e-Gazette - MeitY"
     ],
-    "last_server_run": "2027-01-01T18:01:52.922624+00:00",
+    "last_server_run": "2027-01-01T18:16:49.816907+00:00",
     "pages": {
       "https://www.enforcementdirectorate.gov.in/performance/performance-summary/": {
         "checked": "2026-12-31T12:19:54.999348+00:00",
@@ -56831,7 +56832,6 @@
       }
     },
     "scanned": [
-      "CG-DL-E-13102026-277111",
       "CG-DL-E-13102026-277112",
       "CG-DL-E-13102026-277113",
       "CG-DL-E-13102026-277114",
@@ -58689,6 +58689,7 @@
       "SG-DL-E-01012027-279269",
       "SG-DL-E-01012027-279270",
       "SG-DL-E-01012027-279271",
+      "SG-DL-E-01012027-279272",
       "SG-DL-E-01012027-279274",
       "SG-DL-E-01012027-279275",
       "SG-DL-E-01012027-279279",
@@ -72358,11 +72359,8 @@
     ],
     "gazette_scanned": [],
     "health": {},
-    "last_run": "2027-01-01T18:06:13.557071+00:00",
+    "last_run": "2027-01-01T18:21:14.856086+00:00",
     "seen": [
-      "x:2137789838816616475",
-      "x:2137789889026691507",
-      "x:2137789906495901758",
       "x:2137790028160147659",
       "x:2137790231340523838",
       "x:2137791287944499700",
@@ -75359,7 +75357,10 @@
       "x:2139049369764876299",
       "x:2139051627944591616",
       "x:2139052134880715238",
-      "x:2139053340898242624"
+      "x:2139053340898242624",
+      "x:2139060082432528431",
+      "x:2139060869871083981",
+      "x:2139061289683218483"
     ],
     "source_failures": {},
     "sources": []
