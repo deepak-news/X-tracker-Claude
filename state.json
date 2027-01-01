@@ -1,6 +1,6 @@
 {
   "ai_last_fail": "2027-01-01T11:08:40.546534+00:00",
-  "ai_last_ok": "2027-01-01T14:08:19.842777+00:00",
+  "ai_last_ok": "2027-01-01T14:22:00.907189+00:00",
   "alerted": [
     {
       "at": "2026-12-22T08:32:09.479180+00:00",
@@ -18209,10 +18209,9 @@
       },
       "warned": "2027-01-01T05:37:04.742838+00:00"
     },
-    "last_run": "2027-01-01T14:06:29.850116+00:00",
-    "pib_mark": 2358314,
+    "last_run": "2027-01-01T14:22:01.925698+00:00",
+    "pib_mark": 2358330,
     "seen": [
-      "page:https://internal.imd.gov.in/press_release/20261218_pr_5599.pdf",
       "page:https://internal.imd.gov.in/press_release/20261218_pr_5601.pdf",
       "page:https://internal.imd.gov.in/press_release/20261218_pr_5598.pdf",
       "page:https://internal.imd.gov.in/press_release/20261218_pr_5603.pdf",
@@ -21211,7 +21210,8 @@
       "pib:2358314",
       "watch:meeting:RS|2474",
       "watch:meeting:RS|2471",
-      "watch:meeting:LS|22818"
+      "watch:meeting:LS|22818",
+      "pib:2358330"
     ],
     "source_failures": {
       "CERT-In": {
@@ -21324,10 +21324,6 @@
     "nano-banana-pro-preview": "2026-12-08T05:20:02.404319+00:00"
   },
   "handled": [
-    "1798014660660",
-    "1798023592399",
-    "1798023989686",
-    "1798024620243",
     "1797947455156",
     "1797947494215",
     "1797947880296",
@@ -25910,7 +25906,6 @@
     "1798775077271",
     "1798776300555",
     "1798790439611",
-    "1798800039958",
     "1798800413298",
     "1798805580910",
     "1798721692687",
@@ -25937,6 +25932,9 @@
     "1798794393738",
     "1798725686513",
     "1798789746886",
+    "1798725939625",
+    "1798726092317",
+    "1798785560049",
     "1752163200631",
     "1752580800211",
     "1752753600530",
@@ -27122,8 +27120,6 @@
     "1798719598724",
     "1798720118530",
     "1798720122819",
-    "1798725939625",
-    "1798726092317",
     "1798726920681",
     "1798727370487",
     "1798728870733",
@@ -27215,7 +27211,6 @@
     "1798785180375",
     "1798785215593",
     "1798785481249",
-    "1798785560049",
     "1798785612765",
     "1798785660847",
     "1798785712418",
@@ -27284,6 +27279,7 @@
     "1798799580797",
     "1798799580969",
     "1798799931026",
+    "1798800039958",
     "1798800115743",
     "1798800120956",
     "1798800351476",
@@ -27307,6 +27303,7 @@
     "1798805580526",
     "1798806070496",
     "1798806137848",
+    "1798806502649",
     "1798806661004",
     "1798806819856",
     "1798807438638",
@@ -27314,6 +27311,7 @@
     "1798808280988",
     "1798808417572",
     "1798808460372",
+    "1798808738127",
     "1798809040229",
     "1798810259697",
     "1798810320795",
@@ -27321,12 +27319,14 @@
     "1798810388465",
     "1798810895419",
     "1798811483161",
+    "1798811900449",
+    "1798812060203",
     "2358186",
     "2358187",
     "2358188"
   ],
   "last_digest_hour": "2027-01-01T19",
-  "last_success": "2027-01-01T14:01:52.723430+00:00",
+  "last_success": "2027-01-01T14:16:45.591802+00:00",
   "national": {
     "alerted": [
       {
@@ -38035,10 +38035,9 @@
       },
       "warned": "2027-01-01T05:36:42.529510+00:00"
     },
-    "last_run": "2027-01-01T14:06:06.345987+00:00",
-    "pib_mark": 2358314,
+    "last_run": "2027-01-01T14:21:43.875392+00:00",
+    "pib_mark": 2358330,
     "seen": [
-      "pib:2351535",
       "pib:2351540",
       "pib:2351546",
       "pib:2351537",
@@ -40477,9 +40476,9 @@
       "feed:https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/notice-of-attachment-of-demat-accounts-with-ap-no-15944-issued-under-rc-no-9335-of-2026-drawn-against-shares-bazaar-private-limited-abecs9026n-defaulter-in-the-matter-of-shares-bazaar-pvt-lt-_106593.html",
       "page:https://www.pmindia.gov.in/en/news_updates/pms-address-to-the-indian-community-in-new-zealand",
       "page:https://www.pmindia.gov.in/en/news_updates/pm-leads-the-national-observance-of-the-12th-international-day-of-yoga-from-red-road-in-kolkata-west-bengal",
+      "page:https://www.cbse.gov.in/cbsenew/documents/24_Circular_2026_01012027.pdf",
       "page:https://www.cbse.gov.in/cbsenew/documents/Circular_01122026.pdf",
       "page:https://www.cbse.gov.in/cbsenew/documents/Press_Release_CTET_22_13122026.pdf",
-      "page:https://www.cbse.gov.in/cbsenew/documents/24_Circular_2026_01012027.pdf",
       "page:https://www.pmindia.gov.in/en/news_updates/pm-remembers-the-legendary-singer-mohammed-rafi-on-his-100th-birth-anniversary",
       "page:https://www.pmindia.gov.in/en/news_updates/pms-interaction-with-beneficiaries-and-speech-while-distribution-of-property-cards-under-svamitva-scheme",
       "gazette:CG-DL-E-31122026-279195",
@@ -41037,7 +41036,8 @@
       "pib:2358314",
       "watch:meeting:RS|2474",
       "watch:meeting:LS|22818",
-      "watch:meeting:RS|2471"
+      "watch:meeting:RS|2471",
+      "pib:2358330"
     ],
     "source_failures": {
       "CERT-In": {
@@ -42444,14 +42444,14 @@
     "news: big tech platforms": 1798811483161,
     "news: consumer internet india": 1798810388465,
     "news: global ai": 1798809040229,
-    "news: global chips": 1798808417572,
+    "news: global chips": 1798812060203,
     "news: global it services": 1798782540039,
     "news: india ai deeptech": 1798807438638,
     "news: india edtech gaming": 1798722797336,
     "news: india fintech": 1798810320795,
     "news: india semiconductors": 1798810895419,
-    "news: india tech policy": 1798799389448,
-    "news: india telecom": 1798799580633,
+    "news: india tech policy": 1798811900449,
+    "news: india telecom": 1798808738127,
     "news: indian it majors": 1798810259697,
     "news: indian it midcaps": 1798806137848,
     "news: pib releases": 1790159940641,
@@ -42484,7 +42484,8 @@
   "source_health": {
     "down": {
       "Naukri": "2026-12-28T18:16:37.117721+00:00",
-      "REG CERT-In": "2026-12-31T18:31:43.802345+00:00"
+      "REG CERT-In": "2026-12-31T18:31:43.802345+00:00",
+      "REG NPCI": "2027-01-01T14:16:40.139887+00:00"
     },
     "warned": "2026-12-31T18:46:16.126599+00:00"
   },
@@ -56671,7 +56672,7 @@
         ]
       }
     },
-    "at": "2027-01-01T19:37:20.652544+05:30",
+    "at": "2027-01-01T19:52:56.023345+05:30",
     "missing": {},
     "pending": []
   },
@@ -56696,7 +56697,7 @@
       "e-Gazette - MHA extraordinary",
       "e-Gazette - MeitY"
     ],
-    "last_server_run": "2027-01-01T14:01:54.018422+00:00",
+    "last_server_run": "2027-01-01T14:16:46.848692+00:00",
     "pages": {
       "https://www.enforcementdirectorate.gov.in/performance/performance-summary/": {
         "checked": "2026-12-31T12:19:54.999348+00:00",
@@ -72383,19 +72384,8 @@
     ],
     "gazette_scanned": [],
     "health": {},
-    "last_run": "2027-01-01T14:06:21.211385+00:00",
+    "last_run": "2027-01-01T14:21:50.519369+00:00",
     "seen": [
-      "x:2137753832469959125",
-      "x:2137753972685549643",
-      "x:2137754052230570398",
-      "x:2137754108329332746",
-      "x:2137754173873795520",
-      "x:2137754245457936642",
-      "x:2137754299921006690",
-      "x:2137754361258266970",
-      "x:2137754435401236779",
-      "x:2137754507744563634",
-      "x:2137754563394568516",
       "x:2137754620789412094",
       "x:2137754738234114297",
       "x:2137755030338089395",
@@ -75384,7 +75374,18 @@
       "x:2138998587984150745",
       "x:2138998653000044806",
       "x:2138999094538629464",
-      "x:2138999446654329214"
+      "x:2138999446654329214",
+      "x:2138999937283305896",
+      "x:2139000663296352395",
+      "x:2139000802257817777",
+      "x:2139001052586553782",
+      "x:2139001217598869990",
+      "x:2139001734966239390",
+      "x:2139002453735481747",
+      "x:2139002516075634872",
+      "x:2139002821844603380",
+      "x:2139003193891946846",
+      "x:2139003208378757187"
     ],
     "source_failures": {},
     "sources": []
