@@ -1,6 +1,6 @@
 {
   "ai_last_fail": "2026-12-30T09:19:26.990855+00:00",
-  "ai_last_ok": "2027-01-01T10:08:13.026766+00:00",
+  "ai_last_ok": "2027-01-01T10:21:29.810798+00:00",
   "alerted": [
     {
       "at": "2026-12-22T06:31:53.957131+00:00",
@@ -16198,11 +16198,8 @@
         ]
       }
     ],
-    "gazette_mark": 279247,
+    "gazette_mark": 279252,
     "gazette_scanned": [
-      "CG-DL-E-14102026-277156",
-      "CG-RJ-E-15102026-277157",
-      "CG-TL-E-15102026-277158",
       "CG-DL-E-15102026-277168",
       "CG-OR-E-15102026-277169",
       "CG-TL-E-15102026-277170",
@@ -18199,7 +18196,10 @@
       "CG-DL-E-01012027-279242",
       "CG-MH-E-01012027-279245",
       "CG-MH-E-01012027-279246",
-      "CG-WB-E-01012027-279247"
+      "CG-WB-E-01012027-279247",
+      "CG-DL-E-01012027-279252",
+      "SG-DL-E-01012027-279248",
+      "SG-DL-E-01012027-279249"
     ],
     "health": {
       "down": {
@@ -18210,12 +18210,9 @@
       },
       "warned": "2027-01-01T05:37:04.742838+00:00"
     },
-    "last_run": "2027-01-01T10:06:38.311031+00:00",
+    "last_run": "2027-01-01T10:21:31.031001+00:00",
     "pib_mark": 2358136,
     "seen": [
-      "pib:2351115",
-      "pib:2351116",
-      "pib:2351117",
       "pib:2351120",
       "pib:2351131",
       "pib:2351129",
@@ -20744,6 +20741,9 @@
       "page:https://www.pmindia.gov.in/en/news_updates/pms-address-to-the-indian-community-in-new-zealand",
       "page:https://www.pmindia.gov.in/en/news_updates/pm-congratulates-pranav-v-on-winning-the-fide-world-rapid-championship",
       "mea:41762",
+      "gazette:CG-DL-E-31122026-279210",
+      "gazette:CG-DL-E-31122026-279209",
+      "gazette:CG-DL-E-31122026-279208",
       "page:https://www.pmindia.gov.in/en/news_updates/pms-interaction-with-beneficiaries-and-speech-while-distribution-of-property-cards-under-svamitva-scheme",
       "page:https://www.pmindia.gov.in/en/news_updates/pm-remembers-the-legendary-singer-mohammed-rafi-on-his-100th-birth-anniversary",
       "page:https://internal.imd.gov.in/press_release/20261126_pr_5526.pdf",
@@ -21144,10 +21144,8 @@
       "feed:https://www.sebi.gov.in/enforcement/orders/dec-2026/appeal-no-7217-of-2026-filed-by-a-palaniappan_106576.html",
       "dgft-notification:c29e9e4f-e2f6-4174-a97d-cdc615f7c9c4",
       "feed:https://www.sebi.gov.in/enforcement/orders/dec-2026/final-order-in-the-matter-of-inspection-of-mr-sumit-kumar-waghmare_106596.html",
-      "gazette:CG-DL-E-31122026-279210",
       "gazette:CG-DL-E-31122026-279212",
       "gazette:CG-DL-E-31122026-279211",
-      "gazette:CG-DL-E-31122026-279209",
       "mea:42124",
       "page:https://www.pmindia.gov.in/en/news_updates/pm-expresses-grief-over-the-demise-of-dr-bhartiben-bhatt-recalls-her-contribution-to-society",
       "gazette:CG-DL-E-31122026-279219",
@@ -21157,7 +21155,6 @@
       "gazette:CG-DL-E-31122026-279217",
       "gazette:CG-TL-E-31122026-279214",
       "gazette:CG-DL-E-31122026-279220",
-      "gazette:CG-DL-E-31122026-279208",
       "gazette:CG-DL-E-31122026-279213",
       "gazette:CG-DL-E-31122026-279223",
       "gazette:CG-DL-E-31122026-279225",
@@ -21212,7 +21209,10 @@
       "mea:42127",
       "pib:2358136",
       "watch:bill:C|2026|The National Capital Territory of Delhi Laws (Special Provis|assent",
-      "watch:bill:170|2026|THE APPROPRIATION (NO. 4) BILL, 2026|assent"
+      "watch:bill:170|2026|THE APPROPRIATION (NO. 4) BILL, 2026|assent",
+      "gazette:CG-DL-E-01012027-279252",
+      "gazette:SG-DL-E-01012027-279248",
+      "gazette:SG-DL-E-01012027-279249"
     ],
     "source_failures": {
       "CERT-In": {
@@ -21325,10 +21325,6 @@
     "nano-banana-pro-preview": "2026-12-08T05:20:02.404319+00:00"
   },
   "handled": [
-    "1797998068299",
-    "1798013496822",
-    "1798020120704",
-    "1797938067782",
     "1797939748935",
     "1797943645097",
     "1797944438862",
@@ -25874,7 +25870,6 @@
     "1798727041615",
     "1798728480613",
     "1798769626084",
-    "1798785786335",
     "1798789951138",
     "1798790666421",
     "1798706433273",
@@ -25897,7 +25892,6 @@
     "1798784497642",
     "1798784768675",
     "1798788736833",
-    "1798789300602",
     "1798708672166",
     "1798708849699",
     "1798709108061",
@@ -25906,7 +25900,6 @@
     "1798709454479",
     "1798709767799",
     "1798712340269",
-    "1798744200483",
     "1798773222125",
     "1798786318334",
     "1798787967179",
@@ -25930,9 +25923,15 @@
     "1798715662703",
     "1798725484166",
     "1798741746871",
-    "1798770265868",
     "1798783778245",
     "1798793000393",
+    "1798711320468",
+    "1798779411516",
+    "1798785786263",
+    "1798790340513",
+    "1798790625592",
+    "1798794136833",
+    "1798794393829",
     "1752163200631",
     "1752580800211",
     "1752753600530",
@@ -27109,7 +27108,6 @@
     "1798698483701",
     "1798700534840",
     "1798702581250",
-    "1798711320468",
     "1798712823538",
     "1798712835797",
     "1798713000368",
@@ -27184,6 +27182,7 @@
     "1798741711671",
     "1798742823207",
     "1798743467443",
+    "1798744200483",
     "1798745708348",
     "1798749300880",
     "1798749951954",
@@ -27205,6 +27204,7 @@
     "1798767606514",
     "1798769626734",
     "1798769857719",
+    "1798770265868",
     "1798770600006",
     "1798771031944",
     "1798771412236",
@@ -27240,7 +27240,6 @@
     "1798778820517",
     "1798779049671",
     "1798779138537",
-    "1798779411516",
     "1798779628171",
     "1798780125292",
     "1798780675277",
@@ -27270,11 +27269,12 @@
     "1798785612765",
     "1798785660847",
     "1798785712418",
-    "1798785786263",
+    "1798785786335",
     "1798785929223",
     "1798786020475",
     "1798786318756",
     "1798786714503",
+    "1798787153346",
     "1798787165934",
     "1798787197702",
     "1798787360818",
@@ -27291,15 +27291,14 @@
     "1798788896530",
     "1798788921817",
     "1798789165300",
+    "1798789300602",
     "1798789408578",
     "1798789746886",
     "1798789951375",
     "1798790160199",
     "1798790160419",
-    "1798790340513",
     "1798790439611",
     "1798790509597",
-    "1798790625592",
     "1798790666835",
     "1798790675623",
     "1798791062411",
@@ -27313,21 +27312,22 @@
     "1798793275497",
     "1798793881009",
     "1798794133679",
-    "1798794136833",
     "1798794322110",
-    "1798794393829",
     "1798795101314",
     "1798795158157",
     "1798795316736",
     "1798795705752",
     "1798795838908",
+    "1798796039395",
     "1798796200037",
     "1798796460431",
     "1798796773819",
-    "1798797277894"
+    "1798797277894",
+    "1798797322043",
+    "1798797872562"
   ],
   "last_digest_hour": "2027-01-01T15",
-  "last_success": "2027-01-01T10:01:56.872359+00:00",
+  "last_success": "2027-01-01T10:16:28.185836+00:00",
   "national": {
     "alerted": [
       {
@@ -36025,11 +36025,8 @@
         ]
       }
     ],
-    "gazette_mark": 279247,
+    "gazette_mark": 279252,
     "gazette_scanned": [
-      "CG-DL-E-14102026-277156",
-      "CG-RJ-E-15102026-277157",
-      "CG-TL-E-15102026-277158",
       "CG-DL-E-15102026-277168",
       "CG-OR-E-15102026-277169",
       "CG-TL-E-15102026-277170",
@@ -38026,7 +38023,10 @@
       "CG-DL-E-01012027-279242",
       "CG-MH-E-01012027-279245",
       "CG-MH-E-01012027-279246",
-      "CG-WB-E-01012027-279247"
+      "CG-WB-E-01012027-279247",
+      "CG-DL-E-01012027-279252",
+      "SG-DL-E-01012027-279248",
+      "SG-DL-E-01012027-279249"
     ],
     "health": {
       "down": {
@@ -38037,12 +38037,9 @@
       },
       "warned": "2027-01-01T05:36:42.529510+00:00"
     },
-    "last_run": "2027-01-01T10:06:11.160767+00:00",
+    "last_run": "2027-01-01T10:20:51.732664+00:00",
     "pib_mark": 2358136,
     "seen": [
-      "site:Delhi Police press releases|dp-press:12/17/2026 12:00:00 AM|ACCUSED WHO ESCAPED FROM POLICE CUSTODY RE ARRESTED FROM WEST BENGAL BY THE DEDICATED TEAM OF PS KIRTI NAGAR",
-      "gazette:CG-DL-E-16122026-278833",
-      "gazette:CG-MH-E-16122026-278836",
       "gazette:CG-RJ-E-16122026-278837",
       "site:ICC|release|aqif-fined-for-breaching-icc-code-of-conduct",
       "gazette:CG-MH-E-16122026-278838",
@@ -40522,9 +40519,12 @@
       "page:https://www.pmindia.gov.in/en/news_updates/pm-leads-the-national-observance-of-the-12th-international-day-of-yoga-from-red-road-in-kolkata-west-bengal",
       "page:https://www.pmindia.gov.in/en/news_updates/pm-congratulates-pranav-v-on-winning-the-fide-world-rapid-championship",
       "mea:41762",
+      "page:https://www.cbse.gov.in/cbsenew/documents/24_Circular_2026_01012027.pdf",
+      "gazette:CG-DL-E-31122026-279210",
+      "gazette:CG-DL-E-31122026-279209",
+      "gazette:CG-DL-E-31122026-279208",
       "page:https://www.cbse.gov.in/cbsenew/documents/Circular_01122026.pdf",
       "page:https://www.cbse.gov.in/cbsenew/documents/Press_Release_CTET_22_13122026.pdf",
-      "page:https://www.cbse.gov.in/cbsenew/documents/24_Circular_2026_01012027.pdf",
       "page:https://www.pmindia.gov.in/en/news_updates/pm-remembers-the-legendary-singer-mohammed-rafi-on-his-100th-birth-anniversary",
       "page:https://www.pmindia.gov.in/en/news_updates/pms-interaction-with-beneficiaries-and-speech-while-distribution-of-property-cards-under-svamitva-scheme",
       "page:https://irdai.gov.in/documents/37343/366347/%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A5%87%E0%A4%B8+%E0%A4%B5%E0%A4%BF%E0%A4%9C%E0%A5%8D%E0%A4%9E%E0%A4%AA%E0%A5%8D%E0%A4%A4%E0%A4%BF+-+%E0%A4%86%E0%A4%88%E0%A4%86%E0%A4%B0%E0%A4%A1%E0%A5%80%E0%A4%8F%E0%A4%86%E0%A4%88+%E0%A4%A8%E0%A5%87+%27%E0%A4%B6%E0%A4%BF%E0%A4%95%E0%A4%BE%E0%A4%AF%E0%A4%A4+%E0%A4%B8%E0%A4%AE%E0%A4%BE%E0%A4%A7%E0%A4%BE%E0%A4%A8+%E0%A4%AE%E0%A4%BE%E0%A4%B9+%E0%A4%95%E0%A5%80+%E0%A4%B6%E0%A5%81%E0%A4%B0%E0%A5%81%E0%A4%86%E0%A4%A4+%E0%A4%95%E0%A5%80+_+Press+release+-+IRDAI+launches+Grievance+Resolution+Month.pdf/8ce3c236-bcac-e322-b3dc-551eda474012",
@@ -40969,10 +40969,8 @@
       "feed:https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/general-remittance-dated-31-12-2026-against-ms-arihant-securities-proprietor-pravin-kumar-jain-pan-adfpj0754l-defaulter-in-the-matter-of-betala-global-securities-limited-under-recovery-certi-_106587.html",
       "feed:https://www.sebi.gov.in/enforcement/orders/dec-2026/adjudication-order-in-the-matter-of-investigation-into-front-running-by-mr-navnit-gadoya-ms-surbhi-aggarwal-and-mr-sudhanshu-aggarwal-in-respect-of-jhp-securities-private-limited_106590.html",
       "dgft-notification:c29e9e4f-e2f6-4174-a97d-cdc615f7c9c4",
-      "gazette:CG-DL-E-31122026-279210",
       "feed:https://www.sebi.gov.in/enforcement/orders/dec-2026/final-order-in-the-matter-of-inspection-of-mr-sumit-kumar-waghmare_106596.html",
       "gazette:CG-DL-E-31122026-279211",
-      "gazette:CG-DL-E-31122026-279209",
       "gazette:CG-DL-E-31122026-279212",
       "mea:42124",
       "page:https://www.pmindia.gov.in/en/news_updates/pm-expresses-grief-over-the-demise-of-dr-bhartiben-bhatt-recalls-her-contribution-to-society",
@@ -40983,7 +40981,6 @@
       "gazette:CG-DL-E-31122026-279218",
       "gazette:CG-DL-E-31122026-279220",
       "gazette:CG-TL-E-31122026-279214",
-      "gazette:CG-DL-E-31122026-279208",
       "gazette:CG-DL-E-31122026-279213",
       "gazette:CG-DL-E-31122026-279225",
       "gazette:CG-DL-E-31122026-279223",
@@ -41039,7 +41036,10 @@
       "mea:42127",
       "pib:2358136",
       "watch:bill:C|2026|The National Capital Territory of Delhi Laws (Special Provis|assent",
-      "watch:bill:170|2026|THE APPROPRIATION (NO. 4) BILL, 2026|assent"
+      "watch:bill:170|2026|THE APPROPRIATION (NO. 4) BILL, 2026|assent",
+      "gazette:SG-DL-E-01012027-279249",
+      "gazette:SG-DL-E-01012027-279248",
+      "gazette:CG-DL-E-01012027-279252"
     ],
     "source_failures": {
       "CERT-In": {
@@ -42434,9 +42434,9 @@
     "microsoft service status": 1797260489873,
     "mistral ai": 1797940842600,
     "naukri": 1798017000592,
-    "news: big tech platforms": 1798796773819,
+    "news: big tech platforms": 1798797322043,
     "news: consumer internet india": 1798797277894,
-    "news: global ai": 1798794393829,
+    "news: global ai": 1798797872562,
     "news: global chips": 1798791062411,
     "news: global it services": 1798782540039,
     "news: india ai deeptech": 1798792975577,
@@ -42477,7 +42477,6 @@
   "source_health": {
     "down": {
       "Naukri": "2026-12-28T18:16:37.117721+00:00",
-      "News: India edtech gaming": "2027-01-01T10:01:46.940499+00:00",
       "REG CERT-In": "2026-12-31T18:31:43.802345+00:00"
     },
     "warned": "2026-12-31T18:46:16.126599+00:00"
@@ -56665,7 +56664,7 @@
         ]
       }
     },
-    "at": "2027-01-01T15:37:24.081065+05:30",
+    "at": "2027-01-01T15:52:21.516048+05:30",
     "missing": {},
     "pending": []
   },
@@ -56690,7 +56689,7 @@
       "e-Gazette - MHA extraordinary",
       "e-Gazette - MeitY"
     ],
-    "last_server_run": "2027-01-01T10:01:58.148655+00:00",
+    "last_server_run": "2027-01-01T10:16:29.551575+00:00",
     "pages": {
       "https://www.enforcementdirectorate.gov.in/performance/performance-summary/": {
         "checked": "2026-12-31T12:19:54.999348+00:00",
@@ -56838,8 +56837,6 @@
       }
     },
     "scanned": [
-      "CG-DL-E-13102026-277095",
-      "CG-DL-E-13102026-277096",
       "CG-DL-E-13102026-277097",
       "CG-DL-E-13102026-277099",
       "CG-DL-E-13102026-277100",
@@ -58699,6 +58696,8 @@
       "CG-WB-E-30092026-276627",
       "CG-WB-E-30112026-278302",
       "SG-DL-E-01012027-279244",
+      "SG-DL-E-01012027-279248",
+      "SG-DL-E-01012027-279249",
       "SG-DL-E-01102026-276704",
       "SG-DL-E-01122026-278293",
       "SG-DL-E-01122026-278341",
@@ -60508,37 +60507,6 @@
   },
   "x_test": {
     "alerted": [
-      {
-        "at": "2026-12-25T12:33:37.948729+00:00",
-        "headline": "Centre announces Rs 401 crore for Telangana rural roads and raises employment days",
-        "url": "https://x.com/PIB_India/status/2136437602588746192",
-        "words": [
-          "401",
-          "above",
-          "all",
-          "announces",
-          "balanced",
-          "bridges",
-          "chouhanshivraj",
-          "committed",
-          "cooperative",
-          "development",
-          "drought",
-          "federalism",
-          "government",
-          "highlights",
-          "importance",
-          "minister",
-          "politics",
-          "relief",
-          "roads",
-          "rural",
-          "states",
-          "telangana",
-          "union",
-          "workers"
-        ]
-      },
       {
         "at": "2026-12-25T13:47:56.311726+00:00",
         "headline": "Gauhati High Court rules three talaq pronouncements over a month apart are not instant triple talaq",
@@ -72228,37 +72196,38 @@
           "takes",
           "worldwide"
         ]
+      },
+      {
+        "at": "2027-01-01T10:21:13.137742+00:00",
+        "headline": "IMD issues weather and snowfall alerts for Jammu and Kashmir, Himachal Pradesh and Uttarakhand.",
+        "url": "https://x.com/Indiametdept/status/2138941255543628004",
+        "words": [
+          "2027",
+          "airnewsalerts",
+          "bzhjdjgnrs",
+          "ddnational",
+          "himachalpradesh",
+          "https",
+          "icrer",
+          "imd",
+          "indiaweather",
+          "jammukashmir",
+          "mha",
+          "moesgoi",
+          "ndmaindia",
+          "northindiaweather",
+          "snowfallalert",
+          "uttarakhand",
+          "weatherforecast",
+          "weatherupdate",
+          "westerndisturbance"
+        ]
       }
     ],
     "gazette_scanned": [],
     "health": {},
-    "last_run": "2027-01-01T10:06:26.480140+00:00",
+    "last_run": "2027-01-01T10:21:13.138017+00:00",
     "seen": [
-      "x:2137556770151334315",
-      "x:2137556792435757099",
-      "x:2137557318946767021",
-      "x:2137557474127606051",
-      "x:2137557538111676794",
-      "x:2137557856631353425",
-      "x:2137557865313493265",
-      "x:2137558420882653190",
-      "x:2137558505699909966",
-      "x:2137558996840337700",
-      "x:2137559124355494290",
-      "x:2137559323278737580",
-      "x:2137559522168471620",
-      "x:2137559775441494459",
-      "x:2137560452163084339",
-      "x:2137560452754186406",
-      "x:2137560508777812130",
-      "x:2137560594052259937",
-      "x:2137560719893905638",
-      "x:2137561666367918199",
-      "x:2137562157009285593",
-      "x:2137562326207479999",
-      "x:2137562381974917288",
-      "x:2137562435708195250",
-      "x:2137562473834348659",
       "x:2137562530302341598",
       "x:2137562582496207123",
       "x:2137562996432056543",
@@ -75233,7 +75202,32 @@
       "x:2138938317442019581",
       "x:2138938972013473835",
       "x:2138939065026154611",
-      "x:2138939116397978033"
+      "x:2138939116397978033",
+      "x:2138939175315595323",
+      "x:2138939539544776797",
+      "x:2138940256678502513",
+      "x:2138940389688033419",
+      "x:2138940412987621788",
+      "x:2138940505232974078",
+      "x:2138940643091120585",
+      "x:2138940647549890767",
+      "x:2138940776386359675",
+      "x:2138940856761790927",
+      "x:2138940955701207133",
+      "x:2138940998436679806",
+      "x:2138941060919513153",
+      "x:2138941080330485853",
+      "x:2138941169686262139",
+      "x:2138941255543628004",
+      "x:2138941895971848304",
+      "x:2138942077866328130",
+      "x:2138942194920935526",
+      "x:2138942298163757076",
+      "x:2138942332103967220",
+      "x:2138942390882947116",
+      "x:2138942454686785551",
+      "x:2138942607699157058",
+      "x:2138942649830969480"
     ],
     "source_failures": {},
     "sources": []
