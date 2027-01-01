@@ -1,6 +1,6 @@
 {
   "ai_last_fail": "2027-01-01T11:08:40.546534+00:00",
-  "ai_last_ok": "2027-01-01T17:38:44.877165+00:00",
+  "ai_last_ok": "2027-01-01T17:52:56.570819+00:00",
   "alerted": [
     {
       "at": "2026-12-22T10:32:00.574538+00:00",
@@ -7608,89 +7608,6 @@
   ],
   "bureau": {
     "alerted": [
-      {
-        "at": "2026-12-21T07:04:29.302055+00:00",
-        "handle": "Parliament",
-        "headline": "Finance Minister to lay supplementary demands for grants in Rajya Sabha",
-        "tier": 1,
-        "url": "https://sansad.in/getFile/dms/fetch/fbe6b9e6-75b7-479e-9712-bf44248dfc56?source=dsp2rs",
-        "words": [
-          "2026",
-          "agenda",
-          "article",
-          "bulletins",
-          "business",
-          "dec",
-          "december",
-          "list",
-          "monday",
-          "parliament",
-          "rajya",
-          "sabha",
-          "suppl",
-          "supplementary"
-        ]
-      },
-      {
-        "at": "2026-12-21T07:49:23.692865+00:00",
-        "handle": "Delhi Police press releases",
-        "headline": "Delhi Police busts three inter-state narcotics networks, arresting four and recovering heroin and cocaine.",
-        "tier": 1,
-        "url": "https://delhipolice.gov.in/Images/newpressrelease/32032_21%2012%202026%20CRIME%20BRANCH%20WR%20I%20NDPS%20ACT.pdf",
-        "words": [
-          "accused",
-          "anti",
-          "apprehended",
-          "arrested",
-          "branch",
-          "busts",
-          "ccl",
-          "crime",
-          "delhi",
-          "drug",
-          "four",
-          "inter",
-          "major",
-          "narcotics"
-        ]
-      },
-      {
-        "at": "2026-12-21T08:22:09.192940+00:00",
-        "handle": "PIB Ministry of Micro,Small & Medium Enterprises",
-        "headline": "MSME ministry outlines implementation strategy for recent budget announcements regarding sector growth.",
-        "tier": 1,
-        "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2352290",
-        "words": [
-          "announcements",
-          "budget",
-          "enterprises",
-          "implementation",
-          "medium",
-          "micro",
-          "ministry",
-          "msme",
-          "small"
-        ]
-      },
-      {
-        "at": "2026-12-21T08:22:09.192940+00:00",
-        "handle": "PIB Ministry of Micro,Small & Medium Enterprises",
-        "headline": "Government releases data on public procurement targets compliance for micro and small enterprises.",
-        "tier": 1,
-        "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2352288",
-        "words": [
-          "compliance",
-          "enterprises",
-          "medium",
-          "micro",
-          "ministry",
-          "msmes",
-          "procurement",
-          "public",
-          "small",
-          "targets"
-        ]
-      },
       {
         "at": "2026-12-21T08:22:09.192940+00:00",
         "handle": "PIB Ministry of Micro,Small & Medium Enterprises",
@@ -16209,16 +16126,100 @@
           "territory",
           "welfare"
         ]
+      },
+      {
+        "at": "2027-01-01T17:52:58.731376+00:00",
+        "handle": "Gazette Government of The National Capital Territory of Delhi",
+        "headline": "Delhi government extends Essential Services Maintenance Act on power discoms",
+        "tier": 1,
+        "url": "https://egazette.gov.in/WriteReadData/2027/279269.pdf",
+        "words": [
+          "capital",
+          "delhi",
+          "department",
+          "discoms",
+          "extension",
+          "extraordinary",
+          "gazette",
+          "government",
+          "hesma",
+          "home",
+          "national",
+          "part",
+          "territory"
+        ]
+      },
+      {
+        "at": "2027-01-01T17:52:58.731376+00:00",
+        "handle": "Gazette Government of The National Capital Territory of Delhi",
+        "headline": "Delhi Legislative Assembly passes Appropriation Act authorizing Rs 6,085.78 crore",
+        "tier": 1,
+        "url": "https://egazette.gov.in/WriteReadData/2027/279267.pdf",
+        "words": [
+          "2027",
+          "act",
+          "appropriation",
+          "capital",
+          "delhi",
+          "extraordinary",
+          "gazette",
+          "government",
+          "justice",
+          "law",
+          "legisl",
+          "national",
+          "territory"
+        ]
+      },
+      {
+        "at": "2027-01-01T17:52:58.731376+00:00",
+        "handle": "Gazette Ministry of Railways",
+        "headline": "Railways declares Silchar new broad gauge line project as a special railway project",
+        "tier": 1,
+        "url": "https://egazette.gov.in/WriteReadData/2027/279265.pdf",
+        "words": [
+          "149",
+          "anglong",
+          "declaration",
+          "extraordinary",
+          "gazette",
+          "hojai",
+          "karbi",
+          "lanka",
+          "line",
+          "ministry",
+          "moinarband",
+          "passing",
+          "project",
+          "railway"
+        ]
+      },
+      {
+        "at": "2027-01-01T17:52:58.731376+00:00",
+        "handle": "ISRO",
+        "headline": "ISRO details overall progress and readiness for first Gaganyaan uncrewed flight",
+        "tier": 1,
+        "url": "https://www.isro.gov.in/Gaganyaan_Programme_Progress.html",
+        "words": [
+          "article",
+          "capability",
+          "experimental",
+          "gaganyaan",
+          "gateway",
+          "human",
+          "indigenous",
+          "isro",
+          "mission",
+          "overall",
+          "programme",
+          "progress",
+          "readiness",
+          "spaceflight"
+        ]
       }
     ],
     "gazette_mark": 279278,
     "gazette_scanned": [
-      "CG-OR-E-15102026-277182",
-      "CG-DL-E-15102026-277188",
-      "CG-MH-E-15102026-277184",
-      "CG-MH-E-15102026-277185",
-      "CG-MH-E-15102026-277186",
-      "SG-DL-E-15102026-277183",
       "CG-DL-E-15102026-277179",
       "CG-DL-E-15102026-277191",
       "CG-DL-E-15102026-277192",
@@ -18212,7 +18213,13 @@
       "CG-DL-E-01012027-279277",
       "CG-DL-E-01012027-279278",
       "SG-DL-E-01012027-279270",
-      "SG-DL-E-01012027-279271"
+      "SG-DL-E-01012027-279271",
+      "CG-AS-E-01012027-279265",
+      "CG-DL-E-01012027-279258",
+      "CG-DL-E-01012027-279262",
+      "CG-DL-E-01012027-279276",
+      "SG-DL-E-01012027-279267",
+      "SG-DL-E-01012027-279269"
     ],
     "health": {
       "down": {
@@ -18221,17 +18228,9 @@
       },
       "warned": "2027-01-01T05:37:04.742838+00:00"
     },
-    "last_run": "2027-01-01T17:36:49.846829+00:00",
-    "pib_mark": 2358386,
+    "last_run": "2027-01-01T17:52:58.878281+00:00",
+    "pib_mark": 2358388,
     "seen": [
-      "page:https://internal.imd.gov.in/press_release/20261218_pr_5618.pdf",
-      "page:https://internal.imd.gov.in/press_release/20261218_pr_5623.pdf",
-      "page:https://internal.imd.gov.in/press_release/20261218_pr_5625.pdf",
-      "page:https://internal.imd.gov.in/press_release/20261218_pr_5621.pdf",
-      "page:https://internal.imd.gov.in/press_release/20261218_pr_5622.pdf",
-      "page:https://internal.imd.gov.in/press_release/20261218_pr_5620.pdf",
-      "page:https://internal.imd.gov.in/press_release/20261218_pr_5626.pdf",
-      "page:https://internal.imd.gov.in/press_release/20261218_pr_5624.pdf",
       "feed:https://www.telangana.gov.in/news/press-releases/2026/12/honble-cm-sri-a-revanth-reddy-participates-in-the-education-conclave-and-education-research-skilling-expo-2026-at-bharat-future-city/",
       "feed:https://www.telangana.gov.in/news/press-releases/2026/12/%e0%b0%ae%e0%b1%81%e0%b0%96%e0%b1%8d%e0%b0%af%e0%b0%ae%e0%b0%82%e0%b0%a4%e0%b1%8d%e0%b0%b0%e0%b0%bf-%e0%b0%b6%e0%b1%8d%e0%b0%b0%e0%b1%80-%e0%b0%8e-%e0%b0%b0%e0%b1%87%e0%b0%b5%e0%b0%82%e0%b0%a4-6/",
       "feed:https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64208",
@@ -20692,9 +20691,10 @@
       "page:https://www.pmindia.gov.in/en/news_updates/pm-leads-the-national-observance-of-the-12th-international-day-of-yoga-from-red-road-in-kolkata-west-bengal",
       "page:https://www.pmindia.gov.in/en/news_updates/pms-address-to-the-indian-community-in-new-zealand",
       "page:https://www.pmindia.gov.in/en/news_updates/pm-shares-an-article-on-tribal-empowerment-and-development",
+      "site:CPCB|cpcb:bGF0ZXN0X2NwY2IvZW4vTWluVWNPYmMwOUJxcVIyM0tTMjgucGRm",
+      "site:ai:ISRO|https://www.isro.gov.in/XPoSat_Mission_soliciting_proposals_for_the_third_AO_cycle_observations.html",
       "gazette:CG-DL-E-31122026-279195",
       "gazette:CG-DL-E-31122026-279196",
-      "site:CPCB|cpcb:bGF0ZXN0X2NwY2IvZW4vTWluVWNPYmMwOUJxcVIyM0tTMjgucGRm",
       "gazette:CG-OR-E-31122026-279197",
       "gazette:CG-MP-E-31122026-279199",
       "gazette:CG-DL-E-31122026-279198",
@@ -21138,7 +21138,6 @@
       "page:https://information.up.gov.in/admin/UploadDocument/OtherPress/compressed_46cd2353-dcda-4650-8487-5d196a62a9d2.pdf",
       "pib:2358019",
       "page:https://irdai.gov.in/documents/37343/366347/Press+Release+-+IRDAI+proposes+Policyholder-Centric+Reforms+in+Insurance+Products%2C+Claims+and+Grievance+Redressal.pdf/665f49dd-b186-4e4c-7393-16d1d079b773",
-      "site:ai:ISRO|https://www.isro.gov.in/XPoSat_Mission_soliciting_proposals_for_the_third_AO_cycle_observations.html",
       "watch:meeting:LS|22816",
       "pib:2358034",
       "pib:2358050",
@@ -21223,7 +21222,15 @@
       "gazette:CG-DL-E-01012027-279260",
       "gazette:CG-DL-E-01012027-279261",
       "gazette:CG-DL-E-01012027-279277",
-      "gazette:SG-DL-E-01012027-279270"
+      "gazette:SG-DL-E-01012027-279270",
+      "gazette:CG-DL-E-01012027-279258",
+      "gazette:CG-DL-E-01012027-279262",
+      "site:ai:ISRO|https://www.isro.gov.in/Gaganyaan_Programme_Progress.html",
+      "gazette:SG-DL-E-01012027-279269",
+      "pib:2358388",
+      "gazette:CG-AS-E-01012027-279265",
+      "gazette:SG-DL-E-01012027-279267",
+      "gazette:CG-DL-E-01012027-279276"
     ],
     "source_failures": {
       "CERT-In": {
@@ -21328,8 +21335,6 @@
     "nano-banana-pro-preview": "2026-12-08T05:20:02.404319+00:00"
   },
   "handled": [
-    "1798027231660",
-    "1798030629092",
     "1798032923277",
     "1798033950527",
     "1798038102906",
@@ -25561,7 +25566,6 @@
     "1798729894054",
     "1798731848958",
     "1798757927342",
-    "1798761837823",
     "1798731053456",
     "1798681113910",
     "1798681180379",
@@ -25900,7 +25904,6 @@
     "1798805264056",
     "1798816680676",
     "1798732185246",
-    "1798781010515",
     "1798800413298",
     "1798807546777",
     "1798817460254",
@@ -25933,24 +25936,18 @@
     "1798737286104",
     "1798737354903",
     "1798781346742",
-    "1798804860652",
     "1798816560941",
-    "1798816828997",
-    "1798817880486",
-    "1798744200483",
-    "1798763414570",
     "1798771031944",
     "1798773222126",
     "1798773295111",
     "1798785180375",
-    "1798787250260",
-    "1798787925122",
     "1798790625592",
-    "1798793000393",
-    "1798799220540",
-    "1798799580633",
     "1798803252056",
     "1798808738127",
+    "1798738604144",
+    "1798738994097",
+    "1798777804487",
+    "1798806070496",
     "1752163200631",
     "1752580800211",
     "1752753600530",
@@ -27137,19 +27134,20 @@
     "1798720118530",
     "1798720122819",
     "1798726920681",
-    "1798738604144",
-    "1798738994097",
     "1798741711671",
     "1798741746871",
     "1798742823207",
+    "1798744200483",
     "1798745708348",
     "1798745988765",
     "1798749951954",
     "1798752900615",
     "1798757444803",
     "1798758060216",
+    "1798761837823",
     "1798763046606",
     "1798763400130",
+    "1798763414570",
     "1798763416940",
     "1798764300170",
     "1798765735748",
@@ -27174,7 +27172,6 @@
     "1798776459092",
     "1798777082798",
     "1798777740213",
-    "1798777804487",
     "1798778134754",
     "1798778218453",
     "1798778617611",
@@ -27186,6 +27183,7 @@
     "1798780695950",
     "1798780734191",
     "1798780937135",
+    "1798781010515",
     "1798781283695",
     "1798781456892",
     "1798782243268",
@@ -27213,15 +27211,18 @@
     "1798786714503",
     "1798787165934",
     "1798787197702",
+    "1798787250260",
     "1798787360818",
     "1798787417535",
     "1798787520897",
     "1798787746568",
     "1798787818413",
     "1798787824707",
+    "1798787925122",
     "1798787967179",
     "1798788264838",
     "1798788565494",
+    "1798788661487",
     "1798788896530",
     "1798788921817",
     "1798789165300",
@@ -27235,6 +27236,7 @@
     "1798791801754",
     "1798792200907",
     "1798792975577",
+    "1798793000393",
     "1798793141953",
     "1798793275497",
     "1798793881009",
@@ -27254,9 +27256,11 @@
     "1798798800669",
     "1798798804440",
     "1798799101577",
+    "1798799220540",
     "1798799389448",
     "1798799400334",
     "1798799520307",
+    "1798799580633",
     "1798799580792",
     "1798799580797",
     "1798799580969",
@@ -27279,11 +27283,12 @@
     "1798804625744",
     "1798804710016",
     "1798804820056",
+    "1798804860652",
     "1798805220195",
     "1798805580526",
-    "1798806070496",
     "1798806137848",
     "1798806502649",
+    "1798806655235",
     "1798806661004",
     "1798806819856",
     "1798807438638",
@@ -27312,9 +27317,11 @@
     "1798815594056",
     "1798815892958",
     "1798815994738",
+    "1798816828997",
     "1798817460655",
     "1798817799915",
     "1798817861804",
+    "1798817880486",
     "1798818288503",
     "1798818660871",
     "1798819083488",
@@ -27330,32 +27337,9 @@
     "2358188"
   ],
   "last_digest_hour": "2027-01-01T23",
-  "last_success": "2027-01-01T17:31:38.961979+00:00",
+  "last_success": "2027-01-01T17:46:25.715851+00:00",
   "national": {
     "alerted": [
-      {
-        "at": "2026-12-11T14:18:43.115869+00:00",
-        "handle": "NHRC",
-        "headline": "NHRC seeks report on suspicious deaths of two students in Odisha hostel",
-        "tier": 1,
-        "url": "https://nhrc.nic.in/media/press-release/nhrc,-india-takes-suo-motu-cognizance-of-the-reported-death-of-two-students-under-suspicious-circumstances-in-the-hostel-of-a-government-school-in-subarnapur-district,-odisha",
-        "words": [
-          "article",
-          "circumstances",
-          "cognizance",
-          "death",
-          "district",
-          "government",
-          "hostel",
-          "ind",
-          "motu",
-          "nhrc",
-          "odisha",
-          "reported",
-          "school",
-          "students"
-        ]
-      },
       {
         "at": "2026-12-11T14:37:48.349157+00:00",
         "handle": "PIB Ministry of Finance",
@@ -36015,16 +35999,32 @@
           "publication",
           "section"
         ]
+      },
+      {
+        "at": "2027-01-01T17:52:07.279243+00:00",
+        "handle": "Gazette Government of The National Capital Territory of Delhi",
+        "headline": "Delhi Lieutenant Governor assents to Appropriation Act authorizing further spending of over six thousand crore",
+        "tier": 1,
+        "url": "https://egazette.gov.in/WriteReadData/2027/279267.pdf",
+        "words": [
+          "2027",
+          "act",
+          "appropriation",
+          "capital",
+          "delhi",
+          "extraordinary",
+          "gazette",
+          "government",
+          "justice",
+          "law",
+          "legisl",
+          "national",
+          "territory"
+        ]
       }
     ],
     "gazette_mark": 279278,
     "gazette_scanned": [
-      "CG-OR-E-15102026-277182",
-      "CG-DL-E-15102026-277188",
-      "CG-MH-E-15102026-277184",
-      "CG-MH-E-15102026-277185",
-      "CG-MH-E-15102026-277186",
-      "SG-DL-E-15102026-277183",
       "CG-DL-E-15102026-277179",
       "CG-DL-E-15102026-277191",
       "CG-DL-E-15102026-277192",
@@ -38018,27 +38018,24 @@
       "CG-DL-E-01012027-279277",
       "CG-DL-E-01012027-279278",
       "SG-DL-E-01012027-279270",
-      "SG-DL-E-01012027-279271"
+      "SG-DL-E-01012027-279271",
+      "CG-AS-E-01012027-279265",
+      "CG-DL-E-01012027-279258",
+      "CG-DL-E-01012027-279262",
+      "CG-DL-E-01012027-279276",
+      "SG-DL-E-01012027-279267",
+      "SG-DL-E-01012027-279269"
     ],
     "health": {
       "down": {
         "CERT-In": "2026-12-31T18:37:13.890342+00:00",
-        "NPCI": "2027-01-01T11:06:19.334109+00:00",
         "State: Telangana": "2026-12-28T05:21:20.425321+00:00"
       },
       "warned": "2027-01-01T05:36:42.529510+00:00"
     },
-    "last_run": "2027-01-01T17:36:12.322322+00:00",
-    "pib_mark": 2358386,
+    "last_run": "2027-01-01T17:52:07.342190+00:00",
+    "pib_mark": 2358388,
     "seen": [
-      "pib:2351668",
-      "pib:2351684",
-      "pib:2351682",
-      "pib:2351683",
-      "pib:2351689",
-      "pib:2351744",
-      "pib:2351746",
-      "site:ICC|release|icc-women-s-champions-trophy-2027-media-accreditation-is-now-open-not-for-publication",
       "site:Delhi Police press releases|dp-press:12/17/2026 12:00:00 AM|MURDER CASE SOLVED WITHIN 12 HOURS, ALL FOUR ACCUSED APPREHENDED",
       "site:ICC|release|south-africa-fined-for-slow-over-rate-in-first-women-s-odi-against-india",
       "site:Delhi Police press releases|dp-press:12/17/2026 12:00:00 AM|Delhi Police Hosts Young Indians ,CII, Delegation at Police Headquarters for an Interactive Session on Women\u2019s Safety and Drug Prevention.",
@@ -40451,9 +40448,10 @@
       "page:https://www.pmindia.gov.in/en/news_updates/pms-address-to-the-indian-community-in-new-zealand",
       "page:https://www.pmindia.gov.in/en/news_updates/pm-leads-the-national-observance-of-the-12th-international-day-of-yoga-from-red-road-in-kolkata-west-bengal",
       "page:https://www.pmindia.gov.in/en/news_updates/pm-shares-an-article-on-tribal-empowerment-and-development",
+      "site:CPCB|cpcb:bGF0ZXN0X2NwY2IvZW4vTWluVWNPYmMwOUJxcVIyM0tTMjgucGRm",
+      "site:ai:ISRO|https://www.isro.gov.in/XPoSat_Mission_soliciting_proposals_for_the_third_AO_cycle_observations.html",
       "gazette:CG-DL-E-31122026-279195",
       "gazette:CG-DL-E-31122026-279196",
-      "site:CPCB|cpcb:bGF0ZXN0X2NwY2IvZW4vTWluVWNPYmMwOUJxcVIyM0tTMjgucGRm",
       "gazette:CG-OR-E-31122026-279197",
       "gazette:CG-MP-E-31122026-279199",
       "gazette:CG-DL-E-31122026-279198",
@@ -40942,7 +40940,6 @@
       "gazette:CG-MH-E-01012027-279245",
       "gazette:CG-DL-E-01012027-279242",
       "pib:2358019",
-      "site:ai:ISRO|https://www.isro.gov.in/XPoSat_Mission_soliciting_proposals_for_the_third_AO_cycle_observations.html",
       "page:https://irdai.gov.in/documents/37343/366347/Press+Release+-+IRDAI+proposes+Policyholder-Centric+Reforms+in+Insurance+Products%2C+Claims+and+Grievance+Redressal.pdf/665f49dd-b186-4e4c-7393-16d1d079b773",
       "page:https://information.up.gov.in/admin/UploadDocument/OtherPress/compressed_46cd2353-dcda-4650-8487-5d196a62a9d2.pdf",
       "watch:meeting:LS|22816",
@@ -41030,16 +41027,20 @@
       "gazette:SG-DL-E-01012027-279271",
       "gazette:CG-DL-E-01012027-279277",
       "gazette:CG-DL-E-01012027-279259",
-      "gazette:CG-DL-E-01012027-279260"
+      "gazette:CG-DL-E-01012027-279260",
+      "gazette:SG-DL-E-01012027-279269",
+      "gazette:CG-DL-E-01012027-279258",
+      "pib:2358388",
+      "gazette:SG-DL-E-01012027-279267",
+      "gazette:CG-AS-E-01012027-279265",
+      "site:ai:ISRO|https://www.isro.gov.in/Gaganyaan_Programme_Progress.html",
+      "gazette:CG-DL-E-01012027-279262",
+      "gazette:CG-DL-E-01012027-279276"
     ],
     "source_failures": {
       "CERT-In": {
         "count": 6,
         "until": "2027-01-01T19:21:36.638130+00:00"
-      },
-      "NPCI": {
-        "count": 3,
-        "until": "2027-01-01T17:36:45.561363+00:00"
       },
       "State: Telangana": {
         "count": 20,
@@ -41103,7 +41104,26 @@
       "site: WTO"
     ]
   },
-  "news_queue": [],
+  "news_queue": [
+    {
+      "headline": "Government notifies new broadcasting rules for internet-based TV and radio",
+      "post": {
+        "created_at": "2027-01-01T12:30:55+00:00",
+        "handle": "News: India telecom",
+        "id": "1798806655235",
+        "is_reply": false,
+        "is_repost": false,
+        "likes": 0,
+        "origin": "Business Standard",
+        "reposts": 0,
+        "text": "Govt notifies new TV, radio rules to enable internet-based broadcasting",
+        "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNZ2xDM0lHUmVLXzBJM3ZqdElvUTJuUGxxR24tSmx2R3pfZTc0N1lXUEN3VlRmSUp6RjNkbXJ0X1BCNkRrR3E3eE9YY0UyMXRFVGZfWWV0R0wtSjRrTlhvVGk0Zzl5WWpycFJsNTdjVFd3akFzWmZrRGFYLWljTUo1ZXZTdmprc0hma0h1c0NnbHlrVTA3YnFKZVhoYVZ5SU9udTJGTU1FMGI2Uk1SRlh6MFFENkVwUXpWVzdJYUhvOUMzLVVGTnpJeEVzcS1jMWM3bFBUdFFZMXlOWUJld0HSAeMBQVVfeXFMUFhtX0VMQ1BtY3k1YWJpZmRmQl9mdWVLYmNwem8xSlg5cWNkNGRibUtXdUxSREFjU25rdHk2ZW5iamN5b2N6S3FEM1RjMVBaeEVtS1drc0ExMmVDSktsOWVWNW9XQVN1amoyaC1tYXdMY1o0dVNlNGlDbE9tNW9ROWtyNi1wcnNwQmVmaFhNelFxWWlxYmtmQ21iME0wNlNvMDlydkg4b3RSVDZ3MkVORXE4OHlvWU8weTlwTlBkYXVpVl9ycnJ6azAtcm9rY2tIN2xyUFgxX0R6aE1zQ0V0cWdfUW8?oc=5"
+      },
+      "queued_at": "2027-01-01T17:46:25.637452+00:00",
+      "score": 7.0,
+      "why": "It is a significant regulatory move by the government impacting the broadcasting and internet sectors."
+    }
+  ],
   "page_links": {
     "Airtel": {
       "https://www.airtel.in/press-release/01-2016/airtel-expands-its-4g-footprint-across-15-towns-in-punjab-for-mobile-customers": "2026-09-17T07:46:50.716356+00:00",
@@ -42450,9 +42470,7 @@
   "source_health": {
     "down": {
       "Naukri": "2026-12-28T18:16:37.117721+00:00",
-      "News: India telecom": "2027-01-01T17:31:32.839707+00:00",
-      "REG CERT-In": "2026-12-31T18:31:43.802345+00:00",
-      "REG NPCI": "2027-01-01T17:31:32.839707+00:00"
+      "REG CERT-In": "2026-12-31T18:31:43.802345+00:00"
     },
     "warned": "2026-12-31T18:46:16.126599+00:00"
   },
@@ -56639,7 +56657,7 @@
         ]
       }
     },
-    "at": "2027-01-01T23:07:57.500181+05:30",
+    "at": "2027-01-01T23:23:53.544965+05:30",
     "missing": {},
     "pending": []
   },
@@ -56664,7 +56682,7 @@
       "e-Gazette - MHA extraordinary",
       "e-Gazette - MeitY"
     ],
-    "last_server_run": "2027-01-01T17:31:40.285099+00:00",
+    "last_server_run": "2027-01-01T17:46:27.162285+00:00",
     "pages": {
       "https://www.enforcementdirectorate.gov.in/performance/performance-summary/": {
         "checked": "2026-12-31T12:19:54.999348+00:00",
@@ -56812,8 +56830,6 @@
       }
     },
     "scanned": [
-      "CG-DL-E-13102026-277107",
-      "CG-DL-E-13102026-277108",
       "CG-DL-E-13102026-277109",
       "CG-DL-E-13102026-277110",
       "CG-DL-E-13102026-277111",
@@ -58669,7 +58685,9 @@
       "SG-DL-E-01012027-279244",
       "SG-DL-E-01012027-279248",
       "SG-DL-E-01012027-279249",
+      "SG-DL-E-01012027-279267",
       "SG-DL-E-01012027-279268",
+      "SG-DL-E-01012027-279269",
       "SG-DL-E-01012027-279270",
       "SG-DL-E-01012027-279271",
       "SG-DL-E-01012027-279274",
@@ -72339,9 +72357,8 @@
     ],
     "gazette_scanned": [],
     "health": {},
-    "last_run": "2027-01-01T17:36:22.832672+00:00",
+    "last_run": "2027-01-01T17:52:12.839099+00:00",
     "seen": [
-      "x:2137789507571532266",
       "x:2137789838816616475",
       "x:2137789889026691507",
       "x:2137789906495901758",
@@ -75340,7 +75357,8 @@
       "x:2139048162283368713",
       "x:2139049369764876299",
       "x:2139051627944591616",
-      "x:2139052134880715238"
+      "x:2139052134880715238",
+      "x:2139053340898242624"
     ],
     "source_failures": {},
     "sources": []
