@@ -5,13 +5,10 @@ before that fix can be someone else's post that a followed account reposted, so 
 when no other row explains them (xaudit.py). Reads and hands over only; nothing is alerted.
 """
 import datetime as dt
-import os
 import re
 import sys
 
-import requests
-
-from . import sources, website
+from . import sources, website, xfeed
 from .xaudit import QUOTE, RT, squeeze
 
 DAYS = 7
@@ -48,11 +45,10 @@ def live(posts: list) -> dict:
 
 
 def main() -> int:
-    url = os.environ.get("X_FEED_URL", "").strip()
-    if not url:
+    if not xfeed.enabled():
         print("No X_FEED_URL secret here -- nothing to read.")
         return 0
-    data = requests.get(url, params={"hours": DAYS * 24}, timeout=sources.TIMEOUT * 3).json()
+    data = xfeed.ask(DAYS * 24, sources.TIMEOUT * 3)
     found = live(data.get("posts") or [])
     print(f"{len(found)} account(s) live in the last {DAYS} days")
     accounts = [{"handle": h, "name": n, "bell": None} for h, n in sorted(found.items())]

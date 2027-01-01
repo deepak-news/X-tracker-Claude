@@ -200,6 +200,8 @@ def cci(session) -> list:
 # ----------------------------------------------------------------------
 #  CERT-In -- one plain page per year, newest first. In January last
 #  year's page is read too, so December's last advisories are not missed.
+#  Until the year's first advisory its page does not exist and the site
+#  answers with an empty 500 (seen 2027-01-01), so in January that alone is no failure.
 # ----------------------------------------------------------------------
 CERTIN = "https://www.cert-in.org.in/"
 _ADVISORY = re.compile(
@@ -210,14 +212,22 @@ _ADVISORY = re.compile(
 def certin(session) -> list:
     today = dt.datetime.now(IST).date()
     years = [today.year] + ([today.year - 1] if today.month == 1 else [])
-    out = []
+    out, missing = [], None
     for year in years:
         # CERT-In often takes over forty seconds to answer GitHub, so on GitHub its list comes
         # through the relay, which fetches it every 15 minutes with time to wait and keeps the
         # last good copy (switch "certin_relay"; added 2026-10-12)
         url = CERTIN + f"s2cMainServlet?pageid=PUBADVLIST02&year={year}"
-        page = (_request(session, "GET", RELAY, params={"u": url}) if _switch("certin_relay") and os.environ.get("GITHUB_ACTIONS")
-                else _request(session, "GET", url))
+        try:
+            page = (_request(session, "GET", RELAY, params={"u": url}) if _switch("certin_relay") and os.environ.get("GITHUB_ACTIONS")
+                    else _request(session, "GET", url))
+        except requests.HTTPError as exc:           # only the site's own "no such list": an empty 500. Any other fault still fails
+            none_yet = exc.response.status_code == 500 and not exc.response.content.strip()
+            if year != today.year or today.month > 1 or not none_yet:
+                raise
+            print(f"    CERT-In has no list for {year} yet; last year's is read")
+            missing = exc
+            continue
         text = BeautifulSoup(page.text, "html.parser").get_text(" ", strip=True)
         found = _ADVISORY.findall(text)
         if not found and year == today.year and today.month > 1:
@@ -231,6 +241,8 @@ def certin(session) -> list:
                 "url": CERTIN + f"s2cMainServlet?pageid=PUBVLNOTES02&VLCODE={code}",
                 "date": _date(when),
             })
+    if missing and not out:                         # neither list could be read: that is a failure
+        raise missing
     return out
 
 

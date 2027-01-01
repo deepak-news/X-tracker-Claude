@@ -67,13 +67,32 @@ def enabled() -> bool:
     return bool(os.environ.get("X_FEED_URL", "").strip())
 
 
+def ask(hours: int, timeout: float) -> dict:
+    """What the sheet answers. Every reader of the sheet asks through here, and an error is always
+    in our own short words: keep the "from None", and never print the library's own text."""
+    try:
+        response = requests.get(os.environ["X_FEED_URL"].strip(), params={"hours": hours}, timeout=timeout)
+        status = response.status_code
+    except requests.Timeout:
+        raise RuntimeError("the Google Sheet did not answer in time") from None
+    except Exception as exc:                                    # noqa: BLE001
+        raise RuntimeError(f"the Google Sheet could not be reached ({type(exc).__name__})") from None
+    if status != 200:
+        raise RuntimeError(f"the Google Sheet answered with HTTP {status}"
+                           + (": is X_FEED_URL still the sheet's address?" if 400 <= status < 500 else ""))
+    try:
+        data = response.json()
+    except ValueError:
+        data = None
+    if not isinstance(data, dict):
+        raise RuntimeError("the Google Sheet answered with something other than its posts")
+    return data
+
+
 def _feed() -> list:
     """The sheet's recent posts, asked for once per run."""
     if "data" not in _FEED:
-        response = requests.get(os.environ["X_FEED_URL"].strip(), params={"hours": HOURS},
-                                timeout=sources.TIMEOUT)
-        response.raise_for_status()
-        _FEED["data"] = response.json()
+        _FEED["data"] = ask(HOURS, sources.TIMEOUT)
     data = _FEED["data"]
     last_ok = data.get("last_ok") or ""
     behind = None

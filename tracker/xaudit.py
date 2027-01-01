@@ -5,12 +5,9 @@ Writes xaudit.json (handle, posts, posts explained by another row); reads only.
 """
 import collections
 import json
-import os
 import re
 
-import requests
-
-from . import sources
+from . import sources, xfeed
 
 HOURS = 24 * 10
 QUOTE = re.compile(r"(?:x|twitter)\.com/\w+/status/(\d+)", re.I)
@@ -22,7 +19,7 @@ def squeeze(text: str) -> str:
 
 
 def main() -> None:
-    data = requests.get(os.environ["X_FEED_URL"].strip(), params={"hours": HOURS}, timeout=sources.TIMEOUT * 3).json()
+    data = xfeed.ask(HOURS, sources.TIMEOUT * 3)
     posts = data.get("posts") or []
     print(f"{len(posts)} rows, last read {data.get('last_ok')}")
     reposted, quoted, replied = collections.defaultdict(list), set(), set()
