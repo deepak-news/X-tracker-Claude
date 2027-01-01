@@ -1,6 +1,6 @@
 {
   "ai_last_fail": "2027-01-01T11:08:40.546534+00:00",
-  "ai_last_ok": "2027-01-01T11:50:56.904714+00:00",
+  "ai_last_ok": "2027-01-01T12:08:31.923077+00:00",
   "alerted": [
     {
       "at": "2026-12-22T06:31:53.957131+00:00",
@@ -7610,52 +7610,6 @@
   ],
   "bureau": {
     "alerted": [
-      {
-        "at": "2026-12-19T11:52:15.123184+00:00",
-        "handle": "Delhi Police press releases",
-        "headline": "Rohini police freeze properties worth \u20b963.98 lakh under NDPS Act",
-        "tier": 1,
-        "url": "https://delhipolice.gov.in/Images/newpressrelease/22784_19%2012%2026%20RD%20PS%20BEGUMPUR%20NDPS%20ACT.pdf",
-        "words": [
-          "act",
-          "action",
-          "against",
-          "article",
-          "begumpur",
-          "date",
-          "delhi",
-          "district",
-          "drug",
-          "frozen",
-          "lakh",
-          "major",
-          "narcotics",
-          "ndps"
-        ]
-      },
-      {
-        "at": "2026-12-19T13:03:49.322849+00:00",
-        "handle": "PIB Ministry of Women and Child Development",
-        "headline": "Government invites public comments on draft child safety guidelines for social media platforms",
-        "tier": 1,
-        "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2351929",
-        "words": [
-          "child",
-          "comments",
-          "development",
-          "draft",
-          "gaming",
-          "guidelines",
-          "invited",
-          "media",
-          "ministry",
-          "platforms",
-          "public",
-          "safety",
-          "social",
-          "women"
-        ]
-      },
       {
         "at": "2026-12-20T04:03:55.229510+00:00",
         "handle": "PIB Ministry of Defence",
@@ -16205,6 +16159,48 @@
           "revenue",
           "section"
         ]
+      },
+      {
+        "at": "2027-01-01T12:06:51.066728+00:00",
+        "handle": "PIB Ministry of Coal",
+        "headline": "Coal dispatch grows by 16.46 percent in December 2026 reaching 104.95 MT",
+        "tier": 1,
+        "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2358223",
+        "words": [
+          "104",
+          "2026",
+          "coal",
+          "december",
+          "dispatch",
+          "growth",
+          "ministry",
+          "reaching",
+          "registers",
+          "robust"
+        ]
+      },
+      {
+        "at": "2027-01-01T12:06:51.066728+00:00",
+        "handle": "MEA press releases",
+        "headline": "Nineteenth Pravasi Bharatiya Divas Convention to be held in Kolkata from January 7 to 9",
+        "tier": 1,
+        "url": "https://www.mea.gov.in/press-releases?dtl/42128/19th_Pravasi_Bharatiya_Divas_Convention_2027",
+        "words": [
+          "19th",
+          "2027",
+          "bharatiya",
+          "convention",
+          "divas",
+          "even",
+          "flagship",
+          "january",
+          "mea",
+          "pbd",
+          "pravasi",
+          "press",
+          "releases",
+          "text"
+        ]
       }
     ],
     "gazette_mark": 279256,
@@ -18219,13 +18215,9 @@
       },
       "warned": "2027-01-01T05:37:04.742838+00:00"
     },
-    "last_run": "2027-01-01T11:50:57.843532+00:00",
-    "pib_mark": 2358205,
+    "last_run": "2027-01-01T12:06:51.083240+00:00",
+    "pib_mark": 2358223,
     "seen": [
-      "watch:meeting:LS|22781",
-      "site:Delhi Police press releases|dp-press:12/17/2026 12:00:00 AM|TEA VENDOR ALLEGEDLY BEATEN TO DEATH OVER REFUSAL TO GIVE GUTKA, ACCUSED APPREHENDED BY PS RAJOURI GARDEN",
-      "site:Delhi Police press releases|dp-press:12/17/2026 12:00:00 AM|AGS, CRIME BRANCH, DELHI POLICE BUSTS AN INTERNATIONAL NARCOTICS SMUGGLING SYNDICATE.",
-      "watch:bulletin:RS|2026-12-17|Bulletin Part-II",
       "site:WTO|https://www.wto.org/english/news_e/news26_e/dsb_17dec26_587_e.htm",
       "feed:https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64205",
       "site:ai:UN News|https://news.un.org/feed/view/en/story/2026/12/1169019",
@@ -20724,6 +20716,8 @@
       "gazette:CG-MH-E-31122026-279193",
       "site:ai:UN News|https://news.un.org/feed/view/en/story/2026/12/1169098",
       "gazette:SG-DL-E-31122026-279194",
+      "mea:41765",
+      "mea:42068",
       "gazette:CG-DL-E-31122026-279195",
       "gazette:CG-DL-E-31122026-279196",
       "gazette:CG-OR-E-31122026-279197",
@@ -20925,7 +20919,6 @@
       "mea:41841",
       "mea:41767",
       "mea:41870",
-      "mea:41765",
       "mea:41891",
       "mea:41890",
       "mea:41897",
@@ -21023,7 +21016,6 @@
       "cci-pr:media-gallery|726",
       "cci-pr:media-gallery|727",
       "mea:42067",
-      "mea:42068",
       "mea:42070",
       "mea:42071",
       "mea:42069",
@@ -21221,7 +21213,11 @@
       "pib:2358187",
       "pib:2358188",
       "pib:2358200",
-      "pib:2358205"
+      "pib:2358205",
+      "pib:2358223",
+      "mea:42128",
+      "mea:42129",
+      "pib:2358220"
     ],
     "source_failures": {
       "CERT-In": {
@@ -21334,10 +21330,6 @@
     "nano-banana-pro-preview": "2026-12-08T05:20:02.404319+00:00"
   },
   "handled": [
-    "1797941060741",
-    "1797941707339",
-    "1797942326166",
-    "1797960702845",
     "1797984540251",
     "1797998033589",
     "1798006782670",
@@ -25933,9 +25925,19 @@
     "1798716795925",
     "1798717107316",
     "1798717400048",
-    "1798721910964",
     "1798760040772",
     "1798787967395",
+    "1798718132584",
+    "1798718411572",
+    "1798719239716",
+    "1798774133753",
+    "1798774812746",
+    "1798781413688",
+    "1798787165934",
+    "1798788264838",
+    "1798789165300",
+    "1798792865876",
+    "1798799006063",
     "1752163200631",
     "1752580800211",
     "1752753600530",
@@ -27115,11 +27117,8 @@
     "1798714663062",
     "1798715711890",
     "1798717902542",
-    "1798718132584",
-    "1798718411572",
     "1798718505235",
     "1798718608997",
-    "1798719239716",
     "1798719551292",
     "1798719588092",
     "1798719592426",
@@ -27133,6 +27132,7 @@
     "1798720122819",
     "1798720540855",
     "1798721692687",
+    "1798721910964",
     "1798722240289",
     "1798722823182",
     "1798723315412",
@@ -27192,12 +27192,10 @@
     "1798773238980",
     "1798773295111",
     "1798773604118",
-    "1798774133753",
     "1798774142546",
     "1798774202545",
     "1798774260923",
     "1798774471701",
-    "1798774812746",
     "1798775077271",
     "1798775431176",
     "1798775773114",
@@ -27224,7 +27222,6 @@
     "1798781010515",
     "1798781283695",
     "1798781346742",
-    "1798781413688",
     "1798781880540",
     "1798782243268",
     "1798782377398",
@@ -27251,7 +27248,6 @@
     "1798786318756",
     "1798786714503",
     "1798787153346",
-    "1798787165934",
     "1798787197702",
     "1798787360818",
     "1798787417535",
@@ -27263,11 +27259,9 @@
     "1798787818413",
     "1798787824707",
     "1798787967179",
-    "1798788264838",
     "1798788565494",
     "1798788896530",
     "1798788921817",
-    "1798789165300",
     "1798789408578",
     "1798789746886",
     "1798789951375",
@@ -27284,7 +27278,6 @@
     "1798792200907",
     "1798792784598",
     "1798792835824",
-    "1798792865876",
     "1798792975577",
     "1798793000393",
     "1798793141953",
@@ -27304,13 +27297,13 @@
     "1798796773819",
     "1798797277894",
     "1798797322043",
+    "1798798122448",
     "1798798223395",
     "1798798562380",
     "1798798620619",
     "1798798800669",
     "1798798804440",
     "1798798853700",
-    "1798799006063",
     "1798799389448",
     "1798799400334",
     "1798799520307",
@@ -27331,34 +27324,17 @@
     "1798801496308",
     "1798802159261",
     "1798802220422",
+    "1798804125417",
+    "1798804235024",
+    "1798804820056",
     "2358186",
     "2358187",
     "2358188"
   ],
   "last_digest_hour": "2027-01-01T17",
-  "last_success": "2027-01-01T11:46:14.111854+00:00",
+  "last_success": "2027-01-01T12:01:57.414142+00:00",
   "national": {
     "alerted": [
-      {
-        "at": "2026-12-11T07:33:18.071481+00:00",
-        "handle": "PMO",
-        "headline": "Gadi Eisenkot becomes the new Prime Minister of Israel",
-        "tier": 1,
-        "url": "https://www.pmindia.gov.in/en/news_updates/pm-congratulates-mr-gadi-eisenkot-on-becoming-the-prime-minister-of-israel",
-        "words": [
-          "article",
-          "becoming",
-          "congratulates",
-          "eisenkot",
-          "gadi",
-          "israel",
-          "minister",
-          "pmo",
-          "prime",
-          "published",
-          "shri"
-        ]
-      },
       {
         "at": "2026-12-11T10:02:42.845195+00:00",
         "handle": "PIB Ministry of Finance",
@@ -36032,6 +36008,25 @@
           "road",
           "sign"
         ]
+      },
+      {
+        "at": "2027-01-01T12:06:20.889174+00:00",
+        "handle": "PIB Ministry of Coal",
+        "headline": "Coal dispatches hit 104.95 million tonnes in December 2026",
+        "tier": 1,
+        "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2358223",
+        "words": [
+          "104",
+          "2026",
+          "coal",
+          "december",
+          "dispatch",
+          "growth",
+          "ministry",
+          "reaching",
+          "registers",
+          "robust"
+        ]
       }
     ],
     "gazette_mark": 279256,
@@ -38047,13 +38042,9 @@
       },
       "warned": "2027-01-01T05:36:42.529510+00:00"
     },
-    "last_run": "2027-01-01T11:50:31.035762+00:00",
-    "pib_mark": 2358205,
+    "last_run": "2027-01-01T12:06:20.890601+00:00",
+    "pib_mark": 2358223,
     "seen": [
-      "pib:2351317",
-      "pib:2351324",
-      "pib:2351320",
-      "pib:2351326",
       "pib:2351340",
       "pib:2351346",
       "pib:2351350",
@@ -40504,6 +40495,8 @@
       "site:ai:UN News|https://news.un.org/feed/view/en/story/2026/12/1169098",
       "page:https://www.cbse.gov.in/cbsenew/documents/24_Circular_2026_01012027.pdf",
       "gazette:SG-DL-E-31122026-279194",
+      "mea:41765",
+      "mea:42068",
       "page:https://www.cbse.gov.in/cbsenew/documents/Circular_01122026.pdf",
       "page:https://www.cbse.gov.in/cbsenew/documents/Press_Release_CTET_22_13122026.pdf",
       "gazette:CG-DL-E-31122026-279195",
@@ -40726,7 +40719,6 @@
       "mea:41672",
       "mea:42002",
       "mea:41841",
-      "mea:41765",
       "mea:41767",
       "mea:41870",
       "mea:41891",
@@ -40829,7 +40821,6 @@
       "cci-pr:media-gallery|726",
       "cci-pr:media-gallery|727",
       "mea:42067",
-      "mea:42068",
       "mea:42070",
       "mea:42071",
       "mea:42069",
@@ -41049,7 +41040,11 @@
       "pib:2358188",
       "pib:2358187",
       "pib:2358205",
-      "pib:2358200"
+      "pib:2358200",
+      "pib:2358223",
+      "mea:42128",
+      "pib:2358220",
+      "mea:42129"
     ],
     "source_failures": {
       "CERT-In": {
@@ -41130,7 +41125,26 @@
       "site: WTO"
     ]
   },
-  "news_queue": [],
+  "news_queue": [
+    {
+      "headline": "Anthropic faces growing data scandal over tracking tools",
+      "post": {
+        "created_at": "2027-01-01T12:00:20+00:00",
+        "handle": "News: Global AI",
+        "id": "1798804820056",
+        "is_reply": false,
+        "is_repost": false,
+        "likes": 0,
+        "origin": "Axios",
+        "reposts": 0,
+        "text": "Anthropic's data scandal grows as more tracking tools surface",
+        "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9aX0ZsV1JCTXBDb3pjT3E0Z3JXLVJIRUg0RGpmZGl4N1VKZEhyOGtrS3BHektpS19BSzA1czhGNllWRll6ZWQ2X24tTjdCZDRRektUOEJXSHBobVNIQ2JvSVdORFlTcHppTnhCbk5qOGJCQUF6OW1KelRfejk?oc=5"
+      },
+      "queued_at": "2027-01-01T12:01:57.337413+00:00",
+      "score": 7.0,
+      "why": "Major AI company tracking and privacy disclosures score high as standard wire stories."
+    }
+  ],
   "page_links": {
     "Airtel": {
       "https://www.airtel.in/press-release/01-2016/airtel-expands-its-4g-footprint-across-15-towns-in-punjab-for-mobile-customers": "2026-09-17T07:46:50.716356+00:00",
@@ -42431,7 +42445,7 @@
     "naukri": 1798017000592,
     "news: big tech platforms": 1798802220422,
     "news: consumer internet india": 1798801496308,
-    "news: global ai": 1798802220422,
+    "news: global ai": 1798804820056,
     "news: global chips": 1798800413298,
     "news: global it services": 1798782540039,
     "news: india ai deeptech": 1798799006063,
@@ -42440,7 +42454,7 @@
     "news: india semiconductors": 1798801111343,
     "news: india tech policy": 1798799389448,
     "news: india telecom": 1798799580633,
-    "news: indian it majors": 1798799580969,
+    "news: indian it majors": 1798804235024,
     "news: indian it midcaps": 1798789165300,
     "news: pib releases": 1790159940641,
     "news: tech leaders": 1798800600020,
@@ -42472,6 +42486,7 @@
   "source_health": {
     "down": {
       "Naukri": "2026-12-28T18:16:37.117721+00:00",
+      "News: Indian IT midcaps": "2027-01-01T12:01:51.746307+00:00",
       "REG CERT-In": "2026-12-31T18:31:43.802345+00:00"
     },
     "warned": "2026-12-31T18:46:16.126599+00:00"
@@ -56659,7 +56674,7 @@
         ]
       }
     },
-    "at": "2027-01-01T17:21:43.860685+05:30",
+    "at": "2027-01-01T17:37:40.532328+05:30",
     "missing": {},
     "pending": []
   },
@@ -56684,7 +56699,7 @@
       "e-Gazette - MHA extraordinary",
       "e-Gazette - MeitY"
     ],
-    "last_server_run": "2027-01-01T11:46:15.541779+00:00",
+    "last_server_run": "2027-01-01T12:01:58.737134+00:00",
     "pages": {
       "https://www.enforcementdirectorate.gov.in/performance/performance-summary/": {
         "checked": "2026-12-31T12:19:54.999348+00:00",
@@ -60504,39 +60519,6 @@
   },
   "x_test": {
     "alerted": [
-      {
-        "at": "2026-12-25T15:48:46.872501+00:00",
-        "headline": "Andhra Pradesh lays foundation for Rs 1,000 crore space manufacturing facilities in Tirupati.",
-        "url": "https://x.com/ncbn/status/2136486511994618004",
-        "words": [
-          "andhra",
-          "becoming",
-          "city",
-          "foundation",
-          "global",
-          "hub",
-          "integrated",
-          "laid",
-          "major",
-          "manufacturin",
-          "manufacturing",
-          "pradesh",
-          "rocket",
-          "skyroota",
-          "space",
-          "step",
-          "stone",
-          "taking",
-          "tirupati",
-          "towards"
-        ]
-      },
-      {
-        "at": "2026-12-26T03:49:26.276206+00:00",
-        "headline": "Opposition criticizes government over new ten kilogram LPG cylinder pricing",
-        "url": "https://x.com/Jairam_Ramesh/status/2136666119335538827",
-        "words": []
-      },
       {
         "at": "2026-12-26T04:18:31.106575+00:00",
         "headline": "Karnataka High Court permits Prajwal Revanna to recall witnesses in rape case",
@@ -72230,31 +72212,77 @@
           "union",
           "voice"
         ]
+      },
+      {
+        "at": "2027-01-01T12:06:35.640543+00:00",
+        "headline": "Government reports coal dispatch rises 16.46 percent and production increases 9.48 percent in December",
+        "url": "https://x.com/PIB_India/status/2138969191239782607",
+        "words": [
+          "104",
+          "111",
+          "2026",
+          "2358223",
+          "a0mxu6vxkb",
+          "aspx",
+          "coal",
+          "december",
+          "dispatch",
+          "gov",
+          "growth",
+          "https",
+          "know",
+          "lang",
+          "more",
+          "pib",
+          "pressreleasedetail",
+          "prid",
+          "production",
+          "reaching",
+          "reg",
+          "registers",
+          "rises",
+          "robust",
+          "www"
+        ]
+      },
+      {
+        "at": "2027-01-01T12:06:35.640543+00:00",
+        "headline": "Ashwini Vaishnaw proposes greater accountability for online platforms",
+        "url": "https://x.com/PIB_India/status/2138966893600104659",
+        "words": [
+          "accountability",
+          "ashwinivaishnaw",
+          "baiting",
+          "click",
+          "consultation",
+          "digital",
+          "ecosystem",
+          "emphasises",
+          "fake",
+          "false",
+          "greater",
+          "highlights",
+          "information",
+          "minister",
+          "need",
+          "offers",
+          "online",
+          "paper",
+          "platforms",
+          "proposes",
+          "recommendation",
+          "restore",
+          "risks",
+          "transparency",
+          "trust",
+          "union"
+        ]
       }
     ],
     "gazette_scanned": [],
     "health": {},
-    "last_run": "2027-01-01T11:50:44.440765+00:00",
+    "last_run": "2027-01-01T12:06:35.640826+00:00",
     "seen": [
-      "x:2137580690208407845",
-      "x:2137581029246542272",
-      "x:2137581818052587601",
-      "x:2137582007433789665",
-      "x:2137582543813915048",
-      "x:2137582703969247636",
-      "x:2137583101547340065",
-      "x:2137583318745166146",
-      "x:2137584051485901135",
-      "x:2137584212689780746",
-      "x:2137584721425301588",
-      "x:2137586877687329066",
-      "x:2137586880795332688",
-      "x:2137587620184293501",
-      "x:2137589986551890188",
-      "x:2137590041891537108",
-      "x:2137590650908406182",
-      "x:2137591019990557162",
-      "x:2137591652374167572",
       "x:2137592675494989974",
       "x:2137592850598731981",
       "x:2137594433600127477",
@@ -75235,7 +75263,26 @@
       "x:2138964478477926800",
       "x:2138964694589448574",
       "x:2138964993840439765",
-      "x:2138965481793147222"
+      "x:2138965481793147222",
+      "x:2138965817421422932",
+      "x:2138965841068654963",
+      "x:2138966032039780821",
+      "x:2138966228492550328",
+      "x:2138966253377294513",
+      "x:2138966464225050651",
+      "x:2138966553232126397",
+      "x:2138966893600104659",
+      "x:2138967306180964382",
+      "x:2138967960492597444",
+      "x:2138968045032988887",
+      "x:2138968492191986165",
+      "x:2138968496143036474",
+      "x:2138968503504023748",
+      "x:2138968543551266848",
+      "x:2138968824116646032",
+      "x:2138969100340838809",
+      "x:2138969191239782607",
+      "x:2138969267055857870"
     ],
     "source_failures": {},
     "sources": []
