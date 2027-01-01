@@ -1,26 +1,7 @@
 {
   "ai_last_fail": "2026-12-30T09:19:26.990855+00:00",
-  "ai_last_ok": "2027-01-01T05:22:43.608808+00:00",
+  "ai_last_ok": "2027-01-01T05:39:04.962467+00:00",
   "alerted": [
-    {
-      "at": "2026-12-22T03:31:59.061433+00:00",
-      "handle": "News: Global chips",
-      "headline": "Nvidia CEO Jensen Huang tells employees 'I let you down' in year-end message",
-      "tier": 0,
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQamRfeWNSa1lTQU5RUkFnd2dJdjZFX2lMWkxra2ZteXd3NzA1ZGozYTRzdUt3aDFUQ2R1QzZ5VzhreTEycFFQYjctRXcyZHNqZHlpMDNlV0NVRTVsWDN1Q1R1aGtqS2RGbDY5a1NZN3RGYlZBbS1WODVPcUVHdDNMSlphd25hbHROdGozUVo4dWlGN0o0V0RsSWd1QldGVjgxbnZjb0dCQjZBQmNIVnFrcVdMZkxLRWt1aEHSAboBQVVfeXFMUGpkX3ljUmtZU0FOUVJBZ3dnSXY2RV9pTFpMa2tmbXl3dzcwNWRqM2E0c3VLd2gxVENkdUM2eVc4a3kxMnBRUGI3LUV3MmRzamR5aTAzZVdDVUU1bFgzdUNUdWhraktkRmw2OWtTWTd0RmJWQW0tVjg1T3FFR3QzTEpaYXduYWx0TnRqM1FaOHVpRjdKNFdEbElndUJXRlY4MW52Y29HQkI2QUJjSFZxa3FXTGZMS0VrdWhB?oc=5",
-      "words": [
-        "employees",
-        "end",
-        "huang",
-        "jensen",
-        "let",
-        "message",
-        "nvidia",
-        "tells",
-        "year",
-        "you"
-      ]
-    },
     {
       "at": "2026-12-22T04:32:15.179115+00:00",
       "handle": "News: Global AI",
@@ -7586,6 +7567,23 @@
         "software",
         "tech",
         "year"
+      ]
+    },
+    {
+      "at": "2027-01-01T05:31:42.958711+00:00",
+      "handle": "News: Consumer internet India",
+      "headline": "Zepto raises Rs 444 crore in funding from existing backers",
+      "tier": 0,
+      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQem04cEpYY01LWUE0M0F3WnVycjFTU2w1Y0Itc2Q2ZDdpUExaZjdSMW5BUHpjQzdnZmhpMHpEaFVkWDVQaHJmTWs2QllVZlQ3UFJJMjllU1ZFVUV3WENYSjVjRWF2U0VKX3k5ZHRuNTRDSzdIRTJONFBTM1UzX2VMT0k2OUh4bkVBRXVMVVNMblZ5MHFZNEQtUzJ1S2NPOG1zWmNLbFRyUllud284NVdPMkY4Z3RMVHlsRlFTelBfdFRfOFo4aHpVT2lzbWFQZXZYNkRYUll0WWtHal9TSlFVRW5aTdIB6AFBVV95cUxNMG5CdUI5WU51WjBSU1FITVVJb2pQYnBtLWFrejVOY1FCQVA5cjR2LVZnaG40QjljVV95X2kxQ3NFQlRoQTR2blFDMVo2UmZ5ZjJ3QzlwWHFnMThlZUJ0dWtoNlM0SDk3ejNqcDcweF91SjVySjRKYzctWFJlaFJvT0l1eHozR0U4NWZmUkxPMGZER3B4VExQYnBoVTZNZlpzdE0zM0tGQ1Q3d09VeVA1SUtseDFPZi1wM0JsNF9BemRZOHZtQ3d6ZjJUclh3d1dnekRrVDJHMTZZalpCY1dyeXFSdnlqWU9f?oc=5",
+      "words": [
+        "444",
+        "backers",
+        "existing",
+        "last",
+        "raises",
+        "round",
+        "valuation",
+        "zepto"
       ]
     }
   ],
@@ -18188,9 +18186,9 @@
         "RBI notifications": "2026-12-31T20:51:07.717004+00:00",
         "State: Telangana": "2026-12-28T05:23:03.208502+00:00"
       },
-      "warned": "2026-12-31T05:36:04.890217+00:00"
+      "warned": "2027-01-01T05:37:04.742838+00:00"
     },
-    "last_run": "2027-01-01T05:21:06.195265+00:00",
+    "last_run": "2027-01-01T05:37:06.725407+00:00",
     "pib_mark": 2357993,
     "seen": [
       "pib:2350914",
@@ -21305,12 +21303,6 @@
     "nano-banana-pro-preview": "2026-12-08T05:20:02.404319+00:00"
   },
   "handled": [
-    "1797586223657",
-    "1797844803968",
-    "1797850174124",
-    "1797860196920",
-    "1797860204883",
-    "1797860206652",
     "1797863587173",
     "1797924865442",
     "1797924967083",
@@ -25512,7 +25504,6 @@
     "1798678975834",
     "1798681552429",
     "1798698481612",
-    "1798703743210",
     "1798703812256",
     "1798715741954",
     "1798718505131",
@@ -25891,7 +25882,6 @@
     "1798691314774",
     "1798733827231",
     "1798752840074",
-    "1798773028232",
     "1798773284318",
     "1798774133194",
     "1798775077577",
@@ -25911,11 +25901,20 @@
     "1798719299170",
     "1798766656941",
     "1798694163242",
-    "1798695142206",
     "1798709982618",
     "1798723855796",
     "1798773222126",
     "1798777740331",
+    "1798694290410",
+    "1798694897059",
+    "1798695065990",
+    "1798713286861",
+    "1798726377425",
+    "1798727254487",
+    "1798742823207",
+    "1798761720583",
+    "1798772536833",
+    "1798773028428",
     "1752163200631",
     "1752580800211",
     "1752753600530",
@@ -27097,10 +27096,8 @@
     "1798648922354",
     "1798671933377",
     "1798675200374",
-    "1798694290410",
-    "1798694897059",
-    "1798695065990",
     "1798695118669",
+    "1798695142206",
     "1798696037013",
     "1798696088461",
     "1798696247916",
@@ -27137,6 +27134,7 @@
     "1798703030820",
     "1798703455638",
     "1798703460428",
+    "1798703743210",
     "1798704038072",
     "1798704397318",
     "1798704607059",
@@ -27179,7 +27177,6 @@
     "1798713180435",
     "1798713180543",
     "1798713180952",
-    "1798713286861",
     "1798713423635",
     "1798713448034",
     "1798713944708",
@@ -27221,9 +27218,8 @@
     "1798725318436",
     "1798725484166",
     "1798726092317",
-    "1798726377425",
     "1798727041615",
-    "1798727254487",
+    "1798727285487",
     "1798728480613",
     "1798728870733",
     "1798729264570",
@@ -27251,7 +27247,6 @@
     "1798741675970",
     "1798741711671",
     "1798741746871",
-    "1798742823207",
     "1798743467443",
     "1798744624469",
     "1798748116158",
@@ -27263,7 +27258,6 @@
     "1798758060216",
     "1798759800495",
     "1798760040772",
-    "1798761720583",
     "1798763046606",
     "1798763400130",
     "1798763414570",
@@ -27276,9 +27270,8 @@
     "1798770265868",
     "1798771031944",
     "1798771412236",
-    "1798772536833",
     "1798772914093",
-    "1798773028428",
+    "1798773028232",
     "1798773222125",
     "1798773238342",
     "1798773295111",
@@ -27292,11 +27285,13 @@
     "1798775431176",
     "1798775773114",
     "1798776087173",
+    "1798776182988",
     "1798776300555",
     "1798776459092",
     "1798777080043",
     "1798777446581",
     "1798777740213",
+    "1798777936833",
     "1798778134754",
     "1798778218453",
     "1798778613018",
@@ -27304,10 +27299,13 @@
     "1798778820517",
     "1798779049671",
     "1798779138537",
-    "1798780125894"
+    "1798780125894",
+    "1798780675277",
+    "1798780734191",
+    "1798781010515"
   ],
-  "last_digest_hour": "2027-01-01T10",
-  "last_success": "2027-01-01T05:16:35.160531+00:00",
+  "last_digest_hour": "2027-01-01T11",
+  "last_success": "2027-01-01T05:31:43.032882+00:00",
   "national": {
     "alerted": [
       {
@@ -38030,9 +38028,9 @@
         "RBI notifications": "2026-12-31T20:50:50.972019+00:00",
         "State: Telangana": "2026-12-28T05:21:20.425321+00:00"
       },
-      "warned": "2026-12-31T05:35:35.790600+00:00"
+      "warned": "2027-01-01T05:36:42.529510+00:00"
     },
-    "last_run": "2027-01-01T05:20:48.556516+00:00",
+    "last_run": "2027-01-01T05:36:44.398230+00:00",
     "pib_mark": 2357993,
     "seen": [
       "gazette:CG-MH-E-16122026-278818",
@@ -41115,26 +41113,7 @@
       "site: WTO"
     ]
   },
-  "news_queue": [
-    {
-      "headline": "Zepto raises Rs 444 crore in funding from existing backers",
-      "post": {
-        "created_at": "2027-01-01T04:50:49+00:00",
-        "handle": "News: Consumer internet India",
-        "id": "1798779049671",
-        "is_reply": false,
-        "is_repost": false,
-        "likes": 0,
-        "origin": "The Economic Times",
-        "reposts": 0,
-        "text": "Zepto raises Rs 444 crore from existing backers; valuation down 19% from last round",
-        "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQem04cEpYY01LWUE0M0F3WnVycjFTU2w1Y0Itc2Q2ZDdpUExaZjdSMW5BUHpjQzdnZmhpMHpEaFVkWDVQaHJmTWs2QllVZlQ3UFJJMjllU1ZFVUV3WENYSjVjRWF2U0VKX3k5ZHRuNTRDSzdIRTJONFBTM1UzX2VMT0k2OUh4bkVBRXVMVVNMblZ5MHFZNEQtUzJ1S2NPOG1zWmNLbFRyUllud284NVdPMkY4Z3RMVHlsRlFTelBfdFRfOFo4aHpVT2lzbWFQZXZYNkRYUll0WWtHal9TSlFVRW5aTdIB6AFBVV95cUxNMG5CdUI5WU51WjBSU1FITVVJb2pQYnBtLWFrejVOY1FCQVA5cjR2LVZnaG40QjljVV95X2kxQ3NFQlRoQTR2blFDMVo2UmZ5ZjJ3QzlwWHFnMThlZUJ0dWtoNlM0SDk3ejNqcDcweF91SjVySjRKYzctWFJlaFJvT0l1eHozR0U4NWZmUkxPMGZER3B4VExQYnBoVTZNZlpzdE0zM0tGQ1Q3d09VeVA1SUtseDFPZi1wM0JsNF9BemRZOHZtQ3d6ZjJUclh3d1dnekRrVDJHMTZZalpCY1dyeXFSdnlqWU9f?oc=5"
-      },
-      "queued_at": "2027-01-01T05:16:35.106484+00:00",
-      "score": 8.0,
-      "why": "Funding round and valuation change by a watched consumer internet company."
-    }
-  ],
+  "news_queue": [],
   "page_links": {
     "Airtel": {
       "https://www.airtel.in/press-release/01-2016/airtel-expands-its-4g-footprint-across-15-towns-in-punjab-for-mobile-customers": "2026-09-17T07:46:50.716356+00:00",
@@ -42433,8 +42412,8 @@
     "microsoft service status": 1797260489873,
     "mistral ai": 1797940842600,
     "naukri": 1798017000592,
-    "news: big tech platforms": 1798774202545,
-    "news: consumer internet india": 1798780125894,
+    "news: big tech platforms": 1798781010515,
+    "news: consumer internet india": 1798780675277,
     "news: global ai": 1798778617611,
     "news: global chips": 1798776300555,
     "news: global it services": 1798763400130,
@@ -42443,8 +42422,8 @@
     "news: india fintech": 1798778820517,
     "news: india semiconductors": 1798770265868,
     "news: india tech policy": 1798775431176,
-    "news: india telecom": 1798763414570,
-    "news: indian it majors": 1798778134754,
+    "news: india telecom": 1798776182988,
+    "news: indian it majors": 1798780734191,
     "news: indian it midcaps": 1798778134754,
     "news: pib releases": 1790159940641,
     "news: tech leaders": 1798773604548,
@@ -42476,8 +42455,7 @@
   "source_health": {
     "down": {
       "Naukri": "2026-12-28T18:16:37.117721+00:00",
-      "REG CERT-In": "2026-12-31T18:31:43.802345+00:00",
-      "REG NPCI": "2027-01-01T04:46:20.043241+00:00"
+      "REG CERT-In": "2026-12-31T18:31:43.802345+00:00"
     },
     "warned": "2026-12-31T18:46:16.126599+00:00"
   },
@@ -56664,7 +56642,7 @@
         ]
       }
     },
-    "at": "2027-01-01T10:51:55.975234+05:30",
+    "at": "2027-01-01T11:08:02.406769+05:30",
     "missing": {},
     "pending": []
   },
@@ -56689,7 +56667,7 @@
       "e-Gazette - MHA extraordinary",
       "e-Gazette - MeitY"
     ],
-    "last_server_run": "2027-01-01T05:16:36.409154+00:00",
+    "last_server_run": "2027-01-01T05:31:44.318033+00:00",
     "pages": {
       "https://www.enforcementdirectorate.gov.in/performance/performance-summary/": {
         "checked": "2026-12-31T12:19:54.999348+00:00",
@@ -72165,17 +72143,8 @@
     ],
     "gazette_scanned": [],
     "health": {},
-    "last_run": "2027-01-01T05:20:57.917287+00:00",
+    "last_run": "2027-01-01T05:36:53.825819+00:00",
     "seen": [
-      "x:2137499013587124533",
-      "x:2137499356890882352",
-      "x:2137499846357725463",
-      "x:2137500027392270403",
-      "x:2137500054394986817",
-      "x:2137500068135747787",
-      "x:2137500231571030375",
-      "x:2137501018711843105",
-      "x:2137501135842009104",
       "x:2137501345318113614",
       "x:2137501567528075762",
       "x:2137501574142312616",
@@ -75166,7 +75135,16 @@
       "x:2138865605419860275",
       "x:2138866118622380484",
       "x:2138866557534994717",
-      "x:2138866559867048304"
+      "x:2138866559867048304",
+      "x:2138867761397051686",
+      "x:2138868721653621126",
+      "x:2138868902197334025",
+      "x:2138868964705083672",
+      "x:2138869041817412053",
+      "x:2138869127020470671",
+      "x:2138870334258569631",
+      "x:2138870354479292890",
+      "x:2138870500394946781"
     ],
     "source_failures": {},
     "sources": []
