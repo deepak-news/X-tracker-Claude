@@ -1,6 +1,6 @@
 {
   "ai_last_fail": "2027-01-01T11:08:40.546534+00:00",
-  "ai_last_ok": "2027-01-01T22:39:50.498839+00:00",
+  "ai_last_ok": "2027-01-01T22:46:21.152653+00:00",
   "alerted": [
     {
       "at": "2026-12-22T11:31:52.287894+00:00",
@@ -18222,7 +18222,7 @@
       },
       "warned": "2027-01-01T05:37:04.742838+00:00"
     },
-    "last_run": "2027-01-01T22:37:16.280309+00:00",
+    "last_run": "2027-01-01T22:51:39.663097+00:00",
     "pib_mark": 2358388,
     "seen": [
       "feed:http://www.niti.gov.in/node/2489",
@@ -21325,7 +21325,6 @@
     "nano-banana-pro-preview": "2026-12-08T05:20:02.404319+00:00"
   },
   "handled": [
-    "1798027595912",
     "1798029389686",
     "1798031728010",
     "1798034296256",
@@ -25934,9 +25933,7 @@
     "1798787967179",
     "1798796773819",
     "1798805755797",
-    "1798816560941",
     "1798752900615",
-    "1798783111150",
     "1798785612765",
     "1798814925717",
     "1798827900486",
@@ -25944,8 +25941,19 @@
     "1798787417535",
     "1798788661487",
     "1798833110536",
-    "1798787520897",
-    "1798833110604",
+    "1798774133753",
+    "1798774812746",
+    "1798787165934",
+    "1798788264838",
+    "1798789165300",
+    "1798804620363",
+    "1798805220195",
+    "1798806137848",
+    "1798811190456",
+    "1798811794543",
+    "1798817816184",
+    "1798833110876",
+    "1798842422199",
     "1752163200631",
     "1752580800211",
     "1752753600530",
@@ -27148,9 +27156,7 @@
     "1798773028232",
     "1798773238980",
     "1798773604118",
-    "1798774133753",
     "1798774471701",
-    "1798774812746",
     "1798775141230",
     "1798775431176",
     "1798775773114",
@@ -27173,6 +27179,7 @@
     "1798782413380",
     "1798782540039",
     "1798783031544",
+    "1798783111150",
     "1798783153026",
     "1798783319485",
     "1798783680099",
@@ -27186,20 +27193,18 @@
     "1798786020475",
     "1798786318756",
     "1798786714503",
-    "1798787165934",
     "1798787197702",
     "1798787250260",
     "1798787360818",
+    "1798787520897",
     "1798787746568",
     "1798787818413",
     "1798787824707",
     "1798787912041",
     "1798787925122",
-    "1798788264838",
     "1798788565494",
     "1798788896530",
     "1798788921817",
-    "1798789165300",
     "1798789408578",
     "1798789951375",
     "1798790160419",
@@ -27251,13 +27256,10 @@
     "1798803907584",
     "1798804182417",
     "1798804235024",
-    "1798804620363",
     "1798804625744",
     "1798804710016",
     "1798804820056",
-    "1798805220195",
     "1798805580910",
-    "1798806137848",
     "1798806655235",
     "1798806661004",
     "1798806819856",
@@ -27271,9 +27273,7 @@
     "1798810320795",
     "1798810355525",
     "1798810895419",
-    "1798811190456",
     "1798811483161",
-    "1798811794543",
     "1798811900449",
     "1798812060203",
     "1798812730189",
@@ -27286,10 +27286,10 @@
     "1798815370717",
     "1798815594056",
     "1798815892958",
+    "1798816560941",
     "1798816828997",
     "1798817460655",
     "1798817799915",
-    "1798817816184",
     "1798818288503",
     "1798818660871",
     "1798819083488",
@@ -27315,44 +27315,21 @@
     "1798830229143",
     "1798830787767",
     "1798832880896",
-    "1798833110876",
+    "1798833110604",
     "1798833242902",
     "1798834358937",
     "1798838400849",
     "1798838640486",
     "1798841794743",
-    "1798842422199",
+    "1798843020053",
     "2358186",
     "2358187",
     "2358188"
   ],
   "last_digest_hour": "2027-01-02T04",
-  "last_success": "2027-01-01T22:31:54.115889+00:00",
+  "last_success": "2027-01-01T22:46:22.261266+00:00",
   "national": {
     "alerted": [
-      {
-        "at": "2026-12-11T17:48:04.900945+00:00",
-        "handle": "Gazette Ministry of Finance",
-        "headline": "Government continues anti-dumping duty on aluminium foil imports from China and others",
-        "tier": 1,
-        "url": "https://egazette.gov.in/WriteReadData/2026/278637.pdf",
-        "words": [
-          "aluminium",
-          "anti",
-          "board",
-          "central",
-          "continue",
-          "customs",
-          "department",
-          "dumping",
-          "duty",
-          "extraordinary",
-          "finance",
-          "foil",
-          "gazette",
-          "indirect"
-        ]
-      },
       {
         "at": "2026-12-12T08:17:40.583403+00:00",
         "handle": "PIB Ministry of Defence",
@@ -36007,6 +35984,26 @@
           "transcript",
           "weekly"
         ]
+      },
+      {
+        "at": "2027-01-01T22:51:24.569320+00:00",
+        "handle": "Quake USGS",
+        "headline": "Magnitude 4.9 earthquake -- 202 km NW of Oula Xiuma, China.",
+        "tier": 1,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9td",
+        "words": [
+          "202",
+          "china",
+          "deep",
+          "earthquake",
+          "ist",
+          "jan",
+          "magnitude",
+          "oula",
+          "reported",
+          "usgs",
+          "xiuma"
+        ]
       }
     ],
     "gazette_mark": 279279,
@@ -38014,15 +38011,13 @@
     ],
     "health": {
       "down": {
-        "NPCI": "2027-01-01T22:36:59.413424+00:00",
         "State: Telangana": "2026-12-28T05:21:20.425321+00:00"
       },
       "warned": "2027-01-01T05:36:42.529510+00:00"
     },
-    "last_run": "2027-01-01T22:37:00.078617+00:00",
+    "last_run": "2027-01-01T22:51:24.570828+00:00",
     "pib_mark": 2358388,
     "seen": [
-      "site:Delhi Police press releases|dp-press:12/18/2026 12:00:00 AM|SOUTH DISTRICT POLICE CONDUCTS WORKSHOP ON GOOD TOUCH AND BAD TOUCH AND SELF DEFENCE TECHNIQUES AT ST PAUL\u2019S SCHOOL, AYA NAGAR",
       "site:Delhi Police press releases|dp-press:12/18/2026 12:00:00 AM|OUTER NORTH DISTRICT POLICE RESCUES SEVEN YEAR OLD KIDNAPPED CHILD WITHIN 48 HOURS, ACCUSED ARRESTED FROM PRAYAGRAJ.",
       "site:Delhi Police press releases|dp-press:12/18/2026 12:00:00 AM|SIX JUVENILES APPREHENDED WITHIN HOURS IN DACOITY CASE INVOLVING BRUTAL ASSAULT ON RAPIDO DRIVER, KNIFE USED IN THE OFFENCE AND ROBBED MOBILE PHONE RECOVERED.",
       "site:Delhi Police press releases|dp-press:12/18/2026 12:00:00 AM|FAKE HELICOPTER BOOKING RACKET BUSTED BY CYBER SOUTH, THREE ACCUSED ARRESTED IN INTER STATE OPERATION, \u20b95 88 LAKH CHEATED AMOUNT PUT ON HOLD",
@@ -40480,9 +40475,9 @@
       "quake:ncs:NDRvTXg3S1BDbWpmUHFPZDZmRzU3UT09",
       "watch:bill:C|2026|The National Capital Territory of Delhi Laws (Special Provis|assent",
       "watch:bill:170|2026|THE APPROPRIATION (NO. 4) BILL, 2026|assent",
-      "page:https://www.cbse.gov.in/cbsenew/documents/24_Circular_2026_01012027.pdf",
       "page:https://www.cbse.gov.in/cbsenew/documents/Circular_01122026.pdf",
       "page:https://www.cbse.gov.in/cbsenew/documents/Press_Release_CTET_22_13122026.pdf",
+      "page:https://www.cbse.gov.in/cbsenew/documents/24_Circular_2026_01012027.pdf",
       "certin:CIAD-2026-0063",
       "certin:CIAD-2026-0064",
       "certin:CIAD-2026-0065",
@@ -41021,12 +41016,10 @@
       "gazette:SG-DL-E-01012027-279272",
       "mea:42130",
       "site:ai:ISRO|https://www.isro.gov.in/International_Space_Cooperation_in_2025_2026.html",
-      "quake:ncs:aitsN3BMNCtPRlFVR2I3ajQ3T0wzdz09"
+      "quake:ncs:aitsN3BMNCtPRlFVR2I3ajQ3T0wzdz09",
+      "quake:usgs:us7000u9td"
     ],
     "source_failures": {
-      "NPCI": {
-        "count": 1
-      },
       "State: Telangana": {
         "count": 21,
         "until": "2027-01-02T01:35:36.166160+00:00"
@@ -42395,9 +42388,9 @@
     "naukri": 1798017000592,
     "news: big tech platforms": 1798842422199,
     "news: consumer internet india": 1798823190845,
-    "news: global ai": 1798838400849,
+    "news: global ai": 1798843020053,
     "news: global chips": 1798838640486,
-    "news: global it services": 1798782540039,
+    "news: global it services": 1798812730189,
     "news: india ai deeptech": 1798830229143,
     "news: india edtech gaming": 1798722797336,
     "news: india fintech": 1798833110876,
@@ -42436,7 +42429,7 @@
   "source_health": {
     "down": {
       "Naukri": "2026-12-28T18:16:37.117721+00:00",
-      "REG NPCI": "2027-01-01T22:31:51.165834+00:00"
+      "News: Indian IT midcaps": "2027-01-01T22:46:17.874790+00:00"
     },
     "warned": "2027-01-01T18:46:16.430788+00:00"
   },
@@ -56623,7 +56616,7 @@
         ]
       }
     },
-    "at": "2027-01-02T04:08:07.591881+05:30",
+    "at": "2027-01-02T04:22:31.500062+05:30",
     "missing": {},
     "pending": []
   },
@@ -56648,7 +56641,7 @@
       "e-Gazette - MHA extraordinary",
       "e-Gazette - MeitY"
     ],
-    "last_server_run": "2027-01-01T22:31:55.319658+00:00",
+    "last_server_run": "2027-01-01T22:46:23.638489+00:00",
     "pages": {
       "https://www.enforcementdirectorate.gov.in/performance/performance-summary/": {
         "checked": "2027-01-01T18:50:26.109737+00:00",
@@ -72323,7 +72316,7 @@
     ],
     "gazette_scanned": [],
     "health": {},
-    "last_run": "2027-01-01T22:37:03.087867+00:00",
+    "last_run": "2027-01-01T22:51:27.279399+00:00",
     "seen": [
       "x:2137790231340523838",
       "x:2137791287944499700",
