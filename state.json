@@ -1,25 +1,7 @@
 {
   "ai_last_fail": "2027-01-01T11:08:40.546534+00:00",
-  "ai_last_ok": "2027-01-01T17:21:16.306272+00:00",
+  "ai_last_ok": "2027-01-01T17:38:44.877165+00:00",
   "alerted": [
-    {
-      "at": "2026-12-22T10:32:00.574538+00:00",
-      "handle": "News: India fintech",
-      "headline": "PhonePe and Google Pay UPI market share falls in November",
-      "tier": 0,
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxORkNZdWdzenZ2NnowWW1aUXd5dUE4ZVh5LUotQVQ3SFVqVWp4S0dFbHNzbVNQaU1jSHZQYlNxaFVrVEJXNkdDWTZYMHRucUhPZGcyNWpQSnd3WkJBVXY0cC1HbV9zVUhmMlpPXzhuS0RKa2k3cmo4S0RvSy1ITlU1X1p2YTVJYWtJ?oc=5",
-      "words": [
-        "2026",
-        "app",
-        "combined",
-        "falls",
-        "google",
-        "november",
-        "pay",
-        "phonepe",
-        "upi"
-      ]
-    },
     {
       "at": "2026-12-22T10:32:00.574538+00:00",
       "handle": "News: Global chips",
@@ -7605,29 +7587,27 @@
         "powered",
         "vulnerability"
       ]
+    },
+    {
+      "at": "2027-01-01T17:31:38.871729+00:00",
+      "handle": "News: Global AI",
+      "headline": "Anthropic admits unintentionally sending chat and location data to third party",
+      "tier": 0,
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOekxraXduQVB3WGJ4LUZ5LXg5dUhYbG9aWEotUTBIZ0pKODQyMUtJWk1SSUc2NTJ0a3VYcW1xaTVYSGwzRXdHemFUd1BxTnJMV24yc1o2SlBPY0tlTnRwUlQtZ0t1cU9LZkNadUV2QzRJUkJLRVZpSTZPYWwwMXMtZUJsSVNnQnJ6bjM2TEVGd1V1a3dGZjEtc2hJS0VmMjRxV2c?oc=5",
+      "words": [
+        "anthropic",
+        "chat",
+        "data",
+        "location",
+        "party",
+        "sent",
+        "third",
+        "unintentionally"
+      ]
     }
   ],
   "bureau": {
     "alerted": [
-      {
-        "at": "2026-12-21T06:19:04.288304+00:00",
-        "handle": "PMO",
-        "headline": "Prime Minister addresses media ahead of the Winter Session of Parliament",
-        "tier": 1,
-        "url": "https://www.pmindia.gov.in/en/news_updates/pms-statement-to-the-media-ahead-of-winter-session-of-parliament-3",
-        "words": [
-          "ahead",
-          "article",
-          "media",
-          "parliament",
-          "pmo",
-          "published",
-          "rsquo",
-          "session",
-          "statement",
-          "winter"
-        ]
-      },
       {
         "at": "2026-12-21T07:04:29.302055+00:00",
         "handle": "Parliament",
@@ -16206,17 +16186,33 @@
           "publication",
           "section"
         ]
+      },
+      {
+        "at": "2027-01-01T17:36:49.844751+00:00",
+        "handle": "Gazette Government of The National Capital Territory of Delhi",
+        "headline": "Delhi government notifies Lal Bahadur Shastri Scholarship welfare scheme",
+        "tier": 1,
+        "url": "https://egazette.gov.in/WriteReadData/2027/279270.pdf",
+        "words": [
+          "bahadur",
+          "capital",
+          "delhi",
+          "dire",
+          "extraordinary",
+          "gazette",
+          "government",
+          "lal",
+          "national",
+          "scheme",
+          "scholarship",
+          "shastri",
+          "territory",
+          "welfare"
+        ]
       }
     ],
-    "gazette_mark": 279274,
+    "gazette_mark": 279278,
     "gazette_scanned": [
-      "CG-DL-E-15102026-277172",
-      "CG-DL-E-15102026-277175",
-      "CG-DL-E-15102026-277176",
-      "CG-DL-E-15102026-277177",
-      "CG-DL-E-15102026-277178",
-      "CG-DL-E-15102026-277180",
-      "CG-DL-E-15102026-277181",
       "CG-OR-E-15102026-277182",
       "CG-DL-E-15102026-277188",
       "CG-MH-E-15102026-277184",
@@ -18209,7 +18205,14 @@
       "CG-DL-E-01012027-279263",
       "SG-DL-E-01012027-279274",
       "CG-DL-E-01012027-279273",
-      "SG-DL-E-01012027-279268"
+      "SG-DL-E-01012027-279268",
+      "CG-DL-E-01012027-279259",
+      "CG-DL-E-01012027-279260",
+      "CG-DL-E-01012027-279261",
+      "CG-DL-E-01012027-279277",
+      "CG-DL-E-01012027-279278",
+      "SG-DL-E-01012027-279270",
+      "SG-DL-E-01012027-279271"
     ],
     "health": {
       "down": {
@@ -18218,16 +18221,9 @@
       },
       "warned": "2027-01-01T05:37:04.742838+00:00"
     },
-    "last_run": "2027-01-01T17:21:18.251667+00:00",
+    "last_run": "2027-01-01T17:36:49.846829+00:00",
     "pib_mark": 2358386,
     "seen": [
-      "page:https://internal.imd.gov.in/press_release/20261218_pr_5612.pdf",
-      "page:https://internal.imd.gov.in/press_release/20261218_pr_5615.pdf",
-      "page:https://internal.imd.gov.in/press_release/20261218_pr_5614.pdf",
-      "page:https://internal.imd.gov.in/press_release/20261218_pr_5616.pdf",
-      "page:https://internal.imd.gov.in/press_release/20261218_pr_5613.pdf",
-      "page:https://internal.imd.gov.in/press_release/20261218_pr_5617.pdf",
-      "page:https://internal.imd.gov.in/press_release/20261218_pr_5619.pdf",
       "page:https://internal.imd.gov.in/press_release/20261218_pr_5618.pdf",
       "page:https://internal.imd.gov.in/press_release/20261218_pr_5623.pdf",
       "page:https://internal.imd.gov.in/press_release/20261218_pr_5625.pdf",
@@ -20704,16 +20700,16 @@
       "gazette:CG-DL-E-31122026-279198",
       "gazette:CG-DL-E-31122026-279200",
       "gazette:CG-DL-E-31122026-279201",
-      "page:https://www.pmindia.gov.in/en/news_updates/pms-interaction-with-beneficiaries-and-speech-while-distribution-of-property-cards-under-svamitva-scheme",
-      "page:https://www.pmindia.gov.in/en/news_updates/pm-remembers-the-legendary-singer-mohammed-rafi-on-his-100th-birth-anniversary",
       "gazette:CG-DL-E-31122026-279202",
       "gazette:CG-TL-E-31122026-279204",
       "gazette:CG-MP-E-31122026-279205",
       "gazette:CG-DL-E-31122026-279206",
       "gazette:CG-TL-E-31122026-279207",
-      "gazette:CG-DL-E-31122026-279210",
       "gazette:CG-DL-E-31122026-279209",
       "gazette:CG-DL-E-31122026-279208",
+      "page:https://www.pmindia.gov.in/en/news_updates/pms-interaction-with-beneficiaries-and-speech-while-distribution-of-property-cards-under-svamitva-scheme",
+      "page:https://www.pmindia.gov.in/en/news_updates/pm-remembers-the-legendary-singer-mohammed-rafi-on-his-100th-birth-anniversary",
+      "gazette:CG-DL-E-31122026-279210",
       "page:https://internal.imd.gov.in/press_release/20261126_pr_5526.pdf",
       "page:https://internal.imd.gov.in/press_release/20261127_pr_5527.pdf",
       "page:https://internal.imd.gov.in/press_release/20261128_pr_5529.pdf",
@@ -21220,7 +21216,14 @@
       "gazette:CG-DL-E-01012027-279263",
       "gazette:CG-DL-E-01012027-279273",
       "gazette:SG-DL-E-01012027-279268",
-      "pib:2358386"
+      "pib:2358386",
+      "gazette:CG-DL-E-01012027-279259",
+      "gazette:SG-DL-E-01012027-279271",
+      "gazette:CG-DL-E-01012027-279278",
+      "gazette:CG-DL-E-01012027-279260",
+      "gazette:CG-DL-E-01012027-279261",
+      "gazette:CG-DL-E-01012027-279277",
+      "gazette:SG-DL-E-01012027-279270"
     ],
     "source_failures": {
       "CERT-In": {
@@ -21325,8 +21328,6 @@
     "nano-banana-pro-preview": "2026-12-08T05:20:02.404319+00:00"
   },
   "handled": [
-    "1797981478997",
-    "1798012332952",
     "1798027231660",
     "1798030629092",
     "1798032923277",
@@ -25830,7 +25831,6 @@
     "1798774202545",
     "1798787153346",
     "1798790160199",
-    "1798804820056",
     "1798719551292",
     "1798719770128",
     "1798719816504",
@@ -25937,6 +25937,20 @@
     "1798816560941",
     "1798816828997",
     "1798817880486",
+    "1798744200483",
+    "1798763414570",
+    "1798771031944",
+    "1798773222126",
+    "1798773295111",
+    "1798785180375",
+    "1798787250260",
+    "1798787925122",
+    "1798790625592",
+    "1798793000393",
+    "1798799220540",
+    "1798799580633",
+    "1798803252056",
+    "1798808738127",
     "1752163200631",
     "1752580800211",
     "1752753600530",
@@ -27128,7 +27142,6 @@
     "1798741711671",
     "1798741746871",
     "1798742823207",
-    "1798744200483",
     "1798745708348",
     "1798745988765",
     "1798749951954",
@@ -27137,7 +27150,6 @@
     "1798758060216",
     "1798763046606",
     "1798763400130",
-    "1798763414570",
     "1798763416940",
     "1798764300170",
     "1798765735748",
@@ -27146,12 +27158,9 @@
     "1798769857719",
     "1798770265868",
     "1798770600006",
-    "1798771031944",
     "1798772914093",
     "1798773028232",
-    "1798773222126",
     "1798773238980",
-    "1798773295111",
     "1798773604118",
     "1798774133753",
     "1798774471701",
@@ -27192,7 +27201,6 @@
     "1798783680099",
     "1798784497642",
     "1798785074198",
-    "1798785180375",
     "1798785215593",
     "1798785481249",
     "1798785612765",
@@ -27205,14 +27213,12 @@
     "1798786714503",
     "1798787165934",
     "1798787197702",
-    "1798787250260",
     "1798787360818",
     "1798787417535",
     "1798787520897",
     "1798787746568",
     "1798787818413",
     "1798787824707",
-    "1798787925122",
     "1798787967179",
     "1798788264838",
     "1798788565494",
@@ -27222,14 +27228,13 @@
     "1798789408578",
     "1798789951375",
     "1798790160419",
-    "1798790625592",
     "1798790666835",
     "1798790675623",
     "1798791062411",
+    "1798791080592",
     "1798791801754",
     "1798792200907",
     "1798792975577",
-    "1798793000393",
     "1798793141953",
     "1798793275497",
     "1798793881009",
@@ -27249,11 +27254,9 @@
     "1798798800669",
     "1798798804440",
     "1798799101577",
-    "1798799220540",
     "1798799389448",
     "1798799400334",
     "1798799520307",
-    "1798799580633",
     "1798799580792",
     "1798799580797",
     "1798799580969",
@@ -27268,7 +27271,6 @@
     "1798801496308",
     "1798802159261",
     "1798802220422",
-    "1798803252056",
     "1798803899894",
     "1798803907584",
     "1798804182417",
@@ -27276,6 +27278,7 @@
     "1798804620363",
     "1798804625744",
     "1798804710016",
+    "1798804820056",
     "1798805220195",
     "1798805580526",
     "1798806070496",
@@ -27287,7 +27290,6 @@
     "1798808280988",
     "1798808417572",
     "1798808460372",
-    "1798808738127",
     "1798809040229",
     "1798809120710",
     "1798810259697",
@@ -27322,12 +27324,13 @@
     "1798822885810",
     "1798823190845",
     "1798823366903",
+    "1798823613435",
     "2358186",
     "2358187",
     "2358188"
   ],
-  "last_digest_hour": "2027-01-01T22",
-  "last_success": "2027-01-01T17:16:24.644757+00:00",
+  "last_digest_hour": "2027-01-01T23",
+  "last_success": "2027-01-01T17:31:38.961979+00:00",
   "national": {
     "alerted": [
       {
@@ -36014,15 +36017,8 @@
         ]
       }
     ],
-    "gazette_mark": 279274,
+    "gazette_mark": 279278,
     "gazette_scanned": [
-      "CG-DL-E-15102026-277172",
-      "CG-DL-E-15102026-277175",
-      "CG-DL-E-15102026-277176",
-      "CG-DL-E-15102026-277177",
-      "CG-DL-E-15102026-277178",
-      "CG-DL-E-15102026-277180",
-      "CG-DL-E-15102026-277181",
       "CG-OR-E-15102026-277182",
       "CG-DL-E-15102026-277188",
       "CG-MH-E-15102026-277184",
@@ -38015,7 +38011,14 @@
       "CG-DL-E-01012027-279263",
       "SG-DL-E-01012027-279274",
       "CG-DL-E-01012027-279273",
-      "SG-DL-E-01012027-279268"
+      "SG-DL-E-01012027-279268",
+      "CG-DL-E-01012027-279259",
+      "CG-DL-E-01012027-279260",
+      "CG-DL-E-01012027-279261",
+      "CG-DL-E-01012027-279277",
+      "CG-DL-E-01012027-279278",
+      "SG-DL-E-01012027-279270",
+      "SG-DL-E-01012027-279271"
     ],
     "health": {
       "down": {
@@ -38025,16 +38028,9 @@
       },
       "warned": "2027-01-01T05:36:42.529510+00:00"
     },
-    "last_run": "2027-01-01T17:20:51.753586+00:00",
+    "last_run": "2027-01-01T17:36:12.322322+00:00",
     "pib_mark": 2358386,
     "seen": [
-      "pib:2351593",
-      "pib:2351620",
-      "pib:2351626",
-      "pib:2351622",
-      "pib:2351624",
-      "pib:2351650",
-      "pib:2351641",
       "pib:2351668",
       "pib:2351684",
       "pib:2351682",
@@ -40463,18 +40459,18 @@
       "gazette:CG-DL-E-31122026-279198",
       "gazette:CG-DL-E-31122026-279200",
       "gazette:CG-DL-E-31122026-279201",
-      "page:https://www.pmindia.gov.in/en/news_updates/pm-remembers-the-legendary-singer-mohammed-rafi-on-his-100th-birth-anniversary",
-      "page:https://www.pmindia.gov.in/en/news_updates/pms-interaction-with-beneficiaries-and-speech-while-distribution-of-property-cards-under-svamitva-scheme",
-      "page:https://www.cbse.gov.in/cbsenew/documents/Circular_01122026.pdf",
-      "page:https://www.cbse.gov.in/cbsenew/documents/Press_Release_CTET_22_13122026.pdf",
       "gazette:CG-DL-E-31122026-279202",
       "gazette:CG-TL-E-31122026-279204",
       "gazette:CG-MP-E-31122026-279205",
       "gazette:CG-DL-E-31122026-279206",
       "gazette:CG-TL-E-31122026-279207",
-      "gazette:CG-DL-E-31122026-279210",
       "gazette:CG-DL-E-31122026-279209",
       "gazette:CG-DL-E-31122026-279208",
+      "page:https://www.pmindia.gov.in/en/news_updates/pm-remembers-the-legendary-singer-mohammed-rafi-on-his-100th-birth-anniversary",
+      "page:https://www.pmindia.gov.in/en/news_updates/pms-interaction-with-beneficiaries-and-speech-while-distribution-of-property-cards-under-svamitva-scheme",
+      "page:https://www.cbse.gov.in/cbsenew/documents/Circular_01122026.pdf",
+      "page:https://www.cbse.gov.in/cbsenew/documents/Press_Release_CTET_22_13122026.pdf",
+      "gazette:CG-DL-E-31122026-279210",
       "page:https://irdai.gov.in/documents/37343/366347/%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A5%87%E0%A4%B8+%E0%A4%B5%E0%A4%BF%E0%A4%9C%E0%A5%8D%E0%A4%9E%E0%A4%AA%E0%A5%8D%E0%A4%A4%E0%A4%BF+-+%E0%A4%86%E0%A4%88%E0%A4%86%E0%A4%B0%E0%A4%A1%E0%A5%80%E0%A4%8F%E0%A4%86%E0%A4%88+%E0%A4%A8%E0%A5%87+%27%E0%A4%B6%E0%A4%BF%E0%A4%95%E0%A4%BE%E0%A4%AF%E0%A4%A4+%E0%A4%B8%E0%A4%AE%E0%A4%BE%E0%A4%A7%E0%A4%BE%E0%A4%A8+%E0%A4%AE%E0%A4%BE%E0%A4%B9+%E0%A4%95%E0%A5%80+%E0%A4%B6%E0%A5%81%E0%A4%B0%E0%A5%81%E0%A4%86%E0%A4%A4+%E0%A4%95%E0%A5%80+_+Press+release+-+IRDAI+launches+Grievance+Resolution+Month.pdf/8ce3c236-bcac-e322-b3dc-551eda474012",
       "page:https://irdai.gov.in/documents/37343/366347/%E0%A4%86%E0%A4%88%E0%A4%86%E0%A4%B0%E0%A4%A1%E0%A5%80%E0%A4%8F%E0%A4%86%E0%A4%88+%E0%A4%A8%E0%A5%87+%E0%A4%B6%E0%A4%BF%E0%A4%95%E0%A4%BE%E0%A4%AF%E0%A4%A4+%E0%A4%A8%E0%A4%BF%E0%A4%B5%E0%A4%BE%E0%A4%B0%E0%A4%A3+%E0%A4%AE%E0%A4%BE%E0%A4%B9+2026+%E0%A4%95%E0%A4%BE+%E0%A4%B6%E0%A5%81%E0%A4%AD%E0%A4%BE%E0%A4%B0%E0%A4%82%E0%A4%AD+%E0%A4%95%E0%A4%BF%E0%A4%AF%E0%A4%BE+_+IRDAI+kicks+off+Grievance+Resolution+Month+2026.pdf/dbbfe090-e3a1-074d-ac07-bd4f2a606497",
       "page:https://irdai.gov.in/documents/37343/366347/%E0%A4%86%E0%A4%88%E0%A4%86%E0%A4%B0%E0%A4%A1%E0%A5%80%E0%A4%8F%E0%A4%86%E0%A4%88+%E0%A4%A8%E0%A5%87+%E0%A4%86%E0%A4%A7%E0%A4%BE%E0%A4%B0+%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%AE%E0%A4%BE%E0%A4%A3%E0%A5%80%E0%A4%95%E0%A4%B0%E0%A4%A3%2C+%E0%A4%A1%E0%A4%BF%E0%A4%9C%E0%A4%BF%E0%A4%B2%E0%A5%89%E0%A4%95%E0%A4%B0+%E0%A4%94%E0%A4%B0+%E0%A4%A1%E0%A4%BE%E0%A4%B0%E0%A5%8D%E0%A4%95+%E0%A4%AA%E0%A5%88%E0%A4%9F%E0%A4%B0%E0%A5%8D%E0%A4%A8+%E0%A4%AA%E0%A4%B0+%E0%A4%95%E0%A4%BE%E0%A4%B0%E0%A5%8D%E0%A4%AF%E0%A4%B6%E0%A4%BE%E0%A4%B2%E0%A4%BE+%E0%A4%95%E0%A4%BE+%E0%A4%86%E0%A4%AF%E0%A5%8B%E0%A4%9C%E0%A4%A8+%E0%A4%95%E0%A4%BF%E0%A4%AF%E0%A4%BE+_+IRDAI+organizes+Workshop+on+Aadhaar+Authentication%2C+DigiLocker+and+Dark+Patterns.pdf/a2c4ef83-aab2-1a67-e9b0-5eff1c400e9b",
@@ -41027,7 +41023,14 @@
       "gazette:SG-DL-E-01012027-279274",
       "gazette:CG-DL-E-01012027-279273",
       "pib:2358386",
-      "gazette:SG-DL-E-01012027-279268"
+      "gazette:SG-DL-E-01012027-279268",
+      "gazette:CG-DL-E-01012027-279261",
+      "gazette:CG-DL-E-01012027-279278",
+      "gazette:SG-DL-E-01012027-279270",
+      "gazette:SG-DL-E-01012027-279271",
+      "gazette:CG-DL-E-01012027-279277",
+      "gazette:CG-DL-E-01012027-279259",
+      "gazette:CG-DL-E-01012027-279260"
     ],
     "source_failures": {
       "CERT-In": {
@@ -41100,26 +41103,7 @@
       "site: WTO"
     ]
   },
-  "news_queue": [
-    {
-      "headline": "Anthropic admits unintentionally sending chat and location data to third party",
-      "post": {
-        "created_at": "2027-01-01T16:56:47+00:00",
-        "handle": "News: Global AI",
-        "id": "1798822607682",
-        "is_reply": false,
-        "is_repost": false,
-        "likes": 0,
-        "origin": "The Verge",
-        "reposts": 0,
-        "text": "Anthropic says it \u2018unintentionally\u2019 sent chat and location data to a third party",
-        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOekxraXduQVB3WGJ4LUZ5LXg5dUhYbG9aWEotUTBIZ0pKODQyMUtJWk1SSUc2NTJ0a3VYcW1xaTVYSGwzRXdHemFUd1BxTnJMV24yc1o2SlBPY0tlTnRwUlQtZ0t1cU9LZkNadUV2QzRJUkJLRVZpSTZPYWwwMXMtZUJsSVNnQnJ6bjM2TEVGd1V1a3dGZjEtc2hJS0VmMjRxV2c?oc=5"
-      },
-      "queued_at": "2027-01-01T17:02:04.027507+00:00",
-      "score": 8.0,
-      "why": "Major AI company disclosure regarding privacy and data handling."
-    }
-  ],
+  "news_queue": [],
   "page_links": {
     "Airtel": {
       "https://www.airtel.in/press-release/01-2016/airtel-expands-its-4g-footprint-across-15-towns-in-punjab-for-mobile-customers": "2026-09-17T07:46:50.716356+00:00",
@@ -42425,7 +42409,7 @@
     "naukri": 1798017000592,
     "news: big tech platforms": 1798822885810,
     "news: consumer internet india": 1798823190845,
-    "news: global ai": 1798822607682,
+    "news: global ai": 1798823613435,
     "news: global chips": 1798818288503,
     "news: global it services": 1798782540039,
     "news: india ai deeptech": 1798815594056,
@@ -42466,7 +42450,9 @@
   "source_health": {
     "down": {
       "Naukri": "2026-12-28T18:16:37.117721+00:00",
-      "REG CERT-In": "2026-12-31T18:31:43.802345+00:00"
+      "News: India telecom": "2027-01-01T17:31:32.839707+00:00",
+      "REG CERT-In": "2026-12-31T18:31:43.802345+00:00",
+      "REG NPCI": "2027-01-01T17:31:32.839707+00:00"
     },
     "warned": "2026-12-31T18:46:16.126599+00:00"
   },
@@ -56653,7 +56639,7 @@
         ]
       }
     },
-    "at": "2027-01-01T22:52:02.148731+05:30",
+    "at": "2027-01-01T23:07:57.500181+05:30",
     "missing": {},
     "pending": []
   },
@@ -56678,7 +56664,7 @@
       "e-Gazette - MHA extraordinary",
       "e-Gazette - MeitY"
     ],
-    "last_server_run": "2027-01-01T17:16:25.960959+00:00",
+    "last_server_run": "2027-01-01T17:31:40.285099+00:00",
     "pages": {
       "https://www.enforcementdirectorate.gov.in/performance/performance-summary/": {
         "checked": "2026-12-31T12:19:54.999348+00:00",
@@ -56826,8 +56812,6 @@
       }
     },
     "scanned": [
-      "CG-DL-E-13102026-277104",
-      "CG-DL-E-13102026-277105",
       "CG-DL-E-13102026-277107",
       "CG-DL-E-13102026-277108",
       "CG-DL-E-13102026-277109",
@@ -58686,6 +58670,8 @@
       "SG-DL-E-01012027-279248",
       "SG-DL-E-01012027-279249",
       "SG-DL-E-01012027-279268",
+      "SG-DL-E-01012027-279270",
+      "SG-DL-E-01012027-279271",
       "SG-DL-E-01012027-279274",
       "SG-DL-E-01102026-276704",
       "SG-DL-E-01122026-278293",
@@ -60506,12 +60492,6 @@
   },
   "x_test": {
     "alerted": [
-      {
-        "at": "2026-12-26T08:34:02.585402+00:00",
-        "headline": "Delhi launches Vayo Anand Scheme providing financial assistance for senior citizen recreation centres",
-        "url": "https://x.com/gupta_rekha/status/2136741279602225548",
-        "words": []
-      },
       {
         "at": "2026-12-26T08:34:02.585402+00:00",
         "headline": "President Droupadi Murmu presents Pradhan Mantri Rashtriya Bal Puraskar to Kanpur Dehat braveheart",
@@ -72314,15 +72294,53 @@
           "sustained",
           "zojila"
         ]
+      },
+      {
+        "at": "2027-01-01T17:36:22.832319+00:00",
+        "headline": "RBI governor launches four new digital banking and regulatory platforms",
+        "url": "https://x.com/RBI/status/2139049369764876299",
+        "words": [
+          "bank",
+          "central",
+          "deputy",
+          "digital",
+          "directors",
+          "executive",
+          "four",
+          "governor",
+          "governors",
+          "heads",
+          "initiatives",
+          "key",
+          "launch",
+          "launched",
+          "lbs",
+          "lead",
+          "malhotra",
+          "module",
+          "online",
+          "place",
+          "portal",
+          "pravaah",
+          "presence",
+          "rbi",
+          "reports",
+          "returns",
+          "sanjay",
+          "scheme",
+          "shri",
+          "today",
+          "took",
+          "udgam",
+          "unified",
+          "website"
+        ]
       }
     ],
     "gazette_scanned": [],
     "health": {},
-    "last_run": "2027-01-01T17:21:00.368960+00:00",
+    "last_run": "2027-01-01T17:36:22.832672+00:00",
     "seen": [
-      "x:2137789157426733367",
-      "x:2137789193355149368",
-      "x:2137789360904995055",
       "x:2137789507571532266",
       "x:2137789838816616475",
       "x:2137789889026691507",
@@ -75319,7 +75337,10 @@
       "x:2139045671810605241",
       "x:2139046644989763989",
       "x:2139047594202669340",
-      "x:2139048162283368713"
+      "x:2139048162283368713",
+      "x:2139049369764876299",
+      "x:2139051627944591616",
+      "x:2139052134880715238"
     ],
     "source_failures": {},
     "sources": []
