@@ -1,23 +1,7 @@
 {
   "ai_last_fail": "2026-12-30T09:19:26.990855+00:00",
-  "ai_last_ok": "2027-01-01T07:25:50.469691+00:00",
+  "ai_last_ok": "2027-01-01T07:38:51.980574+00:00",
   "alerted": [
-    {
-      "at": "2026-12-22T04:32:15.179115+00:00",
-      "handle": "News: Global AI",
-      "headline": "Anthropic unveils new safeguards to curb AI autonomy",
-      "tier": 0,
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNTml6bjQxRmhLRmh2Z1Z6bFVNbzZlRnBXdFRSR0ZUUVl1QTRDY3hjM3NhWlhNc2xoTmVTalgtRUlsbzBLZTAwRUZ3ZWFlQ3BCVHd1XzlaLTVFWFJDaGl0UXVnb2QwUXotdnZrTHZ0LVNVdHk0ckNYQmNNdnR2UDBXSVlkSlB5eVJublhKVEw1V29DMkkyQ2dUUzdlaGJxWU1LTGNPamlB?oc=5",
-      "words": [
-        "anthropic",
-        "autonomy",
-        "curb",
-        "improvement",
-        "safeguards",
-        "self",
-        "unveils"
-      ]
-    },
     {
       "at": "2026-12-22T05:31:49.088033+00:00",
       "handle": "News: Global AI",
@@ -7584,6 +7568,27 @@
         "round",
         "valuation",
         "zepto"
+      ]
+    },
+    {
+      "at": "2027-01-01T07:32:17.178265+00:00",
+      "handle": "News: Indian IT midcaps",
+      "headline": "L&T Technology Services bags USD 68.62 million deal for engineering intelligence",
+      "tier": 0,
+      "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQX2syYm5wODdBUV85V3hoWGRXMmZidHFoNUR1dWhuV2lsZ0hUMHNVTUlEOXl3ZjA0aEwyRlhwZWtVejBSTHBFb0o3OWhFMmdQUWp2VlNlZkJud0tIbVpFRWlPbW9kWUoyRUlmQ0NZdlhhTkhoRmItZE9kSk5wRXpZRF9aVUZMdW1mQlkwc25YMWpuVTIzZWhtYVdsbUw2YUxpLTRqS0Z3aG1TRV91T0JQTms1SndrVnFzQnBsTEVocnVyZnlMdGFqbkhVU0RveE9XRUdjbUlOQm8yZFA2cG8xNTdBcHZTY09hR3A1Q0ZYWlpTMnFGQjlkT3J4OUxvM0pi?oc=5",
+      "words": [
+        "across",
+        "deal",
+        "deploy",
+        "engineering",
+        "industrial",
+        "intelligence",
+        "million",
+        "operations",
+        "secures",
+        "services",
+        "technology",
+        "usd"
       ]
     }
   ],
@@ -18196,10 +18201,9 @@
       },
       "warned": "2027-01-01T05:37:04.742838+00:00"
     },
-    "last_run": "2027-01-01T07:24:23.837047+00:00",
+    "last_run": "2027-01-01T07:37:13.583310+00:00",
     "pib_mark": 2358054,
     "seen": [
-      "pib:2351012",
       "pib:2351019",
       "pib:2351025",
       "pib:2351031",
@@ -21198,7 +21202,8 @@
       "pib:2358034",
       "pib:2358050",
       "pib:2358054",
-      "site:ECI|eci:18862"
+      "site:ECI|eci:18862",
+      "watch:meeting:LS|22817"
     ],
     "source_failures": {
       "CERT-In": {
@@ -21311,20 +21316,6 @@
     "nano-banana-pro-preview": "2026-12-08T05:20:02.404319+00:00"
   },
   "handled": [
-    "1785732690281",
-    "1787728651311",
-    "1789974208794",
-    "1790566452426",
-    "1790647094294",
-    "1795053588514",
-    "1797928396192",
-    "1797930841069",
-    "1797934654449",
-    "1797966900541",
-    "1797989327059",
-    "1798007640644",
-    "1798013460896",
-    "1797846189519",
     "1797966000607",
     "1797994521257",
     "1798002716201",
@@ -25888,7 +25879,6 @@
     "1798698606512",
     "1798699183171",
     "1798703455638",
-    "1798708849699",
     "1798709112451",
     "1798737286104",
     "1798783319741",
@@ -25921,6 +25911,17 @@
     "1798780125894",
     "1798782243268",
     "1798785459237",
+    "1798552563132",
+    "1798701605415",
+    "1798702080038",
+    "1798702261492",
+    "1798704397318",
+    "1798716736612",
+    "1798721910964",
+    "1798740640476",
+    "1798744624469",
+    "1798782377398",
+    "1798785513272",
     "1752163200631",
     "1752580800211",
     "1752753600530",
@@ -27072,7 +27073,6 @@
     "1798548165211",
     "1798550162258",
     "1798551069806",
-    "1798552563132",
     "1798552800376",
     "1798554647205",
     "1798556400582",
@@ -27098,9 +27098,6 @@
     "1798675200374",
     "1798698483701",
     "1798700534840",
-    "1798701605415",
-    "1798702080038",
-    "1798702261492",
     "1798702397677",
     "1798702529187",
     "1798702581250",
@@ -27110,7 +27107,6 @@
     "1798703460428",
     "1798703743210",
     "1798704038072",
-    "1798704397318",
     "1798704607059",
     "1798705200343",
     "1798705272277",
@@ -27124,6 +27120,7 @@
     "1798708583806",
     "1798708672166",
     "1798708740174",
+    "1798708849699",
     "1798708950260",
     "1798708973793",
     "1798709108061",
@@ -27160,7 +27157,6 @@
     "1798715662703",
     "1798715711890",
     "1798716313911",
-    "1798716736612",
     "1798716748211",
     "1798716795925",
     "1798717107316",
@@ -27184,7 +27180,6 @@
     "1798720122819",
     "1798720540855",
     "1798721692687",
-    "1798721910964",
     "1798722823182",
     "1798723315412",
     "1798723453510",
@@ -27215,13 +27210,11 @@
     "1798738604144",
     "1798738994097",
     "1798740180654",
-    "1798740640476",
     "1798741675970",
     "1798741711671",
     "1798741746871",
     "1798742823207",
     "1798743467443",
-    "1798744624469",
     "1798745708348",
     "1798748116158",
     "1798749300880",
@@ -27275,6 +27268,7 @@
     "1798778820517",
     "1798779049671",
     "1798779138537",
+    "1798779436303",
     "1798779628171",
     "1798780125292",
     "1798780675277",
@@ -27284,9 +27278,10 @@
     "1798781010515",
     "1798781283695",
     "1798781880540",
-    "1798782377398",
+    "1798782377839",
     "1798782540039",
     "1798783031544",
+    "1798783073798",
     "1798783118150",
     "1798783133831",
     "1798783319485",
@@ -27299,21 +27294,31 @@
     "1798785096468",
     "1798785120996",
     "1798785215593",
-    "1798785513272",
     "1798785643100",
     "1798785660847",
     "1798785712418",
     "1798785786335",
+    "1798785929223",
     "1798786020475",
     "1798786312756",
+    "1798786318334",
     "1798786714503",
     "1798786860120",
     "1798787197702",
     "1798787360818",
-    "1798787746568"
+    "1798787417535",
+    "1798787519035",
+    "1798787520897",
+    "1798787746568",
+    "1798787818413",
+    "1798787824707",
+    "1798787912041",
+    "1798787967179",
+    "1798788264838",
+    "1798788565494"
   ],
-  "last_digest_hour": "2027-01-01T12",
-  "last_success": "2027-01-01T07:16:31.501574+00:00",
+  "last_digest_hour": "2027-01-01T13",
+  "last_success": "2027-01-01T07:32:17.230140+00:00",
   "national": {
     "alerted": [
       {
@@ -38031,10 +38036,9 @@
       },
       "warned": "2027-01-01T05:36:42.529510+00:00"
     },
-    "last_run": "2027-01-01T07:22:31.975223+00:00",
+    "last_run": "2027-01-01T07:36:46.675873+00:00",
     "pib_mark": 2358054,
     "seen": [
-      "gazette:CG-DL-E-16122026-278829",
       "gazette:CG-DL-E-16122026-278832",
       "gazette:SG-DL-E-16122026-278827",
       "gazette:CG-DL-E-16122026-278830",
@@ -41033,7 +41037,8 @@
       "pib:2358034",
       "pib:2358054",
       "pib:2358050",
-      "site:ECI|eci:18862"
+      "site:ECI|eci:18862",
+      "watch:meeting:LS|22817"
     ],
     "source_failures": {
       "CERT-In": {
@@ -41041,7 +41046,7 @@
         "until": "2027-01-01T13:20:35.119311+00:00"
       },
       "NPCI": {
-        "count": 1
+        "count": 2
       },
       "RBI": {
         "count": 4,
@@ -41113,26 +41118,7 @@
       "site: WTO"
     ]
   },
-  "news_queue": [
-    {
-      "headline": "L&T Technology Services bags USD 68.62 million deal for engineering intelligence",
-      "post": {
-        "created_at": "2027-01-01T07:01:00+00:00",
-        "handle": "News: Indian IT midcaps",
-        "id": "1798786860120",
-        "is_reply": false,
-        "is_repost": false,
-        "likes": 0,
-        "origin": "ANI News",
-        "reposts": 0,
-        "text": "L&T Technology Services secures USD 68.62 million deal to deploy engineering intelligence across industrial operations",
-        "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQX2syYm5wODdBUV85V3hoWGRXMmZidHFoNUR1dWhuV2lsZ0hUMHNVTUlEOXl3ZjA0aEwyRlhwZWtVejBSTHBFb0o3OWhFMmdQUWp2VlNlZkJud0tIbVpFRWlPbW9kWUoyRUlmQ0NZdlhhTkhoRmItZE9kSk5wRXpZRF9aVUZMdW1mQlkwc25YMWpuVTIzZWhtYVdsbUw2YUxpLTRqS0Z3aG1TRV91T0JQTms1SndrVnFzQnBsTEVocnVyZnlMdGFqbkhVU0RveE9XRUdjbUlOQm8yZFA2cG8xNTdBcHZTY09hR3A1Q0ZYWlpTMnFGQjlkT3J4OUxvM0pi?oc=5"
-      },
-      "queued_at": "2027-01-01T07:16:31.427518+00:00",
-      "score": 8.0,
-      "why": "A major multi-million dollar contract win by an Indian IT services firm is a core wire story."
-    }
-  ],
+  "news_queue": [],
   "page_links": {
     "Airtel": {
       "https://www.airtel.in/press-release/01-2016/airtel-expands-its-4g-footprint-across-15-towns-in-punjab-for-mobile-customers": "2026-09-17T07:46:50.716356+00:00",
@@ -42431,9 +42417,9 @@
     "microsoft service status": 1797260489873,
     "mistral ai": 1797940842600,
     "naukri": 1798017000592,
-    "news: big tech platforms": 1798785074198,
-    "news: consumer internet india": 1798785096468,
-    "news: global ai": 1798785660847,
+    "news: big tech platforms": 1798787519035,
+    "news: consumer internet india": 1798787824707,
+    "news: global ai": 1798787967179,
     "news: global chips": 1798776300555,
     "news: global it services": 1798782540039,
     "news: india ai deeptech": 1798729264570,
@@ -42443,7 +42429,7 @@
     "news: india tech policy": 1798787197702,
     "news: india telecom": 1798781880540,
     "news: indian it majors": 1798785513272,
-    "news: indian it midcaps": 1798786860120,
+    "news: indian it midcaps": 1798788264838,
     "news: pib releases": 1790159940641,
     "news: tech leaders": 1798773604548,
     "nvidia": 1797267657467,
@@ -42464,7 +42450,7 @@
     "samsung": 1798617600652,
     "samsung india": 1791561517615,
     "sarvam ai": 1796220094841,
-    "swiggy": 1798787746568,
+    "swiggy": 1798788565494,
     "tata electronics": 1789738328115,
     "trai": 1798720122819,
     "xai": 1798749951954,
@@ -56662,7 +56648,7 @@
         ]
       }
     },
-    "at": "2027-01-01T12:55:11.565273+05:30",
+    "at": "2027-01-01T13:08:01.919289+05:30",
     "missing": {},
     "pending": []
   },
@@ -56687,7 +56673,7 @@
       "e-Gazette - MHA extraordinary",
       "e-Gazette - MeitY"
     ],
-    "last_server_run": "2027-01-01T07:16:32.886276+00:00",
+    "last_server_run": "2027-01-01T07:32:18.461993+00:00",
     "pages": {
       "https://www.enforcementdirectorate.gov.in/performance/performance-summary/": {
         "checked": "2026-12-31T12:19:54.999348+00:00",
@@ -60494,39 +60480,12 @@
       "gazette:CG-DL-E-01012027-279232|GAZETTE_MAIL_TO",
       "gazette:CG-DL-E-01012027-279232|GAZETTE_DESKS:law",
       "gazette:CG-DL-E-01012027-279232|MHA_FINANCE_MAIL_TO",
-      "meeting:LS|22816"
+      "meeting:LS|22816",
+      "meeting:LS|22817"
     ]
   },
   "x_test": {
     "alerted": [
-      {
-        "at": "2026-12-25T09:33:37.068271+00:00",
-        "headline": "IMD issues dense fog and cold wave weather warnings",
-        "url": "https://x.com/Indiametdept/status/2136393016260919679",
-        "words": [
-          "2026",
-          "25th",
-          "airnewsalerts",
-          "coldday",
-          "coldwave",
-          "ddnewslive",
-          "december",
-          "densefog",
-          "fogalert",
-          "https",
-          "imd",
-          "minimumtemperature",
-          "moesgoi",
-          "ndmaindia",
-          "pcdmepfvku",
-          "rain",
-          "warning",
-          "weather",
-          "weatheralert",
-          "weatherforecast",
-          "weatherupdate"
-        ]
-      },
       {
         "at": "2026-12-25T10:50:12.501047+00:00",
         "headline": "Digital governance transformed India's financial gender gap, improved public spending: CEA",
@@ -72168,21 +72127,47 @@
           "vaccinations",
           "year"
         ]
+      },
+      {
+        "at": "2027-01-01T07:37:00.660779+00:00",
+        "headline": "Government reports Ayushman cards cross 50 crore and anti-cancer price cuts",
+        "url": "https://x.com/PIB_India/status/2138898356357529894",
+        "words": [
+          "2026",
+          "across",
+          "affordable",
+          "all",
+          "ayushman",
+          "bengal",
+          "bharat",
+          "board",
+          "cards",
+          "care",
+          "closer",
+          "cover",
+          "crossed",
+          "during",
+          "every",
+          "family",
+          "further",
+          "health",
+          "jay",
+          "now",
+          "prevention",
+          "reached",
+          "runs",
+          "state",
+          "territory",
+          "union",
+          "west",
+          "yea"
+        ]
       }
     ],
     "gazette_scanned": [],
     "health": {},
-    "last_run": "2027-01-01T07:22:47.837292+00:00",
+    "last_run": "2027-01-01T07:37:00.661041+00:00",
     "seen": [
-      "x:2137519552976273795",
-      "x:2137519747550081356",
-      "x:2137519841833861607",
-      "x:2137520045643456914",
-      "x:2137521173219131509",
-      "x:2137521256090190033",
-      "x:2137521556716949638",
-      "x:2137521671716405428",
-      "x:2137522207790354699",
       "x:2137522649035419935",
       "x:2137522666756317185",
       "x:2137522690445783515",
@@ -75173,7 +75158,16 @@
       "x:2138896591381786859",
       "x:2138896784030331107",
       "x:2138896936644284721",
-      "x:2138896990687887363"
+      "x:2138896990687887363",
+      "x:2138897889783161273",
+      "x:2138898356357529894",
+      "x:2138898613824893227",
+      "x:2138899246351044826",
+      "x:2138899507266146338",
+      "x:2138899532025143644",
+      "x:2138900533687779461",
+      "x:2138900533792722994",
+      "x:2138901041710276984"
     ],
     "source_failures": {},
     "sources": []
