@@ -18222,7 +18222,7 @@
       },
       "warned": "2027-01-01T05:37:04.742838+00:00"
     },
-    "last_run": "2027-01-01T19:38:38.698344+00:00",
+    "last_run": "2027-01-01T19:50:56.616655+00:00",
     "pib_mark": 2358388,
     "seen": [
       "feed:https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64209",
@@ -20728,6 +20728,9 @@
       "pib:2358384",
       "pib:2358386",
       "pib:2358388",
+      "watch:pr:LS|3348",
+      "watch:pr:LS|3344",
+      "watch:pr:LS|3346",
       "certin:CIAD-2026-0063",
       "certin:CIAD-2026-0064",
       "certin:CIAD-2026-0065",
@@ -21166,9 +21169,6 @@
       "gazette:CG-DL-E-01012027-279242",
       "page:https://information.up.gov.in/admin/UploadDocument/OtherPress/compressed_46cd2353-dcda-4650-8487-5d196a62a9d2.pdf",
       "page:https://irdai.gov.in/documents/37343/366347/Press+Release+-+IRDAI+proposes+Policyholder-Centric+Reforms+in+Insurance+Products%2C+Claims+and+Grievance+Redressal.pdf/665f49dd-b186-4e4c-7393-16d1d079b773",
-      "watch:pr:LS|3348",
-      "watch:pr:LS|3344",
-      "watch:pr:LS|3346",
       "mea:42126",
       "mea:42125",
       "page:https://www.pmindia.gov.in/en/news_updates/under-21st-rozgar-mela-pm-to-distribute-over-71000-appointment-letters-to-the-newly-appointed-youth-on-2nd-january",
@@ -25902,7 +25902,6 @@
     "1798737286104",
     "1798737354903",
     "1798781346742",
-    "1798816560941",
     "1798771031944",
     "1798773222126",
     "1798773295111",
@@ -25942,6 +25941,8 @@
     "1798765735748",
     "1798805755797",
     "1798816828997",
+    "1798745988765",
+    "1798804860652",
     "1752163200631",
     "1752580800211",
     "1752753600530",
@@ -27127,7 +27128,6 @@
     "1798720122819",
     "1798726920681",
     "1798745708348",
-    "1798745988765",
     "1798749951954",
     "1798752900615",
     "1798757444803",
@@ -27263,7 +27263,6 @@
     "1798804625744",
     "1798804710016",
     "1798804820056",
-    "1798804860652",
     "1798805220195",
     "1798805580526",
     "1798806137848",
@@ -27296,6 +27295,7 @@
     "1798815093407",
     "1798815594056",
     "1798815892958",
+    "1798816560941",
     "1798817460655",
     "1798817799915",
     "1798818288503",
@@ -27327,7 +27327,7 @@
     "2358188"
   ],
   "last_digest_hour": "2027-01-02T01",
-  "last_success": "2027-01-01T19:31:45.202673+00:00",
+  "last_success": "2027-01-01T19:46:15.984595+00:00",
   "national": {
     "alerted": [
       {
@@ -38014,11 +38014,12 @@
     ],
     "health": {
       "down": {
+        "NPCI": "2027-01-01T19:50:41.234343+00:00",
         "State: Telangana": "2026-12-28T05:21:20.425321+00:00"
       },
       "warned": "2027-01-01T05:36:42.529510+00:00"
     },
-    "last_run": "2027-01-01T19:37:04.788207+00:00",
+    "last_run": "2027-01-01T19:50:42.053967+00:00",
     "pib_mark": 2358388,
     "seen": [
       "site:CAG|https://cag.gov.in/en/audit-report/details/125886",
@@ -40475,6 +40476,10 @@
       "pib:2358384",
       "pib:2358386",
       "pib:2358388",
+      "watch:meeting:LS|22817",
+      "watch:pr:LS|3346",
+      "watch:pr:LS|3348",
+      "watch:pr:LS|3344",
       "certin:CIAD-2026-0063",
       "certin:CIAD-2026-0064",
       "certin:CIAD-2026-0065",
@@ -40960,10 +40965,6 @@
       "gazette:CG-DL-E-01012027-279242",
       "page:https://irdai.gov.in/documents/37343/366347/Press+Release+-+IRDAI+proposes+Policyholder-Centric+Reforms+in+Insurance+Products%2C+Claims+and+Grievance+Redressal.pdf/665f49dd-b186-4e4c-7393-16d1d079b773",
       "page:https://information.up.gov.in/admin/UploadDocument/OtherPress/compressed_46cd2353-dcda-4650-8487-5d196a62a9d2.pdf",
-      "watch:meeting:LS|22817",
-      "watch:pr:LS|3346",
-      "watch:pr:LS|3348",
-      "watch:pr:LS|3344",
       "mea:42126",
       "mea:42125",
       "page:https://www.pmindia.gov.in/en/news_updates/under-21st-rozgar-mela-pm-to-distribute-over-71000-appointment-letters-to-the-newly-appointed-youth-on-2nd-january",
@@ -41023,6 +41024,9 @@
       "mea:42130"
     ],
     "source_failures": {
+      "NPCI": {
+        "count": 1
+      },
       "State: Telangana": {
         "count": 21,
         "until": "2027-01-02T01:35:36.166160+00:00"
@@ -42431,7 +42435,8 @@
   },
   "source_health": {
     "down": {
-      "Naukri": "2026-12-28T18:16:37.117721+00:00"
+      "Naukri": "2026-12-28T18:16:37.117721+00:00",
+      "REG NPCI": "2027-01-01T19:46:14.956861+00:00"
     },
     "warned": "2027-01-01T18:46:16.430788+00:00"
   },
@@ -56618,7 +56623,7 @@
         ]
       }
     },
-    "at": "2027-01-02T01:09:29.853317+05:30",
+    "at": "2027-01-02T01:21:47.232170+05:30",
     "missing": {},
     "pending": []
   },
@@ -56643,7 +56648,7 @@
       "e-Gazette - MHA extraordinary",
       "e-Gazette - MeitY"
     ],
-    "last_server_run": "2027-01-01T19:31:46.555951+00:00",
+    "last_server_run": "2027-01-01T19:46:17.205362+00:00",
     "pages": {
       "https://www.enforcementdirectorate.gov.in/performance/performance-summary/": {
         "checked": "2027-01-01T18:50:26.109737+00:00",
@@ -72318,7 +72323,7 @@
     ],
     "gazette_scanned": [],
     "health": {},
-    "last_run": "2027-01-01T19:37:10.673846+00:00",
+    "last_run": "2027-01-01T19:50:45.108798+00:00",
     "seen": [
       "x:2137790231340523838",
       "x:2137791287944499700",
