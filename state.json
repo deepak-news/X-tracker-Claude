@@ -1,26 +1,7 @@
 {
   "ai_last_fail": "2027-01-01T11:08:40.546534+00:00",
-  "ai_last_ok": "2027-01-02T03:21:31.545679+00:00",
+  "ai_last_ok": "2027-01-02T03:39:40.344369+00:00",
   "alerted": [
-    {
-      "at": "2026-12-22T11:31:52.287894+00:00",
-      "handle": "News: Consumer internet India",
-      "headline": "Google integrates apps into Gemini AI Mode in India",
-      "tier": 0,
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOWUo5SUczSE5fdWQ4dEJjcnowMV9Sc3R0YnhtWTFFczIzRF9UVVNBeDRGTE1tUjV1bWhJOFBlNmxKYWtOamlJLVVDT1hBYzNpekJ0bHhxSGVjTEExbXhvRm5HY1lmREZCWVE3Wm5KVmpxbzNTRzdXT01TQUtGWjUwUjBzSENHLTFkMmZZNkd5V3NOYXhVc0N3cWdGVmVuOXpISXA5eURpMEJicmdET2xoNmExSVJtQdIBtgFBVV95cUxOWUo5SUczSE5fdWQ4dEJjcnowMV9Sc3R0YnhtWTFFczIzRF9UVVNBeDRGTE1tUjV1bWhJOFBlNmxKYWtOamlJLVVDT1hBYzNpekJ0bHhxSGVjTEExbXhvRm5HY1lmREZCWVE3Wm5KVmpxbzNTRzdXT01TQUtGWjUwUjBzSENHLTFkMmZZNkd5V3NOYXhVc0N3cWdGVmVuOXpISXA5eURpMEJicmdET2xoNmExSVJtQQ?oc=5",
-      "words": [
-        "apps",
-        "brings",
-        "chat",
-        "connected",
-        "google",
-        "lets",
-        "mode",
-        "shop",
-        "together",
-        "you"
-      ]
-    },
     {
       "at": "2026-12-22T11:31:52.287894+00:00",
       "handle": "News: India telecom",
@@ -7604,6 +7585,27 @@
         "reprieve",
         "upi",
         "valuation"
+      ]
+    },
+    {
+      "at": "2027-01-02T03:31:43.541998+00:00",
+      "handle": "News: India tech policy",
+      "headline": "CIC orders MeitY to disclose WhatsApp cyber fraud officials details",
+      "tier": 0,
+      "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQejMwbVF0VDRwZFljR1BoVm1XQ2RsOU8xeXYwMU1FbWhxU0U4ZjRYNkg1bjJValNEbE1BbEplSjh2MG5PMGlfcGtYcnlZWkdsLVhKWVJreHh5WTAyT2xoQ2RfaDhpSWMzSnNBVDBWRmhMNzB2ZGduTF9OQ2hfTVgzQ1RxMlBsWXpnT0EzOG94Rl81Q19JT1FNaDRaSlNNRXkxYWtmdGtWLUhfNERudGszTFh2bmNReS1XODEtYW5MWlBBamE2dUg1UU5fdXR5WmJGY1htUjdXYmg1MUpkWVdJNEd3TzhnMEoxNjdqc3lTNE1wVWtzOEVTbF9TdHVIYWdKaGfSAYICQVVfeXFMUHozMG1RdFQ0cGRZY0dQaFZtV0NkbDlPMXl2MDFNRW1ocVNFOGY0WDZINW4yVWpTRGxNQWxKZUo4djBuTzBpX3BrWHJ5WVpHbC1YSllSa3h4eVkwMk9saENkX2g4aUljM0pzQVQwVkZoTDcwdmRnbkxfTkNoX01YM0NUcTJQbFl6Z09BMzhveEZfNUNfSU9RTWg0WkpTTUV5MWFrZnRrVi1IXzREbnRrM0xYdm5jUXktVzgxLWFuTFpQQWphNnVINVFOX3V0eVpiRmNYbVI3V2JoNTFKZFlXSTRHd084ZzBKMTY3anN5UzRNcFVrczhFU2xfU3R1SGFnSmhn?oc=5",
+      "words": [
+        "cic",
+        "cyber",
+        "designated",
+        "details",
+        "directs",
+        "disclose",
+        "fraud",
+        "meity",
+        "officials",
+        "plea",
+        "victim",
+        "whatsapp"
       ]
     }
   ],
@@ -18226,7 +18228,7 @@
       },
       "warned": "2027-01-01T05:37:04.742838+00:00"
     },
-    "last_run": "2027-01-02T03:21:46.858694+00:00",
+    "last_run": "2027-01-02T03:37:08.907307+00:00",
     "pib_mark": 2358392,
     "seen": [
       "feed:https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64210",
@@ -21329,13 +21331,6 @@
     "nano-banana-pro-preview": "2026-12-08T05:20:02.404319+00:00"
   },
   "handled": [
-    "1798005337935",
-    "1798011697240",
-    "1798012312949",
-    "1798017780413",
-    "1798021980486",
-    "1798031575401",
-    "1798034138092",
     "1797960265442",
     "1797963298439",
     "1797977700847",
@@ -25940,12 +25935,8 @@
     "1798816828997",
     "1798767606514",
     "1798769626734",
-    "1798798260207",
     "1798799553487",
-    "1798801326625",
     "1798803380056",
-    "1798815278934",
-    "1798815495941",
     "1798827204013",
     "1798842422199",
     "1798770265868",
@@ -25957,15 +25948,16 @@
     "1798804182417",
     "1798773028232",
     "1798773238980",
-    "1798792975577",
     "1798802220422",
-    "1798807438638",
     "1798809120710",
-    "1798815594056",
     "1798823366903",
-    "1798828260160",
-    "1798828913001",
-    "1798830229143",
+    "1798773604118",
+    "1798774133753",
+    "1798778218453",
+    "1798806655235",
+    "1798813860147",
+    "1798817816184",
+    "1798828200956",
     "1752163200631",
     "1752580800211",
     "1752753600530",
@@ -27152,8 +27144,6 @@
     "1798726920681",
     "1798745708348",
     "1798749951954",
-    "1798773604118",
-    "1798774133753",
     "1798774471701",
     "1798774812669",
     "1798775141230",
@@ -27161,7 +27151,6 @@
     "1798776182988",
     "1798776459092",
     "1798778134754",
-    "1798778218453",
     "1798778820517",
     "1798779049671",
     "1798779138537",
@@ -27205,6 +27194,7 @@
     "1798790675623",
     "1798791801754",
     "1798792200907",
+    "1798792975577",
     "1798793000393",
     "1798793141953",
     "1798793275497",
@@ -27218,6 +27208,7 @@
     "1798796200037",
     "1798798122448",
     "1798798223395",
+    "1798798260207",
     "1798798320788",
     "1798798562380",
     "1798798620619",
@@ -27240,6 +27231,7 @@
     "1798800600020",
     "1798801111343",
     "1798801201076",
+    "1798801326625",
     "1798801496308",
     "1798802159261",
     "1798803700056",
@@ -27252,8 +27244,9 @@
     "1798804863710",
     "1798805755797",
     "1798806137848",
-    "1798806655235",
+    "1798806650235",
     "1798806819856",
+    "1798807438638",
     "1798808280988",
     "1798808417572",
     "1798808460372",
@@ -27273,15 +27266,18 @@
     "1798812730189",
     "1798812900713",
     "1798813030297",
-    "1798813860147",
+    "1798813890147",
     "1798815030360",
     "1798815093407",
+    "1798815278934",
+    "1798815281186",
     "1798815370717",
+    "1798815495941",
+    "1798815594056",
     "1798815892958",
     "1798816560941",
     "1798817460655",
     "1798817799915",
-    "1798817816184",
     "1798817861804",
     "1798818288503",
     "1798818660871",
@@ -27300,8 +27296,10 @@
     "1798827204207",
     "1798827531604",
     "1798827551649",
-    "1798828200956",
+    "1798828260160",
     "1798828812875",
+    "1798828913001",
+    "1798830229143",
     "1798830787767",
     "1798832880896",
     "1798833110604",
@@ -27319,19 +27317,23 @@
     "1798849260296",
     "1798849800441",
     "1798849800930",
+    "1798850058254",
     "1798851076071",
     "1798853403061",
     "1798854142220",
     "1798854420729",
     "1798856793534",
+    "1798857000956",
     "1798858140639",
     "1798858289721",
+    "1798859155820",
+    "1798860060377",
     "2358186",
     "2358187",
     "2358188"
   ],
-  "last_digest_hour": "2027-01-02T08",
-  "last_success": "2027-01-02T03:16:29.956598+00:00",
+  "last_digest_hour": "2027-01-02T09",
+  "last_success": "2027-01-02T03:31:43.589121+00:00",
   "national": {
     "alerted": [
       {
@@ -38016,7 +38018,7 @@
       },
       "warned": "2027-01-01T05:36:42.529510+00:00"
     },
-    "last_run": "2027-01-02T03:21:25.097811+00:00",
+    "last_run": "2027-01-02T03:36:50.681550+00:00",
     "pib_mark": 2358392,
     "seen": [
       "site:Delhi Police press releases|dp-press:12/18/2026 12:00:00 AM|PS NARELA CRACKS SENSATIONAL DOUBLE MURDER CASE WITHIN 24 HOURS, ACCUSED ARRESTED FROM BIHAR.",
@@ -41087,26 +41089,7 @@
       "site: WTO"
     ]
   },
-  "news_queue": [
-    {
-      "headline": "CIC orders MeitY to disclose WhatsApp cyber fraud officials details",
-      "post": {
-        "created_at": "2027-01-02T01:42:22+00:00",
-        "handle": "News: India tech policy",
-        "id": "1798854142220",
-        "is_reply": false,
-        "is_repost": false,
-        "likes": 0,
-        "origin": "ET Telecom",
-        "reposts": 0,
-        "text": "CIC directs MeitY to disclose WhatsApp designated officials' details after cyber fraud victim's plea",
-        "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQejMwbVF0VDRwZFljR1BoVm1XQ2RsOU8xeXYwMU1FbWhxU0U4ZjRYNkg1bjJValNEbE1BbEplSjh2MG5PMGlfcGtYcnlZWkdsLVhKWVJreHh5WTAyT2xoQ2RfaDhpSWMzSnNBVDBWRmhMNzB2ZGduTF9OQ2hfTVgzQ1RxMlBsWXpnT0EzOG94Rl81Q19JT1FNaDRaSlNNRXkxYWtmdGtWLUhfNERudGszTFh2bmNReS1XODEtYW5MWlBBamE2dUg1UU5fdXR5WmJGY1htUjdXYmg1MUpkWVdJNEd3TzhnMEoxNjdqc3lTNE1wVWtzOEVTbF9TdHVIYWdKaGfSAYICQVVfeXFMUHozMG1RdFQ0cGRZY0dQaFZtV0NkbDlPMXl2MDFNRW1ocVNFOGY0WDZINW4yVWpTRGxNQWxKZUo4djBuTzBpX3BrWHJ5WVpHbC1YSllSa3h4eVkwMk9saENkX2g4aUljM0pzQVQwVkZoTDcwdmRnbkxfTkNoX01YM0NUcTJQbFl6Z09BMzhveEZfNUNfSU9RTWg0WkpTTUV5MWFrZnRrVi1IXzREbnRrM0xYdm5jUXktVzgxLWFuTFpQQWphNnVINVFOX3V0eVpiRmNYbVI3V2JoNTFKZFlXSTRHd084ZzBKMTY3anN5UzRNcFVrczhFU2xfU3R1SGFnSmhn?oc=5"
-      },
-      "queued_at": "2027-01-02T03:16:29.890126+00:00",
-      "score": 7.0,
-      "why": "Regulator order on MeitY regarding cyber fraud grievance redressal."
-    }
-  ],
+  "news_queue": [],
   "page_links": {
     "Airtel": {
       "https://www.airtel.in/press-release/01-2016/airtel-expands-its-4g-footprint-across-15-towns-in-punjab-for-mobile-customers": "2026-09-17T07:46:50.716356+00:00",
@@ -42410,9 +42393,9 @@
     "microsoft service status": 1797260489873,
     "mistral ai": 1797940842600,
     "naukri": 1798017000592,
-    "news: big tech platforms": 1798851076071,
+    "news: big tech platforms": 1798860060377,
     "news: consumer internet india": 1798847700582,
-    "news: global ai": 1798858289721,
+    "news: global ai": 1798859155820,
     "news: global chips": 1798838640486,
     "news: global it services": 1798812730189,
     "news: india ai deeptech": 1798830229143,
@@ -42453,7 +42436,6 @@
   "source_health": {
     "down": {
       "Naukri": "2026-12-28T18:16:37.117721+00:00",
-      "News: India AI deeptech": "2027-01-02T03:16:21.114168+00:00",
       "REG NPCI": "2027-01-02T03:16:21.114168+00:00"
     },
     "warned": "2027-01-01T18:46:16.430788+00:00"
@@ -56641,7 +56623,7 @@
         ]
       }
     },
-    "at": "2027-01-02T08:52:46.749124+05:30",
+    "at": "2027-01-02T09:08:00.276364+05:30",
     "missing": {},
     "pending": []
   },
@@ -56666,7 +56648,7 @@
       "e-Gazette - MHA extraordinary",
       "e-Gazette - MeitY"
     ],
-    "last_server_run": "2027-01-02T03:16:31.170588+00:00",
+    "last_server_run": "2027-01-02T03:31:44.527038+00:00",
     "pages": {
       "https://www.enforcementdirectorate.gov.in/performance/performance-summary/": {
         "checked": "2027-01-02T02:50:17.300821+00:00",
@@ -72353,13 +72335,8 @@
     ],
     "gazette_scanned": [],
     "health": {},
-    "last_run": "2027-01-02T03:21:32.533435+00:00",
+    "last_run": "2027-01-02T03:36:57.080749+00:00",
     "seen": [
-      "x:2137805743445463338",
-      "x:2137806008080810264",
-      "x:2137806124971868619",
-      "x:2137806380115591577",
-      "x:2137806399904391500",
       "x:2137806678477210111",
       "x:2137806918764892397",
       "x:2137807381132386671",
@@ -75354,7 +75331,12 @@
       "x:2139196055229288765",
       "x:2139198378789712276",
       "x:2139198552941445280",
-      "x:2139198748152799478"
+      "x:2139198748152799478",
+      "x:2139199804765041057",
+      "x:2139201375376732347",
+      "x:2139202276275449916",
+      "x:2139202281115681213",
+      "x:2139202523731046720"
     ],
     "source_failures": {},
     "sources": []
