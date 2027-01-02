@@ -1,6 +1,6 @@
 {
   "ai_last_fail": "2027-01-01T11:08:40.546534+00:00",
-  "ai_last_ok": "2027-01-02T10:39:38.668748+00:00",
+  "ai_last_ok": "2027-01-02T10:53:01.726224+00:00",
   "alerted": [
     {
       "at": "2026-12-22T12:32:00.412789+00:00",
@@ -16220,9 +16220,8 @@
         ]
       }
     ],
-    "gazette_mark": 279288,
+    "gazette_mark": 279295,
     "gazette_scanned": [
-      "CG-DL-E-16102026-277196",
       "CG-DL-E-16102026-277198",
       "CG-DL-E-16102026-277199",
       "CG-DL-E-16102026-277200",
@@ -18221,19 +18220,19 @@
       "CG-DL-E-02012027-279284",
       "CG-DL-E-02012027-279285",
       "CG-MH-E-02012027-279287",
-      "CG-DL-E-02012027-279283"
+      "CG-DL-E-02012027-279283",
+      "CG-DL-E-02012027-279295"
     ],
     "health": {
       "down": {
+        "RBI notifications": "2027-01-02T10:52:54.725104+00:00",
         "State: Telangana": "2026-12-28T05:23:03.208502+00:00"
       },
       "warned": "2027-01-02T05:37:09.584955+00:00"
     },
-    "last_run": "2027-01-02T10:37:50.495164+00:00",
-    "pib_mark": 2358494,
+    "last_run": "2027-01-02T10:53:02.538374+00:00",
+    "pib_mark": 2358501,
     "seen": [
-      "gazette:SG-DL-E-16122026-278816",
-      "gazette:CG-TL-E-16122026-278820",
       "gazette:CG-MH-E-16122026-278818",
       "gazette:SG-DL-E-16122026-278822",
       "gazette:CG-TL-E-16122026-278821",
@@ -20728,9 +20727,9 @@
       "site:ai:ISRO|https://www.isro.gov.in/International_Space_Cooperation_in_2025_2026.html",
       "page:https://www.pmindia.gov.in/en/news_updates/pm-expresses-grief-over-loss-of-lives-due-to-avalanche-in-bandipora-district-of-jammu-and-kashmir",
       "page:https://www.pmindia.gov.in/en/news_updates/pm-expresses-grief-over-the-demise-of-dr-bhartiben-bhatt-recalls-her-contribution-to-society",
+      "gazette:CG-DL-E-31122026-279206",
       "page:https://www.pmindia.gov.in/en/news_updates/pms-interaction-with-beneficiaries-and-speech-while-distribution-of-property-cards-under-svamitva-scheme",
       "page:https://www.pmindia.gov.in/en/news_updates/pm-remembers-the-legendary-singer-mohammed-rafi-on-his-100th-birth-anniversary",
-      "gazette:CG-DL-E-31122026-279206",
       "gazette:CG-TL-E-31122026-279207",
       "gazette:CG-DL-E-31122026-279209",
       "gazette:CG-DL-E-31122026-279208",
@@ -21231,9 +21230,14 @@
       "pib:2358493",
       "pib:2358494",
       "page:https://www.pmindia.gov.in/en/news_updates/pm-distributes-over-71000-appointment-letters-to-newly-appointed-youth-at-21st-rozgar-mela",
-      "page:https://www.pmindia.gov.in/en/news_updates/pm-chairs-ccs-meeting-to-assess-recent-developments-in-west-asia-and-review-indias-preparedness-in-light-of-renewed-hostilities"
+      "page:https://www.pmindia.gov.in/en/news_updates/pm-chairs-ccs-meeting-to-assess-recent-developments-in-west-asia-and-review-indias-preparedness-in-light-of-renewed-hostilities",
+      "pib:2358501",
+      "gazette:CG-DL-E-02012027-279295"
     ],
     "source_failures": {
+      "RBI notifications": {
+        "count": 1
+      },
       "State: Telangana": {
         "count": 23,
         "until": "2027-01-02T13:38:24.320496+00:00"
@@ -21332,11 +21336,6 @@
     "nano-banana-pro-preview": "2026-12-08T05:20:02.404319+00:00"
   },
   "handled": [
-    "1798001921312",
-    "1798022322222",
-    "1798035786467",
-    "1798047131219",
-    "1798068420529",
     "1797985800812",
     "1798002060449",
     "1798052340295",
@@ -25919,7 +25918,6 @@
     "1798793141953",
     "1798795838908",
     "1798803366056",
-    "1798828002702",
     "1798860856143",
     "1798793275497",
     "1798793881009",
@@ -25929,7 +25927,6 @@
     "1798794322110",
     "1798794834016",
     "1798818288503",
-    "1798824110186",
     "1798795101314",
     "1798795316736",
     "1798795705752",
@@ -25944,7 +25941,6 @@
     "1798874790262",
     "1798801201076",
     "1798811483161",
-    "1798814040829",
     "1798823185977",
     "1798827551649",
     "1798854142220",
@@ -25963,17 +25959,27 @@
     "1798799220540",
     "1798799389448",
     "1798799400334",
-    "1798800699570",
-    "1798815281186",
     "1798817460655",
-    "1798821552756",
     "1798830995301",
     "1798841794743",
     "1798867314668",
     "1798872438784",
     "1798873722341",
     "1798874088879",
-    "1798880895487",
+    "1798799520307",
+    "1798799580633",
+    "1798799580792",
+    "1798799580797",
+    "1798799580969",
+    "1798799664135",
+    "1798799931026",
+    "1798800039958",
+    "1798800115743",
+    "1798833472676",
+    "1798851076071",
+    "1798876781029",
+    "1798880895778",
+    "1798882422036",
     "1752163200631",
     "1752580800211",
     "1752753600530",
@@ -27166,17 +27172,9 @@
     "1798787746568",
     "1798788565494",
     "1798788896530",
-    "1798799520307",
-    "1798799580633",
-    "1798799580792",
-    "1798799580797",
-    "1798799580969",
-    "1798799664135",
-    "1798799931026",
-    "1798800039958",
-    "1798800115743",
     "1798800351476",
     "1798800600020",
+    "1798800699570",
     "1798801111343",
     "1798801160536",
     "1798801200700",
@@ -27213,9 +27211,11 @@
     "1798813030297",
     "1798813265043",
     "1798813890147",
+    "1798814040829",
     "1798815030360",
     "1798815093407",
     "1798815278934",
+    "1798815281186",
     "1798815370717",
     "1798815495941",
     "1798815594056",
@@ -27225,24 +27225,27 @@
     "1798817816184",
     "1798818660871",
     "1798821031738",
+    "1798821552756",
     "1798822349550",
     "1798822607682",
     "1798822885810",
     "1798823190845",
+    "1798824110186",
     "1798825979405",
     "1798826101830",
     "1798826596446",
     "1798827204207",
     "1798827531604",
+    "1798828002702",
     "1798828260160",
     "1798828812875",
     "1798828913001",
     "1798830229143",
     "1798830787767",
     "1798832880896",
-    "1798833472676",
     "1798834358937",
     "1798838400849",
+    "1798840886341",
     "1798843020053",
     "1798843740132",
     "1798846200282",
@@ -27250,7 +27253,6 @@
     "1798849260296",
     "1798849800441",
     "1798849800930",
-    "1798851076071",
     "1798853403061",
     "1798856793534",
     "1798857000315",
@@ -27270,6 +27272,7 @@
     "1798863720409",
     "1798864050346",
     "1798864276902",
+    "1798864595825",
     "1798864875351",
     "1798865160950",
     "1798865340023",
@@ -27306,19 +27309,20 @@
     "1798875675829",
     "1798875998142",
     "1798876121325",
-    "1798876781029",
     "1798877957061",
     "1798878194230",
     "1798878241084",
     "1798878902108",
     "1798879424357",
     "1798879944061",
+    "1798880062254",
     "1798880265274",
     "1798880528135",
     "1798880640113",
-    "1798880895778",
+    "1798880895487",
     "1798881180865",
-    "1798882422036",
+    "1798881183634",
+    "1798882475799",
     "1798882813784",
     "1798883010765",
     "1798883622607",
@@ -27334,7 +27338,7 @@
     "2358420"
   ],
   "last_digest_hour": "2027-01-02T16",
-  "last_success": "2027-01-02T10:31:44.561336+00:00",
+  "last_success": "2027-01-02T10:46:15.293329+00:00",
   "national": {
     "alerted": [
       {
@@ -36009,9 +36013,8 @@
         ]
       }
     ],
-    "gazette_mark": 279288,
+    "gazette_mark": 279295,
     "gazette_scanned": [
-      "CG-DL-E-16102026-277196",
       "CG-DL-E-16102026-277198",
       "CG-DL-E-16102026-277199",
       "CG-DL-E-16102026-277200",
@@ -38010,7 +38013,8 @@
       "CG-DL-E-02012027-279284",
       "CG-DL-E-02012027-279285",
       "CG-MH-E-02012027-279287",
-      "CG-DL-E-02012027-279283"
+      "CG-DL-E-02012027-279283",
+      "CG-DL-E-02012027-279295"
     ],
     "health": {
       "down": {
@@ -38019,11 +38023,9 @@
       },
       "warned": "2027-01-02T05:36:47.020391+00:00"
     },
-    "last_run": "2027-01-02T10:37:04.401551+00:00",
-    "pib_mark": 2358494,
+    "last_run": "2027-01-02T10:51:18.714358+00:00",
+    "pib_mark": 2358501,
     "seen": [
-      "gazette:CG-MH-E-16122026-278840",
-      "gazette:CG-DL-E-16122026-278845",
       "gazette:CG-DL-E-16122026-278844",
       "gazette:CG-DL-E-16122026-278850",
       "gazette:CG-AP-E-16122026-278851",
@@ -40467,14 +40469,14 @@
       "site:ai:ISRO|https://www.isro.gov.in/International_Space_Cooperation_in_2025_2026.html",
       "quake:ncs:aitsN3BMNCtPRlFVR2I3ajQ3T0wzdz09",
       "quake:usgs:us7000u9td",
-      "page:https://www.cbse.gov.in/cbsenew/documents/Circular_01122026.pdf",
-      "page:https://www.cbse.gov.in/cbsenew/documents/Press_Release_CTET_22_13122026.pdf",
       "page:https://www.pmindia.gov.in/en/news_updates/pm-expresses-grief-over-loss-of-lives-due-to-avalanche-in-bandipora-district-of-jammu-and-kashmir",
       "page:https://www.pmindia.gov.in/en/news_updates/pm-expresses-grief-over-the-demise-of-dr-bhartiben-bhatt-recalls-her-contribution-to-society",
       "page:https://www.cbse.gov.in/cbsenew/documents/24_Circular_2026_01012027.pdf",
+      "gazette:CG-DL-E-31122026-279206",
+      "page:https://www.cbse.gov.in/cbsenew/documents/Circular_01122026.pdf",
+      "page:https://www.cbse.gov.in/cbsenew/documents/Press_Release_CTET_22_13122026.pdf",
       "page:https://www.pmindia.gov.in/en/news_updates/pm-remembers-the-legendary-singer-mohammed-rafi-on-his-100th-birth-anniversary",
       "page:https://www.pmindia.gov.in/en/news_updates/pms-interaction-with-beneficiaries-and-speech-while-distribution-of-property-cards-under-svamitva-scheme",
-      "gazette:CG-DL-E-31122026-279206",
       "gazette:CG-TL-E-31122026-279207",
       "gazette:CG-DL-E-31122026-279209",
       "gazette:CG-DL-E-31122026-279208",
@@ -41021,7 +41023,9 @@
       "pib:2358494",
       "pib:2358493",
       "page:https://www.pmindia.gov.in/en/news_updates/pm-distributes-over-71000-appointment-letters-to-newly-appointed-youth-at-21st-rozgar-mela",
-      "page:https://www.pmindia.gov.in/en/news_updates/pm-chairs-ccs-meeting-to-assess-recent-developments-in-west-asia-and-review-indias-preparedness-in-light-of-renewed-hostilities"
+      "page:https://www.pmindia.gov.in/en/news_updates/pm-chairs-ccs-meeting-to-assess-recent-developments-in-west-asia-and-review-indias-preparedness-in-light-of-renewed-hostilities",
+      "gazette:CG-DL-E-02012027-279295",
+      "pib:2358501"
     ],
     "source_failures": {
       "NPCI": {
@@ -42404,7 +42408,7 @@
     "news: india fintech": 1798874089879,
     "news: india semiconductors": 1798885058247,
     "news: india tech policy": 1798883622607,
-    "news: india telecom": 1798882422036,
+    "news: india telecom": 1798882475799,
     "news: indian it majors": 1798873200613,
     "news: indian it midcaps": 1798872282986,
     "news: pib releases": 1790159940641,
@@ -56623,7 +56627,7 @@
         ]
       }
     },
-    "at": "2027-01-02T16:08:53.797435+05:30",
+    "at": "2027-01-02T16:24:04.884249+05:30",
     "missing": {},
     "pending": []
   },
@@ -56648,7 +56652,7 @@
       "e-Gazette - MHA extraordinary",
       "e-Gazette - MeitY"
     ],
-    "last_server_run": "2027-01-02T10:31:45.779106+00:00",
+    "last_server_run": "2027-01-02T10:46:16.418996+00:00",
     "pages": {
       "https://www.enforcementdirectorate.gov.in/performance/performance-summary/": {
         "checked": "2027-01-02T10:05:51.452708+00:00",
@@ -60476,42 +60480,6 @@
   },
   "x_test": {
     "alerted": [
-      {
-        "at": "2026-12-27T05:48:46.191304+00:00",
-        "headline": "PM Modi announces compensation for families affected by Bengaluru mishap",
-        "url": "https://x.com/PMOIndia/status/2137058331017826508",
-        "words": [
-          "all",
-          "bengaluru",
-          "bereaved",
-          "condolences",
-          "deeply",
-          "district",
-          "each",
-          "families",
-          "given",
-          "gratia",
-          "grief",
-          "hour",
-          "injured",
-          "karnataka",
-          "kin",
-          "lakh",
-          "lives",
-          "loss",
-          "mishap",
-          "next",
-          "pmnrf",
-          "pray",
-          "recovery",
-          "saddened",
-          "south",
-          "swift",
-          "those",
-          "tragic",
-          "would"
-        ]
-      },
       {
         "at": "2026-12-27T06:33:57.555961+00:00",
         "headline": "Government clarifies Aadhaar remains valid after December 31, setting deadline for free email updates",
@@ -72514,23 +72482,43 @@
           "writ",
           "www"
         ]
+      },
+      {
+        "at": "2027-01-02T10:51:29.145534+00:00",
+        "headline": "NDRF conducts search and rescue operations following snow avalanches in Kashmir",
+        "url": "https://x.com/NDRFHQ/status/2139312013801300047",
+        "words": [
+          "8vh0807lt7",
+          "actively",
+          "affected",
+          "areas",
+          "avalanche",
+          "bandipora",
+          "district",
+          "dras",
+          "engaged",
+          "gurez",
+          "https",
+          "joint",
+          "kashmir",
+          "ladakh",
+          "minimarg",
+          "ndrf",
+          "operations",
+          "ops",
+          "rescue",
+          "response",
+          "search",
+          "snow",
+          "specialised",
+          "teams"
+        ]
       }
     ],
     "gazette_scanned": [],
     "health": {},
-    "last_run": "2027-01-02T10:37:14.431018+00:00",
+    "last_run": "2027-01-02T10:51:29.145828+00:00",
     "seen": [
-      "x:2137888240804020728",
-      "x:2137888485843599680",
-      "x:2137888585366061112",
-      "x:2137888641456472554",
-      "x:2137888817952813165",
-      "x:2137888876702167549",
-      "x:2137888920562192490",
-      "x:2137888958143254963",
-      "x:2137889089068384670",
-      "x:2137889162816524525",
-      "x:2137889326734385615",
       "x:2137889353234022641",
       "x:2137889486097047749",
       "x:2137890931517030598",
@@ -75519,7 +75507,18 @@
       "x:2139307285851574273",
       "x:2139307409994809444",
       "x:2139307830905823522",
-      "x:2139308936188883102"
+      "x:2139308936188883102",
+      "x:2139309302506831888",
+      "x:2139309992604008957",
+      "x:2139310329972814028",
+      "x:2139310443659452837",
+      "x:2139310495303901254",
+      "x:2139311179256459638",
+      "x:2139311512749785299",
+      "x:2139311814760698172",
+      "x:2139311961334813104",
+      "x:2139312013801300047",
+      "x:2139312380920123612"
     ],
     "source_failures": {},
     "sources": []
