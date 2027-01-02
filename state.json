@@ -1,6 +1,6 @@
 {
   "ai_last_fail": "2027-01-01T11:08:40.546534+00:00",
-  "ai_last_ok": "2027-01-02T08:50:59.686357+00:00",
+  "ai_last_ok": "2027-01-02T09:08:32.493560+00:00",
   "alerted": [
     {
       "at": "2026-12-22T12:31:59.111830+00:00",
@@ -18221,11 +18221,9 @@
       },
       "warned": "2027-01-02T05:37:09.584955+00:00"
     },
-    "last_run": "2027-01-02T08:51:00.388564+00:00",
-    "pib_mark": 2358469,
+    "last_run": "2027-01-02T09:06:45.204347+00:00",
+    "pib_mark": 2358473,
     "seen": [
-      "feed:https://www.sebi.gov.in/legal/circulars/dec-2026/rationalisation-and-harmonisation-of-disclosures-relating-to-executive-remuneration-by-amcs_106292.html",
-      "feed:https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/notice-of-demand-issued-under-rc-no-9338-of-2026-drawn-against-avadhut-dinkar-sathe-bcsps7915k-defaulter-in-the-matter-of-avadhut-sathe-trading-academy-private-limited_106291.html",
       "feed:https://www.sebi.gov.in/legal/circulars/dec-2026/review-of-periodic-reporting-format-for-credit-rating-agencies_106293.html",
       "feed:https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/notice-of-attachment-of-bank-and-post-office-accounts-15931-of-2026-dated-december-14-2026-against-manish-mishra-pan-amppm6823l-anshu-mishra-pan-bmips3480h-dipak-dwiwedi-pan-atdpd4055c-vi-_106322.html",
       "feed:https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/notice-of-attachment-of-demat-account-and-mutual-fund-folio-s-15932-of-2026-dated-december-14-2026-against-manish-mishra-pan-amppm6823l-anshu-mishra-pan-bmips3480h-dipak-dwiwedi-pan-atdpd4-_106351.html",
@@ -21223,7 +21221,9 @@
       "gazette:CG-AP-E-02012027-279282",
       "page:https://www.pmindia.gov.in/en/news_updates/pms-speech-during-distribution-of-appointment-letters-under-21st-rozgar-mela-via-video-conferencing",
       "page:https://www.pmindia.gov.in/en/news_updates/pm-expresses-deep-concern-over-recent-developments-in-west-asia-urges-restraint-dialogue-and-diplomacy",
-      "pib:2358469"
+      "pib:2358469",
+      "pib:2358473",
+      "pib:2358472"
     ],
     "source_failures": {
       "State: Telangana": {
@@ -21324,12 +21324,6 @@
     "nano-banana-pro-preview": "2026-12-08T05:20:02.404319+00:00"
   },
   "handled": [
-    "1798022462872",
-    "1798035786001",
-    "1798045872219",
-    "1798049702305",
-    "1798049760152",
-    "1798052712810",
     "1798054944935",
     "1797977100122",
     "1797998717942",
@@ -25901,8 +25895,6 @@
     "1798785929223",
     "1798789165300",
     "1798808460372",
-    "1798816560941",
-    "1798866030550",
     "1798867215493",
     "1798786020475",
     "1798786318756",
@@ -25923,8 +25915,6 @@
     "1798789408578",
     "1798790160492",
     "1798806819856",
-    "1798824110186",
-    "1798863720409",
     "1798871562743",
     "1798874663508",
     "1798789951375",
@@ -25946,11 +25936,19 @@
     "1798795838908",
     "1798803366056",
     "1798828002702",
-    "1798838640486",
     "1798848060693",
     "1798860856143",
     "1798871625242",
     "1798875876217",
+    "1798793275497",
+    "1798793881009",
+    "1798798853700",
+    "1798799664135",
+    "1798807546777",
+    "1798812900713",
+    "1798817460655",
+    "1798866173550",
+    "1798872282422",
     "1752163200631",
     "1752580800211",
     "1752753600530",
@@ -27143,8 +27141,6 @@
     "1798787746568",
     "1798788565494",
     "1798788896530",
-    "1798793275497",
-    "1798793881009",
     "1798794322110",
     "1798794834016",
     "1798795101314",
@@ -27159,7 +27155,6 @@
     "1798798437534",
     "1798798562380",
     "1798798800669",
-    "1798798853700",
     "1798798873516",
     "1798799220540",
     "1798799389448",
@@ -27169,7 +27164,6 @@
     "1798799580792",
     "1798799580797",
     "1798799580969",
-    "1798799664135",
     "1798799931026",
     "1798800039958",
     "1798800115743",
@@ -27193,7 +27187,6 @@
     "1798806502649",
     "1798806650235",
     "1798807438638",
-    "1798807546777",
     "1798808280988",
     "1798808417572",
     "1798809864706",
@@ -27209,7 +27202,6 @@
     "1798811900628",
     "1798812060203",
     "1798812730189",
-    "1798812900713",
     "1798813030297",
     "1798813265043",
     "1798813890147",
@@ -27222,7 +27214,7 @@
     "1798815495941",
     "1798815594056",
     "1798815892958",
-    "1798817460655",
+    "1798816560941",
     "1798817799915",
     "1798817816184",
     "1798818288503",
@@ -27235,6 +27227,7 @@
     "1798823185977",
     "1798823190845",
     "1798823613435",
+    "1798824110186",
     "1798825979405",
     "1798826101830",
     "1798826596446",
@@ -27252,6 +27245,7 @@
     "1798833472676",
     "1798834358937",
     "1798838400849",
+    "1798838640486",
     "1798841794743",
     "1798843020053",
     "1798843740132",
@@ -27278,6 +27272,7 @@
     "1798862145369",
     "1798862426793",
     "1798863033102",
+    "1798863720409",
     "1798864050346",
     "1798864276902",
     "1798864800710",
@@ -27285,8 +27280,8 @@
     "1798865160950",
     "1798865340023",
     "1798865983471",
+    "1798866030550",
     "1798866059374",
-    "1798866173550",
     "1798866670385",
     "1798867215622",
     "1798867314668",
@@ -27297,13 +27292,14 @@
     "1798868978491",
     "1798869650098",
     "1798869921528",
+    "1798870049960",
     "1798870268626",
     "1798871418188",
     "1798871432672",
     "1798871831388",
     "1798871984588",
     "1798872111143",
-    "1798872282422",
+    "1798872282242",
     "1798872282986",
     "1798872297481",
     "1798872438784",
@@ -27313,11 +27309,15 @@
     "1798874088879",
     "1798874662063",
     "1798874790262",
+    "1798875675759",
     "1798875998142",
     "1798876121325",
+    "1798877957061",
     "1798878194230",
     "1798878241084",
     "1798878902108",
+    "1798879424357",
+    "1798879944061",
     "2358186",
     "2358187",
     "2358188",
@@ -27326,7 +27326,7 @@
     "2358420"
   ],
   "last_digest_hour": "2027-01-02T14",
-  "last_success": "2027-01-02T08:46:32.668214+00:00",
+  "last_success": "2027-01-02T09:02:00.907613+00:00",
   "national": {
     "alerted": [
       {
@@ -38011,11 +38011,9 @@
       },
       "warned": "2027-01-02T05:36:47.020391+00:00"
     },
-    "last_run": "2027-01-02T08:50:33.429499+00:00",
-    "pib_mark": 2358469,
+    "last_run": "2027-01-02T09:06:07.270099+00:00",
+    "pib_mark": 2358473,
     "seen": [
-      "page:https://www.pmindia.gov.in/en/news_updates/pm-condoles-the-loss-of-lives-in-the-mishap-in-asansol-west-bengal",
-      "page:https://www.pmindia.gov.in/en/news_updates/pm-meets-with-the-president-of-the-european-parliament",
       "watch:notice:RS|10812",
       "site:ai:UN News|https://news.un.org/feed/view/en/story/2026/12/1169027",
       "mea:42047",
@@ -41013,7 +41011,9 @@
       "pib:2358442",
       "page:https://www.pmindia.gov.in/en/news_updates/pms-speech-during-distribution-of-appointment-letters-under-21st-rozgar-mela-via-video-conferencing",
       "page:https://www.pmindia.gov.in/en/news_updates/pm-expresses-deep-concern-over-recent-developments-in-west-asia-urges-restraint-dialogue-and-diplomacy",
-      "pib:2358469"
+      "pib:2358469",
+      "pib:2358473",
+      "pib:2358472"
     ],
     "source_failures": {
       "NPCI": {
@@ -41082,7 +41082,26 @@
       "site: WTO"
     ]
   },
-  "news_queue": [],
+  "news_queue": [
+    {
+      "headline": "Anthropic admits user chat titles may have been shared",
+      "post": {
+        "created_at": "2027-01-02T08:43:44+00:00",
+        "handle": "News: Global AI",
+        "id": "1798879424357",
+        "is_reply": false,
+        "is_repost": false,
+        "likes": 0,
+        "origin": "NDTV",
+        "reposts": 0,
+        "text": "Used Claude? Anthropic Admits Your Chat Titles May Have Been Shared",
+        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOVXowNmRrRVprd2ZJQm4wSW55b0NYTnhueVZ4N3d0bE83bWJpc2NTOW5SU05QWU9sNHc3NzZJRURLV2gxR1F2d29lOVJpQUx6Q3kxejRpQmdEZHdoalRsUEgtNzFWQXoxend2THJMRGRqZDhncHFPamVMaGw4aFdBZHRROW0tVXZtMUE5X294c1RmUlQwcXlDdjBhNllNeVcxNFZRUFNqTVBVckJqWW5V0gG3AUFVX3lxTE4zY19EY2hZU1NSWC1BdTNodzh4NldfaGRzQTNCaXdmSTBBeC1Wb2NhT3ViOFUwM2FJQVBXZ2ZwaHY5SldaUzRpTWhWV0ZUSWkxVUpQY25hdkJ1Z0t6amtuc05nTElJWDFSQlh2ZjBwY3VOdzBXbmFJeXYyeHdnYUIwVkx1cEZFSEdKNExmNEZJUVluQThtY3ZPSXJTVHVQb2R5WkItZk5nTGd6YXF0OUNIRE9URzAzUQ?oc=5"
+      },
+      "queued_at": "2027-01-02T09:02:00.827335+00:00",
+      "score": 8.0,
+      "why": "Major AI company data disclosure and privacy incident involving Anthropic."
+    }
+  ],
   "page_links": {
     "Airtel": {
       "https://www.airtel.in/press-release/01-2016/airtel-expands-its-4g-footprint-across-15-towns-in-punjab-for-mobile-customers": "2026-09-17T07:46:50.716356+00:00",
@@ -42388,7 +42407,7 @@
     "naukri": 1798017000592,
     "news: big tech platforms": 1798878241084,
     "news: consumer internet india": 1798875876217,
-    "news: global ai": 1798868978491,
+    "news: global ai": 1798879424357,
     "news: global chips": 1798878902108,
     "news: global it services": 1798873200613,
     "news: india ai deeptech": 1798878241084,
@@ -42396,7 +42415,7 @@
     "news: india fintech": 1798874088879,
     "news: india semiconductors": 1798841794743,
     "news: india tech policy": 1798873080031,
-    "news: india telecom": 1798872297481,
+    "news: india telecom": 1798879944061,
     "news: indian it majors": 1798873200613,
     "news: indian it midcaps": 1798872282986,
     "news: pib releases": 1790159940641,
@@ -56615,7 +56634,7 @@
         ]
       }
     },
-    "at": "2027-01-02T14:21:51.731917+05:30",
+    "at": "2027-01-02T14:37:33.546189+05:30",
     "missing": {},
     "pending": []
   },
@@ -56640,7 +56659,7 @@
       "e-Gazette - MHA extraordinary",
       "e-Gazette - MeitY"
     ],
-    "last_server_run": "2027-01-02T08:46:33.647965+00:00",
+    "last_server_run": "2027-01-02T09:02:02.216408+00:00",
     "pages": {
       "https://www.enforcementdirectorate.gov.in/performance/performance-summary/": {
         "checked": "2027-01-02T07:50:25.072592+00:00",
@@ -60468,12 +60487,6 @@
   },
   "x_test": {
     "alerted": [
-      {
-        "at": "2026-12-26T14:34:22.987694+00:00",
-        "headline": "India signs three major trade deals to boost global market access for artisans",
-        "url": "https://x.com/BJP4India/status/2136829519344652331",
-        "words": []
-      },
       {
         "at": "2026-12-26T16:18:47.773421+00:00",
         "headline": "Andhra Pradesh launches Sanjeevani healthcare programme and NTR Baby Kit scheme",
@@ -72460,25 +72473,45 @@
           "urgent",
           "writes"
         ]
+      },
+      {
+        "at": "2027-01-02T09:06:20.060266+00:00",
+        "headline": "Government disburses incentives under PM Viksit Bharat Rozgar Yojana for jobs",
+        "url": "https://x.com/Ashish_HG/status/2139285238907904371",
+        "words": [
+          "accelerating",
+          "additional",
+          "appointments",
+          "approach",
+          "ble",
+          "dimension",
+          "efforts",
+          "employment",
+          "expanding",
+          "generation",
+          "government",
+          "hon",
+          "jobs",
+          "lakh",
+          "landscape",
+          "leadership",
+          "modi",
+          "narendra",
+          "private",
+          "pronged",
+          "recruit",
+          "sector",
+          "shri",
+          "through",
+          "two",
+          "under"
+        ]
       }
     ],
     "gazette_scanned": [],
     "health": {},
-    "last_run": "2027-01-02T08:50:47.257885+00:00",
+    "last_run": "2027-01-02T09:06:20.060553+00:00",
     "seen": [
-      "x:2137874355866784097",
-      "x:2137874582157849020",
-      "x:2137874589544046835",
-      "x:2137874662856290807",
-      "x:2137874744888218028",
-      "x:2137874858579026316",
-      "x:2137875134124097893",
-      "x:2137875505328304590",
-      "x:2137875849340948706",
-      "x:2137876190862217558",
-      "x:2137876248860987623",
-      "x:2137876398484435028",
-      "x:2137876618177888293",
       "x:2137876743436562632",
       "x:2137876885371527542",
       "x:2137877350939582671",
@@ -75465,7 +75498,20 @@
       "x:2139281820973961232",
       "x:2139282210494775764",
       "x:2139282306586358122",
-      "x:2139282617409384643"
+      "x:2139282617409384643",
+      "x:2139282894606450980",
+      "x:2139283118192525761",
+      "x:2139283327039517131",
+      "x:2139283377773756895",
+      "x:2139283406462898437",
+      "x:2139284041237238104",
+      "x:2139284555064582449",
+      "x:2139284675768295897",
+      "x:2139284791593955780",
+      "x:2139285025829061112",
+      "x:2139285238907904371",
+      "x:2139285438439497958",
+      "x:2139285821895413805"
     ],
     "source_failures": {},
     "sources": []
