@@ -1,6 +1,6 @@
 {
   "ai_last_fail": "2027-01-01T11:08:40.546534+00:00",
-  "ai_last_ok": "2027-01-02T00:39:44.274484+00:00",
+  "ai_last_ok": "2027-01-02T00:51:23.433650+00:00",
   "alerted": [
     {
       "at": "2026-12-22T11:31:52.287894+00:00",
@@ -18222,7 +18222,7 @@
       },
       "warned": "2027-01-01T05:37:04.742838+00:00"
     },
-    "last_run": "2027-01-02T00:37:06.280403+00:00",
+    "last_run": "2027-01-02T00:51:42.981288+00:00",
     "pib_mark": 2358388,
     "seen": [
       "feed:http://www.niti.gov.in/node/2490",
@@ -21325,10 +21325,6 @@
     "nano-banana-pro-preview": "2026-12-08T05:20:02.404319+00:00"
   },
   "handled": [
-    "1798008842827",
-    "1798010297698",
-    "1798013157091",
-    "1798015960085",
     "1798017600166",
     "1798021920151",
     "1798024935694",
@@ -25944,8 +25940,18 @@
     "1798763416940",
     "1798775773114",
     "1798799553487",
-    "1798811190456",
     "1798833242902",
+    "1798764300170",
+    "1798769857719",
+    "1798783153026",
+    "1798798260207",
+    "1798801200700",
+    "1798804836056",
+    "1798805220195",
+    "1798805580910",
+    "1798805755797",
+    "1798815278934",
+    "1798815495941",
     "1752163200631",
     "1752580800211",
     "1752753600530",
@@ -27132,10 +27138,8 @@
     "1798726920681",
     "1798745708348",
     "1798749951954",
-    "1798764300170",
     "1798767606514",
     "1798769626734",
-    "1798769857719",
     "1798770265868",
     "1798770600006",
     "1798771031944",
@@ -27164,7 +27168,6 @@
     "1798782413380",
     "1798782540039",
     "1798783031544",
-    "1798783153026",
     "1798783319485",
     "1798783680099",
     "1798784497642",
@@ -27212,7 +27215,6 @@
     "1798796200037",
     "1798798122448",
     "1798798223395",
-    "1798798260207",
     "1798798320788",
     "1798798562380",
     "1798798620619",
@@ -27233,11 +27235,11 @@
     "1798800351476",
     "1798800600020",
     "1798801111343",
-    "1798801200700",
     "1798801201076",
     "1798801496308",
     "1798802159261",
     "1798802220422",
+    "1798803380056",
     "1798803899894",
     "1798803907584",
     "1798804182417",
@@ -27245,10 +27247,6 @@
     "1798804620363",
     "1798804625744",
     "1798804710016",
-    "1798804836056",
-    "1798805220195",
-    "1798805580910",
-    "1798805755797",
     "1798806137848",
     "1798806655235",
     "1798806661004",
@@ -27265,6 +27263,7 @@
     "1798810448487",
     "1798810895419",
     "1798810960171",
+    "1798811190456",
     "1798811483161",
     "1798811900449",
     "1798812060203",
@@ -27275,9 +27274,7 @@
     "1798813860147",
     "1798815030360",
     "1798815093407",
-    "1798815278934",
     "1798815370717",
-    "1798815495941",
     "1798815594056",
     "1798815892958",
     "1798816560941",
@@ -27322,12 +27319,15 @@
     "1798846200282",
     "1798847700582",
     "1798848060693",
+    "1798849260296",
+    "1798849800441",
+    "1798849800930",
     "2358186",
     "2358187",
     "2358188"
   ],
   "last_digest_hour": "2027-01-02T06",
-  "last_success": "2027-01-02T00:31:52.438556+00:00",
+  "last_success": "2027-01-02T00:46:25.737470+00:00",
   "national": {
     "alerted": [
       {
@@ -38012,7 +38012,7 @@
       },
       "warned": "2027-01-01T05:36:42.529510+00:00"
     },
-    "last_run": "2027-01-02T00:36:47.797236+00:00",
+    "last_run": "2027-01-02T00:51:17.624321+00:00",
     "pib_mark": 2358388,
     "seen": [
       "site:Delhi Police press releases|dp-press:12/18/2026 12:00:00 AM|FAKE HELICOPTER BOOKING RACKET BUSTED BY CYBER SOUTH, THREE ACCUSED ARRESTED IN INTER STATE OPERATION, \u20b95 88 LAKH CHEATED AMOUNT PUT ON HOLD",
@@ -41083,7 +41083,26 @@
       "site: WTO"
     ]
   },
-  "news_queue": [],
+  "news_queue": [
+    {
+      "headline": "UPI cap reprieve eases concerns ahead of PhonePe IPO",
+      "post": {
+        "created_at": "2027-01-02T00:30:00+00:00",
+        "handle": "News: India fintech",
+        "id": "1798849800930",
+        "is_reply": false,
+        "is_repost": false,
+        "likes": 0,
+        "origin": "The Economic Times",
+        "reposts": 0,
+        "text": "UPI cap reprieve eases concerns ahead of PhonePe IPO; MDR could bolster valuation",
+        "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQU0NUbkQ3cEdiQ3I2dGtqb2Z4SFg5OWQ2ZnpCcWtMVXdpZmQyWEFmUE1mY0xYaGFxV0tZVHQycXItTFExSDA5ZlpfWEdaT05ZUVhZOXhFbC1UWXNXSlJJcENGN19qZTZ1TXd5aVFONW0tMk1OelRkcHV3QmhRT3FBbldZOFNzMU5WOVRmOXh0Y1l2b2prVEgwc1FuUXQ0Sjl0MVFQVlRta0d4aEMyYmdrcDZkWkFpNUNnNl9YU0QwY3J4VlJibzc3bDdKbFQtR0lWTGFmbUlSY0p4Z2lIVENseUlB0gHnAUFVX3lxTE5ad3Y0c3EyakJ6eXl1eWVVMGJSa2J6dEQ1bnlZMWJES3BaWFVpbzc5bGhFNkl2T2VDUW1fWTc2bDB3cnpOeHBFM1BDdExVdWY2dXVQWTM4VjVNeDhoRm5SeTZLV1R0S1hrWlF4N0ZILXlQZkszOVk2LTJ5YlpVV1J2enJTZGdxa01adGF3czJSWnZYVFcza21QLUctVWlpdkIxcU5hRm5hbk85dm9hVFFUR2VnV2pBY3h3blRTcmNZVjZIejRGY3kzY2hxaHNhcldsdjFuVXlhN3BEN2s5QnZPYWFOTjlLNA?oc=5"
+      },
+      "queued_at": "2027-01-02T00:46:25.659707+00:00",
+      "score": 8.0,
+      "why": "It involves a major fintech regulatory development and a high-profile impending IPO."
+    }
+  ],
   "page_links": {
     "Airtel": {
       "https://www.airtel.in/press-release/01-2016/airtel-expands-its-4g-footprint-across-15-towns-in-punjab-for-mobile-customers": "2026-09-17T07:46:50.716356+00:00",
@@ -42389,14 +42408,14 @@
     "naukri": 1798017000592,
     "news: big tech platforms": 1798844820600,
     "news: consumer internet india": 1798847700582,
-    "news: global ai": 1798848060693,
+    "news: global ai": 1798849800441,
     "news: global chips": 1798838640486,
     "news: global it services": 1798812730189,
     "news: india ai deeptech": 1798830229143,
     "news: india edtech gaming": 1798722797336,
-    "news: india fintech": 1798833110876,
+    "news: india fintech": 1798849800930,
     "news: india semiconductors": 1798841794743,
-    "news: india tech policy": 1798823366903,
+    "news: india tech policy": 1798849260296,
     "news: india telecom": 1798843740132,
     "news: indian it majors": 1798833472676,
     "news: indian it midcaps": 1798812730189,
@@ -56617,7 +56636,7 @@
         ]
       }
     },
-    "at": "2027-01-02T06:08:03.749379+05:30",
+    "at": "2027-01-02T06:22:38.548799+05:30",
     "missing": {},
     "pending": []
   },
@@ -56642,7 +56661,7 @@
       "e-Gazette - MHA extraordinary",
       "e-Gazette - MeitY"
     ],
-    "last_server_run": "2027-01-02T00:31:53.510702+00:00",
+    "last_server_run": "2027-01-02T00:46:26.846241+00:00",
     "pages": {
       "https://www.enforcementdirectorate.gov.in/performance/performance-summary/": {
         "checked": "2027-01-01T18:50:26.109737+00:00",
@@ -72317,12 +72336,8 @@
     ],
     "gazette_scanned": [],
     "health": {},
-    "last_run": "2027-01-02T00:36:54.065136+00:00",
+    "last_run": "2027-01-02T00:51:24.425575+00:00",
     "seen": [
-      "x:2137791381079052490",
-      "x:2137791965676937250",
-      "x:2137792042604667171",
-      "x:2137792177023660256",
       "x:2137792723398832570",
       "x:2137792814826283504",
       "x:2137792921625874751",
@@ -75318,7 +75333,11 @@
       "x:2139061289683218483",
       "x:2139082280228553105",
       "x:2139147607780049059",
-      "x:2139157255291371666"
+      "x:2139157255291371666",
+      "x:2139159607230734721",
+      "x:2139159770984558897",
+      "x:2139160504736288842",
+      "x:2139161326018793605"
     ],
     "source_failures": {},
     "sources": []
