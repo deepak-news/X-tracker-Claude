@@ -1,30 +1,7 @@
 {
   "ai_last_fail": "2027-01-01T11:08:40.546534+00:00",
-  "ai_last_ok": "2027-01-02T07:22:10.524363+00:00",
+  "ai_last_ok": "2027-01-02T07:41:40.219461+00:00",
   "alerted": [
-    {
-      "at": "2026-12-22T12:31:59.111830+00:00",
-      "handle": "REG CCI",
-      "headline": "CCI approves Lightrock Cayman acquisition in Mahindra Last Mile Mobility",
-      "tier": 1,
-      "url": "https://www.cci.gov.in/media-gallery/press-release/details/728/0",
-      "words": [
-        "2026",
-        "acquisition",
-        "approves",
-        "cayman",
-        "certain",
-        "commission",
-        "dated",
-        "equity",
-        "holdings",
-        "last",
-        "lightrock",
-        "limited",
-        "mahindra",
-        "mile"
-      ]
-    },
     {
       "at": "2026-12-22T12:31:59.111830+00:00",
       "handle": "REG CCI",
@@ -7604,33 +7581,28 @@
         "sent",
         "servers"
       ]
+    },
+    {
+      "at": "2027-01-02T07:31:58.302486+00:00",
+      "handle": "News: India AI deeptech",
+      "headline": "India targets two homegrown WhatsApp rivals in 2027 with government support",
+      "tier": 0,
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPb2JtQTAwN0JSZTN5YmJibngzdWlJaUZrS0hFSk84bVdqWUlsb0kxX2wxMUo0Yk5VS0dIR2VXZnJUaldoY2x5M1ZrQ0M2WFd3eUFrMXNfMUJPOHVHTnI0N3BYclU4SG4wYndKUkM2T0hqS1JRNHM5ckd1a3dNQUVTRG5FWmM1VEtfOHpkOENCeVFNTlJSU2xCcVp5bU44UjhjZmZGME82N2hjbTNqbWZKT2FiTUdVYlpmT1dhcTFldjlvQ094TGRGUDhmenRobnZqY0x3cXdJaEpLTUtnSkljQ9IB4AFBVV95cUxPb2JtQTAwN0JSZTN5YmJibngzdWlJaUZrS0hFSk84bVdqWUlsb0kxX2wxMUo0Yk5VS0dIR2VXZnJUaldoY2x5M1ZrQ0M2WFd3eUFrMXNfMUJPOHVHTnI0N3BYclU4SG4wYndKUkM2T0hqS1JRNHM5ckd1a3dNQUVTRG5FWmM1VEtfOHpkOENCeVFNTlJSU2xCcVp5bU44UjhjZmZGME82N2hjbTNqbWZKT2FiTUdVYlpmT1dhcTFldjlvQ094TGRGUDhmenRobnZqY0x3cXdJaEpLTUtnSkljQw?oc=5",
+      "words": [
+        "2027",
+        "full",
+        "govt",
+        "homegrown",
+        "promises",
+        "rivals",
+        "support",
+        "targets",
+        "whatsapp"
+      ]
     }
   ],
   "bureau": {
     "alerted": [
-      {
-        "at": "2026-12-21T09:34:10.290920+00:00",
-        "handle": "PIB Ministry of Skill Development and Entrepreneurship",
-        "headline": "MSDE Seeks Greater Industry Participation in \u20b960,000 Crore PM-SETU Scheme",
-        "tier": 1,
-        "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2352321",
-        "words": [
-          "000",
-          "build",
-          "development",
-          "entrepreneurship",
-          "greater",
-          "industry",
-          "job",
-          "ministry",
-          "msde",
-          "participation",
-          "ready",
-          "scheme",
-          "seeks",
-          "setu"
-        ]
-      },
       {
         "at": "2026-12-21T09:48:36.045506+00:00",
         "handle": "PIB Ministry of Youth Affairs and Sports",
@@ -16214,11 +16186,33 @@
           "respect",
           "section"
         ]
+      },
+      {
+        "at": "2027-01-02T07:39:57.096420+00:00",
+        "handle": "PIB Prime Minister's Office",
+        "headline": "Prime Minister Modi distributes appointment letters under 21st Rozgar Mela",
+        "tier": 1,
+        "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2358442",
+        "words": [
+          "21st",
+          "appointment",
+          "conferencing",
+          "distribution",
+          "during",
+          "letters",
+          "mela",
+          "minister",
+          "office",
+          "prime",
+          "rozgar",
+          "speech",
+          "text",
+          "under"
+        ]
       }
     ],
     "gazette_mark": 279288,
     "gazette_scanned": [
-      "CG-DL-E-16102026-277195",
       "CG-DL-E-16102026-277196",
       "CG-DL-E-16102026-277198",
       "CG-DL-E-16102026-277199",
@@ -18217,7 +18211,8 @@
       "CG-BR-E-02012027-279286",
       "CG-DL-E-02012027-279284",
       "CG-DL-E-02012027-279285",
-      "CG-MH-E-02012027-279287"
+      "CG-MH-E-02012027-279287",
+      "CG-DL-E-02012027-279283"
     ],
     "health": {
       "down": {
@@ -18225,12 +18220,9 @@
       },
       "warned": "2027-01-02T05:37:09.584955+00:00"
     },
-    "last_run": "2027-01-02T07:22:13.751764+00:00",
-    "pib_mark": 2358438,
+    "last_run": "2027-01-02T07:39:57.097614+00:00",
+    "pib_mark": 2358442,
     "seen": [
-      "feed:https://www.sebi.gov.in/enforcement/orders/dec-2026/final-order-in-respect-of-oro-financial-consultants-private-limited_106253.html",
-      "feed:https://www.sebi.gov.in/enforcement/orders/dec-2026/appeal-no-7186-of-2026-filed-by-keshav_106273.html",
-      "feed:https://www.sebi.gov.in/enforcement/orders/dec-2026/appeal-no-7185-of-2026-filed-by-radheshyam-kusawaha_106271.html",
       "feed:https://www.sebi.gov.in/enforcement/orders/dec-2026/settlement-order-in-the-matter-of-pl-capital-markets-private-limited_106259.html",
       "feed:https://www.sebi.gov.in/enforcement/orders/dec-2026/settlement-order-in-the-matter-of-axis-securities-limited_106279.html",
       "feed:https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/notice-of-demand-issued-under-rc-no-9337-of-2026-drawn-against-avadhut-sathe-trading-academy-private-limited-aatca1675k-defaulter-in-the-matter-of-avadhut-sathe-trading-academy-private-limite-_106289.html",
@@ -20731,10 +20723,10 @@
       "gazette:CG-DL-E-31122026-279200",
       "gazette:CG-DL-E-31122026-279201",
       "gazette:CG-DL-E-31122026-279202",
-      "page:https://www.pmindia.gov.in/en/news_updates/pm-leads-the-national-observance-of-the-12th-international-day-of-yoga-from-red-road-in-kolkata-west-bengal",
-      "page:https://www.pmindia.gov.in/en/news_updates/pms-address-to-the-indian-community-in-new-zealand",
       "gazette:CG-TL-E-31122026-279204",
       "gazette:CG-MP-E-31122026-279205",
+      "page:https://www.pmindia.gov.in/en/news_updates/pm-leads-the-national-observance-of-the-12th-international-day-of-yoga-from-red-road-in-kolkata-west-bengal",
+      "page:https://www.pmindia.gov.in/en/news_updates/pms-address-to-the-indian-community-in-new-zealand",
       "gazette:CG-DL-E-31122026-279206",
       "gazette:CG-TL-E-31122026-279207",
       "gazette:CG-DL-E-31122026-279209",
@@ -21227,12 +21219,15 @@
       "gazette:CG-MH-E-02012027-279287",
       "pib:2358438",
       "gazette:CG-DL-E-02012027-279284",
-      "gazette:CG-DL-E-02012027-279285"
+      "gazette:CG-DL-E-02012027-279285",
+      "gazette:CG-DL-E-02012027-279283",
+      "pib:2358442",
+      "gazette:CG-AP-E-02012027-279282"
     ],
     "source_failures": {
       "State: Telangana": {
-        "count": 22,
-        "until": "2027-01-02T07:37:44.626563+00:00"
+        "count": 23,
+        "until": "2027-01-02T13:38:24.320496+00:00"
       }
     },
     "sources": [
@@ -21328,11 +21323,6 @@
     "nano-banana-pro-preview": "2026-12-08T05:20:02.404319+00:00"
   },
   "handled": [
-    "1798018980664",
-    "1798028819600",
-    "1798031700279",
-    "1798047000545",
-    "1798054141065",
     "1798055367982",
     "1797998156985",
     "1798001076125",
@@ -25891,7 +25881,6 @@
     "1798810448487",
     "1798778134754",
     "1798780675277",
-    "1798824110186",
     "1798858289721",
     "1798778820517",
     "1798779138537",
@@ -25930,7 +25919,6 @@
     "1798799101577",
     "1798804836056",
     "1798810320795",
-    "1798815281186",
     "1798785215593",
     "1798785481249",
     "1798785786335",
@@ -25951,10 +25939,15 @@
     "1798798437534",
     "1798806502649",
     "1798807546777",
-    "1798811190456",
-    "1798811794543",
-    "1798863720409",
     "1798872525606",
+    "1798787818413",
+    "1798787824707",
+    "1798788264838",
+    "1798819083488",
+    "1798833110604",
+    "1798833472676",
+    "1798850058254",
+    "1798858928135",
     "1752163200631",
     "1752580800211",
     "1752753600530",
@@ -27145,9 +27138,6 @@
     "1798786714503",
     "1798787360818",
     "1798787746568",
-    "1798787818413",
-    "1798787824707",
-    "1798788264838",
     "1798788565494",
     "1798788896530",
     "1798788921817",
@@ -27219,7 +27209,9 @@
     "1798810895419",
     "1798810960171",
     "1798810962611",
+    "1798811190456",
     "1798811483161",
+    "1798811794543",
     "1798811900628",
     "1798812060203",
     "1798812730189",
@@ -27231,6 +27223,7 @@
     "1798815030360",
     "1798815093407",
     "1798815278934",
+    "1798815281186",
     "1798815370717",
     "1798815495941",
     "1798815594056",
@@ -27240,7 +27233,6 @@
     "1798817816184",
     "1798818288503",
     "1798818660871",
-    "1798819083488",
     "1798821031738",
     "1798822349550",
     "1798822607682",
@@ -27248,6 +27240,7 @@
     "1798823185977",
     "1798823190845",
     "1798823613435",
+    "1798824110186",
     "1798825979405",
     "1798826101830",
     "1798826596446",
@@ -27261,8 +27254,6 @@
     "1798830787767",
     "1798830995301",
     "1798832880896",
-    "1798833110604",
-    "1798833472676",
     "1798834358937",
     "1798838400849",
     "1798838640486",
@@ -27275,7 +27266,6 @@
     "1798849260296",
     "1798849800441",
     "1798849800930",
-    "1798850058254",
     "1798851076071",
     "1798853403061",
     "1798854142220",
@@ -27285,7 +27275,6 @@
     "1798858057912",
     "1798858140639",
     "1798858555393",
-    "1798858928135",
     "1798859155820",
     "1798860060377",
     "1798860384985",
@@ -27296,6 +27285,7 @@
     "1798862145369",
     "1798862426793",
     "1798863033102",
+    "1798863720409",
     "1798864050346",
     "1798864276902",
     "1798864800710",
@@ -27320,8 +27310,13 @@
     "1798872111143",
     "1798872438784",
     "1798873020031",
+    "1798873080031",
     "1798873200613",
+    "1798873647111",
     "1798873650879",
+    "1798874662063",
+    "1798874663508",
+    "1798874790262",
     "2358186",
     "2358187",
     "2358188",
@@ -27329,8 +27324,8 @@
     "2358419",
     "2358420"
   ],
-  "last_digest_hour": "2027-01-02T12",
-  "last_success": "2027-01-02T07:16:19.070177+00:00",
+  "last_digest_hour": "2027-01-02T13",
+  "last_success": "2027-01-02T07:31:58.360527+00:00",
   "national": {
     "alerted": [
       {
@@ -36007,7 +36002,6 @@
     ],
     "gazette_mark": 279288,
     "gazette_scanned": [
-      "CG-DL-E-16102026-277195",
       "CG-DL-E-16102026-277196",
       "CG-DL-E-16102026-277198",
       "CG-DL-E-16102026-277199",
@@ -38006,7 +38000,8 @@
       "CG-BR-E-02012027-279286",
       "CG-DL-E-02012027-279284",
       "CG-DL-E-02012027-279285",
-      "CG-MH-E-02012027-279287"
+      "CG-MH-E-02012027-279287",
+      "CG-DL-E-02012027-279283"
     ],
     "health": {
       "down": {
@@ -38015,12 +38010,9 @@
       },
       "warned": "2027-01-02T05:36:47.020391+00:00"
     },
-    "last_run": "2027-01-02T07:21:14.850387+00:00",
-    "pib_mark": 2358438,
+    "last_run": "2027-01-02T07:38:15.178665+00:00",
+    "pib_mark": 2358442,
     "seen": [
-      "quake:ncs:SXp3dWM0cEk3cGdEQlFZa21BbjFvdz09",
-      "watch:meeting:LS|22785",
-      "watch:bulletin:LS|2026-12-18|Bulletin-II",
       "watch:meeting:RS|2436",
       "quake:ncs:YnY1SE15OHd6YUpZTGxYMi9YMEJMUT09",
       "site:ai:UN News|https://news.un.org/feed/view/en/story/2026/12/1169025",
@@ -40471,12 +40463,12 @@
       "gazette:CG-DL-E-31122026-279200",
       "gazette:CG-DL-E-31122026-279201",
       "gazette:CG-DL-E-31122026-279202",
+      "gazette:CG-TL-E-31122026-279204",
+      "gazette:CG-MP-E-31122026-279205",
       "page:https://www.pmindia.gov.in/en/news_updates/pms-address-to-the-indian-community-in-new-zealand",
       "page:https://www.pmindia.gov.in/en/news_updates/pm-leads-the-national-observance-of-the-12th-international-day-of-yoga-from-red-road-in-kolkata-west-bengal",
       "page:https://www.cbse.gov.in/cbsenew/documents/Circular_01122026.pdf",
       "page:https://www.cbse.gov.in/cbsenew/documents/Press_Release_CTET_22_13122026.pdf",
-      "gazette:CG-TL-E-31122026-279204",
-      "gazette:CG-MP-E-31122026-279205",
       "gazette:CG-DL-E-31122026-279206",
       "gazette:CG-TL-E-31122026-279207",
       "gazette:CG-DL-E-31122026-279209",
@@ -41017,7 +41009,10 @@
       "gazette:CG-MH-E-02012027-279287",
       "pib:2358435",
       "pib:2358438",
-      "gazette:CG-DL-E-02012027-279285"
+      "gazette:CG-DL-E-02012027-279285",
+      "gazette:CG-AP-E-02012027-279282",
+      "gazette:CG-DL-E-02012027-279283",
+      "pib:2358442"
     ],
     "source_failures": {
       "NPCI": {
@@ -41025,8 +41020,8 @@
         "until": "2027-01-02T12:36:46.927847+00:00"
       },
       "State: Telangana": {
-        "count": 22,
-        "until": "2027-01-02T07:36:10.505998+00:00"
+        "count": 23,
+        "until": "2027-01-02T13:36:42.093253+00:00"
       }
     },
     "sources": [
@@ -41086,26 +41081,7 @@
       "site: WTO"
     ]
   },
-  "news_queue": [
-    {
-      "headline": "India targets two homegrown WhatsApp rivals in 2027 with government support",
-      "post": {
-        "created_at": "2027-01-02T06:39:44+00:00",
-        "handle": "News: India AI deeptech",
-        "id": "1798871984588",
-        "is_reply": false,
-        "is_repost": false,
-        "likes": 0,
-        "origin": "India Today",
-        "reposts": 0,
-        "text": "India targets 2 homegrown WhatsApp rivals in 2027, Govt promises full support",
-        "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPb2JtQTAwN0JSZTN5YmJibngzdWlJaUZrS0hFSk84bVdqWUlsb0kxX2wxMUo0Yk5VS0dIR2VXZnJUaldoY2x5M1ZrQ0M2WFd3eUFrMXNfMUJPOHVHTnI0N3BYclU4SG4wYndKUkM2T0hqS1JRNHM5ckd1a3dNQUVTRG5FWmM1VEtfOHpkOENCeVFNTlJSU2xCcVp5bU44UjhjZmZGME82N2hjbTNqbWZKT2FiTUdVYlpmT1dhcTFldjlvQ094TGRGUDhmenRobnZqY0x3cXdJaEpLTUtnSkljQ9IB4AFBVV95cUxPb2JtQTAwN0JSZTN5YmJibngzdWlJaUZrS0hFSk84bVdqWUlsb0kxX2wxMUo0Yk5VS0dIR2VXZnJUaldoY2x5M1ZrQ0M2WFd3eUFrMXNfMUJPOHVHTnI0N3BYclU4SG4wYndKUkM2T0hqS1JRNHM5ckd1a3dNQUVTRG5FWmM1VEtfOHpkOENCeVFNTlJSU2xCcVp5bU44UjhjZmZGME82N2hjbTNqbWZKT2FiTUdVYlpmT1dhcTFldjlvQ094TGRGUDhmenRobnZqY0x3cXdJaEpLTUtnSkljQw?oc=5"
-      },
-      "queued_at": "2027-01-02T06:46:28.565785+00:00",
-      "score": 7.0,
-      "why": "Government policy and targets for domestic tech products are filable wire stories."
-    }
-  ],
+  "news_queue": [],
   "page_links": {
     "Airtel": {
       "https://www.airtel.in/press-release/01-2016/airtel-expands-its-4g-footprint-across-15-towns-in-punjab-for-mobile-customers": "2026-09-17T07:46:50.716356+00:00",
@@ -42409,8 +42385,8 @@
     "microsoft service status": 1797260489873,
     "mistral ai": 1797940842600,
     "naukri": 1798017000592,
-    "news: big tech platforms": 1798864875351,
-    "news: consumer internet india": 1798873650879,
+    "news: big tech platforms": 1798873647111,
+    "news: consumer internet india": 1798874790262,
     "news: global ai": 1798868978491,
     "news: global chips": 1798872438784,
     "news: global it services": 1798873200613,
@@ -42418,7 +42394,7 @@
     "news: india edtech gaming": 1798866059374,
     "news: india fintech": 1798873650879,
     "news: india semiconductors": 1798841794743,
-    "news: india tech policy": 1798854142220,
+    "news: india tech policy": 1798873080031,
     "news: india telecom": 1798863033102,
     "news: indian it majors": 1798873200613,
     "news: indian it midcaps": 1798861500344,
@@ -56639,7 +56615,7 @@
         ]
       }
     },
-    "at": "2027-01-02T12:53:11.058318+05:30",
+    "at": "2027-01-02T13:10:52.813945+05:30",
     "missing": {},
     "pending": []
   },
@@ -56664,7 +56640,7 @@
       "e-Gazette - MHA extraordinary",
       "e-Gazette - MeitY"
     ],
-    "last_server_run": "2027-01-02T07:16:20.095334+00:00",
+    "last_server_run": "2027-01-02T07:31:59.407268+00:00",
     "pages": {
       "https://www.enforcementdirectorate.gov.in/performance/performance-summary/": {
         "checked": "2027-01-02T05:20:24.275627+00:00",
@@ -56793,7 +56769,7 @@
     },
     "sansad": {
       "calendar": {
-        "at": "2027-01-02T01:32:54.892057+00:00",
+        "at": "2027-01-02T07:33:26.650636+00:00",
         "ls": {
           "loksabha": 18,
           "session": 9
@@ -56803,7 +56779,7 @@
         }
       },
       "last": {
-        "calendar": "2027-01-02T01:32:57.561621+00:00",
+        "calendar": "2027-01-02T07:33:29.331029+00:00",
         "ls_reports": "2027-01-02T07:06:04.127904+00:00",
         "rs_committee_press": "2027-01-02T07:20:15.998744+00:00",
         "rs_press": "2027-01-02T07:06:12.735142+00:00",
@@ -60492,16 +60468,6 @@
   },
   "x_test": {
     "alerted": [
-      {
-        "at": "2026-12-26T13:18:56.896335+00:00",
-        "headline": "Congress promises 125 days of guaranteed employment for Punjab families",
-        "url": "https://x.com/INCIndia/status/2136813027659808952",
-        "words": [
-          "125",
-          "https",
-          "kck83jeznv"
-        ]
-      },
       {
         "at": "2026-12-26T13:33:53.836242+00:00",
         "headline": "Gandhinagar becomes India's first tehsil with 100 per cent piped natural gas coverage.",
@@ -72417,18 +72383,46 @@
           "west",
           "where"
         ]
+      },
+      {
+        "at": "2027-01-02T07:38:22.275595+00:00",
+        "headline": "Air India diverts and cancels international flights due to West Asia airspace closures",
+        "url": "https://x.com/airindia/status/2139262166381564025",
+        "words": [
+          "affected",
+          "air",
+          "airports",
+          "airspace",
+          "asia",
+          "been",
+          "cancelled",
+          "closures",
+          "details",
+          "diversion",
+          "diverted",
+          "evolving",
+          "flights",
+          "following",
+          "landed",
+          "other",
+          "provid",
+          "respective",
+          "resulting",
+          "safely",
+          "several",
+          "situation",
+          "their",
+          "traveladvisory",
+          "view",
+          "west",
+          "while"
+        ]
       }
     ],
     "gazette_scanned": [],
     "health": {},
-    "last_run": "2027-01-02T07:21:36.775880+00:00",
+    "last_run": "2027-01-02T07:38:22.275901+00:00",
     "seen": [
-      "x:2137858710592451035",
-      "x:2137858799990136976",
-      "x:2137858899869139341",
-      "x:2137859368217710987",
-      "x:2137859494809874647",
-      "x:2137859565907485023",
       "x:2137859623705358821",
       "x:2137859833735086185",
       "x:2137859887808012445",
@@ -75422,7 +75416,13 @@
       "x:2139259223796269332",
       "x:2139259261712740810",
       "x:2139259304213725529",
-      "x:2139259639443394986"
+      "x:2139259639443394986",
+      "x:2139260278315663398",
+      "x:2139261417379512566",
+      "x:2139261796569809287",
+      "x:2139262166381564025",
+      "x:2139262608855466166",
+      "x:2139262940884901906"
     ],
     "source_failures": {},
     "sources": []
